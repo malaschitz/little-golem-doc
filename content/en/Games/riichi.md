@@ -18,10 +18,10 @@ You may complete a sequence with **Chi** from the player immediately before you,
 
 ## Scoring and time
 
-Each hand starts at 30,000 points per player. Yaku and bonus tiles give *han*. The shape of the hand can also earn *fu*. On Ron the discarder pays. On Tsumo the other three players pay. A drawn hand can transfer 3,000 points in total between players who are ready to win and those who are not. Riichi deposits on a drawn hand return to their owners.
+Each hand starts at 30,000 points per player. Yaku and bonus tiles give *han*. The shape of the hand can also earn *fu*. Normally the discarder pays for Ron and the other three players pay for Tsumo. A special liability rule applies if your discard supplies the final called set of three dragons or four winds. Previously declared concealed quads count. If that player wins with the pattern by Tsumo, you pay the full amount. If someone else discards the winning tile, you and the discarder each pay half. A drawn hand can transfer 3,000 points in total between players who are ready to win and those who are not. Riichi deposits on a drawn hand return to their owners.
 
 Your match result is the sum of your eight changes in points. Equal scores share a place. There are no dealer repeats, carry-over counters, placement bonuses or early bankruptcy endings. Ordinary lobby tables are unrated. A rated tournament uses its final standings after all tables finish.
 
 In an ordinary game an available vacation day extends all your unfinished hands by 24 hours. Speed League uses no vacation. Once your time allowance expires without vacation, or if you retire, passive play finishes all eight hands for you. It accepts legal wins, passes other calls and discards the tile just drawn whenever possible.
 
-The underlying hand and scoring rules follow the [EMA Riichi Rules 2025](https://mahjong-europe.org/portal/images/docs/Riichi-rules-2025-EN.pdf).
+The hand and scoring rules follow the [EMA Riichi Rules 2025](http://mahjong-europe.org/portal/images/docs/Riichi-rules-2025-EN.pdf) and the [official rules annotations](http://mahjong-europe.org/portal/images/docs/EMA-Riichi-Rules-2025-Official-Annotations.pdf).
