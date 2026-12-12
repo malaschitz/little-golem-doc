@@ -1,11 +1,14 @@
 ---
 title: "MorphMove"
 weight: 223
-_build:
-  list: never
+description: "Control the centre cross with six or eight shape-changing pieces per player."
 ---
 
+[Tiago Simões](https://play.morphmove.com/) designed MorphMove. Both versions use the same five highlighted squares as the target. The numbers in the variant names tell you how many pieces each player controls. [MorphMove on BoardGameGeek](https://boardgamegeek.com/boardgame/478560)
+
 ## Original 6v6
+
+![Six pieces per side, with a pair of diamonds flanking the forward star](/games/morphmove-default.png)
 
 White moves first. Each player starts with six pieces on a board of five files
 and seven ranks. White starts with triangle, star, triangle on b1, c1, d1 and
@@ -27,6 +30,8 @@ with the same player to move and the same swap rights draws the game.
 [Designer’s illustrated rules](https://play.morphmove.com/instructions)
 
 ## 8v8
+
+![Eight pieces per side, with moons beside the forward star and diamonds in the corners](/games/morphmove-8v8.png)
 
 Play on the same 5 × 7 board. White's back rank, from a1 to e1, is
 diamond, triangle, star, triangle, diamond. Put moons on b2 and d2

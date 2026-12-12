@@ -8,9 +8,7 @@ description: >
   GIPF Tournament rules, row removal, GIPF pieces and useful external links.
 ---
 
-Little Golem supports **GIPF Tournament**. The game is currently in a private
-trial. Basic and Standard starting positions, and Project GIPF potentials, are
-not used here.
+Little Golem uses the **GIPF Tournament** opening and rules.
 
 ## Board, pieces and opening
 

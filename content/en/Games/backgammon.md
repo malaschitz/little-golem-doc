@@ -8,7 +8,7 @@ description: >
 ---
 
 Backgammon is a race for two players, combining checker play with dice and,
-in match play, decisions about the doubling cube. Little Golem supports two
+in match play, decisions about the doubling cube. Classic Backgammon has two main
 formats:
 
 | Format | Board | Scoring and doubling |
@@ -22,7 +22,26 @@ Both formats support computer opponents and analysis of completed games.
 
 *A seven-point match on the orange board. The doubling cube is currently at 2.*
 
-## Moving the checkers
+## Alternative starting positions
+
+In a single game or a seven-point match, choose a setup when creating your offer. Count points from your own home board.
+
+- **[Nackgammon](https://nackbg.com/nackgammon/)**, designed by Nack Ballard, starts with two checkers each on 24 and 23, four on 13, three on 8 and four on 6. You have four checkers to bring out of the opponent's home board.
+- **Hypergammon** starts with just three checkers per player, one each on 24, 23 and 22. Bear off all three to win the game.
+
+## Acey-Deucey
+
+![Acey-Deucey in Little Golem with fifteen checkers in each reserve](/games/acey-deucey.png)
+
+This is a one-point game without a doubling cube. Both players start with all 15 checkers in reserve. The opening roll decides who starts. The winner rolls both dice afresh and can start with doubles.
+
+Enter a checker from your reserve as you would from the bar. You can advance checkers already in play while some are still in reserve. A checker that has been hit must re-enter first.
+
+If you play **both parts of a 2–1**, choose a double. For example, choose double fours and play up to four moves of four pips. Complete all four to roll again. If you can only play three, your turn ends. The first player to bear off all 15 wins.
+
+[More about Acey-Deucey](https://en.wikipedia.org/wiki/Acey-deucey) · [Backgammon on BoardGameGeek](https://boardgamegeek.com/boardgame/2397/backgammon)
+
+## Moving the checkers in classic Backgammon
 
 Each player has fifteen checkers. From that player's perspective, start with
 two on point 24, five on 13, three on 8 and five on 6, moving toward point 1.

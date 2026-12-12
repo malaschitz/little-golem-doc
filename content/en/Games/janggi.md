@@ -1,8 +1,7 @@
 ---
 title: "Janggi"
 description: "Korean chess with tournament point scoring."
-build:
-  list: never
+weight: 172
 ---
 
 Win by checkmating the opposing general. If play ends through passes, bikjang, repetition or the move limit, the tournament rules below decide the winner.
@@ -36,3 +35,7 @@ The score is the total value of your **surviving pieces**. Cho starts with **72*
 A third occurrence of the same position with the same side to move also ends the game. If just one side gave perpetual check, that side loses. Otherwise the points decide. The game also goes to points after 100 consecutive half-moves without a capture.
 
 Westernized Janggi pieces by [Hari Seldon](https://commons.wikimedia.org/wiki/Category:Janggi_svg_pieces_and_tiles), adapted to Little Golem's blue and red colours under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Further reading
+
+[Janggi on Wikipedia](https://en.wikipedia.org/wiki/Janggi) · [Changgi on BoardGameGeek](https://boardgamegeek.com/boardgame/5400/changgi)
