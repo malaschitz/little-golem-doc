@@ -1,0 +1,3 @@
+{{- if and (eq .Lang "sk") .File (strings.Contains (path.Clean .File.Filename) "/content/en/") -}}
+  <p class="alert alert-info">Pravidlá tejto hry sú zatiaľ dostupné v angličtine.</p>
+{{- end -}}

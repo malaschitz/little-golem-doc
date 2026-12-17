@@ -1,0 +1,4 @@
+{{- range .Translations }}
+  <a class="nav-link text-white" lang="{{ .Lang }}" hreflang="{{ .Lang }}"
+     href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>
+{{- end }}

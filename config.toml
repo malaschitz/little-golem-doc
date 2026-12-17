@@ -10,7 +10,6 @@ theme = ["docsy"]
 enableGitInfo = true
 
 # Language settings
-contentDir = "content/en"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 # Useful when translating.
@@ -48,20 +47,26 @@ anchor = "smart"
 
 [languages]
 [languages.en]
+contentDir = "content/en"
+languageCode = "en"
 title = "LG-Docs"
 description = "Documentation for Little Golem turn-based board games"
 languageName ="English"
 # Weight used for sorting.
 weight = 1
 
-#[languages.sk]
-#title = "LG-Docs"
-#description = "Dokumentácia k LittleGolemu"
-#languageName ="Slovenčina"
-#contentDir = "content/sk"
-#time_format_default = "02.01.2006"
-#time_format_blog = "02.01.2006"
+[languages.sk]
+contentDir = "content/sk"
+languageCode = "sk"
+title = "LG-Docs"
+languageName = "Slovenčina"
+weight = 2
 
+[languages.sk.params]
+description = "Pravidlá hier a pomocník pre hráčov Little Golem"
+privacy_policy = "/sk/privacy/"
+time_format_default = "02.01.2006"
+time_format_blog = "02.01.2006"
 
 [markup]
   [markup.goldmark]
@@ -139,3 +144,20 @@ no = 'Sorry to hear that. Please <a href="https://github.com/malaschitz/little-g
 	icon = "fab fa-github"
         desc = "Development takes place here!"
 
+# The first matching page wins. Keep links from Slovak clients usable while
+# each game guide is translated, without maintaining a second English copy.
+[[module.mounts]]
+source = "content/en"
+target = "content"
+lang = "en"
+
+[[module.mounts]]
+source = "content/sk"
+target = "content"
+lang = "sk"
+
+[[module.mounts]]
+source = "content/en/Games"
+target = "content/Games"
+lang = "sk"
+includeFiles = ["*.md", "**/*.md"]

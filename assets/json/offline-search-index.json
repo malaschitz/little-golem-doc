@@ -1,0 +1,13 @@
+{{- $entries := slice -}}
+{{- range where .Site.Pages "Params.exclude_search" "!=" true -}}
+  {{- $entries = $entries | append (dict
+    "ref" .RelPermalink
+    "title" .Title
+    "categories" (.Params.categories | default "")
+    "tags" (.Params.tags | default "")
+    "description" (.Description | default "")
+    "body" (.Plain | htmlUnescape)
+    "excerpt" ((.Description | default .Plain) | htmlUnescape | truncate 70 | htmlUnescape)
+  ) -}}
+{{- end -}}
+{{- $entries | jsonify -}}

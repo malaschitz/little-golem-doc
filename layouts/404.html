@@ -1,0 +1,11 @@
+{{ define "main" -}}
+<div class="td-content">
+  {{- if eq .Lang "sk" }}
+    <h1>Stránka sa nenašla</h1>
+    <p>Skúste prejsť na <a href="{{ .Site.Home.RelPermalink }}">úvodnú stránku dokumentácie</a>.</p>
+  {{- else }}
+    <h1>Not found</h1>
+    <p>Oops! This page doesn't exist. Try going back to the <a href="{{ .Site.Home.RelPermalink }}">home page</a>.</p>
+  {{- end }}
+</div>
+{{- end }}

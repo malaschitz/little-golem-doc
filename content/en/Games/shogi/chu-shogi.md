@@ -1,7 +1,7 @@
 ---
 title: "Chu Shogi"
 weight: 20
-aliases: ["/games/chu-shogi/"]
+aliases: ["../chu-shogi/"]
 description: "The lion, promotions and competition rules on the 12 × 12 board."
 ---
 
