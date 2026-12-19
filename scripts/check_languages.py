@@ -30,30 +30,37 @@ class Page(HTMLParser):
 
 
 root = Path(sys.argv[1])
+languages = ("en", "sk", "cs")
 count = 0
 for path in root.rglob("index.html"):
     relative = path.relative_to(root)
-    if relative.parts[0] == "sk" or "_print" in relative.parts:
+    if relative.parts[0] in languages[1:] or "_print" in relative.parts:
         continue
     english = Page(path)
     if english.redirect:  # Hugo alias redirect
         continue
     url = "/" + relative.as_posix().removesuffix("index.html")
-    slovak = Page(root / "sk" / relative)
-    assert english.lang == "en" and slovak.lang == "sk", url
-    assert english.switches.get("sk") == "/sk" + url, url
-    assert slovak.switches.get("en") == url, url
-    for link in english.links | slovak.links:
+    pages = {lang: Page(root / lang / relative) for lang in languages[1:]}
+    pages["en"] = english
+    for lang, page in pages.items():
+        assert page.lang == lang, url
+        for other in languages:
+            if other != lang:
+                prefix = "" if other == "en" else "/" + other
+                assert page.switches.get(other) == prefix + url, (lang, other, url)
+    for link in set.union(*(page.links for page in pages.values())):
         target = root / link.lstrip("/")
         if link.endswith("/"):
             target = target / "index.html"
         assert target.is_file(), (url, link)
     count += 1
 
-assert count and (root / "sk/help/index.html").is_file()
-for lang in ("en", "sk"):
+assert count
+for lang in languages:
     index, = root.glob(f"offline-search-index-{lang}.*.json")
     refs = {entry["ref"] for entry in json.loads(index.read_text(encoding="utf-8"))}
-    assert ("/sk/help/" if lang == "sk" else "/help/") in refs
-    assert all(ref.startswith("/sk/") == (lang == "sk") for ref in refs)
-print(f"Verified {count} article pairs and both search indexes")
+    prefix = "" if lang == "en" else "/" + lang
+    assert prefix + "/help/" in refs
+    for other in languages[1:]:
+        assert all(ref.startswith(f"/{other}/") == (lang == other) for ref in refs)
+print(f"Verified {count} articles and search in {languages}")

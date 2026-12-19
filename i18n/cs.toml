@@ -1,0 +1,54 @@
+[ui_pager_prev]
+other = "Předchozí"
+[ui_pager_next]
+other = "Další"
+[ui_read_more]
+other = "Číst dále"
+[ui_search]
+other = "Hledat v dokumentaci…"
+[ui_in]
+other = "v"
+[ui_all]
+other = "všechny"
+[footer_all_rights_reserved]
+other = "Všechna práva vyhrazena"
+[footer_privacy_policy]
+other = "Ochrana soukromí"
+[post_byline_by]
+other = "Autor"
+[post_created]
+other = "Vytvořeno"
+[post_last_mod]
+other = "Poslední úprava"
+[post_edit_this]
+other = "Upravit stránku"
+[post_view_this]
+other = "Zobrazit zdrojový text"
+[post_create_child_page]
+other = "Vytvořit podstránku"
+[post_create_issue]
+other = "Nahlásit chybu v dokumentaci"
+[post_create_project_issue]
+other = "Nahlásit chybu v projektu"
+[post_posts_in]
+other = "Příspěvky v sekci"
+[post_reading_time]
+other = "min čtení"
+[post_less_than_a_minute_read]
+other = "méně než minuta"
+[print_printable_section]
+other = "Tato verze obsahuje všechny stránky sekce připravené k tisku."
+[print_click_to_print]
+other = "Vytisknout"
+[print_show_regular]
+other = "Zpět na běžné zobrazení"
+[print_entire_section]
+other = "Vytisknout celou sekci"
+[feedback_title]
+other = "Zpětná vazba"
+[feedback_question]
+other = "Pomohla vám tato stránka?"
+[feedback_positive]
+other = "Ano"
+[feedback_negative]
+other = "Ne"

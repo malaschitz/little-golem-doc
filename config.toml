@@ -68,6 +68,19 @@ privacy_policy = "/sk/privacy/"
 time_format_default = "02.01.2006"
 time_format_blog = "02.01.2006"
 
+[languages.cs]
+contentDir = "content/cs"
+languageCode = "cs"
+title = "LG-Docs"
+languageName = "Čeština"
+weight = 3
+
+[languages.cs.params]
+description = "Pravidla her a nápověda pro hráče Little Golem"
+privacy_policy = "/cs/privacy/"
+time_format_default = "02.01.2006"
+time_format_blog = "02.01.2006"
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
@@ -161,3 +174,8 @@ source = "content/en/Games"
 target = "content/Games"
 lang = "sk"
 includeFiles = ["*.md", "**/*.md"]
+
+[[module.mounts]]
+source = "content/cs"
+target = "content"
+lang = "cs"
