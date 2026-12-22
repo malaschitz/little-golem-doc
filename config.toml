@@ -81,6 +81,60 @@ privacy_policy = "/cs/privacy/"
 time_format_default = "02.01.2006"
 time_format_blog = "02.01.2006"
 
+[languages.de]
+contentDir = "content/de"
+languageCode = "de"
+title = "LG-Docs"
+languageName = "Deutsch"
+weight = 4
+
+[languages.de.params]
+description = "Spielregeln und Hilfe für Little Golem"
+privacy_policy = "/de/privacy/"
+time_format_default = "02.01.2006"
+time_format_blog = "02.01.2006"
+
+[languages.de.params.ui.feedback]
+enable = true
+yes = 'Das freut uns! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Wie können wir diese Seite verbessern?</a>'
+no = 'Das tut uns leid. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Wie können wir diese Seite verbessern?</a>'
+
+[languages.fr]
+contentDir = "content/fr"
+languageCode = "fr"
+title = "LG-Docs"
+languageName = "Français"
+weight = 5
+
+[languages.fr.params]
+description = "Règles des jeux et aide pour les joueurs de Little Golem"
+privacy_policy = "/fr/privacy/"
+time_format_default = "02/01/2006"
+time_format_blog = "02/01/2006"
+
+[languages.fr.params.ui.feedback]
+enable = true
+yes = 'Merci pour votre retour ! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Comment améliorer cette page ?</a>'
+no = 'Nous en sommes désolés. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Comment améliorer cette page ?</a>'
+
+[languages.es]
+contentDir = "content/es"
+languageCode = "es"
+title = "LG-Docs"
+languageName = "Español"
+weight = 6
+
+[languages.es.params]
+description = "Reglas de los juegos y ayuda para los jugadores de Little Golem"
+privacy_policy = "/es/privacy/"
+time_format_default = "02/01/2006"
+time_format_blog = "02/01/2006"
+
+[languages.es.params.ui.feedback]
+enable = true
+yes = '¡Nos alegra saberlo! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">¿Cómo podemos mejorar esta página?</a>'
+no = 'Lo sentimos. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">¿Cómo podemos mejorar esta página?</a>'
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
@@ -179,3 +233,18 @@ includeFiles = ["*.md", "**/*.md"]
 source = "content/cs"
 target = "content"
 lang = "cs"
+
+[[module.mounts]]
+source = "content/de"
+target = "content"
+lang = "de"
+
+[[module.mounts]]
+source = "content/fr"
+target = "content"
+lang = "fr"
+
+[[module.mounts]]
+source = "content/es"
+target = "content"
+lang = "es"

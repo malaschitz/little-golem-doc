@@ -3,6 +3,9 @@
   {{- if eq .Lang "sk" }}
     <h1>Stránka sa nenašla</h1>
     <p>Skúste prejsť na <a href="{{ .Site.Home.RelPermalink }}">úvodnú stránku dokumentácie</a>.</p>
+  {{- else if in (slice "de" "fr" "es") .Lang }}
+    <h1>{{ T "not_found" }}</h1>
+    <p><a href="{{ .Site.Home.RelPermalink }}">{{ T "back_to_docs" }}</a></p>
   {{- else }}
     <h1>Not found</h1>
     <p>Oops! This page doesn't exist. Try going back to the <a href="{{ .Site.Home.RelPermalink }}">home page</a>.</p>

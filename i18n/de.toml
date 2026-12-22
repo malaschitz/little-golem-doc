@@ -1,0 +1,26 @@
+[ui_search]
+other = "Dokumentation durchsuchen…"
+[ui_all]
+other = "alle"
+[shogi_move]
+other = "Zugmöglichkeiten für {{ . }} (vorwärts ist oben)"
+[shogi_original]
+other = "Ausgangsfigur"
+[shogi_promoted]
+other = "Beförderte Figur"
+[not_found]
+other = "Seite nicht gefunden"
+[back_to_docs]
+other = "Zur Startseite der Dokumentation"
+[post_create_issue]
+other = "Dokumentationsfehler melden"
+[print_printable_section]
+other = "Druckansicht des gesamten Abschnitts mit allen Unterseiten."
+[print_click_to_print]
+other = "Drucken"
+[feedback_positive]
+other = "Ja"
+[on_this_page]
+other = "Auf dieser Seite"
+[top_of_page]
+other = "Zum Seitenanfang"

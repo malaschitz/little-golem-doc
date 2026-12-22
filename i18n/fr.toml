@@ -1,0 +1,26 @@
+[ui_search]
+other = "Rechercher dans la documentation…"
+[ui_all]
+other = "tous"
+[shogi_move]
+other = "Déplacements de la pièce {{ . }} (vers le haut pour avancer)"
+[shogi_original]
+other = "Pièce initiale"
+[shogi_promoted]
+other = "Pièce promue"
+[not_found]
+other = "Page introuvable"
+[back_to_docs]
+other = "Retour à l’accueil de la documentation"
+[post_create_issue]
+other = "Signaler une erreur dans la documentation"
+[print_printable_section]
+other = "Version imprimable de toute la section, sous-pages comprises."
+[print_click_to_print]
+other = "Imprimer"
+[feedback_positive]
+other = "Oui"
+[on_this_page]
+other = "Sur cette page"
+[top_of_page]
+other = "Haut de page"

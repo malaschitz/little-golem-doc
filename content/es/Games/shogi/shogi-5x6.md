@@ -1,0 +1,65 @@
+---
+title: Shogi 5×6
+weight: 40
+description: Tablero de 5 × 6 casillas. La zona de promoción abarca las dos últimas filas.
+---
+
+Cada jugador empieza con un rey, dos generales de oro, dos generales de plata y tres peones en el tablero.
+
+Sente juega primero. En cada turno, mueva una pieza o coloque en una casilla libre una de las que tenga en la mano. Gana al dar jaque mate. Su rey no puede quedar en jaque después de la jugada. En Little Golem la partida termina en tablas cuando se da la misma posición por cuarta vez. Si captura una pieza promocionada, pasa a su mano en su forma original.
+
+## Reintroducción y promoción
+
+No puede colocar un peón de la mano en la última fila ni en una columna que ya contenga un peón propio sin promocionar. Tampoco puede dar mate inmediato al colocar un peón de la mano. Una pieza puede promocionar si su movimiento empieza o termina en la zona de promoción (las dos últimas filas). Las piezas se reintroducen siempre sin promocionar.
+
+## Guía de piezas
+
+En todos los diagramas se avanza hacia **arriba**. La casilla oscura es la casilla de partida. Un **punto** indica una casilla accesible, una **flecha** un movimiento sin límite de distancia por una línea libre y un **rombo** un salto por encima de las piezas intermedias. El desplazamiento en línea no puede pasar de la primera casilla ocupada. Si hay una pieza rival en esa casilla, puede capturarla.
+
+### Rey · 王 (K)
+
+{{< shogi-move "king" "Rey · 王 (K)" >}}
+Una casilla en cualquier dirección. Es una pieza real.
+
+No puede promocionar.
+{{< /shogi-move >}}
+
+### General de oro · 金 (G)
+
+{{< shogi-move "gold" "General de oro · 金 (G)" >}}
+Una casilla hacia delante (en línea recta o en diagonal), hacia un lado o directamente hacia atrás.
+
+No puede promocionar.
+{{< /shogi-move >}}
+
+### General de plata · 銀 (S)
+
+{{< shogi-move "silver" "General de plata · 銀 (S)" >}}
+Una casilla directamente hacia delante o en cualquiera de las cuatro diagonales.
+
+Promociona a **General de plata promocionado**.
+{{< /shogi-move >}}
+
+### Peón · 歩 (P)
+
+{{< shogi-move "pawn" "Peón · 歩 (P)" >}}
+Una casilla directamente hacia delante. Captura en la misma dirección.
+
+Promociona a **Tokin**. La promoción es obligatoria en la última fila.
+{{< /shogi-move >}}
+
+### General de plata promocionado · 全 (+S)
+
+{{< shogi-move "gold" "General de plata promocionado · 全 (+S)" >}}
+Una casilla hacia delante (en línea recta o en diagonal), hacia un lado o directamente hacia atrás.
+
+Cuando se captura, pasa a la mano del rival en su forma original (**general de plata**).
+{{< /shogi-move >}}
+
+### Tokin · と (+P)
+
+{{< shogi-move "gold" "Tokin · と (+P)" >}}
+Una casilla hacia delante (en línea recta o en diagonal), hacia un lado o directamente hacia atrás.
+
+Cuando se captura, pasa a la mano del rival en su forma original (**peón**).
+{{< /shogi-move >}}

@@ -30,7 +30,7 @@ class Page(HTMLParser):
 
 
 root = Path(sys.argv[1])
-languages = ("en", "sk", "cs")
+languages = ("en", "sk", "cs", "de", "fr", "es")
 count = 0
 for path in root.rglob("index.html"):
     relative = path.relative_to(root)

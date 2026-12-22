@@ -1,0 +1,103 @@
+---
+title: Mini Shogi
+weight: 25
+description: Tablero de 5 × 5 casillas. La zona de promoción abarca la última fila.
+---
+
+Cada jugador empieza con un rey, un general de oro, un general de plata, un alfil, una torre y un peón.
+
+Sente juega primero. En cada turno, mueva una pieza o coloque en una casilla libre una de las que tenga en la mano. Gana al dar jaque mate. Su rey no puede quedar en jaque después de la jugada. Si captura una pieza promocionada, pasa a su mano en su forma original.
+
+Por defecto, en Little Golem la partida termina en tablas cuando se da la misma posición por cuarta vez. En competición pierde quien haya dado jaque en cada uno de sus turnos de la secuencia repetida. En caso contrario, al repetirse la posición por cuarta vez gana el segundo jugador (gote).
+
+## Reintroducción y promoción
+
+No puede colocar un peón de la mano en la última fila ni en una columna que ya contenga un peón propio sin promocionar. Tampoco puede dar mate inmediato al colocar un peón de la mano. Una pieza puede promocionar si su movimiento empieza o termina en la zona de promoción (la última fila). Las piezas se reintroducen siempre sin promocionar.
+
+## Guía de piezas
+
+En todos los diagramas se avanza hacia **arriba**. La casilla oscura es la casilla de partida. Un **punto** indica una casilla accesible, una **flecha** un movimiento sin límite de distancia por una línea libre y un **rombo** un salto por encima de las piezas intermedias. El desplazamiento en línea no puede pasar de la primera casilla ocupada. Si hay una pieza rival en esa casilla, puede capturarla.
+
+### Rey · 王 (K)
+
+{{< shogi-move "king" "Rey · 王 (K)" >}}
+Una casilla en cualquier dirección. Es una pieza real.
+
+No puede promocionar.
+{{< /shogi-move >}}
+
+### Torre · 飛 (R)
+
+{{< shogi-move "rook" "Torre · 飛 (R)" >}}
+Cualquier distancia en horizontal o vertical.
+
+Promociona a **Rey dragón**.
+{{< /shogi-move >}}
+
+### Alfil · 角 (B)
+
+{{< shogi-move "bishop" "Alfil · 角 (B)" >}}
+Cualquier distancia en diagonal.
+
+Promociona a **Caballo dragón**.
+{{< /shogi-move >}}
+
+### General de oro · 金 (G)
+
+{{< shogi-move "gold" "General de oro · 金 (G)" >}}
+Una casilla hacia delante (en línea recta o en diagonal), hacia un lado o directamente hacia atrás.
+
+No puede promocionar.
+{{< /shogi-move >}}
+
+### General de plata · 銀 (S)
+
+{{< shogi-move "silver" "General de plata · 銀 (S)" >}}
+Una casilla directamente hacia delante o en cualquiera de las cuatro diagonales.
+
+Promociona a **General de plata promocionado**.
+{{< /shogi-move >}}
+
+### Peón · 歩 (P)
+
+{{< shogi-move "pawn" "Peón · 歩 (P)" >}}
+Una casilla directamente hacia delante. Captura en la misma dirección.
+
+Promociona a **Tokin**. La promoción es obligatoria en la última fila.
+{{< /shogi-move >}}
+
+### Rey dragón · 龍 (+R)
+
+{{< shogi-move "dragonKing" "Rey dragón · 龍 (+R)" >}}
+Cualquier distancia en horizontal o vertical. También puede moverse una casilla en diagonal.
+
+Cuando se captura, pasa a la mano del rival en su forma original (**torre**).
+{{< /shogi-move >}}
+
+### Caballo dragón · 馬 (+B)
+
+{{< shogi-move "dragonHorse" "Caballo dragón · 馬 (+B)" >}}
+Cualquier distancia en diagonal. También puede moverse una casilla en horizontal o vertical.
+
+Cuando se captura, pasa a la mano del rival en su forma original (**alfil**).
+{{< /shogi-move >}}
+
+### General de plata promocionado · 全 (+S)
+
+{{< shogi-move "gold" "General de plata promocionado · 全 (+S)" >}}
+Una casilla hacia delante (en línea recta o en diagonal), hacia un lado o directamente hacia atrás.
+
+Cuando se captura, pasa a la mano del rival en su forma original (**general de plata**).
+{{< /shogi-move >}}
+
+### Tokin · と (+P)
+
+{{< shogi-move "gold" "Tokin · と (+P)" >}}
+Una casilla hacia delante (en línea recta o en diagonal), hacia un lado o directamente hacia atrás.
+
+Cuando se captura, pasa a la mano del rival en su forma original (**peón**).
+{{< /shogi-move >}}
+
+## Lectura adicional
+
+[Antecedentes y ejemplos en Wikipedia](https://en.wikipedia.org/wiki/Minishogi)
