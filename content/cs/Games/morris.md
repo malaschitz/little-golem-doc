@@ -1,83 +1,65 @@
 ---
-title: "Morris"
-linkTitle: "Morris (9, 10, 12)"
+title: "Mlýn"
+linkTitle: "Mlýn (9, 10, 12)"
 weight: 225
 date: 2026-11-13
 lastmod: 2026-11-13
-description: "Devět mužů Morris, Lasker Morris a Morabaraba: pravidla používaná na Little Golem."
+description: "Pravidla klasického mlýna, Laskerova mlýna a varianty Morabaraba na Little Golemu."
 ---
 
-Morris je jedna hra rodina se třemi variantami. **Little Golemova pravidla**, včetně naší politiky automatického losování. Omezení níže platí pro všechny tři varianty na Little Golem.
+Mlýn se na Little Golemu hraje ve třech variantách. Níže najdete **pravidla platná na Little Golemu** včetně podmínek, za kterých hra automaticky končí remízou.
 
-| Varianta | Kameny na hráče | Povrch desky | Umístění a pohyb |
+| Varianta | Kamenů na hráče | Barva desky | Pokládání a přesouvání |
 | --- | --- | --- | --- |
-| **9 — Devět mužů Morris** | 9 | Písek | Umístěte všechny kameny, pak pohyb |
-| **10 — Lasker Morris** | 10 | Světle modrá | Místo nebo přesunout od první zatáčky |
-| **12 — Morabaraba** | 12 krávy | Lilac | Umístěte všechny krávy, pak pohyb; extra diagonální spojení |
+| **9 – klasický mlýn (Nine Men's Morris)** | 9 | Písková | Nejprve položte všechny kameny, pak je přesouvejte. |
+| **10 – Laskerův mlýn (Lasker Morris)** | 10 | Světle modrá | Od prvního tahu můžete kameny pokládat i přesouvat. |
+| **12 – Morabaraba** | 12 krav | Šeříková | Nejprve položte všechny krávy, pak je přesouvejte. Deska má navíc šikmé spojnice. |
 
-## Rada a cíl
+## Deska a cíl hry
 
-Představenstvo má 24 bodů na třech vnořených čtvercích, spojené na středy jejich stran. Morabaraba také spojuje odpovídající rohy diagonálně. Neexistuje žádný hratelný střed a žádné spojení středem.
+Desku tvoří tři do sebe vnořené čtverce s celkem 24 body. Čtverce jsou propojené ve středech svých stran. Ve variantě Morabaraba jsou navíc šikmo propojené i odpovídající rohy. Uprostřed desky není hrací bod a žádná spojnice středem neprochází.
 
-Formulář **mlýny**: tři z vašich kamenů na označeném trojbodovém řádku.
-Dokončení mlýna vám umožní odstranit protichůdný kámen. Vítězství tím, že opustí soupeře s méně než tři kameny k dispozici pro hru, nebo bez právní žaloby.
+Vytvářejte **mlýny** tak, že vlastními kameny obsadíte všechny tři body na jedné vyznačené přímce. Dokončením mlýna získáte právo odebrat soupeři kámen. Vyhráváte, když soupeři zbývají ke hře méně než tři kameny nebo když nemůže provést žádnou povolenou akci.
 
-## Bereme kameny.
+## Odebírání kamenů
 
-Po umístění nebo pohybu dokončuje mlýn, odstranit přesně **jeden** I když akce dokončí dva mlýny, vydělá jen jeden dopad.
-Vyberte si kámen mimo protichůdný mlýn, kdykoli existuje. Pokud každý protichůdný kámen je v mlýně, jakýkoli protichůdný kámen může být odstraněn. Zachycen kameny se nikdy vrátit do rezervace.
+Pokud položením nebo přesunem kamene dokončíte mlýn, odeberte soupeři právě **jeden** kámen. To platí i tehdy, když současně dokončíte dva mlýny. Má-li soupeř nějaký kámen mimo mlýn, musíte vybrat takový kámen. Jestliže jsou všechny soupeřovy kameny součástí mlýnů, můžete odebrat kterýkoli z nich. Odebrané kameny se už do zásoby nevracejí.
 
-Umístění nebo pohyb a jeho požadovaný zachytovací formulář **jedna dokončená odbočka**.
-Musíte dokončit zachycení před odesláním zatáčky. V klientovi, vyberte kámen odstranit, pak potvrďte Send; Zrušit vyhodí návrh.
+Položení nebo přesun kamene a povinné odebrání soupeřova kamene tvoří **jeden celý tah**. Před odesláním tahu musíte dokončit i odebrání. V aplikaci vyberte kámen, který chcete odebrat, a potvrďte tlačítkem **Odeslat**. Tlačítkem **Zrušit** připravený tah zrušíte.
 
-## 9 — Devět mužů Morris
+## 9 – klasický mlýn
 
-White začíná na prázdném prkně. Hráči alternativní umístění jeden kámen z jejich rezervy na volné místo. Jakmile jsou obě rezervy prázdné, přesunout jeden kámen podél spojení do sousedního volného místa. Hráč s přesně tři kameny může místo toho **létat.** do jakéhokoliv volného místa.
+Na prázdné desce začíná bílý. Hráči střídavě pokládají po jednom kameni ze zásoby na volný bod. Jakmile oba zásoby vyčerpají, přesouvejte v každém tahu jeden kámen po spojnici na sousední volný bod. Hráč, kterému zbývají přesně tři kameny, smí místo toho **skákat** na kterýkoli volný bod.
 
-Mlýn může být otevřen a znovu uzavřen při pozdějších zatáčkách. Po umístění hráč prohraje s méně než třemi kameny nebo bez legálního pohybu.
+Mlýn můžete v dalších tazích otevřít a znovu uzavřít. Po skončení fáze pokládání prohrává hráč, kterému zbývají méně než tři kameny nebo který nemá žádný přípustný tah.
 
-## 10 — Lasker Morris
+## 10 – Laskerův mlýn
 
-White začíná. Na každém zatáčení, buď umístit rezervní kámen na volné místo, nebo přesunout jeden z vašich kamenů do sousedního volného místa. Můžete se pohybovat, zatímco kameny zůstávají v rezervě; neexistuje samostatné umístění fáze.
+Začíná bílý. V každém tahu buď položte kámen ze zásoby na volný bod, nebo přesuňte jeden ze svých kamenů na sousední volný bod. Přesouvat můžete, i když ještě máte kameny v zásobě. Samostatná fáze pokládání zde není.
 
-Létání se stává k dispozici, když **Vaše vlastní rezervace je prázdná.** a máte přesně tři kameny na desce, i když váš soupeř má stále rezervní kameny.
-Prohrajete s méně než třemi kameny celkem (board plus rezerva), nebo bez právní žaloby. Být schopen přesunout deskový kámen není porážka, pokud legální umístění zůstává k dispozici.
+Skákat smíte, jakmile je **vaše vlastní zásoba prázdná** a na desce máte přesně tři kameny, i když má soupeř ještě kameny v zásobě. Prohráváte, pokud vám na desce a v zásobě zbývají dohromady méně než tři kameny nebo pokud nemůžete provést žádnou povolenou akci. Když nemůžete pohnout žádným kamenem na desce, ale stále můžete položit kámen ze zásoby, hra pokračuje.
 
-## 12 — Morabaraba
+## 12 – Morabaraba
 
-Tmavý start. Každý hráč má dvanáct krav. Umístění, pohyb, létání a přičemž krávy pracují jako v devíti-kamenné variantě, s extra diagonální mlýny a spoje zobrazené na palubě.
+Začíná hráč s tmavými kameny. Každý hráč má dvanáct kamenů zvaných krávy. Pro pokládání, přesouvání, skákání a odebírání krav platí stejná pravidla jako ve variantě s devíti kameny. Navíc můžete využívat šikmé spojnice vyznačené na desce a tvořit na nich mlýny.
 
-K dispozici je další omezení: pokud přesunete krávu z jednoho mlýna do jiného mlýna během pohybu, nesmíte okamžitě obrátit tento převod na další zatáčce vytvořit mlýn znovu. Little Golem uplatňuje toto omezení při létání příliš. Jiný právní postup zůstává možný.
+Platí ještě jedno omezení. Když přesunete krávu z jednoho mlýna do druhého, nesmíte ji hned ve svém příštím tahu přesunout zpět a znovu tak vytvořit původní mlýn. Na Little Golemu platí toto omezení i při skákání. Můžete však provést jinou povolenou akci.
 
-Například přesouváme F40/G4 z mlýna F60/F40/F2 do G70/G40/G1
-frézovací frézce brání G4 krát F4 na další zatáčce. Nejdříve zahrajte jiný krok. Jednoduše otvíráte mlýn, aniž byste vytvářeli další, toto omezení neukládáte.
+Pokud například tahem F4–G4 přesunete krávu z mlýna F6–F4–F2 do mlýna G7–G4–G1, nesmíte ve svém příštím tahu zahrát G4–F4. Nejprve zahrajte jiný tah. Pokud mlýn pouze otevřete a přitom nevytvoříte jiný, toto omezení nevzniká.
 
-## Souřadnice a ovládací prvky
+## Souřadnice a ovládání
 
-Rada používá soubory **a–g** a řad **1–7**, s a1 vlevo dole v normální orientaci. Štítky rotují s deskou. Můžete kliknout na kámen a jeho cíl, nebo přetáhněte ho tam. Potvrďte připravený pohyb s **Odeslat**; po vytvoření mlýna, nejprve vyberte protilehlý kámen zachytit.
+Deska má sloupce **a–g** a řady **1–7**. Při běžné orientaci je bod a1 vlevo dole. Popisky se otáčejí spolu s deskou. Klepněte na kámen a poté na cílový bod nebo na něj kámen přetáhněte. Připravený tah potvrďte tlačítkem **Odeslat**. Pokud jste vytvořili mlýn, nejprve vyberte soupeřův kámen, který chcete odebrat.
 
-Historie používá souřadnice: **F2** umístí kámen, **G4-F4** Pohybuje se a
-**F4- G4 x B4** také zachycuje kámen na B4. Starší pohyby zobrazují stejný zápis.
+V historii tahů se používají souřadnice. Zápis **F2** označuje položení kamene, **G4-F4** jeho přesun a **F4-G4 xB4** přesun s odebráním kamene na B4. Stejně se zobrazují i starší tahy.
 
-## Automatické tahy
+## Automatické remízy
 
-Tato pravidla platí pro všechny tři varianty:
+Ve všech třech variantách končí hra automaticky remízou za následujících podmínek.
 
-* **50 individuální pohyby bez umístění nebo zachycení.** Spočítejte každý hráč'S
-  dokončená zatáčka jednou: dva hráči pohybující se jednou za dva tahy.
-  Umístění nebo zachycení resetuje pult na nulu. V Lasker Morris, pohyb
-  zatímco rezervní kameny zůstávají počítá také směrem k limitu.
-* **Tři případy stejné polohy.** Porovnat pozice pouze po
-  dokončené zatáčky, včetně počáteční polohy.
-  obsazených bodů, hráče k pohybu, počtu rezerv a případných omezení ovlivňujících
-  Právní pohyby. V Morabaraba to zahrnuje omezení mlýn-návrat.
-  přepážka sama o sobě není součástí pozice.
-  počet identických; tři události nemusí být po sobě jdoucí.
+* **50 jednotlivých tahů bez položení nebo odebrání kamene.** Každý dokončený tah se počítá samostatně. Zahrají-li oba hráči po jednom tahu, počítají se dva tahy. Položením nebo odebráním kamene se počítadlo vynuluje. V Laskerově mlýně se započítávají i přesuny v době, kdy ještě zbývají kameny v zásobě.
+* **Trojí výskyt stejné pozice.** Porovnává se výchozí postavení a pozice po dokončených tazích. Shodovat se musí obsazení bodů, hráč na tahu, počty kamenů v zásobách i všechna omezení přípustných tahů. Ve variantě Morabaraba sem patří i omezení návratu do mlýna. Samotné počítadlo tahů pro remízu součástí pozice není. Otočené a zrcadlově převrácené pozice se nepovažují za shodné. Tři výskyty nemusejí následovat bezprostředně po sobě.
 
-Morabaraba má kratší limit konečné hry: jakmile jsou obě rezervy prázdné a jeden hráč má přesně tři krávy, **10 následující jednotlivé pohyby bez zachycení**
-Zatočení, které poprvé vstoupí do této koncové hry, nastaví počitadlo na nulu.
-Další tichá zatáčka se počítá jako jedna. Zachycení ji resetuje na nulu, pokud hra pokračuje.
-Dřívější zatáčky se do tohoto limitu nezapočítávají. Tento limit 10 pohybů neplatí pro varianty 9 nebo 10.
+Ve variantě Morabaraba platí pro koncovku kratší limit. Jakmile jsou obě zásoby prázdné a alespoň jednomu hráči zbývají přesně tři krávy, po **10 následujících jednotlivých tazích bez odebrání krávy** nastává remíza. Tah, kterým tato koncovka začne, nastaví počítadlo na nulu. První další tah bez odebrání se počítá jako jeden. Po odebrání se počítadlo vynuluje, pokud hra pokračuje. Dřívější tahy se do tohoto limitu nezapočítávají. Pro varianty 9 a 10 desetitahový limit neplatí.
 
-Vyřešit celou zatáčku, včetně zachycení, před kontrolou výsledku.
-**Vítězství má přednost před losováním.** Zachycení na prahu otočení resetuje počítadlo místo toho, aby způsobil losování.
+Výsledek se vyhodnotí až po dokončení celého tahu včetně případného odebrání kamene. **Výhra má přednost před remízou.** Odeberete-li kámen právě v tahu, kterým by se naplnil limit, počítadlo se vynuluje a remíza nenastane. O remízu není třeba žádat.

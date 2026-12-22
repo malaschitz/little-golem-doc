@@ -1,41 +1,41 @@
 ---
-title: "Soukromí"
+title: "Ochrana soukromí"
 date: 2026-07-09
 weight: 99
-description: "Strana zásad ochrany soukromí"
+description: "Zásady ochrany osobních údajů"
 lastmod: 2026-10-30
 ---
 
-## Zásady ochrany osobních údajů pro malého Golema
+## Zásady ochrany osobních údajů na Little Golemu
 
-Tato stránka shrnuje, jak Little Golem používá data účtu a hry ke spuštění služby.
+Na této stránce se dozvíte, jak Little Golem používá údaje o účtech a partiích k zajištění provozu služby.
 
 ### Údaje o účtu
 
-Registrace vyžaduje přihlašovací jméno a e-mailovou adresu. Účet má také heslo používané pro přihlášení a obnovení účtu.
+K registraci potřebujete přihlašovací jméno a e-mailovou adresu. K účtu patří také heslo, které slouží k přihlášení a obnovení účtu.
 
-Stránka profilu může obsahovat volitelné informace, jako je skutečné jméno, veřejná e-mailová adresa, země, text profilu a profilový obrázek. Volitelná pole profilu jsou viditelná pro ostatní hráče, když jsou uvedeny na veřejných stránkách hráče. Pravidelný účet e-mail je používán Little Golem pro účet a přesunout oznámení a není zobrazen jako veřejný e-mail, pokud hráč nezadá ve veřejném e-mailovém poli.
+V profilu můžete volitelně uvést skutečné jméno, veřejnou e-mailovou adresu, zemi, vlastní text a profilový obrázek. Údaje zveřejněné na veřejné stránce vašeho profilu vidí i ostatní hráči. E-mailovou adresu účtu používá Little Golem k zasílání oznámení o účtu a tazích. Jako veřejná adresa se zobrazí jen tehdy, když ji sami zadáte do pole pro veřejný e-mail.
 
 ### Údaje o hře a komunitě
 
-Little Golem ukládá herní rekordy, výsledky turnajů, hodnocení, hodnosti, příspěvky na fóru, zprávy, historické pozvánky záznamy a další akce potřebné k provozování stránky.
+Little Golem ukládá záznamy partií, výsledky turnajů, ratingy, výkonnostní třídy, příspěvky ve fóru, zprávy, historické záznamy o pozvánkách a záznamy o dalších činnostech potřebných pro provoz webu.
 
-Hráči by neměli posílat vysoce citlivé informace prostřednictvím herní chat, soukromé zprávy nebo příspěvky fóra. Tyto funkce jsou určeny pro hry a webové stránky komunikace.
+V herním chatu, soukromých zprávách ani příspěvcích ve fóru byste neměli sdílet zvlášť citlivé informace. Tyto funkce slouží ke komunikaci o hrách a webu.
 
-### Email
+### E-mail
 
-E-mailové adresy se používají pro přístup k účtu, resetování hesla, přemisťování notifikace a další upozornění související s službou. Hráči mohou zakázat odesílání oznámení v nastavení svého profilu.
+E-mailové adresy slouží k přístupu k účtu, obnovení hesla a zasílání upozornění na tahy i dalších oznámení souvisejících se službou. Upozornění na tahy můžete vypnout v nastavení profilu.
 
-Little Golem neprodává hráčské e-mailové adresy.
+Little Golem e-mailové adresy hráčů neprodává.
 
-### Cookies a logy
+### Soubory cookie a protokoly
 
-Little Golem používá cookies a relace, aby uživatele přihlašovali a provozovali webové stránky. Serverové záznamy mohou obsahovat technické informace, jako je IP adresa, informace o prohlížeči, požadované stránky a čas žádosti. Tyto protokoly se používají pro provoz, odstraňování problémů a prevenci zneužívání.
+Little Golem používá soubory cookie a relace k udržení přihlášení uživatelů a k zajištění provozu webu. Serverové protokoly mohou obsahovat technické údaje, například IP adresu, informace o prohlížeči, požadované stránky a čas požadavku. Tyto záznamy slouží k zajištění provozu, řešení problémů a prevenci zneužití.
 
 ### Služby třetích stran
 
-Některé stránky mohou odkazovat na externí webové stránky. Když hráč sleduje vnější odkaz, zásady ochrany soukromí těchto externích stránek platí.
+Některé stránky mohou odkazovat na jiné weby. Po přechodu na jiný web se na vás vztahují jeho zásady ochrany soukromí.
 
 ### Žádosti
 
-Pro žádosti týkající se soukromí použijte [kontaktní stránka](/cs/contact/).
+Žádosti týkající se ochrany soukromí zasílejte prostřednictvím [kontaktní stránky](/cs/contact/).

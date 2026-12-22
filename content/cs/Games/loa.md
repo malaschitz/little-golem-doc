@@ -1,68 +1,63 @@
 ---
-title: "Způsoby jednání"
+title: "Lines of Action"
 date: 2022-08-02
 weight: 190
-description: >
+description: "Spojte všechny své kameny do jediné skupiny."
 lastmod: 2026-10-30
 ---
 
-## Pravidla 
+## Pravidla
 
-Linky akce (nebo LOA) je abstraktní strategická desková hra pro dva hráče vynalezl Claude Soucie. 
-Cílem je spojit všechny kousky do jedné skupiny. 
-Hra byla doporučena Spiel des Jahres v roce 1988.
+Lines of Action (zkráceně LOA) je abstraktní strategická desková hra pro dva hráče, kterou vymyslel Claude Soucie. V roce 1988 ji doporučila porota ceny Spiel des Jahres.
 
-Cílem hry je dát všechny kousky dohromady do přilehlého těla tak, aby byly spojeny vertikálně, horizontálně nebo diagonálně.
+Cílem je propojit všechny své kameny do jediné souvislé skupiny. Kameny spolu mohou sousedit svisle, vodorovně i šikmo.
 
-Pohyb
+### Pohyb kamenů
 
-- Hráči alternativní pohyby, s Black s prvním tahem.
-- Kusy se pohybují vodorovně, vertikálně nebo diagonálně.
-- Kousek se pohybuje přesně tolik prostoru, kolik je kusů (jak přátelské, tak nepřátelské) na trati, ve které se pohybuje.
-- Kousek nemusí přeskočit nepřátelský kus.
-- Kousek může přeskočit přátelské kousky. 
-- Kousek může přistát na náměstí obsazeném nepřátelským kusem, což vede k jeho zajetí a odstranění ze hry.
-- Hráč, který je snížen na jeden kus vyhraje hru, protože jejich kousky jsou podle definice spojeny. Pokud se pohyb výsledky, kvůli zachycení, v každém hráči mají všechny své kusy v připojené skupině, pak buď hráč pohybující se vyhrává, nebo hra je **remíza**.
+- Začíná černý, poté se hráči v tazích střídají.
+- Kameny se pohybují vodorovně, svisle nebo šikmo.
+- Kámen se posune přesně o tolik polí, kolik kamenů obou barev leží na celé řadě, sloupci nebo úhlopříčce, po které se pohybuje. Počítá se i přesouvaný kámen.
+- Soupeřovy kameny nesmíte přeskakovat.
+- Vlastní kameny přeskakovat můžete.
+- Pokud tah zakončíte na poli obsazeném soupeřovým kamenem, seberete ho a odstraníte ze hry.
+- Hráč, kterému zbude jediný kámen, vítězí, protože jediný kámen už sám tvoří souvislou skupinu. Pokud se po sebrání kamene propojí všechny kameny každého z hráčů do jediné skupiny jeho barvy, záleží na použitých pravidlech. Buď vyhrává hráč, který táhl, nebo partie končí **remízou**.
 
-### Počáteční poloha
+### Výchozí postavení
 
 ![](/games/loa01.png)
 
-### Konečná poloha
+### Konečné postavení
 
 ![](/games/loa02.png)
 
 ## Varianty
 
-Little Golem provádí následující varianty akčních linií.
+Na Little Golemu jsou k dispozici následující varianty Lines of Action.
 
-### Hlavní varianta
+### Standardní varianta
 
-Standardní varianta se hraje na desce 8x8.
+Hraje se na desce 8×8. Při zakládání partie si v nabídce **Podvarianta** můžete vybrat také desku 6×6, 12×12 nebo 18×18.
 
 ![](/games/loa01.png)
 
-### Míchat
+### Scramble
 
-Varianta má jinou výchozí polohu.
+Tato varianta má jiné výchozí postavení.
 
 ![](/games/loa03.png)
 
-### Rychle.
+### Quick
 
-Varianta má jinou výchozí polohu.
+I tato varianta se liší výchozím postavením.
 
 ![](/games/loa04.png)
 
-### Černá díra
+### Blackhole
 
-Verze se hraje na desce 9x9. 
-Uprostřed desky je černá díra, kde každý kámen zmizí.
+Hraje se na desce 9×9. Uprostřed desky je černá díra, ve které zmizí každý kámen, který do ní vstoupí.
 
 ![](/games/loa05.png)
 
-
-Standardní varianta 8×8 nabízí také 6×6, 12×12 a 18×18 desek. Vyberte jednu pod **Subvariantní** při vytváření hry.
-
 ## Odkazy
+
 - [Wikipedie](https://en.wikipedia.org/wiki/Lines_of_Action)

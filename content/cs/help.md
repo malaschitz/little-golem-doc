@@ -2,44 +2,43 @@
 title: "Nápověda"
 date: 2026-08-23
 weight: 6
-description: "Pomoc a často kladené otázky pro malého Golema"
+description: "Nápověda a časté dotazy k Little Golemu"
 ---
 
 ## Co je Little Golem?
 
-Little Golem je asynchronní, Turn-založené stránky pro deskové a slovní hry. Nemusíte zůstat online, zatímco druhý hráč myslí. Otevřete aplikaci později vidět hry, kde je vaše řada.
+Little Golem je web pro hraní tahových deskových a slovních her. Zatímco soupeř přemýšlí, nemusíte zůstat online. Až aplikaci znovu otevřete, uvidíte, ve kterých partiích jste na tahu.
 
 ## Kde si můžu zahrát?
 
-Použijte [webová aplikace](https://www.littlegolem.net/app/) nebo instalovat jeden z [mobilní aplikace](/cs/applications/). Jeden účet pracuje na všech klientech.
+Použijte [webovou aplikaci](https://www.littlegolem.net/app/) nebo si nainstalujte některou z [mobilních aplikací](/cs/applications/). Ve všech aplikacích můžete používat jeden účet.
 
-## Jak mám začít hru?
+## Jak zahájím partii?
 
-Otevřít **Seznam her** v aplikaci a vyberte hru a variantu. Můžete se zaregistrovat na šampionát nebo žebříček, připojit se do čekárny, nebo vytvořit uživatelský turnaj, když váš účet má tuto možnost.
+V aplikaci otevřete **Seznam her** a vyberte hru a variantu. Můžete se přihlásit do mistrovství nebo do žebříčku, vstoupit do čekárny nebo vytvořit uživatelský turnaj, pokud to váš účet umožňuje.
 
-Přímá pozvánka hráčů již není podporována.
+Přímé pozvánky ostatním hráčům už nejsou k dispozici.
 
 ## Kolik mám času?
 
-Denní hry používají časovou banku. Obvyklá počáteční banka je 10 dní a 36 hodin jsou přidány po každém pohybu, až do limitu banky. Automatická dovolená může odložit timeout, zatímco prázdninové dny zůstávají. Viz [Čas a dovolená](/cs/time/).
+V korespondenčních partiích máte na začátku obvykle časovou rezervu 10 dní. Po každém tahu se vám přičte 36 hodin, nejvýše však do původního limitu. Pokud vám ještě zbývají dny dovolené, může automatické čerpání dovolené odvrátit prohru na čas. Podrobnosti najdete v části [Čas a dovolená](/cs/time/).
 
-## Kde jsou pravidla hry?
+## Kde najdu pravidla?
 
-• [Sekce her](/cs/games/) obsahuje pravidla a poznámky varianty. Aplikace také odkazuje na odpovídající pravidla ze seznamu her.
+Pravidla a popisy variant najdete v části [Hry](/cs/games/). Na pravidla jednotlivých her vede odkaz také ze seznamu her v aplikaci.
 
-## Jak se vypočítají ratingy?
+## Jak se počítá rating?
 
-Jmenovité hry použít malý Golem Elo výpočet. Hodnocení jsou oddělené pro každou hru a variantu. Trvalé kyu a Dan řad nesnižují. Viz
-[Hodnocení](/cs/ratings/).
+V hodnocených partiích používá Little Golem vlastní výpočet podle systému Elo. Rating se počítá zvlášť pro každou hru a variantu. Dosažená výkonnostní třída kyu nebo dan vám zůstává trvale. Více se dozvíte v části [Hodnocení](/cs/ratings/).
 
-## Jak mám změnit svůj profil nebo vidět využití dovolené?
+## Jak si upravím profil nebo zkontroluji čerpání dovolené?
 
-Otevřít **Profil** v aplikaci. Váš vlastní profil obsahuje nastavení účtu, ovládání avataru, správu blacklistu, příspěvek na dovolenou a historii aktuálního roku automatické dovolené.
+V aplikaci otevřete **Profil**. Najdete tam nastavení účtu, možnosti úpravy profilového obrázku, správu seznamu blokovaných hráčů, nárok na dovolenou i přehled automaticky čerpané dovolené za aktuální rok.
 
-## Jak mohu kontaktovat jiného hráče nebo webmastera?
+## Jak napíšu jinému hráči nebo správci?
 
-Použití **Zprávy** pro soukromé hráčské zprávy. **Kontaktní webmaster** v žádosti o podporu. Pokud se nemůžete přihlásit, viz [kontaktní stránka](/cs/contact/).
+Soukromou zprávu jinému hráči pošlete v části **Zprávy**. Pokud potřebujete pomoc, zvolte v aplikaci **Kontaktovat správce**. Pokud se nemůžete přihlásit, přejděte na [kontaktní stránku](/cs/contact/).
 
 ## Co se stalo s pozvánkami, blogem, skupinami a hlasováním?
 
-Tyto historické oblasti již nejsou aktivní. Jejich staré údaje mohou zůstat v zálohách nebo historických databázových záznamech, ale funkce nejsou součástí aktuální aplikace.
+Tyto funkce už nejsou v současné aplikaci dostupné. Starší data mohou zůstat v zálohách nebo v historických záznamech databáze.

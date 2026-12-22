@@ -1,18 +1,17 @@
 ---
 title: "YINSH"
 weight: 380
-description: "Pohyb prstence, bodování řad a podvarianta Blitz."
+description: "Pohyb kroužků, bodování řad a podvarianta Blitz."
 ---
 
-White začíná. Střídejte umístění kruhu vaší barvy na jakékoliv volné křižovatce, dokud oba hráči mají umístěny pět kroužků.
+Začíná bílý. Střídavě pokládejte po jednom kroužku své barvy na libovolný volný průsečík, dokud každý z vás nepoloží pět kroužků.
 
-Zanechat značku své barvy pod jedním z vašich kroužků a klouzat tento prsten podél čáry. Můžete přejít prázdné body a přeskočit jednu nepřerušovanou skupinu markerů obou barev. Po skoku přistát v prvním prázdném prostoru a otočit každou značku, kterou jste skočili. Další kruh bloky průchod.
+Ve svém tahu vložte pod jeden ze svých kroužků žeton své barvy a kroužek posuňte po čáře. Můžete přejít přes volné průsečíky a přeskočit jednu souvislou skupinu žetonů libovolných barev. Po přeskoku zastavte na prvním volném průsečíku a otočte všechny přeskočené žetony. Přes jiný kroužek se pohybovat nelze.
 
-Pět po sobě jdoucích markerů vaší barvy v přímém řádku tvoří řadu. Vraťte těchto pět markerů do společného bazénu a vezměte jeden z vašich vlastních kroužků z desky. Pokud existuje několik možných řad, vyberte jeden a opakujte, zatímco řada zůstává. Pokud váš tah dělá řádky pro oba hráče, vyřešit svůj první.
-Váš protivník vyřeší svůj před posuvem prstenu.
+Pět žetonů vaší barvy za sebou v přímce tvoří řadu. Vraťte těchto pět žetonů do společné zásoby a sejměte z desky jeden svůj kroužek. Máte-li na výběr více řad, zvolte jednu a postup opakujte, dokud vám nějaká řada zbývá. Vzniknou-li vaším tahem řady oběma hráčům, nejprve odeberte své. Soupeř odebere své řady předtím, než posune kroužek.
 
-V Standardu, sundání třetí prsten vyhrává okamžitě. V Blitz subvariant, první řádek vyhrává. Pokud všech 51 markerů jsou na palubě po vyřešení řad, kdo odstranil více kroužků vyhrává. Rovné součty dávají losování, včetně hry, ve které ani jeden hráč nikdy neudělal řadu.
+Ve standardní variantě vyhráváte ihned po odebrání svého třetího kroužku. V podvariantě Blitz vítězí ten, kdo jako první vytvoří řadu. Zůstane-li po vyhodnocení řad na desce všech 51 žetonů, vyhrává hráč, který odebral více kroužků. Při shodě končí partie remízou, a to i tehdy, když ani jeden z hráčů žádnou řadu nevytvořil.
 
-[Ilustrovaná pravidla od Kris Burm](https://www.gipf.com/yinsh/rules/rules.html)
+[Ilustrovaná pravidla od Krise Burma](https://www.gipf.com/yinsh/rules/rules.html)
 
-Pokud je zablokován každý kroužek, který patří hráči, který se má pohybovat, musí být nahlášeno vysvětlení od návrháře. Pohyb je povinný, jakmile je k dispozici. [Zdroj pro toto objasnění](https://en.wikipedia.org/wiki/YINSH#Movement)
+Podle upřesnění připisovaného autorovi hry musí hráč, který má všechny kroužky zablokované, tah vynechat. Jakmile může táhnout, musí tak učinit. [Zdroj upřesnění](https://en.wikipedia.org/wiki/YINSH#Movement)

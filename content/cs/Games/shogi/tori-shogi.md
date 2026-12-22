@@ -1,89 +1,89 @@
 ---
 title: "Tori Shogi"
 weight: 60
-description: "Bird Shogi na palubě 7 × 7."
+description: "Ptačí šógi na desce 7×7."
 ---
 
-Každá strana začíná fénixem, levou a pravou křepelkou, sokolem, dvěma jeřáby, dvěma bažanty a osmi vlaštovkami. Sente se pohybuje jako první. Zkontroluj nepřítele fénixe při zachování bezpečí. Little Golem kreslí čtyřnásobné opakování.
+Každý hráč začíná s fénixem, levou a pravou křepelkou, sokolem, dvěma jeřáby, dvěma bažanty a osmi vlaštovkami. První tah má hráč označovaný jako sente. Dejte mat soupeřovu fénixovi a vlastního udržte v bezpečí. Na Little Golemu končí partie při čtvrtém výskytu stejné pozice remízou.
 
-Posuňte jednoho ptáka nebo pusťte zachyceného ptáka na prázdné náměstí. Zachycený pták se vrátí do své původní formy v ruce. Vlaštovka nemůže klesnout na poslední hodnost, dát bezprostředního partnera kapkou, nebo se stát třetí nepovzbuzenou vlaštovkou své vlastní strany na stejném souboru. Sokol nebo polykání musí podporovat, když jeho pohyb začíná nebo končí v nejvzdálenějších dvou řadách. Shození ptáka do této zóny nechá ho bez podpory.
+V každém tahu přesuňte jednoho ptáka nebo nasaďte dříve sebraného ptáka na volné pole. Sebraného ptáka dostanete do ruky v původní podobě. Vlaštovku nesmíte nasadit na poslední řadu ani jejím nasazením dát okamžitý mat. V jednom sloupci nesmíte mít tři vlastní nepovýšené vlaštovky. Sokol i vlaštovka se musí povýšit, pokud jejich tah začíná nebo končí v některé ze dvou nejvzdálenějších řad. Při nasazení z ruky do této zóny se pták nepovýší.
 
-## Průvodce kusem
+## Přehled figur
 
-Kupředu je **nahoru** Temná dlaždice je počáteční čtverec. **tečka** označuje dosažitelný náměstí, **šipka** znamená jakoukoli vzdálenost na jasné čáře a **diamant** značky skok přes zásahové kusy. Snímky zastavit na prvním obsazeném náměstí. Můžete zachytit protichůdný kus tam.
+Na všech diagramech znamená pohyb **nahoru** tah vpřed. Tmavé pole je výchozí. **Tečka** označuje pole, na které lze táhnout, **šipka** pohyb na libovolnou vzdálenost po volné linii a **kosočtverec** skok přes mezilehlé figury. Při pohybu po přímce se figura musí zastavit nejpozději na prvním obsazeném poli. Stojí-li na něm soupeřova figura, můžete ji sebrat.
 
-### Phoenix
+### Fénix · 鵬
 
 {{< shogi-move "king" "Fénix · 鵬" >}}
-Phoenix je královský pták.
+Táhne o jedno pole kterýmkoli směrem. Fénix je královský pták.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Levá křepelka
+### Levá křepelka · 鶉
 
-{{< shogi-move "leftQuail" "Křepelka levá · 鶉" >}}
-Posune se rovně dopředu nebo diagonálně dozadu doprava. To může krok jeden čtverec diagonálně dozadu doleva.
+{{< shogi-move "leftQuail" "Levá křepelka · 鶉" >}}
+Táhne o libovolný počet polí přímo vpřed nebo šikmo vpravo vzad. Šikmo vlevo vzad může táhnout o jedno pole.
 
-Levá a pravá jsou z pohledu pohybujících se hráčů.
+Levá a pravá strana se určují z pohledu hráče na tahu. Křepelka se nepovyšuje.
 {{< /shogi-move >}}
 
-### Pravá křepelka
+### Pravá křepelka · 鶉
 
-{{< shogi-move "rightQuail" "Křepelka pravá · 鶉" >}}
-Snímky rovně dopředu nebo diagonálně dozadu doleva. Může krok jeden čtverec diagonálně dozadu na pravé straně.
+{{< shogi-move "rightQuail" "Pravá křepelka · 鶉" >}}
+Táhne o libovolný počet polí přímo vpřed nebo šikmo vlevo vzad. Šikmo vpravo vzad může táhnout o jedno pole.
 
-Zrcadlový obraz levé křepelky. Nepropaguje.
+Pohybuje se zrcadlově oproti levé křepelce. Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Falcon
+### Sokol · 鷹
 
-{{< shogi-move "toriFalcon" "Falcon · 鷹" >}}
-Kroky jeden čtverec v každém směru, kromě přímo dozadu.
+{{< shogi-move "toriFalcon" "Sokol · 鷹" >}}
+Táhne o jedno pole všemi směry s výjimkou přímého kroku vzad.
 
-Podporuje **orel**.
+Povyšuje se na **orla**.
 {{< /shogi-move >}}
 
-### Orel
+### Orel · 鵰
 
 {{< shogi-move "toriEagle" "Orel · 鵰" >}}
-Posune rovně dozadu nebo diagonálně dopředu. Může jít rovně dopředu nebo bokem; buď dozadu úhlopříčka může pohybovat jeden nebo dva čtverce. Dvou-čtverec diagonální pohyb vyžaduje prázdný zásah čtverec.
+Táhne o libovolný počet polí přímo vzad nebo šikmo vpřed. Přímo vpřed nebo do strany může táhnout o jedno pole, šikmo vzad na obě strany o jedno nebo dvě pole. Při tahu o dvě pole musí být mezilehlé pole volné.
 
-Zajatý orel se vrací do rukou jako sokol.
+Když ho soupeř sebere, dostane do ruky sokola.
 {{< /shogi-move >}}
 
-### Jeřáb ·  díry
+### Jeřáb · 鶴
 
 {{< shogi-move "crane" "Jeřáb · 鶴" >}}
-Kroky jeden čtverec rovně vpřed, rovně dozadu nebo podél jakékoli úhlopříčky.
+Táhne o jedno pole přímo vpřed, přímo vzad nebo kterýmkoli směrem po úhlopříčce.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Pheasant · ?
+### Bažant · 雉
 
-{{< shogi-move "pheasant" "Pheasant · 雉" >}}
-Skáče přesně dva čtverce přímo vpřed, nebo krok jeden čtverec diagonálně dozadu.
+{{< shogi-move "pheasant" "Bažant · 雉" >}}
+Skáče přesně o dvě pole přímo vpřed nebo táhne o jedno pole šikmo vzad.
 
-Přední skok očistí obsazené náměstí. Nepropaguje.
+Při skoku vpřed může přeskočit i obsazené pole. Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Spolknout · ?
+### Vlaštovka · 燕
 
-{{< shogi-move "pawn" "Polykejte · 燕" >}}
-Kroky jedna čtverec rovně vpřed. Zachycuje stejně jako se pohybuje.
+{{< shogi-move "pawn" "Vlaštovka · 燕" >}}
+Táhne o jedno pole přímo vpřed. Stejným způsobem i bere.
 
-Podporuje **husa**.
+Povyšuje se na **husu**.
 {{< /shogi-move >}}
 
-### Husí
+### Husa · 鴈
 
-{{< shogi-move "goose" "Husí · 鴈" >}}
-Skáče přesně dva čtverce diagonálně dopředu nebo přímo dozadu, dokonce i přes obsazené náměstí.
+{{< shogi-move "goose" "Husa · 鴈" >}}
+Skáče přesně o dvě pole šikmo vpřed nebo přímo vzad, a to i přes obsazené pole.
 
-Zachycená husa se vrací do rukou jako vlaštovka.
+Když ji soupeř sebere, dostane do ruky vlaštovku.
 {{< /shogi-move >}}
 
-## Další informace
+## Další čtení
 
-[Pozadí a příklady na Wikipedii](https://en.wikipedia.org/wiki/Tori_shogi)
+[Informace o hře a příklady na Wikipedii](https://en.wikipedia.org/wiki/Tori_shogi)

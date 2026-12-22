@@ -2,181 +2,176 @@
 title: "WYPS"
 date: 2021-07-26
 weight: 360
-description: "V roce 2002 vynalezli WYPS Richard a Alena Malaschitzovi. Konečná verze pravidel byla zveřejněna v roce 2017."
+description: "Hru WYPS vymysleli Richard a Alena Malaschitzovi v roce 2002. Konečná verze pravidel vyšla v roce 2017."
 lastmod: 2026-10-30
 ---
 
 ## Stručná historie
 
-První verze hry byla vynalezena v roce 2002. 
-Hra se hrála s různými pravidly na serveru Little Golem.
-Více než 800 hráčů vyzkoušelo více než 20 variant před vydáním finálních pravidel.
+První verze hry vznikla v roce 2002. Na serveru Little Golem se postupně hrálo podle různých pravidel. Než vyšla konečná verze pravidel, vyzkoušelo přes 800 hráčů více než 20 variant.
+
 ## Pravidla
 
 WYPS je abstraktní slovní hra pro dva hráče.
 
-### Součásti 
+### Herní materiál
 
-Hra se hraje na trojúhelníku **paluba** s šestihrannými čtverci.
-Pravidla jsou stejná pro všechny velikosti desky. 
+Hraje se na trojúhelníkové **desce** s šestiúhelníkovými poli. Pravidla jsou stejná pro všechny velikosti desky.
 
-> Whiteův první krok je **HIP**
+> Bílý zahajuje slovem **HIP**.
 
-![paluba](/games/wyps01.png)
+![Úvodní tah bílého](/games/wyps01.png)
 
-K dispozici jsou kameny s písmeny. Kameny mají dvě různé strany, každá strana představuje jeden hráč.
-Na každém kameni je přesně jedno písmeno. 
-Počet kamenů odpovídá počtu čtverců na desce (36 pro velikost 8).
-Na začátku hry jsou všechny kameny v pytli.
+Každý kámen nese právě jedno písmeno a má dvě různé strany, jednu pro každého hráče. Kamenů je tolik, kolik je na desce polí (36 u velikosti 8). Na začátku hry jsou všechny kameny v sáčku.
 
-### Přepnout pohyb
+### Výměna kamenů
 
-Každý hráč vytáhne kameny z pytle (pět na desku velikosti-8).
-Černý hráč může vyměnit kameny mezi hráči.
-Všechna písmena musí být vždy vyměněna.
+Každý hráč si ze sáčku vylosuje kameny (pět na desce velikosti 8). Černý se může rozhodnout, že si hráči kameny vymění. V takovém případě si musí vyměnit všechna písmena.
 
-### Hra
+### Průběh hry
 
-Hráči formují slova ze svých písmen a z písmen na desce. Pokud hráč používá protivníkova písmena na desce, převrátí jednu z těchto dlaždic na svou vlastní stranu. Místo toho, aby tvořili slovo, je možné umístit pouze jeden dopis z regálu na tabuli. Alespoň jeden dopis z věšáku musí být použit na každé zatáčce. Po otočení, až sedm náhradních písmen jsou kresleny (v závislosti na velikosti desky), za předpokladu, že taška není prázdná. První tah je proveden bílým hráčem. Pokud hráč tvoří slovo v přímé čáře, otočí všechny soupeřovy dlaždice používané v tomto slově na jejich vlastní straně.
+Začíná bílý. Hráči skládají slova z písmen na svém stojánku a z písmen na desce. Pokud do slova zapojíte soupeřovy kameny, jeden z použitých soupeřových kamenů otočíte na svou stranu. Vytvoříte-li slovo v přímce, otočíte na svou stranu všechny použité soupeřovy kameny.
 
-![paluba](/games/wyps02.png)
+Místo sestavení slova můžete na desku položit jediné písmeno ze stojánku. V každém tahu musíte použít alespoň jedno písmeno ze stojánku. Po tahu si ze sáčku doberete podle velikosti desky až sedm náhradních písmen, pokud ještě v sáčku nějaká zbývají.
 
-Hra pokračuje s dalším hráčem.
+![Deska po prvním tahu](/games/wyps02.png)
 
-> Černé hry **ČÍNA** a kamenem otočí.
+Na tahu je další hráč.
 
-![paluba](/games/wyps03.png)
+> Černý zahraje **CHINA** a otočí jeden kámen.
 
-> Bílé hry **ARCH** v přímé linii a otočí všechny soupeřovy kameny používané ve slově.
+![Tah CHINA](/games/wyps03.png)
 
-![paluba](/games/wyps04.png)
+> Bílý zahraje **ARCH** v přímce a otočí všechny soupeřovy kameny použité ve slově.
 
-![paluba](/games/wyps05.png)
+![Tah ARCH](/games/wyps04.png)
+
+![Pokračování partie](/games/wyps05.png)
 
 ### Cíl hry
 
-Cílem hry je vytvořit skupinu kamenů spojených se všemi třemi stranami desky.
+Vytvořte souvislou skupinu vlastních kamenů, která spojuje všechny tři strany desky.
 
-> Bílé hry **Má** a spojuje všechny tři strany desky. 
-> Tento pohyb se nazývá **atari** Černý tah. **musí** přerušit toto spojení.
+> Bílý zahraje **DOES** a spojí všechny tři strany desky.
+> Takový tah se nazývá **atari** (útok). Černý **musí** ve svém tahu toto spojení přerušit.
 
-![paluba](/games/wyps06.png)
+![Atari bílého](/games/wyps06.png)
 
-> Černý tah **HLEDAT** zlomí White atari a vytvoří atari pro černou.
+> Černý tahem **SEARCH** přeruší atari bílého a vytvoří vlastní atari.
 
-![paluba](/games/wyps07.png)
+![Atari černého](/games/wyps07.png)
 
-> Bílé hry **DÍTĚ**, pomocí dvou písmen ze stojanu a dvou z soupeřových kamenů.
-> White může převrátit **C** nebo **H** na bílé straně a vybere **H**.
+> Bílý zahraje **CHILD**. Použije dvě písmena ze stojánku a dva soupeřovy kameny.
+> Na bílou stranu může otočit **C** nebo **H**. Vybere si **H**.
 
-![paluba](/games/wyps08.png)
+![Tah CHILD](/games/wyps08.png)
 
-![paluba](/games/wyps09.png)
+![Pokračování partie](/games/wyps09.png)
 
-![paluba](/games/wyps10.png)
+![Pokračování partie](/games/wyps10.png)
 
-![paluba](/games/wyps11.png)
+![Pokračování partie](/games/wyps11.png)
 
-![paluba](/games/wyps12.png)
+![Pokračování partie](/games/wyps12.png)
 
-![paluba](/games/wyps13.png)
+![Pokračování partie](/games/wyps13.png)
 
 ### Konec hry
 
-Hra pokračuje, dokud hráčova skupina nespojí všechny tři strany desky a soupeř nemůže přerušit spojení na jejich další zatáčku. Všimněte si, že rohy jsou považovány za patří ke dvěma přilehlým stranám.
+Hra končí, když skupina kamenů jednoho hráče spojí všechny tři strany desky a soupeř nedokáže spojení ve svém následujícím tahu přerušit. Každý roh patří k oběma přilehlým stranám.
 
-> Bílé hry **FLED**. Černá nemůže najít odpověď a rezignuje, takže White vyhrává.
+> Bílý zahraje **FLED**. Černý nenajde odpověď a partii vzdá. Vítězí bílý.
 
-![paluba](/games/wyps14.png)
+![Závěrečný tah FLED](/games/wyps14.png)
 
-## Varianty na Little Golem
+## Varianty na Little Golemu
 
-Angličtina, ruština a slovenština jsou k dispozici na stranách 5, 8, 11 a 14. Holandština, francouzština, němčina, řečtina, italština, japonština, polština a španělština jsou k dispozici na stranách 8 a 14.
+Anglicky, rusky a slovensky můžete hrát na deskách o straně 5, 8, 11 a 14 polí. Pro nizozemštinu, francouzštinu, němčinu, řečtinu, italštinu, japonštinu, polštinu a španělštinu jsou k dispozici desky o straně 8 a 14 polí.
 
-**Číselné** používá stranu 10 a stojan šest. **Číslicově malý** používá strana 7 a stojan sedmi. Zahrajte si identické číslice nebo po sobě jdoucí vzestupné číslice, jako je 333 nebo 456. Divoká karta může stát za číslici.
+**Číselná varianta** se hraje na desce o straně 10 polí se šesti kameny na stojánku. **Malá číselná varianta** má stranu dlouhou 7 polí a na stojánku sedm kamenů. Skládejte řady stejných číslic nebo vzestupné řady po sobě jdoucích číslic, například 333 nebo 456. Žolík může zastoupit libovolnou číslici.
 
-### Velikosti a rozdělení písmen
+### Velikosti desky a rozložení písmen
 
-WYPS lze přehrávat v libovolné velikosti desky a v jakémkoli jazyce.
+Obecně lze WYPS hrát na libovolně velké desce a v jakémkoli jazyce.
 
 #### Angličtina
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
-| 5 | 3 | 15 | ACDEEILMNO VASTU |
+| 5 | 3 | 15 | ACDEEILMNO PRSTU |
 | 6 | 4 | 21 | AABCDEEGHI LMNOPRSSTU Y |
 | 7 | 4 | 28 | AABCDEEEFG HIIKLMNOOP RRSSTUWY |
-| 8 | 5 | 36 | AAABCDDEE EFGHIIICLL MNNOOPRRSS STTUWY |
-| 9 | 6 | 45 | AAAABCCDDE EEESFGHIII KLLMNNNOOO PRRRSSSSTT UUVWY |
-| 10 | 6 | 55 | AAAAABCCDD EEEEEEFGH IIIIKLLMM NNNOOOPPRRRSSSSTTT UUVWY |
-| 11 | 7 | 66 | AAAABBCCD DDEEEEEEEESF GGHHIIIIIK LLLMMNNNO OOOPPRRRRS SSSSTTTTU UUVWYZ |
-| 12 | 8 | 78 | AAAAAABBC CCDDEEEEEE EEESFGHHI IIIIIKKLL LMMNNNOOOO OOPPRRRRSSSSSSTTT UUVWYYZ |
-| 13 | 9 | 91 | AAAAAABBC CCDDDDEEEES EEEEEFFGG GHIIIIIIK KLLLLLMMMN NNNNOOOOOO PPPRRRSSSSSSTTT TTUUUVWYY Z |
-| 14 | 9 | 105 | AAAAAAABB BCCCDDDDE EEEEEEEEEEEEEEE EFFGGGHHI IIIIIIIKKLLLLLMMNNNNOOOOOO PPPRRRRRRRRRSSSSSSSSSSSSSS TTTTUUUU VWYZ |
+| 8 | 5 | 36 | AAABCDDEEE EFGHIIIKLL MNNOOPRRSS STTUWY |
+| 9 | 6 | 45 | AAAABCCDDE EEEEFGHIII KLLMNNNOOO PRRRSSSSTT UUVWY |
+| 10 | 6 | 55 | AAAAABCCDD EEEEEEFGGH IIIIKLLLMM NNNOOOPPRR RRSSSSSTTT UUVWY |
+| 11 | 7 | 66 | AAAAABBCCD DDEEEEEEEF GGHHIIIIIK LLLMMNNNNO OOOPPRRRRS SSSSSTTTTU UUVWYZ |
+| 12 | 8 | 78 | AAAAAAABBC CCDDDEEEEE EEEEFGGHHI IIIIIKKLLL LMMNNNNOOO OOPPRRRRRS SSSSSSTTTT UUUVWYYZ |
+| 13 | 9 | 91 | AAAAAAABBC CCDDDDEEEE EEEEEEFFGG GHHIIIIIIK KLLLLLMMMN NNNNOOOOOO PPPRRRRRRS SSSSSSSTTT TTUUUUVWYY Z |
+| 14 | 9 | 105 | AAAAAAAABB BCCCCDDDDE EEEEEEEEEE EFFGGGHHHI IIIIIIIKKL LLLLLMMMNN NNNNOOOOOO PPPRRRRRRR SSSSSSSSSS TTTTTTUUUU VWYYZ |
 
-#### němčina
+#### Němčina
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | AEEGHIKLMN ORSTU |
 | 6 | 4 | 21 | ABDEEEFGHI KLMNOPRSTT U |
 | 7 | 4 | 28 | AABCDEEEEF GHIKLMNNOP RRSSTTUZ |
-| 8 | 5 | 36 | AABCDEEEEE FGIIKLLMN NNOPRRRSSS TTTUZÄ |
-| 9 | 6 | 45 | AAABCDEEEEE EEEFGGHII KLLMNNNOOP RRRSSSTTTT UUWZÄ |
-| 10 | 6 | 55 | AAABBCCDEEE EEEEFGGHHI IIKLLLMMN NNNOOPRRR SSSSTTTTUU WZÄÖÜ |
-| 11 | 7 | 66 | AAAABBCDDE EEEEEEEEEEFF GGHIIIKL LLMMNNNO OPPRRRRSSSSTTTTTUU VWZÄÖÜ |
-| 12 | 8 | 78 | AAAABBCCD OEEZ EEFFGGHH IIIIKLL MMNNNNOOO PPRRRSSS SSSTTTTTU UUVWZÄÖÜ |
-| 13 | 9 | 91 | AAAAABBBC CDDEEEEEEEEEEEEEEEEEEFFG GGHHIIIIK KLLLLLMMM NNNNNOOOP PRRRRRRSSSSS SSSSTTTTTT TUUUVWZÄÖ Ü |
-| 14 | 9 | 105 | AAAAAABBB CCDDEEEEEEEEEEEEEEEEEEEE EFFGGGGHHH HIIIIIKKL LLLLMMMNNNNNNOOOPP RRRRRRRRSSSSSTTTTT TTTTUUUUVW ZZÄÖÜ |
+| 8 | 5 | 36 | AABCDEEEEE FGHIIKLLMN NNOPRRRSSS TTTUZÄ |
+| 9 | 6 | 45 | AAABCDEEEE EEEFGGHHII KLLMNNNOOP RRRSSSTTTT UUWZÄ |
+| 10 | 6 | 55 | AAABBCDEEE EEEEFGGHHI IIKKLLLMMN NNNOOPRRRR SSSSTTTTUU WZÄÖÜ |
+| 11 | 7 | 66 | AAAABBCDDE EEEEEEEEFF GGHHIIIKKL LLMMNNNNNO OPPRRRRRSS SSSTTTTTUU VWZÄÖÜ |
+| 12 | 8 | 78 | AAAAABBCCD DEEEEEEEEE EEFFGGGHHH IIIIKKLLLL MMNNNNNOOO PPRRRRRSSS SSSTTTTTTU UUVWZÄÖÜ |
+| 13 | 9 | 91 | AAAAAABBBC CDDEEEEEEE EEEEEEEFFG GGHHHIIIIK KKLLLLLMMM NNNNNNOOOP PRRRRRRSSS SSSSTTTTTT TUUUUVWZÄÖ Ü |
+| 14 | 9 | 105 | AAAAAAABBB CCDDDEEEEE EEEEEEEEEE EFFGGGGHHH HIIIIIKKKL LLLLMMMNNN NNNNNOOOPP RRRRRRRSSS SSSSSTTTTT TTTTUUUUVW ZZÄÖÜ |
 
 #### Španělština
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | AACDEEILMN ORSTU |
 | 6 | 4 | 21 | AAABCDEEGI LMNOOPRRST U |
-| 7 | 4 | 28 | AAAABCDEE EGILLMNOOO PRSSTUV |
-| 8 | 5 | 36 | AAAAABCCD EEECGIILLM NNOOOPRRRS SSTTUV |
-| 9 | 6 | 45 | AAAAAABCC DDEEEEFGH III JLLMNNO OOOPRRRSSS TTUUV |
-| 10 | 6 | 55 | AAAAAAAAAB CDDEEEEEE FGHIIIIJLL LMMNNNOOOO PRRRRSSSST TUUVZ |
-| 11 | 7 | 66 | AAAAAAAAAAA ABBCCCDDDE EEEEEEEFERFHI IIIJLLMMN NNOOOOPPR RRRRSSSST TTUUVZ |
-| 12 | 8 | 78 | AAAAAAAAAAAA AAABBCCCDD OEEZ FGGIIIIIJ LLLMMNN OOOOOPPRRRRRSSSSS TTTUUVZ |
-| 13 | 9 | 91 | AAAAAAAAAAAAABBCCC CDDDDEEEEEE EEEEEFGGHI IIIIIJLL MMMNNNNOO OOOOPPRRRRSSSSS STTTTUUVZ |
-| 14 | 9 | 105 | AAAAAAAAAAAAABB CCCCDDDEE EEEEEEEEEEEEE FGGHIIIIII IJLLLLLMMM NNNNNOOOOOOPPRRRRRRRRSSSSSTTTTU UUVZ |
+| 7 | 4 | 28 | AAAAABCDEE EGIILMNOOO PRRSSTUV |
+| 8 | 5 | 36 | AAAAAABCCD EEEEGIILLM NNOOOPRRRS SSTTUV |
+| 9 | 6 | 45 | AAAAAAABCC DDEEEEEFGH IIIJLLMNNO OOOPRRRSSS TTUUV |
+| 10 | 6 | 55 | AAAAAAAAAB CCDDEEEEEE FGHIIIIJLL LMMNNNOOOO PRRRRSSSST TUUVZ |
+| 11 | 7 | 66 | AAAAAAAAAA ABBCCCDDDE EEEEEEFGHI IIIJLLLMMN NNOOOOOPPR RRRRSSSSST TTUUVZ |
+| 12 | 8 | 78 | AAAAAAAAAA AAABBCCCDD DEEEEEEEEE FGGHIIIIIJ LLLLMMNNNN OOOOOOPPRR RRRRSSSSSS TTTUUUVZ |
+| 13 | 9 | 91 | AAAAAAAAAA AAAAABBCCC CDDDDEEEEE EEEEEFGGHI IIIIIJLLLL MMMNNNNNOO OOOOOPPRRR RRRRSSSSSS STTTTUUUVZ Ñ |
+| 14 | 9 | 105 | AAAAAAAAAA AAAAAAAABB CCCCDDDDEE EEEEEEEEEE FGGHIIIIII IJLLLLLMMM NNNNNNOOOO OOOOPPPRRR RRRRRRSSSS SSSSSTTTTU UUVZÑ |
 
-#### Francouzsky
+#### Francouzština
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | AACEEILMNO PRSTU |
-| 6 | 4 | 21 | AABCDEESGI ILMNOPRST U |
-| 7 | 4 | 28 | AAABCDEEF GHIILMNOOP RRSSTTUV |
-| 8 | 5 | 36 | AAAABCDEEE EEFGHIIILM NNOOPRRSS TTUUVZ |
-| 9 | 6 | 45 | AAAAABCCDE EEEEFGHII IILLMNNOOO PRRRSSSSTT TUUVZ |
-| 10 | 6 | 55 | AAAAAABCCD EEEEEEEEEFG HIIIILLLMM NNNOOOPPRRRSSSSTTT UUUVZ |
-| 11 | 7 | 66 | AAAAAABBC CDDEEEEEEEEEE EEGGHIIII ILLLMMNNNO OOOPPRRRR SSSSSSTTT UUVYZ |
-| 12 | 8 | 78 | AAAAAAAAAB BCCCDDEEEEEEEEEEEFGG HIIIIIILL LMMNNNOOO OPPRRRRS SSSSTTTTT UUUVXYZ |
-| 13 | 9 | 91 | AAAAAAAAAAAA BBCCCDDEE EEEEEEEEEEEEE FGGHIIIII IILLLLMMNN NNNOOOOPP PQRRRRRS SSSSSSTTT TTTUUUVXY Z |
-| 14 | 9 | 105 | AAAAAAAAAAA ABBCCCCDD EEEEEEEEEEEEFFGH IIIIIIIILL LLLMMMNNNNNOOOOOPP PQRRRRRRRSSSSSSST TTTTTTUUU UVXYZ |
+| 6 | 4 | 21 | AABCDEEEGI ILMNOPRSST U |
+| 7 | 4 | 28 | AAABCDEEEF GHIILMNOOP RRSSTTUV |
+| 8 | 5 | 36 | AAAABCDEEE EEFGHIIILM NNOOPRRSSS TTUUVZ |
+| 9 | 6 | 45 | AAAAABCCDE EEEEEFGHII IILLMNNOOO PRRRSSSSTT TUUVZ |
+| 10 | 6 | 55 | AAAAAABCCD EEEEEEEEFG HIIIILLLMM NNNOOOPPRR RRSSSSSTTT UUUVZ |
+| 11 | 7 | 66 | AAAAAAABBC CDDEEEEEEE EEFGGHIIII ILLLMMNNNO OOOPPRRRRR SSSSSSTTTT UUUVYZ |
+| 12 | 8 | 78 | AAAAAAAAAB BCCCDDEEEE EEEEEEEFGG HIIIIIILLL LMMNNNNOOO OPPRRRRRRS SSSSSTTTTT UUUUVXYZ |
+| 13 | 9 | 91 | AAAAAAAAAA BBCCCDDEEE EEEEEEEEEE FFGGHIIIII IILLLLMMNN NNNOOOOOPP PQRRRRRRRS SSSSSSSTTT TTTUUUUVXY Z |
+| 14 | 9 | 105 | AAAAAAAAAA ABBCCCCDDD EEEEEEEEEE EEEEEFFGGH IIIIIIIILL LLLMMMNNNN NNOOOOOOPP PQRRRRRRRR SSSSSSSSST TTTTTTUUUU UVXYZ |
 
 #### Italština
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | AACEIILMNO PRSTU |
 | 6 | 4 | 21 | AABCDEEGII LMNOOPRSTU V |
-| 7 | 4 | 28 | AAABCDEEEF GIIILMNOOO PRSTTUV |
+| 7 | 4 | 28 | AAABCDEEEF GIIILMNOOO PRRSTTUV |
 | 8 | 5 | 36 | AAAABCCDEE EFGIIIILLM NNOOOPRRRS STTUVZ |
-| 9 | 6 | 45 | AAAAAABCCD EEEFRIIII IILLMNNNOO OOPRRRSST TTUVZ |
-| 10 | 6 | 55 | AAAAAAABCC CDDEEEEEFG IIIIIIILLM MNNNOOOOP PRRRRSSSTT TUUVZ |
-| 11 | 7 | 66 | AAAAAAABC CDDEEEEEE FGGIIIIIII ILLMMNNN OOOOOPPRRRRSSSTTT TUUVVZ |
-| 12 | 8 | 78 | AAAAAAAAAAA BBCCCCDDEE EEEEEFGGHI IIIIIILMMNNNOO OOOOPPRRRSSSTTT TTUUVVZ |
-| 13 | 9 | 91 | AAAAAAAAAAA ABBCCCCDDE EEEEEEEEFF GGHIIIIIII IIIILLLMM MNNNNOOOOOOPPRRRRRRRSSSST TTTTUUVV Z |
-| 14 | 9 | 105 | AAAAAAAAAAA AAABBCCC DDDEEEEEEEE EEEFFGGHI IIIIIII IILLLLMMMN NNNNNOOOOOOOOPPRRRRRRRRSSSSS STTTTTTTUU UVVZ |
+| 9 | 6 | 45 | AAAAAABCCD EEEEFGIIII IILLMNNNOO OOPRRRSSST TTUVZ |
+| 10 | 6 | 55 | AAAAAAABCC CDDEEEEEFG IIIIIIILLM MNNNOOOOOP PRRRRSSSTT TUUVZ |
+| 11 | 7 | 66 | AAAAAAAABC CCDDEEEEEE FGGIIIIIII ILLLMMNNNN OOOOOOPPRR RRRSSSSTTT TUUVVZ |
+| 12 | 8 | 78 | AAAAAAAAAA BBCCCCDDEE EEEEEFGGHI IIIIIIIIIL LLMMNNNNOO OOOOOPPRRR RRRSSSSTTT TTUUUVVZ |
+| 13 | 9 | 91 | AAAAAAAAAA ABBCCCCDDE EEEEEEEEFF GGHIIIIIII IIIILLLLMM MNNNNNOOOO OOOOPPPRRR RRRRSSSSST TTTTTUUUVV Z |
+| 14 | 9 | 105 | AAAAAAAAAA AAABBCCCCC DDDEEEEEEE EEEFFGGGHI IIIIIIIIII IILLLLMMMN NNNNNOOOOO OOOOPPPRRR RRRRRSSSSS STTTTTTTUU UVVVZ |
 
 #### Japonština
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | いうかきくこさしたつ とはよりん |
 | 6 | 4 | 21 | いうかきくけこさしせ たちつとはふやよりん ん |
@@ -190,40 +185,40 @@ WYPS lze přehrávat v libovolné velikosti desky a v jakémkoli jazyce.
 | 14 | 9 | 105 | あいいいいいいいうう うううううううえおか かかかかききききくく くくけけこここささし ししししししすせせそ たたたちちつつつつて てととなにねのははひ ひふふへほほまみむめ もややゆゆよよよよら りりるれろわんんんん んんんんん |
 
 
-#### holandský
+#### Nizozemština
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | ADEEGIKLNO PRSTU |
 | 6 | 4 | 21 | AABDEEEFGI KLMNOPRSTT U |
-| 7 | 4 | 28 | AABDEEEEFG IIJKLMNNOO PRSTTTUW |
-| 8 | 5 | 36 | AAABCDEEEEE EFGHIIJKLL MNNOOPRRSS TTUVWZ |
-| 9 | 6 | 45 | AAABCDDEEEE EEGFGHIII JKKLLMNNNO OOPRRRSSTT TUVWZ |
-| 10 | 6 | 55 | AAAABCDDEE EEEEEEFGH IIIJKLLLM MNNNOOOPP RRRSSSTTTT UUVWZ |
-| 11 | 7 | 66 | AAAABBCDD OEEZ EFGGHIIIIJ KKKLLMMNN NNOOOPPRRRSSSTTTT TUUVWZ |
-| 12 | 8 | 78 | AAAAABBCD DDEEEEEEEEEEEEEEEEFFGGGH IIIIIJKKL LLLMMNNNN OOOOPPPRR RRRSSSTTT TTTUUVWZ |
-| 13 | 9 | 91 | AAAAAABBC DDDDEEEEEEEEEEEEEFF GGGIIIIIJ KKKLLLLMM MNNNNNOOO OOOPPPRRRRSSSSTTT TTTTUUVVW Z |
-| 14 | 9 | 105 | AAAAAAABB CDDDDEEEEEEEEEEEEEEEEEE EFFGGGGHHI IIIIIJKKK KLLLLLMMMN NNNNNOOOOOOOPPPRRRRSSSSST TTTTTTUUU VVWWZ |
+| 7 | 4 | 28 | AABDEEEEFG IIJKLMNNOO PRRSTTUW |
+| 8 | 5 | 36 | AAABCDEEEE EFGHIIJKLL MNNOOPRRSS TTUVWZ |
+| 9 | 6 | 45 | AAABCDDEEE EEEFGGHIII JKKLLMNNNO OOPRRRSSTT TUVWZ |
+| 10 | 6 | 55 | AAAABCDDEE EEEEEEFGGH IIIJKKLLLM MNNNNOOOPP RRRSSSTTTT UUVWZ |
+| 11 | 7 | 66 | AAAAABBCDD DEEEEEEEEE EFGGHIIIIJ KKKLLLMMNN NNOOOOPPRR RRSSSSTTTT TUUVWZ |
+| 12 | 8 | 78 | AAAAAABBCD DDEEEEEEEE EEEEFFGGGH IIIIIJKKKL LLLMMNNNNN OOOOOPPPRR RRRSSSSTTT TTTUUVWZ |
+| 13 | 9 | 91 | AAAAAAABBC DDDDEEEEEE EEEEEEEEFF GGGHIIIIIJ KKKLLLLLMM MNNNNNNOOO OOOPPPRRRR RRSSSSSTTT TTTTUUUVVW Z |
+| 14 | 9 | 105 | AAAAAAAABB CDDDDEEEEE EEEEEEEEEE EFFGGGGHHI IIIIIJJKKK KLLLLLMMMN NNNNNNOOOO OOOPPPRRRR RRRSSSSSST TTTTTTTUUU VVWWZ |
 
-#### Polsky
+#### Polština
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | AEIKLMNORS TUWYZ |
-| 6 | 4 | 21 | AABCKDEIKLM NOPRSTUWYZ Ł |
-| 7 | 4 | 28 | AABCDEEGII JKLMNOOPRS TUWYZ |
-| 8 | 5 | 36 | AAABCDEEGH IIJKKLMMNN OOOPRRSTUW YZ |
-| 9 | 6 | 45 | AAAABCCDEE ESHIIIJKKL MMNNOOOPRR SSTUUWWYYZ Z |
-| 10 | 6 | 55 | AAAAABCCDE EEFGHIIIIJ KKKLLMMNNO OOOPPRRRSS TTUUWWYZZ Ó |
-| 11 | 7 | 66 | AAAAAABCCD DEEEEFGHII IIJKKKLLMM MNNNOOOOP PRRRSSSTTU UUWWYYYZZÓ |
-| 12 | 8 | 78 | AAAAAAABBC CCDDEEEESFG HIIIIIJKK KLLLMMMNN OOOOPPRRRSSTTUU WWWYYYZZZÓ ÁÁáááááááááááááááááááááááááááááááááááááá! |
-| 13 | 9 | 91 | AAAAAAAAAB BCCCDDEEEE EFGGGIIIII IJJKKKKLL MMNNNOO OOOOPPPRR RRSSSTTTUU UUWWWRRZ ZZÓ |
-| 14 | 9 | 105 | AAAAAAAAAAA BBCCDDDE EEEEEFGGHI IIIIIIJJKKK KKLLLMM NNNNNOOOOOOOOPPPRRRR RSSSSTTTUU UUWWWRR ZZZÓ |
+| 6 | 4 | 21 | AABCDEIKLM NOPRSTUWYZ Ł |
+| 7 | 4 | 28 | AABCDEEGII JKLMNOOPRS TUWYZĄĘŁ |
+| 8 | 5 | 36 | AAABCDEEGH IIJKKLMMNN OOOPRRSTUW YZĄĘŁŻ |
+| 9 | 6 | 45 | AAAABCCDEE EGHIIIJKKL MMNNOOOPRR SSTUUWWYYZ ZĄĘŁŻ |
+| 10 | 6 | 55 | AAAAABCCDE EEFGHIIIIJ KKKLLMMNNO OOOPPRRRSS TTUUWWYYZZ ÓĄĘŁŻ |
+| 11 | 7 | 66 | AAAAAABCCD DEEEEFGHII IIJKKKLLMM MNNNOOOOOP PRRRSSSTTU UUWWYYYZZÓ ĄĘŁŁŚŻ |
+| 12 | 8 | 78 | AAAAAAABBC CCDDEEEEFG HIIIIIJJKK KLLLMMMNNN OOOOOOPPRR RRSSSTTUUU WWWYYYZZZÓ ĄĄĆĘŁŁŚŻ |
+| 13 | 9 | 91 | AAAAAAAAAB BCCCDDEEEE EFGGHIIIII IJJKKKKLLL MMMMNNNNOO OOOOOPPPRR RRSSSTTTUU UUWWWYYYYZ ZZÓĄĄĆĘŁŁŚ Ż |
+| 14 | 9 | 105 | AAAAAAAAAA BBCCCCDDDE EEEEEFGGHI IIIIIIJJKK KKKLLLMMMM NNNNNOOOOO OOOPPPRRRR RSSSSTTTUU UUWWWWYYYY ZZZZÓĄĄĆĘŁ ŁŁŃŚŻ |
 
 
-#### Rusky
+#### Ruština
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | АВЕИКЛМНОП РСТУЯ |
 | 6 | 4 | 21 | ААБВДЕИКЛМ НООПРСТУЫЮ Я |
@@ -236,9 +231,9 @@ WYPS lze přehrávat v libovolné velikosti desky a v jakémkoli jazyce.
 | 13 | 9 | 91 | ААААААААББ ВВВГДДЕЕЕЕ ЕЕЖЗЗИИИИИ ИЙККККЛЛЛЛ ММММНННННО ООООООПППР РРРССССТТТ ТТУУУУФХХЦ ЧШЩЫЫЬЮЮЯЯ Ё |
 | 14 | 9 | 105 | АААААААААБ БВВВВГГДДЕ ЕЕЕЕЕЕЖЗЗИ ИИИИИИЙЙКК ККЛЛЛЛЛМММ МННННННООО ООООООПППР РРРРССССТТ ТТТУУУУФХХ ЦЧЧШШЩЫЫЬЮ ЮЯЯЯЁ |
 
-#### Řecky
+#### Řečtina
 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | ΑΑΕΗΙΚΛΜΝΟ ΡΣΤΥΩ |
 | 6 | 4 | 21 | ΑΑΓΕΕΗΙΙΚΛ ΜΝΟΟΠΡΣΣΤΥ Ω |
@@ -252,61 +247,61 @@ WYPS lze přehrávat v libovolné velikosti desky a v jakémkoli jazyce.
 | 14 | 9 | 105 | ΑΑΑΑΑΑΑΑΑΑ ΑΑΒΓΓΔΔΕΕΕ ΕΕΕΕΕΕΖΗΗΗ ΗΘΙΙΙΙΙΙΙΙ ΙΚΚΚΚΛΛΛΛΜ ΜΜΜΝΝΝΝΝΝΞ ΟΟΟΟΟΟΟΟΟΠ ΠΠΡΡΡΡΡΣΣΣ ΣΣΣΣΣΤΤΤΤΤ ΤΥΥΥΥΥΦΦΧΧ ΨΩΩΩΩ |
 
 #### Čeština
- 
- 
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | ADEIKLMNOP RSTUV |
 | 6 | 4 | 21 | ABDEHIKLMN OPRSTUVYZÁ Í |
-| 7 | 4 | 28 | AABCDEEIJ KLMNNOOPRS TUVYZÁÍŠ |
-| 8 | 5 | 36 | AABCDEEEHI IJKLLMNNOO PRSTUUVYZ ÁÍČĚŘŠ |
-| 9 | 6 | 45 | AAABCDEEEH IIJKLLMMN NNOOOPRRST TUUVVYZÁÉÍ ÝČEŘŠ |
-| 10 | 6 | 55 | AAAABCDDEE EEHIIJKLL LMMNNNOOOO PPRRSTTUU VVYZÁÁÉÍÝ ČĚŘŠŽ |
-| 11 | 7 | 66 | AAAABCDDEE EEEHIIIJKK KLLMMNNN OOOOPPRRS STTTUUVV YYZZÁÉÍÝ ČĚŘŠŮŽ |
-| 12 | 8 | 78 | AAAAABCDDE EEESFGHII IJKKKLLLLM MMNNNNOOO OOPPPRRRSS STTTTUUUUUV VVYZZÁÉÍ ÍÝČĚŘŠŮŽ |
-| 13 | 9 | 91 | AAAAABBCC DDDEEEEEEESF GHHIIIIJJK KKLLLLLMMM NNNNNOOOOOOOOPPPRRSS STTTTUUUUV VVVYZZÁÁÁ ÉÍÍÝČŮ Ž |
-| 14 | 9 | 105 | AAAAAABBC CDDDEEEEEEEE EEFGHHIIII IJKKKLLL LLMMMMNNNNNNOOOOOOOOOOPPPRRSS STTTTTUUU UUVVVYZZ ÁÁÁÉÍÍČĚ ŘŠŠŮŽ |
+| 7 | 4 | 28 | AABCDEEHIJ KLMNNOOPRS TUVYZÁÍŠ |
+| 8 | 5 | 36 | AABCDEEEHI IJKLLMNNOO PRSTTUUVYZ ÁÍČĚŘŠ |
+| 9 | 6 | 45 | AAABCDEEEH IIJKKLLMMN NNOOOPRRST TUUVVYZÁÉÍ ÝČĚŘŠ |
+| 10 | 6 | 55 | AAAABCDDEE EEHIIJKKLL LMMNNNOOOO PPRRSSTTUU VVYZÁÁÉÍÍÝ ČĚŘŠŽ |
+| 11 | 7 | 66 | AAAABCDDEE EEEHIIIJKK KLLLMMNNNN OOOOPPRRRS STTTUUUVVV YYZZÁÁÉÍÍÝ ČĚŘŠŮŽ |
+| 12 | 8 | 78 | AAAAABCDDE EEEEFGHHII IJKKKLLLLM MMNNNNNOOO OOPPPRRRSS STTTTUUUUV VVYYZZÁÁÉÍ ÍÝČĚŘŠŮŽ |
+| 13 | 9 | 91 | AAAAAABBCC DDDEEEEEEF GHHIIIIJJK KKLLLLLMMM NNNNNOOOOO OPPPRRRRSS STTTTUUUUV VVVYYZZÁÁÁ ÉÍÍÍÝČĚŘŠŮ Ž |
+| 14 | 9 | 105 | AAAAAAABBC CDDDEEEEEE EEFGHHIIII IJJKKKKLLL LLMMMMNNNN NNNNOOOOOO OPPPRRRRSS SSTTTTTUUU UUVVVVYYZZ ÁÁÁÉÍÍÍÝČĚ ŘŠŠŮŽ |
 
 #### Slovenština
-| Velikost | Velikost sáčku | Velikost desky | Písmena |
+
+| Délka strany | Kamenů na stojánku | Počet polí | Písmena |
 | --- | --- | --- | --- |
 | 5 | 3 | 15 | ADEIKLMNOP RSTUV |
 | 6 | 4 | 21 | ABCDEHIKLM NOPRSTUVZÁ Í |
 | 7 | 4 | 28 | AABCDEEHIK LMNOOPRSTU VYZÁÍÚČŠ |
-| 8 | 5 | 36 | AAABCDEEHI IJKLLMMNN OOPRRSTUVY ZÁÍÚČŠ |
-| 9 | 6 | 45 | AAABCDEEEH IIIJKLLMM NNOOOPRRST TUUVVYZÁÍÚ ÝČŠŤŽ |
-| 10 | 6 | 55 | AAAABCDDEE EEHIIIJKKL LLMMNNNOOO OPPRRRSSTT UVVYZÁÁÍÚ ÝČŠŤŽ |
-| 11 | 7 | 66 | AAAABCDDE EEESFGHIII IJKKKLLMM MNNNOOOPP RRRSSTTTUU UVVVYZÁÉÍ ÚÝČŠŤŽ |
-| 12 | 8 | 78 | AAAAABBCC DDEEEEEEESEEFG HHIIIIJKKK LLLLMMMNN NOOOOPPRRRSSTTTTUUU VVVYZZÁÉÍ ÍÚÝČĽŠŤŽ |
-| 13 | 9 | 91 | AAAAAABBC CDDDEEEEEEEE FGHIIIIIJ JKKKKLLLLM MMMNNNNOO OOOPPRRR RSSSTTTUU VVVYZZÁÉÍ ÍÚÝČĽŠŤ Ž |
-| 14 | 9 | 105 | AAAAAAABB CCDDEEEEEE EEEFGHIII IIIJJKKKKL LLLMMMMNN NNNNOOOOOOOOOOOPPRRR SSSTTTTUU UVVVVYZZÁ ÁÁÉÍÚÝČČ ĽŠŠŤŽ |
+| 8 | 5 | 36 | AAABCDEEHI IJKKLLMMNN OOPRRSTUVY ZÁÍÚČŠ |
+| 9 | 6 | 45 | AAABCDEEEH IIIJKKLLMM NNOOOPRRST TUUVVYZÁÍÚ ÝČŠŤŽ |
+| 10 | 6 | 55 | AAAABCDDEE EEHIIIJKKL LLMMNNNOOO OPPRRRSSTT UUVVYZÁÁÍÚ ÝČŠŤŽ |
+| 11 | 7 | 66 | AAAAABCDDE EEEEFGHIII IJKKKLLLMM MNNNOOOOPP RRRSSTTTUU UVVVYZÁÁÉÍ ÚÝČŠŤŽ |
+| 12 | 8 | 78 | AAAAAABBCC DDEEEEEEFG HHIIIIJKKK LLLLMMMNNN NOOOOOPPRR RRSSTTTUUU VVVYZZÁÁÉÍ ÍÚÝČĽŠŤŽ |
+| 13 | 9 | 91 | AAAAAAABBC CDDDEEEEEE FGHHIIIIIJ JKKKKLLLLM MMMNNNNNOO OOOOPPPRRR RSSSTTTUUU VVVYZZÁÁÉÍ ÍÚÚÝČČĽŠŠŤ Ž |
+| 14 | 9 | 105 | AAAAAAAABB CCDDDEEEEE EEEFGHHIII IIIJJKKKKL LLLLMMMMNN NNNNOOOOOO OOPPPRRRRR SSSTTTTUUU UVVVVYYZZÁ ÁÁÉÍÍÚÚÝČČ ĽŠŠŤŽ |
 
-## Dřívější hry WYPS
+## Starší partie WYPS
 
-Starší hry mohou zobrazovat kód z dřívějších pravidel. Například, EN7F používá plnou penzi, EN13P5 pěti-tile bazén a L a L2 označené po sobě jdoucích řádků hry. Tyto kódy identifikovat archivované hry. Jazyk a velikost volby pro nové hry jsou uvedeny výše.
+U starších partií se může zobrazit kód dřívější verze pravidel. Například EN7F označoval hru na plné desce, EN13P5 zásobu pěti kamenů a označení L a L2 dvě po sobě následující verze pravidel pro hru v přímce. Tyto kódy slouží k rozlišení archivovaných partií. Dostupné jazyky a velikosti desky pro nové partie najdete výše.
 
-| Jazyk | Kódy v archivovaných hrách |
+| Jazyk | Kódy v archivovaných partiích |
 | --- | --- |
 | Čeština | CZ10, W4CZ8 |
-| němčina | DE, DE10, DE13, DE13L, DE13L2, DE7, DE7L, DE7L2, DEM, DES |
-| Angličtina | EN, EN10F, EN10L, EN10L2, EN13, EN13L, EN13L2, EN13P5, EN16, EN7, EN7F, EN7L, EN7L2, ENM, ENQ, ENS, ULTIMATE |
+| Němčina | DE, DE10, DE13, DE13L, DE13L2, DE7, DE7L, DE7L2, DEM, DES |
+| Angličtina | EN, EN10, EN10F, EN10L, EN10L2, EN13, EN13L, EN13L2, EN13P5, EN16, EN7, EN7F, EN7L, EN7L2, ENM, ENQ, ENS, ULTIMATE |
 | Španělština | ES, ES10, ES13, ES13L, ES13L2, ES7, ES7L, ES7L2, ESM, ESS |
-| Francouzsky | FR, FR10, FR13, FR13L, FR13L2, FR7, FR7L, FR7L2, FRM, FRS |
-| Řecky | GR13, GR13L, GR7L, GR7L2 |
+| Francouzština | FR, FR10, FR13, FR13L, FR13L2, FR7, FR7L, FR7L2, FRM, FRS |
+| Řečtina | GR13, GR13L, GR7L, GR7L2 |
 | Italština | IT, IT10, IT13, IT13L, IT13L2, IT7, IT7L, IT7L2, ITM, ITS |
 | Japonština | JP, JPM, JPS |
-| holandský | NL, NL10, NL13, NL13L2, NL7, NL7L2, NLM, NLS |
-| Číselné | POSUZOVÁNÍ, PRIME, SEQUENCE |
-| Číselné (výstup) | PŘÍSPĚVEK |
-| Polsky | PL, PLM, PLS |
+| Nizozemština | NL, NL10, NL13, NL13L2, NL7, NL7L2, NLM, NLS |
+| Číselná varianta | ASCENDINGL, PRIME, SEQUENCE |
+| Číselná varianta (vzestupná) | ASCENDING |
+| Polština | PL, PLM, PLS |
 | Slovenština | SK, SK13, SK13L, SK13L2, SK7, SK7L, SK7L2, SKM, SKS |
 
-## WYPS pro 4 hráče
+## WYPS pro čtyři hráče
 
-4-player varianta je spousta legrace. Hráči hrají společně v párech. Každý ze čtyř hráčů má tolik kamenů jako ve dvou-hráči hry. To znamená, že například na desce velikosti 8, každý hráč má 5 kamenů. Začátek hry je podobný 2-hráče hra. Hráči náhodně vybrat 4 sady kamenů a hráče postupně zvolit jejich sadu kamenů v protihodinové pořadí. Hráč, který vybral kameny naposledy začíná hru.
+Ve zábavné variantě pro čtyři hráče proti sobě hrají dvě dvojice. Každý hráč má tolik kamenů jako ve hře pro dva, například pět kamenů na desce velikosti 8. Také začátek hry je podobný. Hráči náhodně vylosují čtyři sady kamenů a postupně si z nich vybírají proti směru hodinových ručiček. Začíná hráč, který si vybral sadu jako poslední.
 
-Ve hře 4-player, pravidlo atari neplatí. To znamená, že spojení nemusí být přerušen okamžitě. Pokud jeden z hráčů již nemá kameny, hra pokračuje a že hráč projde jejich tah.
+Ve hře pro čtyři hráče neplatí pravidlo atari. Soupeřovo spojení tedy nemusíte přerušit hned. Když některému hráči dojdou kameny, hra pokračuje a tento hráč své tahy vynechává.
 
-Důležité pravidlo: hráči mohou mluvit nahlas během hry a analyzovat své pohyby společně!
+Důležité je, že hráči spolu smějí během hry nahlas mluvit a společně rozebírat své tahy!
 
-Hra je velmi náročné, protože koncovka, když žádné kameny zůstat v pytli, začíná velmi brzy.
+Hra je velmi náročná, protože sáček se brzy vyprázdní a koncovka tak začíná velmi časně.

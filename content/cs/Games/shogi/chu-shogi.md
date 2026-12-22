@@ -1,273 +1,274 @@
 ---
-title: "Chu Shogi."
+title: "Chu Shogi"
 weight: 20
 aliases: ["../chu-shogi/"]
-description: "Lví, propagační a soutěžní pravidla na 12 × 12 desce."
+description: "Pohyb lva, povyšování a soutěžní pravidla na desce 12×12."
 ---
 
-Každý hráč začíná s 46 kusy na 12 × 12 desce. Vyberte kus vidět své destinace. Zachycené kousky nechat hrát trvale. Chcete-li vyhrát, zachytit nebo spářit soupeřův poslední královský kousek. Podpora opilý slon vytváří korunního prince, který může pokračovat po králově pádu.
+Každý hráč začíná se 46 figurami na desce 12×12. Výběrem figury zobrazíte pole, na která může táhnout. Sebrané figury se už do hry nevracejí. Vítězíte, když seberete soupeřovu poslední královskou figuru nebo jí dáte mat. Povýšením opilého slona vznikne korunní princ, který může ve hře pokračovat i po pádu krále.
 
-![Startovací pozice s mezinárodními obrazy. Lev začíná vedle volného krále.](/games/chu-international.png)
+![Výchozí postavení s mezinárodními obrázkovými symboly. Lev začíná vedle dámy (volného krále).](/games/chu-international.png)
 
-## Čtení kusů
+## Jak se vyznat ve figurách
 
-Otevřít **Design hry** paleta pod prknem. Na úzkých obrazovkách otevřené **Herní akce (Základní akce)** a vyberte design. **Kanji.** používá tradiční znaky. **Mezinárodní fotky** používá piktogramy pro každý kus a jeho propagaci. Zkratky vedle jmen kusů jsou použity v pohybu notace. **Schéma pohybu** ukazuje, že kus se pohybuje směrem k vlastnímu směru dopředu. Kruh znamená jeden krok, přímka znamená každou nerušenou vzdálenost, a hvězda značí skok. Pro lev diagram zobrazuje všechny dostupné čtverce. Jeho dva záběry a návrat pohyb jsou vysvětleny níže.
+Pod deskou otevřete nabídku **Vzhled hry**. Na úzkých obrazovkách otevřete **Herní akce (⋯)** a vyberte vzhled. Volba **Kandži** zobrazuje tradiční znaky. Při volbě **Mezinárodní obrázky** má každá figura i její povýšená podoba vlastní obrázkový symbol. Zkratky vedle názvů figur se používají v zápisu tahů.
 
-## Hrát lev pohyb
+**Diagram pohybu** ukazuje možné tahy figury z jejího pohledu ve směru vpřed. Kroužek znamená jeden krok, čára libovolnou vzdálenost po volné linii a hvězdička skok. U lva ukazuje diagram všechna dosažitelná pole. Jak může lev sebrat dvě figury nebo se vrátit na výchozí pole, vysvětluje následující oddíl.
 
-Lev může skákat až na dvě čtverce v jakémkoli směru, nebo udělat dva kroky krále v jedné zatáčce. To může zachytit na prvním kroku a vrátit se na jeho počáteční náměstí. Vyberte cíl, pak vybrat dopad, pokud více než jedna cesta vede tam. Vyberte lví čtverec znovu pro návrat. Návrat přes prázdné náměstí prochází turn. Potvrďte kompletní tah s **Poslat pohyb**.
+## Jak táhnout lvem
 
-Například lev na **f6** může přijmout nepřítele na **g7**, pak nepřítel na **h7**, v jednom pořadí . To může také vzít na **g7** a vrátit se do **f6**. Přímý skok z **f6** do **h7** Nechá kus na **g7** na místě.
+Lev může v jediném tahu skočit až o dvě pole kterýmkoli směrem nebo udělat dva kroky jako král. Při prvním kroku může sebrat figuru a pak se vrátit na výchozí pole. Vyberte cílové pole. Pokud k němu vede více cest, zvolte, kterou figuru chcete sebrat. Chcete-li se vrátit na výchozí pole, vyberte znovu pole se lvem. Návratem přes prázdné pole vynecháte tah. Celý tah potvrďte tlačítkem **Odeslat tah**.
 
-Dva přilehlí lvi se mohou chytit navzájem. Ze dvou čtverců pryč lev může vzít hájeného nepřátelského lva pouze tehdy, pokud jeho první krok zachytí kousek jiný než pěšec nebo prostředník. Ne-lion, který vezme nepřátelského leva také chrání své vlastní chráněné lvy před okamžitým znovuzachycením.
+Například lev na **f6** může v jednom tahu sebrat soupeřovu figuru na **g7** a potom další na **h7**. Může také brát na **g7** a vrátit se na **f6**. Při přímém skoku z **f6** na **h7** zůstane figura na **g7** na místě.
 
-## Propagace a opakování
+Dva sousední lvi se mohou vzájemně brát. Ze vzdálenosti dvou polí může lev sebrat krytého soupeřova lva pouze tehdy, když při prvním kroku sebere jinou figuru než pěšce nebo prostředníka. Pokud soupeřova lva seberete jinou figurou než lvem, jsou vaši vlastní krytí lvi chráněni před okamžitým odvetným braním.
 
-Nejbližší čtyři řady soupeře tvoří propagační zónu. Kousek může podporovat, jak vstoupí. Po poklesu, to může podporovat na zajetí z uvnitř zóny, nebo po odchodu a vstupu znovu. Pěšky a, v korespondenci hra, kopí mají další příležitost na poslední hodnosti.
+## Povyšování a opakování pozic
 
-Hráč, který iniciuje opakovanou sekvenci, se musí před čtvrtým výskytem lišit. Trvalá kontrola má přednost a následuje jednostranný útok. Když oba hráči opakovaně projdou na místě, první projít musí být různé.
+Zónu povýšení tvoří čtyři řady nejbližší soupeři. Figuru můžete povýšit při vstupu do této zóny. Pokud povýšení odmítnete, můžete ji později povýšit při braní zahájeném uvnitř zóny nebo poté, co zónu opustí a znovu do ní vstoupí. Pěšci a v korespondenčních partiích také kopí mají další možnost povýšení na poslední řadě.
 
-Podívejte se na ilustrované příklady zachycení lvů a konečných her federace. [Japonská Chu Shogi Federace soutěžní pravidla](https://www.chushogi-renmei.com/kouza/rule2007.htm)
+Hráč, který zahájil opakující se posloupnost tahů, musí před čtvrtým výskytem stejné pozice zahrát jinak. Při určování, kdo má změnit tah, se nejprve posuzuje věčný šach a poté jednostranný útok. Pokud oba hráči opakovaně vynechávají tah návratem na původní pole, musí svůj tah změnit ten, kdo vynechal jako první.
 
+Ilustrované příklady braní lvů a koncovek najdete v [soutěžních pravidlech Japonské federace Chu Shogi](https://www.chushogi-renmei.com/kouza/rule2007.htm).
 
-Mezinárodní umělecké dílo CouchTomato87, rasterized for Little Golem. [Lishogi umělecké dílo](https://github.com/WandererXII/lishogi/tree/268c10c7f11d64ad306090c397bb38319c8d8cd3/ui/%40build/pieces/assets/chushogi/intl) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Autorem mezinárodních obrázkových symbolů figur je CouchTomato87. Pro Little Golem byly převedeny do rastrové podoby. [Grafika z Lishogi](https://github.com/WandererXII/lishogi/tree/268c10c7f11d64ad306090c397bb38319c8d8cd3/ui/%40build/pieces/assets/chushogi/intl) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-WinBoard také nabízí grafickou mnemonic set pro Chu Shogi. [HaChu autor; ilustrovaný průvodce](https://hgm.nubati.net/HaChu.html)
+Také WinBoard nabízí sadu obrázků pro Chu Shogi, které pomáhají zapamatovat si pohyb figur. [Ilustrovaný průvodce od autora programu HaChu](https://hgm.nubati.net/HaChu.html)
 
-## Průvodce kusem
+## Přehled figur
 
-Kupředu je **nahoru** Temná dlaždice je počáteční čtverec. **tečka** označuje dosažitelný náměstí, **šipka** znamená jakoukoli vzdálenost na jasné čáře a **diamant** značky skok přes zásahové kusy. Snímky zastavit na prvním obsazeném náměstí. Můžete zachytit protichůdný kus tam.
+Na všech diagramech znamená pohyb **nahoru** tah vpřed. Tmavé pole je výchozí. **Tečka** označuje pole, na které lze táhnout, **šipka** pohyb na libovolnou vzdálenost po volné linii a **kosočtverec** skok přes mezilehlé figury. Při pohybu po přímce se figura musí zastavit nejpozději na prvním obsazeném poli. Stojí-li na něm soupeřova figura, můžete ji sebrat.
 
-Obrázky vedle každého diagramu odpovídají **Mezinárodní fotky** Design. Kde původní a povýšený kus sdílet pohyb, oba obrázky jsou zobrazeny. Propagovaný kus udržuje svůj nový pohyb pro zbytek hry. Pouze originální, nepovzbuzený kus může propagovat. Například, původní věž může stát dračím králem. Zlatý generál, který se již stal věž končí jeho propagace tam.
+Obrázky vedle diagramů odpovídají vzhledu **Mezinárodní obrázky**. Pohybují-li se původní a povýšená figura stejně, jsou zobrazeny oba obrázky. Povýšená figura si svůj nový způsob pohybu ponechá do konce partie. Povýšit lze pouze původní, dosud nepovýšenou figuru. Například původní věž se může povýšit na dračího krále. Zlatého generála, který se už povýšil na věž, však dále povýšit nelze.
 
-### Biskup · B)
+### Střelec · 角 (B)
 
 {{< shogi-move "bishop" "Střelec · 角 (B)" "bishop" "leopard_promoted" >}}
-Snímá jakoukoli vzdálenost podél diagonály.
+Táhne o libovolný počet polí po úhlopříčce.
 
-Podporuje **Dračí kůň**. Dosáhla také podpory divokého leoparda.
+Povyšuje se na **dračího koně**. Střelec může vzniknout také povýšením divokého levharta.
 {{< /shogi-move >}}
 
-### Slepý tygr (BT)
+### Slepý tygr · 虎 (BT)
 
-{{< shogi-move "blindTiger" "tygr slepý · 虎 (BT)" "blindTiger" "" >}}
-Kroky jeden čtverec v jakémkoli směru kromě přímé dopředu.
+{{< shogi-move "blindTiger" "Slepý tygr · 虎 (BT)" "blindTiger" "" >}}
+Táhne o jedno pole všemi směry s výjimkou přímého kroku vpřed.
 
-Podporuje **Létající jelen**.
+Povyšuje se na **létajícího jelena**.
 {{< /shogi-move >}}
 
-### Měď obecná · (C)
+### Měděný generál · 銅 (C)
 
-{{< shogi-move "copper" "Obecné mědi · 銅 (C)" "copper" "" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu nebo přímo dozadu.
+{{< shogi-move "copper" "Měděný generál · 銅 (C)" "copper" "" >}}
+Táhne o jedno pole přímo vpřed, šikmo vpřed nebo přímo vzad.
 
-Podporuje **Boční pohyb**.
+Povyšuje se na **bočního jezdce**.
 {{< /shogi-move >}}
 
-### Korunní princ · (CP)
+### Korunní princ · 太 (CP)
 
 {{< shogi-move "crownPrince" "Korunní princ · 太 (CP)" "" "drunkElephant_promoted" >}}
-Pokud princ nebo král padnou, král může pokračovat ve hře.
+Táhne o jedno pole kterýmkoli směrem. Je druhou královskou figurou. Padne-li princ nebo král, druhá královská figura může ve hře pokračovat.
 
-Žádné další povýšení. Dosáhl tím, že podpořil opilého slona.
+Vzniká povýšením opilého slona. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### Dračí kůň · DH
+### Dračí kůň · 馬 (DH)
 
 {{< shogi-move "dragonHorse" "Dračí kůň · 馬 (DH)" "dragonHorse" "bishop_promoted" >}}
-Klouže podél jakékoli diagonální. Může také krok jeden čtverec horizontálně nebo vertikálně.
+Táhne o libovolný počet polí po úhlopříčce. Může také táhnout o jedno pole vodorovně nebo svisle.
 
-Podporuje **sokol rohatý**. Dosáhli jsme také podpory biskupa.
+Povyšuje se na **sokola rohatého**. Dračí kůň může vzniknout také povýšením střelce.
 {{< /shogi-move >}}
 
-### Dračí král · drak (DK)
+### Dračí král · 龍 (DK)
 
 {{< shogi-move "dragonKing" "Dračí král · 龍 (DK)" "dragonKing" "rook_promoted" >}}
-Snímky podél hodnosti nebo souboru. Může také krok jeden čtverec diagonálně.
+Táhne o libovolný počet polí po řadě nebo sloupci. Může také táhnout o jedno pole šikmo.
 
-Podporuje **orel brázdný**. Dosáhla také propagace věže.
+Povyšuje se na **vznášejícího se orla**. Dračí král může vzniknout také povýšením věže.
 {{< /shogi-move >}}
 
-### Opilý slon · magnezit (DE)
+### Opilý slon · 象 (DE)
 
 {{< shogi-move "drunkElephant" "Opilý slon · 象 (DE)" "drunkElephant" "goBetween_promoted" >}}
-Kroky jeden čtverec v jakémkoli směru, kromě přímo dozadu.
+Táhne o jedno pole všemi směry s výjimkou přímého kroku vzad.
 
-Podporuje **Korunní princ**. Dosaženo také podporou prostředníka.
+Povyšuje se na **korunního prince**. Opilý slon může vzniknout také povýšením prostředníka.
 {{< /shogi-move >}}
 
-### Divoký levhart
+### Divoký levhart · 豹 (FL)
 
-{{< shogi-move "leopard" "levhart divoký · 豹 (FL)" "leopard" "" >}}
-Kroky jeden čtverec rovně vpřed, rovně dozadu nebo podél jakékoli úhlopříčky.
+{{< shogi-move "leopard" "Divoký levhart · 豹 (FL)" "leopard" "" >}}
+Táhne o jedno pole přímo vpřed, přímo vzad nebo kterýmkoli směrem po úhlopříčce.
 
-Podporuje **Střelec**.
+Povyšuje se na **střelce**.
 {{< /shogi-move >}}
 
-### Létající vůl · (FO)
+### Létající vůl · 牛 (FO)
 
-{{< shogi-move "flyingOx" "Létající býk · 牛 (FO)" "" "verticalMover_promoted" >}}
-Snímky přímo vpřed, rovně dozadu nebo podél jakékoli úhlopříčky.
+{{< shogi-move "flyingOx" "Létající vůl · 牛 (FO)" "" "verticalMover_promoted" >}}
+Táhne o libovolný počet polí přímo vpřed, přímo vzad nebo kterýmkoli směrem po úhlopříčce.
 
-Žádné další povýšení. Dosáhl tím, že propagoval vertikální pohyb.
+Vzniká povýšením svislého jezdce. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### Létající jelen (FS)
+### Létající jelen · 鹿 (FS)
 
 {{< shogi-move "flyingStag" "Létající jelen · 鹿 (FS)" "" "blindTiger_promoted" >}}
-Snímky v obou směrech na jeho souboru. Může také krok jeden čtverec bokem nebo na jakékoli diagonální.
+Táhne o libovolný počet polí oběma směry po svém sloupci. Může také táhnout o jedno pole do strany nebo kterýmkoli směrem po úhlopříčce.
 
-Žádné další povýšení. Dosažen tím, že podporuje slepý tygr.
+Vzniká povýšením slepého tygra. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### Volně žijící kance · (FB)
+### Volný kanec · 猪 (FB)
 
 {{< shogi-move "freeBoar" "Volný kanec · 猪 (FB)" "" "sideMover_promoted" >}}
-Proklouzne bokem nebo podél jakékoli úhlopříčky.
+Táhne o libovolný počet polí do strany nebo kterýmkoli směrem po úhlopříčce.
 
-Žádné další povýšení. Dosáhl tím, že podporuje boční stěhovák.
+Vzniká povýšením bočního jezdce. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### Svobodný král (královna) · (FK)
+### Dáma (volný král) · 奔 (FK)
 
-{{< shogi-move "queen" "Svobodný král (královna) · 奔 (FK)" "queen" "phoenix_promoted" >}}
-Snímky jakékoliv vzdálenosti podél hodnosti, souboru nebo diagonály.
+{{< shogi-move "queen" "Dáma (volný král) · 奔 (FK)" "queen" "phoenix_promoted" >}}
+Táhne o libovolný počet polí po řadě, sloupci nebo úhlopříčce.
 
-Žádné další povýšení. Dosažen tím, že propaguje fénix.
+Vzniká povýšením fénixe. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### Přechod · (GB)
+### Prostředník · 仲 (GB)
 
-{{< shogi-move "goBetween" "Přechod · 仲 (GB)" "goBetween" "" >}}
-Kroky jeden čtverec rovně dopředu nebo přímo dozadu.
+{{< shogi-move "goBetween" "Prostředník · 仲 (GB)" "goBetween" "" >}}
+Táhne o jedno pole přímo vpřed nebo přímo vzad.
 
-Podporuje **Opilý slon**.
+Povyšuje se na **opilého slona**.
 {{< /shogi-move >}}
 
-### Zlato obecné · ‹ (G)
+### Zlatý generál · 金 (G)
 
 {{< shogi-move "gold" "Zlatý generál · 金 (G)" "gold" "pawn_promoted" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu, bokem nebo přímo dozadu.
+Táhne o jedno pole přímo vpřed, šikmo vpřed, do strany nebo přímo vzad.
 
-Podporuje **Věž**. Dosáhla také propagace pěšce.
+Povyšuje se na **věž**. Zlatý generál může vzniknout také povýšením pěšce.
 {{< /shogi-move >}}
 
-### sokol rohatý
+### Sokol rohatý · 鷹 (HF)
 
-{{< shogi-move "hornedFalcon" "sokol rohatý · 鷹 (HF)" "" "dragonHorse_promoted" >}}
-Skluzavky na všech čtyřech diagonálích, bokem a rovně dozadu. Rovně vpřed může jednou skočit dva čtverce, nebo vzít sousední kus a pokračovat jeden další čtverec dopředu nebo vrátit domů. To může také krok k prázdné přilehlé náměstí v tomto směru a vrátit se, kolem zatáčky.
+{{< shogi-move "hornedFalcon" "Sokol rohatý · 鷹 (HF)" "" "dragonHorse_promoted" >}}
+Táhne o libovolný počet polí všemi čtyřmi směry po úhlopříčkách, do stran a přímo vzad. Přímo vpřed může postoupit o jedno pole, skočit o dvě pole nebo sebrat sousední figuru a pak pokračovat ještě o jedno pole vpřed či se vrátit na výchozí pole. Může také postoupit na volné sousední pole přímo před sebou a vrátit se, čímž vynechá tah.
 
-Žádné další povýšení. Dosáhl tím, že podpořil dračího koně.
+Vzniká povýšením dračího koně. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### King · (K)
+### Král · 玉 (K)
 
 {{< shogi-move "king" "Král · 玉 (K)" "king" "" >}}
-Kroky jeden čtverec v každém směru. Je to královský kus.
+Táhne o jedno pole kterýmkoli směrem. Je to královská figura.
 
-Žádná další podpora.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Kirin ·  příplatek (kr)
+### Kirin · 麒 (Kr)
 
 {{< shogi-move "kirin" "Kirin · 麒 (Kr)" "kirin" "" >}}
-Kroky jeden čtverec diagonálně, nebo skočí přesně dva čtverce podél hodnosti nebo souboru. Skok prochází přes intervenující náměstí.
+Táhne o jedno pole šikmo nebo skáče přesně o dvě pole po řadě či sloupci. Při skoku může mezilehlé pole přeskočit, i když je obsazené.
 
-Podporuje **Lev**.
+Povyšuje se na **lva**.
 {{< /shogi-move >}}
 
-### Lance · L (L)
+### Kopí · 香 (L)
 
-{{< shogi-move "lance" "Lance · 香 (L)" "lance" "" >}}
-Snímky jakékoliv vzdálenosti rovně vpřed.
+{{< shogi-move "lance" "Kopí · 香 (L)" "lance" "" >}}
+Táhne o libovolný počet polí přímo vpřed.
 
-Podporuje **Kůň bílý**.
+Povyšuje se na **bílého koně**.
 {{< /shogi-move >}}
 
-### Lvi · Lvi (Ln)
+### Lev · 獅 (Ln)
 
 {{< shogi-move "lion" "Lev · 獅 (Ln)" "lion" "kirin_promoted" >}}
-Pohybuje se kdekoliv v rámci dvou královských schodů. Může skákat přímo přes obsazené náměstí, nebo udělat dva po sobě jdoucí kroky, měnící se směr mezi nimi. První krok může zachytit, druhý může zachytit znovu nebo vrátit na počáteční náměstí.
+Může se přesunout na kterékoli pole v dosahu dvou kroků krále. Může přímo přeskočit obsazené pole nebo udělat dva kroky za sebou a mezi nimi změnit směr. Prvním krokem může vzít figuru, druhým může vzít další nebo se vrátit na výchozí pole.
 
-Žádné další povýšení. Dosažen tím, že podporuje kirin.
+Vzniká také povýšením kirina. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### Pěšec · ? ? (P)
+### Pěšec · 歩 (P)
 
 {{< shogi-move "pawn" "Pěšec · 歩 (P)" "pawn" "" >}}
-Kroky jedna čtverec rovně vpřed. Zachycuje stejně jako se pohybuje.
+Táhne o jedno pole přímo vpřed. Stejným způsobem i bere.
 
-Podporuje **Zlatý generál**.
+Povyšuje se na **zlatého generála**.
 {{< /shogi-move >}}
 
-### Phoenix · DGM (Ph)
+### Fénix · 鳳 (Ph)
 
 {{< shogi-move "phoenix" "Fénix · 鳳 (Ph)" "phoenix" "" >}}
-Kroky jeden čtverec podél hodnosti nebo souboru, nebo skočí přesně dva čtverce diagonálně přes intervenující náměstí.
+Táhne o jedno pole vodorovně či svisle nebo skáče přesně o dvě pole šikmo. Při skoku mezilehlé pole přeskočí.
 
-Podporuje **Svobodný král (královna)**.
+Povyšuje se na **dámu (volného krále)**.
 {{< /shogi-move >}}
 
-### Obrácený vůz · (RC)
+### Obrácený vůz · 反 (RC)
 
-{{< shogi-move "reverseChariot" "Zpětný vůz · 反 (RC)" "reverseChariot" "" >}}
-Snímá jakoukoli vzdálenost přímo vpředu nebo dozadu podél jeho souboru.
+{{< shogi-move "reverseChariot" "Obrácený vůz · 反 (RC)" "reverseChariot" "" >}}
+Táhne o libovolný počet polí přímo vpřed nebo vzad po svém sloupci.
 
-Podporuje **Velryba**.
+Povyšuje se na **velrybu**.
 {{< /shogi-move >}}
 
-### Věž · Věž (R)
+### Věž · 飛 (R)
 
 {{< shogi-move "rook" "Věž · 飛 (R)" "rook" "gold_promoted" >}}
-Snímky jakékoliv vzdálenosti podél hodnosti nebo souboru.
+Táhne o libovolný počet polí po řadě nebo sloupci.
 
-Podporuje **Dračí král**. Dosaženo také podporou generála zlata.
+Povyšuje se na **dračího krále**. Věž může vzniknout také povýšením zlatého generála.
 {{< /shogi-move >}}
 
-### Boční smyčka · (SM)
+### Boční jezdec · 横 (SM)
 
-{{< shogi-move "sideMover" "Boční pohyb · 横 (SM)" "sideMover" "copper_promoted" >}}
-Posune jakoukoli vzdálenost bokem. Může také krok jeden čtverec rovně dopředu nebo dozadu.
+{{< shogi-move "sideMover" "Boční jezdec · 横 (SM)" "sideMover" "copper_promoted" >}}
+Táhne o libovolný počet polí do strany. Může také táhnout o jedno pole přímo vpřed nebo vzad.
 
-Podporuje **Volný kanec**. Dosaženo také podporou generála mědi.
+Povyšuje se na **volného kance**. Boční jezdec může vzniknout také povýšením měděného generála.
 {{< /shogi-move >}}
 
-### Stříbrný obecný · chlorethyl (S)
+### Stříbrný generál · 銀 (S)
 
 {{< shogi-move "silver" "Stříbrný generál · 銀 (S)" "silver" "" >}}
-Kroky jeden čtverec rovně dopředu nebo podél jakékoli diagonální.
+Táhne o jedno pole přímo vpřed nebo kterýmkoli směrem po úhlopříčce.
 
-Podporuje **Vertikální posuvník**.
+Povyšuje se na **svislého jezdce**.
 {{< /shogi-move >}}
 
-### Orel vznášející se (SE)
+### Vznášející se orel · 鷲 (SE)
 
-{{< shogi-move "soaringEagle" "orel brázdný · 鷲 (SE)" "" "dragonKing_promoted" >}}
-Snímky v šesti směrech: podél řad a souborů a na obou zadních diagonálí. Na obou předních úhlopříček může krok jednou, skok dva čtverce, nebo zachytit na sousedním náměstí a pokračovat na stejné úhlopříčce nebo vrátit domů. To může také krok k prázdné přilehlé náměstí v tomto směru a vrátit se, procházející odbočkou.
+{{< shogi-move "soaringEagle" "Vznášející se orel · 鷲 (SE)" "" "dragonKing_promoted" >}}
+Táhne o libovolný počet polí v šesti směrech, a to po řadách a sloupcích a po obou úhlopříčkách vzad. Šikmo vpřed na kteroukoli stranu může postoupit o jedno pole, skočit o dvě pole nebo sebrat figuru na sousedním poli a poté pokračovat po stejné úhlopříčce o další pole či se vrátit na výchozí pole. Může také postoupit šikmo vpřed na volné sousední pole a vrátit se, čímž vynechá tah.
 
-Žádné další povýšení. Dosažen tím, že propaguje dračího krále.
+Vzniká povýšením dračího krále. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### Vertikální posuvník · (VM)
+### Svislý jezdec · 竪 (VM)
 
-{{< shogi-move "verticalMover" "Vertikální posuvník · 竪 (VM)" "verticalMover" "silver_promoted" >}}
-Posune jakoukoli vzdálenost přímo dopředu nebo dozadu. Může také krok jeden čtverec bokem.
+{{< shogi-move "verticalMover" "Svislý jezdec · 竪 (VM)" "verticalMover" "silver_promoted" >}}
+Táhne o libovolný počet polí přímo vpřed nebo vzad. Může také táhnout o jedno pole do strany.
 
-Podporuje **Létající býk**. Dosaženo také podporou stříbrného generála.
+Povyšuje se na **létajícího vola**. Svislý jezdec může vzniknout také povýšením stříbrného generála.
 {{< /shogi-move >}}
 
-### Velryba · Velryba (W)
+### Velryba · 鯨 (W)
 
 {{< shogi-move "whale" "Velryba · 鯨 (W)" "" "reverseChariot_promoted" >}}
-Snímky v obou směrech na jeho souboru a podél buď dozadu diagonální.
+Táhne o libovolný počet polí oběma směry po svém sloupci a po obou úhlopříčkách vzad.
 
-Žádné další povýšení. Dosáhl tím, že propagoval zadní vůz.
+Vzniká povýšením obráceného vozu. Dále se nepovyšuje.
 {{< /shogi-move >}}
 
-### Bílý kůň · (WH)
+### Bílý kůň · 駒 (WH)
 
-{{< shogi-move "whiteHorse" "Kůň bílý · 駒 (WH)" "" "lance_promoted" >}}
-Snímky v obou směrech na jeho souboru a podél buď dopředu diagonální.
+{{< shogi-move "whiteHorse" "Bílý kůň · 駒 (WH)" "" "lance_promoted" >}}
+Táhne o libovolný počet polí oběma směry po svém sloupci a po obou úhlopříčkách vpřed.
 
-Žádné další povýšení.
+Vzniká povýšením kopí. Dále se nepovyšuje.
 {{< /shogi-move >}}

@@ -2,29 +2,29 @@
 title: "Hodnocení"
 date: 2023-04-28
 weight: 10
-description: "Jak jsou ratingy vypočteny na LG"
+description: "Výpočet ratingu a výkonnostní třídy na Little Golemu"
 lastmod: 2026-10-30
 ---
 
-Pro výpočet ratingů se používá standardní systém hodnocení Elo. Jedná se o metodu, která byla poprvé použita v šachu. Podrobný popis je k dispozici na <https://en.wikipedia.org/wiki/Elo_rating_system>.
+Rating se počítá podle standardního systému Elo, který se poprvé používal v šachu. Podrobný popis najdete na <https://en.wikipedia.org/wiki/Elo_rating_system>.
 
-Pro implementaci na serveru Little Golem se použije počáteční rating 1500. Faktor K je určen počtem odehraných her. V první hře se tento koeficient rovná 60 a po každé hře se koeficient snižuje o 1. Minimální faktor K je 30; poté již neklesá. Hodnocení nemůže klesnout pod 1000. Hodnocení se počítá na čtyři desetinná místa (zobrazuje se jedno desetinné místo). Změna hodnocení v každé dokončené hře se zobrazí vedle hodnocení hráče.
+Na Little Golemu začínáte s ratingem 1500. Koeficient K závisí na počtu odehraných partií. V první partii má hodnotu 60 a po každé partii se snižuje o 1, dokud nedosáhne minima 30. Rating nemůže klesnout pod 1000. Počítá se na čtyři desetinná místa, ale zobrazuje se jen jedno. U každé dohrané partie vidíte vedle ratingu hráče i jeho změnu za danou partii.
 
-Hodnocení jít nahoru a dolů a nemají trvalou hodnotu jako Velmistr tituly v šachu. Proto, Little Golem také má stálé řady inspirované Go řad. Více informací o Dan a Kyu řad je k dispozici na <https://en.wikipedia.org/wiki/Dan_(rank)>.
+Rating může stoupat i klesat. Na rozdíl od šachového titulu velmistra tedy není trvalý. Little Golem proto používá také trvalé výkonnostní třídy podle vzoru hry go. Více informací o třídách dan a kyu najdete na <https://en.wikipedia.org/wiki/Dan_(rank)>.
 
-Pořadí začíná na 20. kyu. Když jsou splněny podmínky hodnocení a výhry-count, vyšší hodnost je získána. Pořadí po 1. kyu je 1. dan. Jakmile získal, hodnost se koná **trvale** a nikdy se nezmenšuje.
+Začínáte na 20. kyu. Do vyšší třídy postoupíte, když dosáhnete požadovaného ratingu i počtu výher. Po 1. kyu následuje 1. dan. Získaná třída vám zůstává **trvale** a nikdy se nesnižuje.
 
-Předpokladem pro 19. kyu je hodnocení 1250 a alespoň jedno vítězství. Pro 18. kyu se požadavky zvyšují o 50 ratingových bodů, na 1300 a dvě další výhry, na minimálně tři výhry celkem. Stejný vzor pokračuje. Například, podmínka pro 1. dan je rating 2200 a nejméně 210 vítězství.
+K získání 19. kyu potřebujete rating 1250 a alespoň jednu výhru. Pro 18. kyu potřebujete o 50 bodů vyšší rating, tedy 1300, a další dvě výhry, celkem tedy alespoň tři. Podobně se nároky zvyšují i u dalších tříd. Například k získání 1. danu potřebujete rating 2200 a alespoň 210 výher.
 
-V pravém dolním rohu herní stránky je tlačítko, které umožňuje přepínat mezi hodnocením a zobrazením hodnosti. Přepínání se vztahuje na všechny stránky LG serveru. Můžete také vidět hodnost v hodnocení **tooltip**.
+Tlačítkem vpravo dole na stránce partie můžete přepínat mezi zobrazením ratingu a výkonnostní třídy. Volba platí pro všechny stránky Little Golemu. Třídu najdete také v **bublinové nápovědě** u ratingu.
 
-Hodnocení se vypočítá zvlášť pro každou hru a variantu.
+Rating se počítá zvlášť pro každou hru a variantu.
 
-## Tabulka
+## Přehled výkonnostních tříd
 
-Níže uvedená tabulka shrnuje požadavky na každou hodnost.
+Tabulka uvádí minimální rating a počet výher pro získání jednotlivých tříd.
 
-| Pořadí  | Hodnocení  | Počet výher  |
+| Třída | Rating | Počet výher |
 |:---:|:---:|---:|
 | 19k | 1250 | 1 |
 | 18k | 1300 | 3 |

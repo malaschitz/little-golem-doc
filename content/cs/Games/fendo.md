@@ -6,43 +6,42 @@ description: "Moderní abstraktní desková hra Dietera Steina."
 lastmod: 2026-10-30
 ---
 
-## Informace
+## O hře
 
-Fendo je pravděpodobně Dieter Stein nejlepší desková hra. Má všechny ingredience perfektní abstraktní hry: velmi jednoduchá pravidla, hluboká strategie a taktika. Kromě toho není možné čerpat ve hře. Fyzická hra je také krásně vyrobena ze dřeva.
+Fendo je patrně nejlepší desková hra Dietera Steina. Má vše, co by ideální abstraktní hra měla mít. Pravidla jsou velmi jednoduchá, ale nabízejí bohaté možnosti strategie i taktiky. Hra navíc nemůže skončit remízou. Stolní verze vyniká i krásným dřevěným provedením.
 
 ![Fendo v aplikaci Little Golem](/games/fendo-app.jpg)
 
 ## Pravidla
 
-Fendo se hraje na 7x7 čtvercové desce. Každý hráč má sedm kusů. Na Little Golem červená hráč začíná na střední čtverec levé hrany a modrý hráč začíná na středním náměstí na pravém okraji. Každý hráč má šest zbývajících kusů v ruce. Ploty jsou sdíleny oběma hráči.
+Fendo se hraje na čtvercové desce 7×7. Každý hráč má sedm kamenů. Na Little Golemu začíná červený s jedním kamenem uprostřed levého okraje a modrý s jedním kamenem uprostřed pravého okraje. Zbývajících šest kamenů má každý v ruce. Zásoba plotů je společná.
 
-Cílem je zavřít více deskových čtverců než soupeř. Uzavřenou oblastí je oblast čtverců obklopených hranami desky a ploty. Uzavřená plocha patří do barvy jednoho kusu uvnitř něj. Oblasti bez kusu, nebo s kousky obou hráčů, nejsou skórovány pro žádného hráče.
+Cílem je ohradit více polí než soupeř. Uzavřenou oblast tvoří pole ohraničená okraji desky a ploty. Oblast patří hráči, jehož kámen je v ní jako jediný. Oblasti bez kamene nebo s kameny obou hráčů se nezapočítávají nikomu.
 
-Hráč musí na otočce provést jednu z těchto akcí:
+V každém tahu musíte provést jednu ze dvou akcí.
 
-- Přesuňte jeden z jejich kousků do otevřeného prostoru a postavte jeden plot.
-- Přidat jeden nový kus z ruky do prázdné právní čtverec.
+- Přesuňte jeden ze svých kamenů v otevřené oblasti a poté postavte jeden plot.
+- Přidejte z ruky nový kámen na volné pole, kam jej pravidla dovolují položit.
 
-Pohybovaný kus se pohybuje vodorovně nebo vertikálně přes prázdné čtverce. Může pohybovat jakoukoli vzdálenost a může provést na většině jednoho pravoúhlého otočení. Nesmí překročit plot, projít jiným kusem, vstoupit do uzavřené oblasti, nebo pohybovat diagonálně. Je legální udržet vybraný kus na svém aktuálním náměstí, za předpokladu, že právní plot může být pak postaven tam.
+Kámen se pohybuje vodorovně nebo svisle po volných polích. Může urazit libovolnou vzdálenost a nejvýše jednou přitom zahnout do pravého úhlu. Nesmí překročit plot, projít přes jiný kámen, vstoupit do uzavřené oblasti ani se pohybovat šikmo. Vybraný kámen můžete také ponechat na místě, pokud u něj poté můžete podle pravidel postavit plot.
 
-Po přesunutí kusu, hráč staví jeden plot na prázdné straně kus je finální náměstí. Plot musí udržet pozici deska legální: po přidání plotu nemusí být dvě samostatné otevřené plochy. Prakticky, uzavření oblasti je legální pouze tehdy, když nově uzavřený prostor obsahuje přesně jeden kus.
+Po přesunu kamene postavte jeden plot na volné straně pole, na kterém kámen skončil. Postavením plotu nesmějí vzniknout dvě oddělené otevřené oblasti. V praxi tedy smíte oblast uzavřít pouze tehdy, pokud v ní zůstane právě jeden kámen.
 
-Nová skladba může být přidána na prázdné náměstí, které je možné dosáhnout jedním legálním Fendo přesunout z jednoho z hráčových kusů v otevřeném prostoru. Přidání kus nepřidává plot.
+Nový kámen můžete přidat na volné pole, na které byste se podle pravidel pohybu mohli jediným tahem dostat některým ze svých kamenů v otevřené oblasti. Při přidání kamene se plot nestaví.
 
-Hra končí, když žádná otevřená plocha zůstává a celá deska je rozdělena do uzavřených oblastí. Každý hráč skóruje celkový počet čtverců v oblastech ve vlastnictví jejich kusů. Vyšší skóre vyhrává.
+Hra končí, jakmile je celá deska rozdělena na uzavřené oblasti a nezbývá žádná otevřená oblast. Každý hráč získá tolik bodů, kolik polí celkem obsahují oblasti, které mu patří. Vyšší počet bodů vítězí.
 
-## Malé Golemovy poznámky
+## Hra na Little Golemu
 
-Little Golem používá variantu 7x7. Zápis pohybu zobrazený ve hrách je:
+Na Little Golemu se hraje varianta 7×7. V záznamu partie se používá následující zápis tahů.
 
-- `A1-B1/e` Stylový displej pro pohyb kusu a stavbu plotu na východě
-  strana místa určení.
-- Jediná souřadnice pro přidání kusu z ruky.
-- `Resign` okamžitě ukončí hru.
+- `A1-B1/e` označuje přesun kamene z A1 na B1 a stavbu plotu na východní straně cílového pole.
+- Jediná souřadnice označuje přidání kamene z ruky.
+- `Resign` znamená vzdání partie, kterým hra okamžitě končí.
 
 ## Odkazy
 
-- [spielstein. com](https://spielstein.com/games/fendo)
-- [Pravidla pro spielstein.com](https://spielstein.com/games/fendo/rules)
-- [Board Game Geek](https://boardgamegeek.com/boardgame/159333/fendo)
-- [Online obchod](https://www.spielewerkstatt.eu/gb/strategy-tactics/100-fendo.html)
+- [spielstein.com](https://spielstein.com/games/fendo)
+- [Pravidla na spielstein.com](https://spielstein.com/games/fendo/rules)
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/159333/fendo)
+- [Internetový obchod](https://www.spielewerkstatt.eu/gb/strategy-tactics/100-fendo.html)

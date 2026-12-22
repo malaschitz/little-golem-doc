@@ -1,23 +1,23 @@
 ---
-title: "Klasická slova"
+title: "Classic Words"
 weight: 55
-description: "Jak umístit slova, vyměnit dlaždice a skóre hru."
+description: "Jak skládat slova, vyměňovat kameny a počítat body."
 ---
 
-## Hrajeme otočku
+## Jak zahrát tah
 
-Nakreslete sedm dlaždic. První slovo prochází středem 15×15 deska. Na pozdějších zatáčkách, přidat jednu nebo více dlaždic v jednom řádku nebo sloupci, připojení ke stávající poloze. Stávající dlaždice mohou vyplnit mezery. Každé nové slovo, včetně slova běžící přes hlavní slovo, musí patřit do edice zvolené pro hru. Blank představuje písmeno, které si vyberete a skóre nula.
+Vytáhněte si sedm kamenů. První slovo musí procházet středem desky 15×15. V dalších tazích přidejte jeden nebo více kamenů do jedné řady nebo sloupce tak, aby navazovaly na kameny na desce. Mezery mezi novými kameny mohou vyplnit dříve položené kameny. Každé nově vzniklé slovo, včetně slov kolmých na hlavní slovo, musí být ve slovníku zvolené edice. Žolík zastupuje písmeno podle vašeho výběru a má hodnotu nula bodů.
 
-Místo dlaždice z regálu, recenze slov a bodů, pak vybrat **Poslat pohyb**. **Zrušit** vrátit dlaždice. Chcete-li vyměnit, otevřít **Herní akce → Výměna**, Vyberte jednu nebo více dlaždic a potvrďte. Potřebujete alespoň sedm dlaždic v tašce a výměna používá svůj tah. Můžete také projít. Otevřete tašku vidět, kolik dlaždic každý hráč drží a kolik zbývá čerpat.
+Položte kameny ze zásobníku, zkontrolujte vzniklá slova i počet bodů a zvolte **Odeslat tah**. Tlačítkem **Zrušit** vrátíte kameny do zásobníku. Chcete-li kameny vyměnit, otevřete **Herní akce → Výměna**, vyberte jeden nebo více kamenů a výměnu potvrďte. V sáčku musí zbývat alespoň sedm kamenů a výměna zabere celý tah. Tah můžete také vynechat. Když otevřete sáček, uvidíte, kolik kamenů má každý hráč a kolik jich zbývá k dobrání.
 
-## Scoring a konec hry
+## Bodování a konec hry
 
-Přidejte hodnoty písmen v každém nově vytvořeném slově. Dopis bonusy platí před slovní bonusy. Pouze dlaždice umístěná tato zatáčka aktivovat bonusové čtverce. Nová dlaždice sdílená dvěma slovy se počítá v obou. Pomocí sedmi stojanových dlaždic v jedné řadě vydělává 50 extra bodů.
+U každého nového slova sečtěte hodnoty písmen. Nejprve započítejte prémie za písmena a potom prémie za celá slova. Prémiová pole se uplatní pouze u kamenů položených v tomto tahu. Je-li nový kámen součástí dvou slov, započítá se v obou. Za použití všech sedmi kamenů ze zásobníku v jednom tahu získáte 50 bodů navíc.
 
-Hra končí, když hráč používá poslední dlaždice s taškou prázdné, nebo po šesti po sobě jdoucích jednotlivých otočí bodování nula. Oba hráči odečítají hodnotu dlaždic na svých regálech. Hráč, který vyprázdní své stojany také přidává soupeře zbývající hodnota dlaždice. Vyšší konečné skóre vyhrává. Rovné skóre losování.
+Hra končí, když některý hráč použije svůj poslední kámen a sáček je prázdný, nebo po šesti po sobě jdoucích tazích bez bodového zisku. Každý tah kteréhokoli hráče se počítá zvlášť. Oba hráči si odečtou hodnotu kamenů, které jim zůstaly v zásobníku. Hráč, který svůj zásobník vyprázdnil, si navíc přičte hodnotu soupeřových zbývajících kamenů. Vítězí hráč s vyšším konečným skóre. Při rovnosti bodů končí hra remízou.
 
-## Edice slovníku
+## Jazykové edice a slovníky
 
-Vlajka identifikuje jazyk. Dvě anglická vydání mají samostatné slovníky. Rozložení dlaždic, body a přijatá slova závisí na vydání. Arabština a hebrejština běžet vpravo doleva přes desku. Japonci používá hiragana čtení a může ukázat kanji v historii pohybu.
+Vlajka označuje jazyk. Obě anglické edice mají vlastní slovníky. Na zvolené edici závisí počty jednotlivých kamenů, jejich bodové hodnoty i seznam uznávaných slov. V arabštině a hebrejštině se vodorovná slova skládají zprava doleva. V japonštině se používá fonetický zápis v hiraganě a v historii tahů se mohou zobrazovat i znaky kandži.
 
-Afrikaans, Bahasa Indonesia, Bahasa Melayu, Català, Cymraeg, Dansk, Deutsch, Eesti, English · International, English · North America, Español, Français, Føroyskt, Gaeilge, Gàidhlig, Hrvatski, Italiano, Latina, Latviešu, Lietuvoių, Magyar, Nederlands, Norsk bokmål, Polski, Português, Română, Slovenčina, Slovenščina, Suomi, Svenska, Türkçe, Íslenska, Čeština, Ελληνά, Български, Руссский, Укранська, Рукраська, Коссь, اارКА, 日本語, 日本語.
+Afrikaans, Bahasa Indonesia, Bahasa Melayu, Català, Cymraeg, Dansk, Deutsch, Eesti, English · International, English · North America, Español, Français, Føroyskt, Gaeilge, Gàidhlig, Hrvatski, Italiano, Latina, Latviešu, Lietuvių, Magyar, Nederlands, Norsk bokmål, Polski, Português, Română, Slovenčina, Slovenščina, Suomi, Svenska, Türkçe, Íslenska, Čeština, Ελληνικά, Български, Русский, Українська, עברית, العربية, 日本語.

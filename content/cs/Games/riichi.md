@@ -1,27 +1,29 @@
 ---
 title: "Riichi Mahjong"
 weight: 315
-description: "Korespondenční pravidla pro čtyři hráče pro osm simultánních rukou."
+description: "Pravidla korespondenční hry pro čtyři hráče, kteří hrají osm rozdání současně."
 ---
 
-Čtyři hráči hrají současně East 1.12.2004 a South 1.7.2004. Každý hráč je na východě dvakrát. Otevřete si ruku, kde máte rozhodnutí, pak vyberte odpad nebo právní akci. Každá ruka má svou vlastní zeď, skóre a hodiny.
+Čtyři hráči hrají současně všech osm rozdání (Východ 1–4 a Jih 1–4). Každý hráč je dvakrát Východem. Otevřete rozdání, ve kterém jste na řadě, a vyberte kámen k odhození nebo jinou povolenou akci. Každé rozdání má vlastní zeď, skóre a hodiny.
 
-## Pomůžu ti.
+## Jak sestavit vítěznou kombinaci
 
-136 dlaždice tvoří tři číslované obleky, čtyři větry a tři draci, se čtyřmi kopiemi každé dlaždice. Obvyklá vítězná ruka má čtyři sady a pár. Sada je tři po sobě jdoucí čísla v jednom obleku, tři identické dlaždice, nebo deklarované čtyřkolky. Sedm různých párů a třináct sirotků jsou zvláštní vítězné tvary.
+Sada 136 kamenů obsahuje tři číselné barvy, čtyři větry a tři draky. Každý kámen je v sadě čtyřikrát. Běžnou vítěznou kombinaci tvoří čtyři sady a jeden pár. Sadou může být postupka tří po sobě jdoucích čísel téže barvy, trojice stejných kamenů nebo ohlášená čtveřice. Zvláštními vítěznými kombinacemi jsou sedm různých párů a třináct sirotků.
 
-Vyhrajte na vlastní losování s **Tsumo**, nebo na odstranění s **Rone.**. Vítězství potřebuje skórovací vzor zvaný *yaku*. Dora bonusové dlaždice přidat k jeho hodnotě, jakmile máte yaku. S uzavřenou rukou jednu dlaždici od vítězství, můžete vyhodit a prohlásit **Riichi.** za 1000 bodů. Později jsou odpady obvykle nuceny. Pokud nějaká dlaždice, která by dokončila vaši ruku, patří mezi vaše vlastní výměty, jste v *furiten* a můžete vyhrát pouze kreslením. Podání finální odpad také vytváří furiten až do dalšího tahu, nebo pro zbytek ruky po vyhlášení Riichi.
+Pokud si vítězný kámen sami doberete, ohlaste **Tsumo**. Pokud ho odhodí soupeř, ohlaste **Ron**. K výhře potřebujete alespoň jeden bodovaný prvek zvaný *yaku*. Teprve pak vám bonusové kameny dora zvýší hodnotu kombinace.
 
-## Reagovat na odpad
+Máte-li zavřenou ruku a do výhry vám chybí jediný kámen, můžete při odhození kamene ohlásit **Riichi** a složit vklad 1 000 bodů. V dalších tazích pak zpravidla musíte odhodit právě dobraný kámen. Pokud jste sami dříve odhodili některý z kamenů, které by vám nyní přinesly výhru, jste ve stavu *furiten* a můžete vyhrát jen vlastním dobráním. Stav furiten nastane i tehdy, když nevyužijete soupeřův odhozený kámen k výhře. V takovém případě trvá do vašeho příštího dobrání, po ohlášení Riichi až do konce rozdání.
 
-Můžete dokončit posloupnost s **Chi.** od hráče bezprostředně před vámi, nebo zavolat **Pon** nebo **Kan.** pro identické dlaždice. Všichni tři soupeři reagují soukromě. Ron má prioritu, pak Pon nebo Kan, pak Chi. Více hráčů může vyhrát na stejném odpadu. Auto-Pass může vyřešit odpověď po náhodném zpoždění až dvě hodiny. Vaše lidské rozhodnutí hodiny pauzy během tohoto automatického čekání.
+## Reakce na odhozený kámen
 
-## Scoring a čas
+Kamenem od hráče těsně před vámi můžete doplnit postupku ohlášením **Chi**. Pro trojici nebo čtveřici stejných kamenů ohlaste **Pon** nebo **Kan**. Všichni tři soupeři volí svou reakci skrytě. Nejvyšší přednost má Ron, pak Pon nebo Kan a nakonec Chi. Na stejný odhozený kámen může vyhrát více hráčů. Automatické vynechání může za vás odpovědět po náhodné prodlevě až dvou hodin. Během této prodlevy se vám čas na rozhodnutí neodečítá.
 
-Každá ruka začíná na 30,000 bodů za hráče. Yaku a bonusové dlaždice dát *han*. Tvar ruky může také získat *fu*. Na Ron vyhazovač platí. Na Tsumo ostatní tři hráči platit. Tažený list může převést 3000 bodů celkem mezi hráči, kteří jsou připraveni vyhrát a ti, kteří nejsou. Riichi vklady na tahou ruku návrat k jejich majitelům.
+## Bodování a čas
 
-Váš výsledek zápasu je součet vašich osmi změn v bodech. Rovné skóre sdílet místo. Neexistují žádné prodejce opakování, převaděčů, umístění bonusy nebo předčasné ukončení bankrotu. Běžné lobby tabulky jsou nehodnoceny. Hodnocení turnaj používá své konečné pořadí po dokončení všech tabulek.
+Každý hráč začíná každé rozdání s 30 000 body. Za yaku a bonusové kameny získáváte *han*. Za složení kombinace můžete navíc získat *fu*. Při výhře Ron platí hráč, který odhodil vítězný kámen. Při výhře Tsumo platí všichni tři soupeři. Pokud rozdání skončí remízou, může se mezi hráči, kterým do výhry chybí jediný kámen, a ostatními hráči převést celkem 3 000 bodů. Vklady za Riichi se při remíze vracejí původním hráčům.
 
-V běžné hře je k dispozici den dovolené rozšiřuje všechny vaše nedokončené ruce o 24 hodin. Speed League nepoužívá dovolenou. Jakmile váš příspěvek vyprší bez dovolené, nebo pokud odejdete, pasivní hrát končí všech osm rukou pro vás. Přijímá legální výhry, projde jinými hovory a vyhodí dlaždice jen nakreslené, pokud je to možné.
+Výsledek partie je součtem vašich bodových zisků a ztrát ze všech osmi rozdání. Hráči se stejným skóre sdílejí pořadí. Rozdávající si svou roli nezopakuje, počítadla se mezi rozdáními nepřenášejí, za umístění nejsou bonusy a bankrot partii předčasně neukončí. Běžné partie v herně se do ratingu nezapočítávají. V hodnoceném turnaji rozhoduje konečné pořadí po dohrání všech stolů.
 
-Základní ruční a bodovací pravidla se řídí [Pravidla EMA Riichi 2025](https://mahjong-europe.org/portal/images/docs/Riichi-rules-2025-EN.pdf).
+V běžné partii vám jeden den z dovolené, kterou máte k dispozici, prodlouží čas ve všech nedohraných rozdáních o 24 hodin. V rychlé lize dovolená neplatí. Pokud vám vyprší čas a nezbývá vám dovolená nebo pokud z partie odstoupíte, dohraje za vás všech osm rozdání automat v pasivním režimu. Při každé platné příležitosti ohlásí výhru, ostatní možnosti hlášení vynechá a pokud možno odhodí právě dobraný kámen.
+
+Pravidla pro sestavování kombinací a bodování vycházejí z [pravidel EMA pro Riichi z roku 2025](https://mahjong-europe.org/portal/images/docs/Riichi-rules-2025-EN.pdf).

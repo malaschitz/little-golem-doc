@@ -1,5 +1,5 @@
 ---
-title: "Golemská slovní hra"
+title: "Golem Word Game"
 date: 2021-07-26
 weight: 150
 description: "Hra byla vytvořena speciálně pro Little Golem."
@@ -7,25 +7,25 @@ lastmod: 2026-10-30
 ---
 
 ## Pravidla
+
 ![](/games/gwg01.png)
 
-Golem Word Game je slovní hra pro dva hráče. Cílem je najít slova na desce. Hráči odstranit dlaždice, které jsou nahrazeny dlaždicemi z pytle. Řád dlaždic v tašce je známý. Hráči skóre bodů podle pravidel níže. Hráč s vyšším skóre na konci vyhrává. Hra má tři fáze:
+Golem Word Game je slovní hra pro dva hráče. Cílem je hledat na desce slova. Vybrané kameny se z desky odeberou a nahradí kameny ze sáčku. Pořadí kamenů v sáčku je předem známé. Body získáváte podle níže uvedených pravidel. Vítězí hráč, který má na konci více bodů. Hra má tři fáze.
 
-### 1. Aukce, nabídka
+### 1. Dražba prvního tahu
 
-Hráči přihazují body na svého soupeře za právo se pohybovat první. Vyšší nabízející spustí hru. To kompenzuje potenciálně rozhodující výhodu pohybu první.
+Hráči nabízejí soupeři body za právo začínat. První tah získá ten, kdo nabídne více bodů. Dražba vyvažuje výhodu prvního tahu, která by jinak mohla rozhodnout o výsledku partie.
 
 ### 2. Střední hra
 
-Na otočku, hráč musí vytvořit platné anglické slovo nebo vybrat jednu dlaždici. Hráči skóre bodů pro vybrané dlaždice. Tyto dlaždice jsou odstraněny z desky a nahrazeny dlaždicemi z tašky. Dvě dlaždice jsou označeny '*'. Jedná se o divoké dlaždice: každá může představovat jakoukoliv posloupnost jednoho nebo více písmen. Například, T* Mohu reprezentovat TAXI.
+V každém tahu musíte sestavit platné anglické slovo nebo vybrat jediný kámen. Za vybrané kameny získáte body. Kameny se poté z desky odeberou a nahradí kameny ze sáčku. Dva kameny označené hvězdičkou (`*`) jsou žolíky. Každý může zastoupit libovolnou posloupnost jednoho nebo více písmen. Například `T*I` může znamenat TAXI.
 
-**Bodování**. Slovo skóre součet jeho dlaždice hodnoty. Pokud používá alespoň tři dlaždice a obsahuje červené dlaždice, skóre je trojnásobek; pokud to zahrnuje modré dlaždice, skóre se zdvojnásobil. Například, **Počkej.** skóre 18 bodů. Slovo vyrobené ze sedmi nebo více dlaždic skóre dvojnásobek. Například, **OUTWIT** skóre 54 bodů.
+**Bodování.** Hodnota slova je součtem hodnot použitých kamenů. U slova z alespoň tří kamenů se hodnota ztrojnásobí, pokud obsahuje červený kámen, a zdvojnásobí, pokud obsahuje modrý kámen. Například za **WAIT** získáte 18 bodů. Za slovo ze sedmi nebo více kamenů se body ještě zdvojnásobí. Například za **OUTWAIT** získáte 54 bodů.
 
-### 3. Konec
+### 3. Koncovka
 
-Ke konci hry je taška prázdná a deska už není plná.
+Ke konci hry je sáček prázdný a na desce zůstávají volná pole.
 
 ![](/games/gwg02.png)
 
-Nyní je možné propojit dlaždice přes prázdné prostory. Například, TATTOO je platné slovo a skóre 54 bodů.
-
+Nyní můžete spojovat kameny i přes volná pole. Například TATTOO je platné slovo za 54 bodů.

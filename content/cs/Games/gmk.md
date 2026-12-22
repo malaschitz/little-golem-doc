@@ -2,51 +2,50 @@
 title: "Gomoku"
 date: 2021-07-26
 weight: 160
-description: "Klasická hra ze starověké Číny"
+description: "Klasická hra ze starověké Číny."
 ---
-Gomoku, také nazývaný Pět v řadě, je abstraktní strategická desková hra. To se tradičně hraje s Go kousky (černé a bílé kameny) na Go palubě. Protože kusy jsou obvykle nejsou přesunuty nebo odstraněny z desky, gomoku může být také hrál jako papír-a-pencil hru. Hra je známá v několika zemích pod různými názvy.
+
+Gomoku, známé také jako pět v řadě nebo piškvorky, je abstraktní strategická desková hra. Tradičně se hraje na desce pro go s černými a bílými kameny. Položené kameny se obvykle nepřesouvají ani neodstraňují, takže si můžete zahrát i s tužkou a papírem. V různých zemích je hra známá pod různými názvy.
 
 ![Gomoku v aplikaci Little Golem](/games/gmk-app.png)
 
 ## Pravidla
 
-Hráči střídavě otáčejí umístěním kamene své barvy na prázdné křižovatce. Černá hraje první. Vítězem je první hráč, který tvoří nepřerušený řetězec pěti kamenů horizontálně, vertikálně nebo diagonálně. 
+Začíná černý. Hráči se střídají a v každém tahu položí kámen své barvy na volný průsečík. Vítězí ten, kdo jako první vytvoří souvislou řadu pěti vlastních kamenů vodorovně, svisle nebo šikmo.
 
 ## Varianty
 
 ### Gomoku
 
-- Hrajeme na desce 19x19.
-- První černý kámen je vždy uprostřed.
-- Černý druhý kámen musí být mimo vyznačenou oblast zobrazenou v
-  aplikace.
-- Vítězí řada pěti nebo více kamenů.
-- Pokud hra dosáhne 150 tahů bez vítěze, Little Golem prohlašuje remízu.
+- Hraje se na desce 19×19.
+- První černý kámen se vždy pokládá doprostřed desky.
+- Druhý černý kámen musí ležet mimo zakázanou oblast vyznačenou v aplikaci.
+- K vítězství stačí řada pěti nebo více kamenů.
+- Pokud ani po 150 tazích nikdo nezvítězí, Little Golem vyhlásí remízu.
 
 ![](/games/gmk01.png)
 
 ### Gomoku Pro
 
-- Hra se hraje na desce 15x15.
-- První hráč se otevře umístěním 1, 2, 3, 4 nebo 5 kamenů.
-- Kameny v této otvírací alternativní barvy, počínaje černou.
-- Druhý hráč může přijmout barvy nebo hrát `swap`.
-- Po otevření a volitelné výměně, hráči umístit jeden kámen na otočku.
-- Vítězí řada pěti nebo více kamenů.
-- Neexistuje žádný tah. Pokud hráč se pohybovat nemůže již žádné pět v řadě
-  kdekoliv na tabuli, ten hráč prohraje.
+- Hraje se na desce 15×15.
+- První hráč při zahájení položí podle své volby 1, 2, 3, 4 nebo 5 kamenů.
+- Začne černým kamenem a barvy střídá.
+- Druhý hráč může přidělené barvy přijmout nebo je vyměnit tahem `swap`.
+- Po zahájení a případné výměně barev pokládají hráči v každém tahu jeden kámen.
+- Vítězí ten, kdo vytvoří řadu pěti nebo více kamenů.
+- Remíza není možná. Pokud už hráč na tahu nemůže nikde na desce vytvořit řadu pěti kamenů, prohrává.
 
 ![](/games/gmk02.png)
 
-### Gomoku Pro 9x9
+### Gomoku Pro 9×9
 
-Gomoku Pro 9x9 používá stejná Pro pravidla na desce 9x9. Na obrázku černá je vítěz.
+Platí stejná pravidla jako v Gomoku Pro, hraje se však na desce 9×9. Na obrázku zvítězil černý.
 
 ![](/games/gmk03.png)
 
-### Nahrané hry Renju
+### Záznamy partií Renju
 
-Prohlížeč replay také podporuje Renju na 15×15 desce s Taraguchi-10 otevření. Černá vyhraje s přesně pěti a má omezení na přetáčení, dvojité čtyřky a dvojité trojky. Bílá vyhrává s pěti nebo více. Tento formát je k dispozici pouze pro REPLAY.
+V prohlížeči partií si můžete přehrát také Renju na desce 15×15 se zahájením Taraguchi-10. Černý vítězí řadou přesně pěti kamenů a vztahují se na něj omezení pro delší řady, dvojité čtyřky a dvojité trojky. Bílému stačí k výhře pět nebo více kamenů v řadě. Tato varianta je k dispozici pouze pro přehrávání záznamů.
 
 ## Odkazy
 

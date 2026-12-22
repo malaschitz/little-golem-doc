@@ -5,39 +5,37 @@ weight: 370
 description: "Čínské šachy."
 ---
 
-XiangQi, také známý jako čínské šachy, se hraje na křižovatce
-9Červené pohyby první.
+XiangQi neboli čínské šachy se hrají na desce s 9 × 10 průsečíky. Začíná červený.
 
-## Cíl
+## Cíl hry
 
-Cílem je zkontrolovat protivníka generála. Hráč nemusí udělat krok, který zanechává svůj vlastní generál v kontrole.
+Cílem je dát mat soupeřovu generálovi. Nesmíte zahrát tah, po kterém by váš vlastní generál zůstal v šachu nebo se do něj dostal.
 
 ## Hrací deska
 
-Každý hráč má 3x3 palác. Generál a poradci nesmí opustit palác.
+Každý hráč má palác o velikosti 3 × 3 průsečíky. Generál ani rádci nesmějí palác opustit.
 
-Řeka rozděluje obě strany desky. Sloni nemohou překročit řeku.
-Vojáci získávají bokem pohyb po překročení.
+Obě poloviny desky odděluje řeka. Sloni ji nesmějí překročit. Vojáci se po jejím překročení mohou pohybovat i do stran.
 
-## kusy
+## Figury
 
-| Kus | Symbol | Pohyb |
+| Figura | Značka | Pohyb |
 | --- | --- | --- |
-| Obecné | K | Jeden bod ortogonálně uvnitř paláce. Dva generálové nemusí čelit jeden proti druhému na stejném souboru bez kusu mezi nimi. |
-| Poradce | A | Jeden bod diagonálně uvnitř paláce. |
-| slon | B | Přesně dva body diagonálně. Nemůže skákat přes blokující kus a nemůže překročit řeku. |
-| Kobylí | N | Jeden bod ortogonálně, pak jeden bod diagonálně ven. Nemůže pohybovat ve směru, kde první ortogonální bod je obsazen. |
-| Chariot | R | Jakýkoli počet jasných bodů ortogonálně. |
-| Dělo | C | Jede jako vůz, když nechytit. Chcete-li zachytit, musí skočit přesně jeden kus z obou barev, pak přistát na nepřátelském kusu. |
-| Voják | P | Jeden bod dopředu, po překročení řeky, může také přesunout jeden bod stranou. |
+| Generál | K | O jeden průsečík vodorovně nebo svisle uvnitř paláce. Generálové nesmějí stát proti sobě ve stejném sloupci, pokud mezi nimi nestojí jiná figura. |
+| Rádce | A | O jeden průsečík šikmo uvnitř paláce. |
+| Slon | B | Přesně o dva průsečíky šikmo. Nesmí přeskočit jinou figuru ani překročit řeku. |
+| Jezdec | N | O jeden průsečík vodorovně nebo svisle a pak o jeden šikmo dál od výchozího místa. Je-li první průsečík obsazený, jezdec tímto směrem táhnout nemůže. |
+| Vůz | R | O libovolný počet volných průsečíků vodorovně nebo svisle. |
+| Dělo | C | Bez braní táhne jako vůz. Při braní musí přeskočit právě jednu figuru libovolné barvy a dopadnout na soupeřovu figuru. |
+| Voják | P | O jeden průsečík vpřed. Po překročení řeky smí táhnout i o jeden průsečík do strany. Nikdy netáhne dozadu. |
 
-Kousky nepropagují v XiangQi.
+V XiangQi se figury neproměňují.
 
-## Varianta na Little Golem
+## Varianta na Little Golemu
 
-Little Golem v současné době podporuje standardní XiangQi variantu.
+Na Little Golemu se v současnosti hraje standardní varianta XiangQi.
 
 ## Odkazy
 
 - [XiangQi na Wikipedii](https://en.wikipedia.org/wiki/Xiangqi)
-- [XiangQi na paluběGameGeek](https://boardgamegeek.com/boardgame/2393/xiangqi)
+- [XiangQi na BoardGameGeeku](https://boardgamegeek.com/boardgame/2393/xiangqi)

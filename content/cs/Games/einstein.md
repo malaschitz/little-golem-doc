@@ -2,32 +2,33 @@
 title: "EinStein würfelt nicht!"
 date: 2021-07-26
 weight: 110
-description: "Hra vynalezla Ingo Althöfer v roce 2005"
+description: "Hru vymyslel Ingo Althöfer v roce 2005."
 lastmod: 2026-10-30
 ---
 
-Název hry v němčině má dvojí význam. Jedná se o hru na Einstein slavný citát "Jsem přesvědčen, že on (Bůh) nehraje kostky" a také odkazuje na skutečnost, že když hráč má pouze jednu kostku (ein Stein) zbývající, už nemusí "hrát kostky" a může jednoduše přesunout kostku.
+Německý název hry má dvojí význam. Odkazuje na slavný Einsteinův výrok „Jsem přesvědčen, že on (Bůh) nehraje v kostky“ a zároveň na to, že když hráči zbude jediný kámen (německy *ein Stein*), už nemusí házet kostkou a může tímto kamenem rovnou táhnout.
 
 ## Pravidla
 
-Hra se hraje na hrací desce s 5×5 mřížky. Každý hráč má šest kostek, číslo jedna až šest. Během nastavení, hráči uspořádat kostky v trojúhelníkové oblasti své vlastní barvy.
+Hraje se na čtvercové desce 5×5. Každý hráč má šest kamenů ve tvaru krychle, očíslovaných od jedné do šesti. Před začátkem hry je rozmístí v trojúhelníkové oblasti své barvy.
 
-Hráči se střídají válení šestistranný zemřít a pak pohybující se odpovídající kostka. Pokud odpovídající kostka již není na desce, hráč pohybuje zbývající kostku, jejíž číslo je další-vyšší nebo další-nižší na válcované číslo. Hráč začíná v horní levé může pohybovat, že kostka jeden čtverec vpravo, dolů, nebo na diagonální dolů a vpravo; hráč začíná v dolní pravici může pohybovat, že kostka jeden čtverec doleva, nahoru, nebo na úhlopříčce nahoru a doleva. Jakákoli kostka, která již leží v cílovém náměstí, je odstraněna z desky.
+Hráči se střídají. V každém tahu hoďte šestistěnnou kostkou a posuňte kámen s číslem, které padlo. Pokud už tento kámen na desce nemáte, vyberte si ze zbývajících kamenů ten s nejbližším vyšším nebo nejbližším nižším číslem.
 
-Cílem hry je, aby hráč buď dostat jednu ze svých kostek na daleký roh náměstí v síti (kde jejich soupeř začal) nebo odstranit všechny jejich soupeře kostky z desky.
+Hráč začínající vlevo nahoře posouvá kameny o jedno pole doprava, dolů nebo šikmo doprava dolů. Hráč začínající vpravo dole je posouvá o jedno pole doleva, nahoru nebo šikmo doleva nahoru. Pokud už na cílovém poli leží nějaký kámen, odstraňte jej z desky, ať patří komukoli.
+
+Vyhráváte, jakmile se jedním ze svých kamenů dostanete do protějšího rohu desky, kde začínal soupeř, nebo odstraníte z desky všechny soupeřovy kameny.
 
 ![](/games/einstein01.png)
 
 ## Varianty
 
-Little Golem nabízí sedm délky zápasu: 1, 3, 5, 7, 11, 19 a 50 bodů.
+Na Little Golemu si můžete vybrat ze sedmi délek zápasu. Hraje se do 1, 3, 5, 7, 11, 19 nebo 50 bodů.
 
-• **Verze černé díry** má černou díru uprostřed desky; každá kostka, která do ní vstoupí, je ztracena. Hraje se jako 3-bodový zápas.
+Ve variantě **Blackhole** je uprostřed desky černá díra. Každý kámen, který do ní vstoupí, ze hry zmizí. Zápas se hraje do 3 bodů.
 
-• **Varianta zpětného zachytávání** umožňuje zpětné zachycení. Hraje se jako 3-bodový zápas.
+Varianta **Backwards capture** umožňuje brát kameny i směrem dozadu. Zápas se hraje do 3 bodů.
 
 ## Odkazy
 
 - [Wikipedie](https://en.wikipedia.org/wiki/EinStein_w%C3%BCrfelt_nicht!)
-- [Board Game Geek](https://boardgamegeek.com/boardgame/18699/einstein-wurfelt-nicht)
-
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/18699/einstein-wurfelt-nicht)

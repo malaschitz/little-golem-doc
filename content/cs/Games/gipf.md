@@ -4,74 +4,56 @@ linkTitle: "GIPF"
 weight: 135
 date: 2026-11-13
 lastmod: 2026-11-13
-description: "Pravidla turnaje GIFF, odstranění řádků, GPF kusů a užitečné externí odkazy."
+description: "Turnajová pravidla hry GIPF, odebírání řad, kameny GIPF a užitečné odkazy."
 ---
 
-Little Golem používá **GIFF turnaj** otevření a pravidla.
+Na Little Golemu se hraje podle pravidel turnajové varianty **GIPF Tournament** včetně jejího zahájení.
 
-## Tabule, kusy a otvor
+## Deska, kameny a zahájení
 
-K dispozici je 37 hracích bodů a 24 vstupních teček kolem okraje. Každý hráč má
-18 Jeden kus. Dva kousky naskládané tvoří **GIFF kus**: stojí dva rezervní kusy, ale zabírá jeden bod a počítá se jednou při vytváření řádku.
+Deska má 37 hracích bodů a po obvodu 24 vstupních bodů. Každý hráč má 18 jednoduchých kamenů. Dva kameny položené na sobě tvoří **kámen GIPF**. Na jeho vytvoření spotřebujete dva kameny ze zásoby, ale na desce zabírá jediný bod a při vytváření řady se počítá jako jeden kámen.
 
-Začněte s prázdnou tabulí; White hraje první. Každý hráč musí být prvním vložením GPF kus. Při pozdějších zatáčkách může hráč pokračovat v vložení GIFF kusů nebo přepnout na singly. **Po vložení prvního singlu nesmíte nikdy vložit další GIFF kousek.** Hráči dělají, že přepínač nezávisle.
+Hra začíná s prázdnou deskou. První hraje bílý. Oba hráči musí při svém prvním tahu vložit na desku kámen GIPF. V dalších tazích mohou pokračovat ve vkládání kamenů GIPF nebo přejít na jednoduché kameny. **Jakmile vložíte první jednoduchý kámen, do konce partie už nesmíte vložit žádný další kámen GIPF.** O tom, kdy přejde na jednoduché kameny, rozhoduje každý hráč samostatně.
 
-Jedná se o pravidla otevření turnaje; viz
-[Oficiální úplná pravidla](https://www.gipf.com/gipf/rules/complete_rules.html).
+Zahájení turnajové varianty popisují [úplná oficiální pravidla](https://www.gipf.com/gipf/rules/complete_rules.html).
 
-## Vkládání kusu
+## Vložení kamene
 
-Vyberte si okrajovou tečku, pak směrem dovnitř podél označené čáry. Vložte jeden kus z rezervy na první hrací bod. Pokud obsazeno, zatlačte podél tohoto řádku podél jednoho bodu až do volného místa je vyplněn.
-Barvy nezáleží při tlačení. **Strčit kus z prkna je nelegální.**
+Vyberte vstupní bod na okraji desky a poté směr po vyznačené čáře dovnitř desky. Vložte jeden kámen ze své zásoby na první hrací bod. Pokud je obsazený, posuňte všechny kameny, které na této čáře stojí souvisle za sebou, o jeden bod dál. Poslední z nich tak obsadí první volný bod. Na barvě posouvaných kamenů nezáleží. **Vytlačit kámen z desky je zakázáno.**
 
-Musíte provést vložení na vašem tahu. Užívání kusů je důsledkem nebo povolenou předběžnou akci, nikoli náhradou za vkládání.
-[úřední ilustrovaný úvod](https://www.gipf.com/gipf/rules/rules.html)
-ukazuje, jak vkládání a tlačení práce.
+V každém tahu musíte vložit kámen. Odebírání kamenů může vložení předcházet nebo být jeho důsledkem, samo o sobě však k dokončení tahu nestačí. Vkládání a posouvání kamenů ukazuje [oficiální obrázkový úvod](https://www.gipf.com/gipf/rules/rules.html).
 
-## Vyřešení řádků
+## Odebírání řad
 
-Čtyři nebo více po sobě jdoucích kusů jedné barvy tvoří řadu. Vyřešit celý nepřerušovaný obsazený segment na této přímce, včetně kusů, které se rozprostírá za odpovídající řadou v obou směrech; prázdný bod končí segment.
+Čtyři nebo více kamenů stejné barvy za sebou tvoří řadu. Při odebírání se posuzuje celý souvisle obsazený úsek dané čáry včetně kamenů obou barev, které na řadu navazují z jedné či druhé strany. Na obou stranách úsek končí u prvního volného bodu nebo na okraji desky.
 
-* Odeberte všechny jednotlivé kusy v tomto segmentu.
-  protichůdné kusy jsou trvale zachyceny.
-* Pro každý kousek GIFP v segmentu si vyberte samostatně, zda si jej vezmete nebo
-  Přátelský GIFF kousek zpět poskytuje dvě rezervní singly.
-* • **vlastník odpovídajícího řádku** dělá tato rozhodnutí, i když soupeř je
-  vložení vytvořil řádek.
-* Pokud mají obě barvy řádky, vloží se nejprve řádky hráče.
-  Vyřešte řady jedna po druhé a přehodnoťte desku.
-  může zničit jiného; zachování GIFF kus na křižovatce jej může zachovat.
+* Odeberte všechny jednoduché kameny v tomto úseku. Vlastní kameny vraťte do své zásoby, soupeřovy vyřaďte ze hry natrvalo.
+* U každého kamene GIPF v úseku se zvlášť rozhodněte, zda ho odeberete, nebo ponecháte na desce. Za vlastní odebraný kámen GIPF získáte zpět do zásoby dva jednoduché kameny.
+* O odebírání rozhoduje **hráč, kterému řada patří**, i když vznikla vložením soupeřova kamene.
+* Pokud vzniknou řady obou barev, nejdříve se vyhodnotí řady hráče, který kámen vložil. Řady odebírejte postupně a po každé znovu zkontrolujte postavení. Odebráním jedné řady může zaniknout jiná, která ji kříží. Ponecháte-li v průsečíku kámen GIPF, může druhá řada zůstat zachována.
 
-Řádek sestávající zcela z GIFF kusů je volitelný: ponechat ji neporušenou nebo vzít jeden nebo více GIFF kusů. Pokud přežije, jeho majitel může získat zpět kusy před pozdějším vložením. Recloiding a double nekončí otevírací povolení hrát dvojité hry; pouze vložení jednoho dělá, že.
+Skládá-li se řada výhradně z kamenů GIPF, můžete ji ponechat beze změny nebo z ní odebrat jeden či více kamenů GIPF. Pokud řada zůstane zachována, může si z ní její vlastník vzít kameny zpět před některým z dalších vložení. Vzetím dvojitého kamene zpět neztrácíte právo vkládat další dvojité kameny. Toto právo zaniká až vložením jednoduchého kamene.
 
-• [oficiální FAQ](https://www.gipf.com/gipf/faq/faq.html), zejména otázky
-13, 4, 8 a 9 vyjasňuje vlastnictví a pořadí těchto rozhodnutí.
+Kdo a v jakém pořadí rozhoduje, vysvětlují [oficiální odpovědi na časté otázky](https://www.gipf.com/gipf/faq/faq.html), zejména odpovědi č. 1, 3, 4, 8 a 9.
 
-## Vítězství a opakované pozice
+## Vítězství a opakování pozic
 
-Ztratíte-li poslední GIFF kus je odstraněn, nebo pokud nemůžete provést požadované vložení. Obnovení kusů z dostupného volitelného řádku GIFF může doplnit prázdnou rezervu před vložením. Pokud jeden odstranění vezme poslední GIFP kusy obou hráčů, **hráč na odstranění vyhrává** (oficiální FAQ 10).
+Prohráváte, pokud z desky zmizí váš poslední kámen GIPF nebo pokud nemůžete provést povinné vložení. Máte-li na desce řadu tvořenou pouze kameny GIPF, můžete si z ní před vložením doplnit i zcela prázdnou zásobu. Pokud při jediném odebrání přijdou o poslední kámen GIPF oba hráči, **vítězí hráč, který kameny odebral** (oficiální odpověď č. 10).
 
-Hranice Morris 50-pohybových a 10-pohybových tahů se nepoužijí. Tři opakování automaticky nevytvářejí GIFF tah. Oficiální FAQ 7 popisuje restart vedený rozhodčím s vyměněnými barvami a zbývající hodiny po opakované hře.
-**Little Golem ještě nezapne restart.** Opakovaná poloha nesmí být vykládána jako dokončený tah.
+Limity 50 a 10 tahů pro remízu ve hře Mlýn zde neplatí. Ani trojí opakování pozice neznamená automatickou remízu. Oficiální odpověď č. 7 popisuje, jak při opakování hry rozhodčí zahájí novou partii s vyměněnými barvami a se zbývajícími časy na hodinách. **Little Golem zatím neumí takovou partii automaticky zahájit znovu.** Při opakování pozice tedy nepovažujte partii za ukončenou remízou.
 
-## Hraní v malém Golem klientovi
+## Ovládání v aplikaci Little Golem
 
-Během vložení vyberte okrajovou tečku a poté vnitřní místo určení, nebo přetáhněte z hrany do tohoto prvního místa dovnitř. Neplatné nebo zrušené kapky ponechat pozici beze změny. Počet rezerv se zobrazí jako očíslované kameny uvnitř horní pravé a dolní pravé rohy desky. Horní levý roh ikona vybere jednotlivé nebo dvojité kusy, zatímco dvojnásobek zůstává legální.
-Potvrďte připravenou akci **Odeslat**.
+Při vkládání vyberte vstupní bod na okraji a poté první hrací bod ve zvoleném směru dovnitř desky. Můžete také kámen z okraje na první hrací bod přetáhnout. Neplatné nebo zrušené přetažení postavení nezmění. Čísla na kamenech v pravém horním a pravém dolním rohu desky ukazují, kolik kamenů zbývá v zásobách. Dokud je možné vkládat dvojité kameny, můžete ikonou vlevo nahoře přepínat mezi jednoduchými a dvojitými kameny. Připravenou akci potvrďte tlačítkem **Odeslat**.
 
-Pro rozhodnutí v řadě použijte horní levou šipku, abyste v případě potřeby projeli způsobilé řádky, klepněte na GIFF kusy, které chcete vzít, a poté použijte kontrolní značku vpravo nahoře.
-(**Vezmi si řadu.**). Singly jsou zahrnuty automaticky. Ikona v pravém dolním rohu přeskočí volitelný čistý řádek GIPF (**Odejít z řady**), nebo vstoupí **Získat zpět GIFF**
-Před vložením. Zadní šipky výstupy znovu získat výběr. Jméno nástroje každý ikona; ovládání zůstat uvnitř desky, takže řada rozhodnutí nemění velikost to. Potvrďte rozhodnutí se Odeslat. Row rozhodnutí proto může vyžadovat, aby jiný hráč jednat před dalším vložením.
+Je-li možné odebrat několik řad, přepínejte mezi nimi šipkou vlevo nahoře. Klepněte na kameny GIPF, které chcete odebrat, a potom na zatržítko vpravo nahoře (**Odebrat řadu**, Take row). Jednoduché kameny se zahrnou automaticky. Ikonou vpravo dole můžete ponechat řadu složenou pouze z kamenů GIPF na desce (**Ponechat řadu**, Leave row) nebo před vložením přejít k výběru kamenů, které chcete vrátit do zásoby (**Vzít zpět kameny GIPF**, Reclaim GIPF). Výběr ukončíte šipkou zpět.
 
-## Vnější pravidla a další čtení
+U každé ikony se zobrazuje nápověda. Ovládací prvky jsou uvnitř desky, takže při rozhodování o řadách se velikost desky nemění. Rozhodnutí potvrďte tlačítkem **Odeslat**. Před vložením dalšího kamene může být ještě potřeba, aby o své řadě rozhodl soupeř.
 
-* [Kompletní úřední pravidla](https://www.gipf.com/gipf/rules/complete_rules.html)
-  — Základní, Standard a turnaj; použijte Turnaj na Little Golem.
-* [Oficiální ilustrovaný úvod turnaje](https://www.gipf.com/gipf/rules/rules.html)
-  — diagramy vysvětlující hlavní myšlenky.
-* [Oficiální časté dotazy](https://www.gipf.com/gipf/faq/faq.html)
-  — podrobná rozhodnutí, volitelné řádky a opakování.
-* [Vydavatelův anglický slovník pravidel (PDF)](https://www.riograndegames.com/wp-content/uploads/2013/02/GIPF-Rules.pdf)
-  — tisknutelná ilustrovaná pravidla z Rio Grande Games.
-* [Oficiální úvod GIFF](https://www.gipf.com/gipf/intro/intro.html)
-  — pozadí a přehled hry.
+## Pravidla a další čtení
+
+* [Úplná oficiální pravidla](https://www.gipf.com/gipf/rules/complete_rules.html) – varianty Basic, Standard a Tournament. Na Little Golemu platí pravidla varianty Tournament.
+* [Oficiální obrázkový úvod do turnajové varianty](https://www.gipf.com/gipf/rules/rules.html) – názorné vysvětlení základních principů.
+* [Oficiální odpovědi na časté otázky](https://www.gipf.com/gipf/faq/faq.html) – podrobnosti pravidel, dobrovolné odebírání řad a opakování pozic.
+* [Anglická pravidla od vydavatele (PDF)](https://www.riograndegames.com/wp-content/uploads/2013/02/GIPF-Rules.pdf) – ilustrovaná pravidla k vytištění od Rio Grande Games.
+* [Oficiální úvod do hry GIPF](https://www.gipf.com/gipf/intro/intro.html) – vznik hry a její základní přehled.

@@ -2,39 +2,36 @@
 title: "Hex"
 date: 2021-07-21
 weight: 180
-description: "Hex vynalezen v roce 1942"
+description: "Hra Hex vznikla v roce 1942."
 lastmod: 2026-10-30
 ---
 
-Hex byl vynalezen v roce 1942 dánský vynálezce Piet Hein, a nezávisle na americkém matematik John Nash v roce 1948.
+Hru Hex vymyslel v roce 1942 dánský vynálezce Piet Hein a nezávisle na něm v roce 1948 americký matematik John Nash.
 
-Můžete hrát hru s papírem a tužkou na šestihranném papíru.
+K hraní vám stačí tužka a papír s šestiúhelníkovou sítí.
 
-![hexová hra](/games/hex01.png)
+![Hra Hex](/games/hex01.png)
 
 ## Pravidla
 
-Každému hráči je přidělen pár opačných stran desky, které se musí pokusit připojit tím, že se střídá umístěním kamene své barvy na jakékoliv prázdné místo. 
-Jakmile jsou kameny umístěny, nelze je přemístit nebo odstranit. 
-Hráč vyhraje spojením svých přidělených stran s řetězem přilehlých kamenů.
-Vzhledem k topologii herní tabule, tahy v Hex jsou nemožné.
+Každému hráči patří dvě protilehlé strany desky, které se snaží spojit. Hráči se střídají a v každém tahu položí jeden kámen své barvy na libovolné volné pole. Položené kameny už nelze přesouvat ani odstraňovat. Vyhrává ten, kdo své dvě strany propojí souvislým řetězcem sousedících kamenů. Díky uspořádání hrací desky nemůže Hex skončit remízou.
 
-Na obrázku, Black spojil své dvě strany a vyhrál hru.
+Na obrázku černý propojil obě své strany a vyhrál.
 
-![hexová hra](/games/hex02.png)
+![Vítězné spojení černého](/games/hex02.png)
 
-### Přepnout pohyb
+### Pravidlo výměny
 
-Po prvním kroku, druhý hráč může hrát **výměna** pohybovat a přepínat strany.
+Po prvním tahu může druhý hráč zvolit **výměnu** (swap) a vyměnit si se soupeřem strany.
 
 ## Varianty
 
-Vyberte si velikost 11, 13, 15 nebo 19 v lobby. Standardní velikost 13 varianta také nabízí 7×7, 9×9 a 17×17 desek pod **Subvariantní**. Cíl připojení a pravidlo swapu platí pro každou velikost.
+V herně si vyberte velikost 11, 13, 15 nebo 19. U standardní varianty velikosti 13 jsou v nabídce **Podvarianta** k dispozici i desky 7×7, 9×9 a 17×17. Cíl hry i pravidlo výměny platí pro všechny velikosti.
 
 ## Odkazy
 
-- [Online puzzle](https://www.mseymour.ca/hex_puzzle/hexpuzzle.html) - skvělé stránky s interaktivní hádanky Matthew Seymour a s [Strategická příručka](https://www.mseymour.ca/hex_book/hexstrat.html)
-- [Hex Strategy: Navazování správných vazeb](https://www.amazon.com/Hex-Strategy-Making-Right-Connections/dp/1568811179) - kniha napsaná [Cameron Browne](https://cambolbro.com/)
-- [Wikipedie](https://en.wikipedia.org/wiki/Hex_(board_game)) - historie hry, pravidla, varianty.
-- [Hex on BGG](https://boardgamegeek.com/boardgame/4112/hex)
-- [Hex](https://piethein.com/shop/183-games-amp-puzzles/2192-con-tac-tix-smoked-oak/) - hex hra přímo z stránky Piet Hein.
+- [Online úlohy](https://www.mseymour.ca/hex_puzzle/hexpuzzle.html) – interaktivní úlohy Matthewa Seymoura a jeho [příručka strategie](https://www.mseymour.ca/hex_book/hexstrat.html)
+- [Hex Strategy: Making the Right Connections](https://www.amazon.com/Hex-Strategy-Making-Right-Connections/dp/1568811179) – kniha, jejímž autorem je [Cameron Browne](https://cambolbro.com/)
+- [Wikipedie](https://en.wikipedia.org/wiki/Hex_(board_game)) – historie hry, pravidla a varianty
+- [Hex na BoardGameGeeku](https://boardgamegeek.com/boardgame/4112/hex)
+- [Hex](https://piethein.com/shop/183-games-amp-puzzles/2192-con-tac-tix-smoked-oak/) – hra přímo z webu Pieta Heina

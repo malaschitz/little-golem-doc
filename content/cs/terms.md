@@ -1,32 +1,28 @@
 ---
-title: "Provozní podmínky"
+title: "Podmínky používání"
 date: 2026-08-23
 weight: 96
-description: "Provozní podmínky pro použití Little Golem"
+description: "Podmínky používání služby Little Golem"
 ---
 
-Little Golem poskytuje asynchronní deskové hry, turnaje a komunitní komunikace. Použitím služby hráči souhlasí s následujícími provozními pravidly.
+Little Golem nabízí korespondenční deskové hry, turnaje a možnost komunikovat s ostatními hráči. Používáním služby souhlasíte s následujícími pravidly.
 
 ## Účty
 
-Použijte jeden účet na osobu, pokud správce neschválil samostatný robot nebo testovací účet. Udržujte údaje o účtu v soukromí a uveďte pracovní e-mailovou adresu pro obnovení a oznámení služby.
+Každý hráč smí používat pouze jeden účet, pokud mu správce neschválil samostatný účet pro robota nebo pro testování. Přihlašovací údaje si ponechte pro sebe a uveďte funkční e-mailovou adresu pro obnovení účtu a zasílání oznámení o službě.
 
 ## Fair play
 
-Nemanipulujte hodnoceními, výsledky turnajů nebo jiným hráčským účtem.
-Automatizace je povolena pouze v případě, že zveřejněná [pravidla robotů](/cs/bots/) Povolit.
-Platí také pravidla pro danou hru a podmínky turnaje.
+Nemanipulujte s ratingy, výsledky turnajů ani s účtem jiného hráče. Automatizaci smíte používat pouze tam, kde to dovolují zveřejněná [pravidla pro roboty](/cs/bots/). Platí také pravidla konkrétní hry a podmínky turnaje.
 
 ## Zprávy a veřejný obsah
 
-Hráči jsou zodpovědní za své příspěvky na fóru, herní chat, profil text a soukromé zprávy. Nepoužívejte Little Golem obtěžovat ostatní hráče, distribuovat škodlivý obsah nebo zveřejňovat soukromé informace jiné osoby.
+Odpovídáte za své příspěvky ve fóru, zprávy v herním chatu, text profilu i soukromé zprávy. Nepoužívejte Little Golem k obtěžování ostatních hráčů, šíření škodlivého obsahu ani zveřejňování soukromých informací o jiných lidech.
 
-Správce může odstranit obsah nebo omezit účet, pokud je to nutné k ochraně hráčů, služeb nebo spravedlivé hospodářské soutěže.
+Správce může odstranit obsah nebo omezit používání účtu, pokud je to nutné k ochraně hráčů, služby nebo regulérnosti soutěže.
 
 ## Dostupnost a změny
 
-Služba může být přerušena pro údržbu, bezpečnostní práce nebo technické poruchy. Funkce a tyto podmínky se mohou změnit, jak se vyvíjí malý Golem. Důležité změny by měly být oznámeny prostřednictvím stránky.
+Provoz služby může být přerušen kvůli údržbě, bezpečnostním opatřením nebo technickým poruchám. S vývojem Little Golemu se mohou měnit dostupné funkce i tyto podmínky. Důležité změny by měly být oznámeny na webu.
 
-Účet a technické údaje jsou zpracovávány tak, jak je popsáno v
-[Zásady ochrany soukromí](/cs/privacy/). Otázky mohou být zaslány prostřednictvím
-[kontaktní stránka](/cs/contact/).
+Zpracování údajů o účtu a technických údajů popisují [zásady ochrany soukromí](/cs/privacy/). Dotazy můžete posílat prostřednictvím [kontaktní stránky](/cs/contact/).

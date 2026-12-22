@@ -1,31 +1,27 @@
 ---
-title: "Liga rychlosti"
-linkTitle: "Liga rychlosti"
+title: "Rychlá liga"
+linkTitle: "Rychlá liga"
 weight: 11
-description: "Rychlejší opakující se soutěž ligy"
+description: "Pravidelná ligová soutěž s rychlejším tempem hry"
 lastmod: 2026-11-05
 ---
 
-Speed League je nadcházející soutěž vedle pravidelného šampionátu.
-Je určen pro hráče, kteří rádi dělají pohyby častěji a chtějí roční období, která pokračují po skončení předchozí sezóny.
+Vedle běžného mistrovství se připravuje soutěž s názvem Rychlá liga (Speed League). Je určena hráčům, kteří rádi táhnou častěji a chtějí hrát v navazujících sezónách.
 
-Cílem prvního startu je **15 listopad 2026**. Přesný čas zahájení a registrace oznámení bude zveřejněna na Little Golem. To je cílové datum, ne potvrzení, že sezóna již byla naplánována.
+První sezóna by měla začít **15. listopadu 2026**. Termín je zatím předběžný a zahájení sezóny ještě nebylo potvrzeno. Přesný čas zahájení i oznámení o registraci budou zveřejněny na Little Golemu.
 
-## Kontrola času
+## Časový limit
 
-Každý hráč začíná na **72 hodiny** po každém otočení,
-**24 hodiny** jsou přičteny do maximální částky **72 hodiny**.
-Stejná časová kontrola je plánována pro každou hru.
+Každý hráč začíná s časovou rezervou **72 hodin**. Po každém tahu se mu přičte **24 hodin**, nejvýše však do **72 hodin**. Stejné tempo se plánuje pro všechny hry.
 
-Vrchol omezuje časovou banku, nikoli celkovou délku hry nebo sezóny.
-Dlouhé hry mohou stále trvat několik měsíců. Tyto hodiny podporuje každodenní hraní v každé probíhající hře. 72-hodinová čepice je maximální rezerva, ne čerstvé třídenní příspěvek pro každou zatáčku.
+Limit se vztahuje pouze na časovou rezervu. Délka partie ani sezóny jím omezena není a dlouhé partie mohou trvat i několik měsíců. Tempo je nastavené tak, abyste v každé rozehrané partii mohli táhnout každý den. Maximální rezerva činí 72 hodin. Na každý další tah tedy nedostanete znovu celé tři dny.
 
-**Žádná dovolená:** doba dovolené nerozšiřuje hodiny Speed League.
+Hraje se **bez dovolené**. Čerpání dovolené vám v rychlé lize čas neprodlouží.
 
-## Skupiny a roční období
+## Skupiny a sezóny
 
-Standardní skupina **pět hráčů**. Každý hráč hraje **dvě hry proti každému soupeři**, dává **osm her na hráče** v celé skupině.
+Běžná skupina má **pět hráčů**. Každý sehraje **dvě partie s každým soupeřem**, tedy v plně obsazené skupině celkem **osm partií**.
 
-Soutěž bude využívat úrovně ligy, propagace a sestupu podle stejných obecných principů jako pravidelně šampionát. Přesná pravidla pro postup, tie-breaks a uspořádání pro menší skupiny jsou stále ještě vypracovávány.
+Rozdělení do lig, postupy a sestupy budou vycházet ze stejných zásad jako v běžném mistrovství. Přesná pravidla postupů, rozhodování při rovnosti bodů a uspořádání menších skupin se ještě připravují.
 
-Další roční období mají začít automaticky po skončení předchozí sezóny této hry a varianty. Interval mezi ročními obdobími a pravidly pro pokračování účasti bude vyhlášen před první sezónou.
+Další sezóny by měly začínat automaticky po skončení předchozí sezóny dané hry a varianty. Délka přestávky mezi sezónami i podmínky další účasti budou oznámeny před první sezónou.

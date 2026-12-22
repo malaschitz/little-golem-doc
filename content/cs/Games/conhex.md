@@ -2,11 +2,10 @@
 title: "Conhex"
 date: 2021-07-26
 weight: 60
-description: "Hra vynalezla Michail Antnow v roce 2006"
+description: "Hru vymyslel Michail Antonow v roce 2006."
 ---
 
-Conhex je dvou-hráč připojení hra vynalezl Michail Antonow. Cílem je nárokovat propojený řetězec mezer mezi hráčem dvě přidělené strany.
-Deska je vyrobena z polygonálních prostor. Hráči neumisťují kameny přímo do prostoru, umísťují kameny na vrcholy kolem nich.
+Conhex je spojovací hra pro dva hráče, jejímž autorem je Michail Antonow. Cílem je propojit dvě přidělené strany desky souvislým řetězcem vlastních polí. Pole mají tvar mnohoúhelníků. Kameny pokládáte na jejich vrcholy, vnitřek polí zůstává volný.
 
 ![Conhex v aplikaci Little Golem](/games/conhex-app.png)
 
@@ -14,25 +13,23 @@ Deska je vyrobena z polygonálních prostor. Hráči neumisťují kameny přímo
 
 ## Pravidla
 
-Modré pohyby první. Pohyb se provádí umístěním jednoho kamene na prázdné hratelné vrcholu. Některé vizuální body na desce jsou mezery a nelze hrát.
+Začíná modrý. V každém tahu položte jeden kámen na libovolný volný vrchol, na kterém se smí hrát. Některé body na desce představují mezery a kámen na ně položit nelze.
 
-Po umístění kamene, každý stále-nevybraný prostor je kontrolován. Hráč tvrdí, že prostor, jakmile tento hráč vlastní alespoň polovinu hratelné vrcholy kolem něj. Například, čtyřvertexový prostor je nárokován se dvěma vrcholy, a pět-vertex prostor je nárokován se třemi vrcholy. Jakmile prostor se tvrdí, že majitel.
+Po položení kamene se vyhodnotí všechna pole, která dosud nikomu nepatří. Pole získáte, jakmile obsadíte alespoň polovinu jeho hratelných vrcholů. U pole se čtyřmi vrcholy tedy stačí obsadit dva, u pole s pěti vrcholy tři. Získané pole vám už zůstane.
 
-První hráč, který spojuje své dvě protilehlé strany s připojenou skupinou prohlášených mezer vyhrává.
+Vítězí hráč, který jako první propojí své dvě protilehlé strany desky souvislou skupinou získaných polí.
 
-Na Little Golem:
+Na Little Golemu platí tato pravidla.
 
-- Modrá spojí spodní stranu s horní stranou.
-- Červená spojí levou stranu s pravou stranou.
-- Prostory jsou propojeny, když sdílejí alespoň jeden vrchol.
-- Nakreslit nabídky jsou možné, ale hra sama o sobě nemá žádný normální stav kreslení.
+- Modrý spojuje dolní stranu s horní.
+- Červený spojuje levou stranu s pravou.
+- Pole jsou propojená, pokud mají alespoň jeden společný vrchol.
+- Hráči se mohou dohodnout na remíze. Jinak hra remízou skončit nemůže.
 
-## Přepnout pohyb
+## Pravidlo výměny
 
-Conhex používá swapové pravidlo. Po prvním umístění Blue může hrát Red `swap`
-Místo umístění normální kámen. Vyměněný kámen je přesunut do odraženého bodu používané Little Golem board geometrie, a barvy pokračovat odtamtud s Modrou pohybovat.
+Po prvním tahu modrého může červený místo položení kamene zvolit výměnu (`swap`). První kámen změní barvu a přesune se na zrcadlově odpovídající bod podle rozložení desky na Little Golemu. Na tahu je opět modrý.
 
 ## Odkazy
 
-- [Board Game Geek](https://boardgamegeek.com/boardgame/10989/conhex)
-
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/10989/conhex)

@@ -1,9 +1,10 @@
+{{- $cs := eq .Page.Lang "cs" -}}
 <div class="shogi-piece-guide">
-  <img width="140" height="140" loading="lazy" src="/games/shogi/moves/{{ .Get 0 }}.svg" alt="Movement of {{ .Get 1 }}, forward is up">
+  <img width="140" height="140" loading="lazy" src="/games/shogi/moves/{{ .Get 0 }}.svg" alt="{{ if $cs }}Pohyb figury {{ .Get 1 }} (směr vpřed je nahoru){{ else }}Movement of {{ .Get 1 }}, forward is up{{ end }}">
   <div class="shogi-piece-description">
     {{ if or (.Get 2) (.Get 3) }}<div class="shogi-piece-art">
-      {{ with .Get 2 }}<figure><img height="48" src="/games/shogi/pieces/{{ . }}.png" alt=""><figcaption>Original</figcaption></figure>{{ end }}
-      {{ with .Get 3 }}<figure><img height="48" src="/games/shogi/pieces/{{ . }}.png" alt=""><figcaption>Promoted</figcaption></figure>{{ end }}
+      {{ with .Get 2 }}<figure><img height="48" src="/games/shogi/pieces/{{ . }}.png" alt=""><figcaption>{{ if $cs }}Původní figura{{ else }}Original{{ end }}</figcaption></figure>{{ end }}
+      {{ with .Get 3 }}<figure><img height="48" src="/games/shogi/pieces/{{ . }}.png" alt=""><figcaption>{{ if $cs }}Povýšená figura{{ else }}Promoted{{ end }}</figcaption></figure>{{ end }}
     </div>{{ end }}
     {{ .Inner | markdownify }}
   </div>

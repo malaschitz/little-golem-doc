@@ -1,103 +1,103 @@
 ---
-title: "Mini Shogi."
+title: "Mini Shogi"
 weight: 25
-description: "5 × 5 desk. Propagační zóna pokrývá nejvzdálenější hodnost."
+description: "Deska 5×5. Zónu povýšení tvoří nejvzdálenější řada."
 ---
 
-Každý hráč začíná jedním králem, zlatem, stříbrem, biskupem, věží a pěšákem.
+Každý hráč začíná s králem, zlatým generálem, stříbrným generálem, střelcem, věží a pěšcem.
 
-Sente se pohybuje první. Každá otočka, přesunout jeden kousek z ruky na prázdné náměstí. Šachmat vítězí. Váš tah musí opustit svého krále v bezpečí. Chycení povýšený kus vrátí do své původní podobě ve vaší ruce.
+První tah má hráč označovaný jako sente. V každém tahu buď přesuňte jednu figuru na desce, nebo nasaďte jednu figuru z ruky na volné pole. Vyhráváte, když dáte soupeřovu králi mat. Váš vlastní král musí být po tahu v bezpečí. Když seberete povýšenou figuru, dostanete ji do ruky v původní podobě.
 
-Výchozí pravidla Little Golem kreslí čtyřnásobné opakování. S pravidlem opakování soutěže, hráč, který dal kontrolu na každé otočení opakované sekvence prohrává. Jinak druhý hráč (gote) vyhraje čtyřnásobné opakování.
+Podle výchozích pravidel na Little Golemu končí partie při čtvrtém výskytu stejné pozice remízou. Podle soutěžních pravidel pro opakování pozice prohrává hráč, který při každém svém tahu v opakované posloupnosti dával šach. V ostatních případech při čtvrtém výskytu stejné pozice vítězí druhý hráč (gote).
 
-## Kapky a propagace
+## Nasazování a povyšování
 
-Zastavárna kapka je nelegální na poslední hodnosti, na soubor obsahující jeden z vašich nevyprovokovaných pěšců, nebo pokud kapka dává okamžité checkmate. Kousek může podporovat, když jeho pohyb začíná nebo končí v propagační zóně (nejvzdálenější hodnost). Kapka umístí nepovzbuzený kus.
+Pěšce nesmíte nasadit na poslední řadu ani do sloupce, ve kterém už máte nepovýšeného pěšce. Nasazením pěšce také nesmíte dát okamžitý mat. Figuru můžete povýšit, pokud její tah začíná nebo končí v zóně povýšení. Tu tvoří nejvzdálenější řada. Figuru z ruky nasazujete vždy nepovýšenou.
 
-## Průvodce kusem
+## Přehled figur
 
-Kupředu je **nahoru** Temná dlaždice je počáteční čtverec. **tečka** označuje dosažitelný náměstí, **šipka** znamená jakoukoli vzdálenost na jasné čáře a **diamant** značky skok přes zásahové kusy. Snímky zastavit na prvním obsazeném náměstí. Můžete zachytit protichůdný kus tam.
+Na všech diagramech znamená pohyb **nahoru** tah vpřed. Tmavé pole je výchozí. **Tečka** označuje pole, na které lze táhnout, **šipka** pohyb na libovolnou vzdálenost po volné linii a **kosočtverec** skok přes mezilehlé figury. Při pohybu po přímce se figura musí zastavit nejpozději na prvním obsazeném poli. Stojí-li na něm soupeřova figura, můžete ji sebrat.
 
-### King · (K)
+### Král · 王 (K)
 
 {{< shogi-move "king" "Král · 王 (K)" >}}
-Kroky jeden čtverec v každém směru. Je to královský kus.
+Táhne o jedno pole kterýmkoli směrem. Je to královská figura.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Věž · Věž (R)
+### Věž · 飛 (R)
 
 {{< shogi-move "rook" "Věž · 飛 (R)" >}}
-Snímky jakékoliv vzdálenosti podél hodnosti nebo souboru.
+Táhne o libovolný počet polí po řadě nebo sloupci.
 
-Podporuje **Dračí král**.
+Povyšuje se na **dračího krále**.
 {{< /shogi-move >}}
 
-### Biskup · B)
+### Střelec · 角 (B)
 
 {{< shogi-move "bishop" "Střelec · 角 (B)" >}}
-Snímá jakoukoli vzdálenost podél diagonály.
+Táhne o libovolný počet polí po úhlopříčce.
 
-Podporuje **Dračí kůň**.
+Povyšuje se na **dračího koně**.
 {{< /shogi-move >}}
 
-### Zlato obecné · ‹ (G)
+### Zlatý generál · 金 (G)
 
 {{< shogi-move "gold" "Zlatý generál · 金 (G)" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu, bokem nebo přímo dozadu.
+Táhne o jedno pole přímo vpřed, šikmo vpřed, do strany nebo přímo vzad.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Stříbrný obecný · chlorethyl (S)
+### Stříbrný generál · 銀 (S)
 
 {{< shogi-move "silver" "Stříbrný generál · 銀 (S)" >}}
-Kroky jeden čtverec rovně dopředu nebo podél jakékoli diagonální.
+Táhne o jedno pole přímo vpřed nebo kterýmkoli směrem po úhlopříčce.
 
-Podporuje **Podporované stříbro**.
+Po povýšení se pohybuje jako zlatý generál (viz **povýšený stříbrný generál**).
 {{< /shogi-move >}}
 
-### Pěšec · ? ? (P)
+### Pěšec · 歩 (P)
 
 {{< shogi-move "pawn" "Pěšec · 歩 (P)" >}}
-Kroky jedna čtverec rovně vpřed. Zachycuje stejně jako se pohybuje.
+Táhne o jedno pole přímo vpřed. Stejným způsobem i bere.
 
-Podporuje **Tokin**. Propagace je povinná na poslední pozici.
+Povyšuje se na **tokina**. Na poslední řadě je povýšení povinné.
 {{< /shogi-move >}}
 
-### Dračí král · (+R)
+### Dračí král · 龍 (+R)
 
 {{< shogi-move "dragonKing" "Dračí král · 龍 (+R)" >}}
-Snímky podél hodnosti nebo souboru. Může také krok jeden čtverec diagonálně.
+Táhne o libovolný počet polí po řadě nebo sloupci. Může také táhnout o jedno pole šikmo.
 
-Při zachycení se vrací soupeři ruku jako **věž**.
+Když ho soupeř sebere, dostane do ruky **věž**.
 {{< /shogi-move >}}
 
-### Dračí kůň (+B)
+### Dračí kůň · 馬 (+B)
 
 {{< shogi-move "dragonHorse" "Dračí kůň · 馬 (+B)" >}}
-Klouže podél jakékoli diagonální. Může také krok jeden čtverec horizontálně nebo vertikálně.
+Táhne o libovolný počet polí po úhlopříčce. Může také táhnout o jedno pole vodorovně nebo svisle.
 
-Při zachycení se vrací soupeři ruku jako **biskup**.
+Když ho soupeř sebere, dostane do ruky **střelce**.
 {{< /shogi-move >}}
 
-### Podporováno stříbro · xxxx (+S)
+### Povýšený stříbrný generál · 全 (+S)
 
-{{< shogi-move "gold" "Podporované stříbro · 全 (+S)" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu, bokem nebo přímo dozadu.
+{{< shogi-move "gold" "Povýšený stříbrný generál · 全 (+S)" >}}
+Táhne o jedno pole přímo vpřed, šikmo vpřed, do strany nebo přímo vzad.
 
-Při zachycení se vrací soupeři ruku jako **Stříbro obecné**.
+Když ho soupeř sebere, dostane do ruky **stříbrného generála**.
 {{< /shogi-move >}}
 
-### Tokin · ∞ (+P)
+### Tokin · と (+P)
 
 {{< shogi-move "gold" "Tokin · と (+P)" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu, bokem nebo přímo dozadu.
+Táhne o jedno pole přímo vpřed, šikmo vpřed, do strany nebo přímo vzad.
 
-Při zachycení se vrací soupeři ruku jako **pěšák**.
+Když ho soupeř sebere, dostane do ruky **pěšce**.
 {{< /shogi-move >}}
 
-## Další informace
+## Další čtení
 
-[Pozadí a příklady na Wikipedii](https://en.wikipedia.org/wiki/Minishogi)
+[Informace o hře a příklady na Wikipedii](https://en.wikipedia.org/wiki/Minishogi)

@@ -1,51 +1,46 @@
 ---
-title: "Dvonn"
+title: "DVONN"
 date: 2026-07-08
 weight: 100
-description: "Vynalezl Kris Burm v roce 2001"
+description: "Hru vymyslel Kris Burm v roce 2001."
 ---
 
 ![](https://m.media-amazon.com/images/I/81zrm8FpCiL._AC_SL1500_.jpg)
 
-DVONN je strategická desková hra pro dva hráče, ve které je cílem nahromadit kousky ve stohu. Byla vydána v roce 2001 Krisem Burmem jako čtvrtá hra projektu GIPF. DVONN získal cenu 2002 International Gamers Award a Games magazine Game of the Year Award v roce 2003.
+DVONN je strategická desková hra pro dva hráče, ve které se snažíte nashromáždit co nejvíce kamenů ve svých sloupcích. Kris Burm ji vydal v roce 2001 jako čtvrtou hru projektu GIPF. V roce 2002 získala cenu International Gamers Award a v roce 2003 ji časopis Games vyhlásil hrou roku.
 
 ## Pravidla
 
-DVONN se hraje na 49-prostorové podlouhlé zaklínadlo s:
-
-- 23 bílé kusy
-- 23 černé kusy
-- 3 neutrální červené DVONN kusy
+Hraje se na desce ve tvaru protáhlého šestiúhelníku se 49 poli. K dispozici máte 23 bílých kamenů, 23 černých kamenů a 3 neutrální červené kameny DVONN.
 
 Hra má dvě fáze.
 
-### Umístění
+### Rozmístění kamenů
 
-První tři umístění jsou červené DVONN kusy. Poté, hráči umístit své vlastní kousky, dokud deska je plná. Na Little Golem, White umístí první červený kus, Black umístí první normální kus, a White dostane poslední normální kus automaticky, když jen jeden prázdný prostor zůstává.
+Nejprve hráči položí tři červené kameny DVONN. Poté střídavě pokládají kameny své barvy, dokud se deska nezaplní. Na Little Golemu pokládá první červený kámen bílý a první běžný kámen černý. Když zbývá jediné volné pole, poslední bílý kámen se na ně položí automaticky.
 
-#S **Náhodné nastavení**, server umístí všech 49 kamenů a White spustí pohybovou fázi. Výchozí je manuální umístění.
+Při volbě **Náhodné rozmístění** (Random setup) rozmístí všech 49 kamenů server a bílý zahájí druhou fázi hry. Ve výchozím nastavení rozmísťují kameny sami hráči.
 
-## Pohyb
+### Pohyb kamenů
 
-White dělá první pohyb ve fázi pohybu.
+V této fázi táhne jako první bílý.
 
-Hromádka patří hráči, jehož barva je nahoře. Stoh může pohybovat pouze v případě, že je zdarma, což znamená, že je na okraji nebo má alespoň jeden prázdný sousední prostor.
+Sloupec patří hráči, jehož kámen je nahoře. Přesunout lze pouze volný sloupec, tedy takový, který stojí na okraji desky nebo má vedle sebe alespoň jedno prázdné pole.
 
-Hromádka se pohybuje v přímce přesně tolik prostor jako jeho výška. Může přeskočit obsazené nebo prázdné prostory, ale musí přistát na okupovaném prostoru.
-Pohybující se stoh je umístěn na vrcholu cílového stacku.
+Sloupec se pohybuje v přímé linii přesně o tolik polí, kolik obsahuje kamenů. Může přeskakovat obsazená i prázdná pole, ale musí skončit na obsazeném poli. Přesouvaný sloupec se položí na sloupec v cílovém poli.
 
-Jednotlivé červené DVONN kusy nepatří ani jednomu hráči a nemohou se pohybovat sami. Jakmile červený kus je součástí stacku, že zásobník je ovládán barvou nahoře.
+Samostatné červené kameny DVONN nepatří žádnému hráči a nemohou se samy pohybovat. Jakmile je červený kámen součástí sloupce, ovládá celý sloupec hráč, jehož kámen je nahoře.
 
-Po každém kroku se z desky odstraní jakýkoliv zásobník nebo skupina stohů, které nejsou připojeny k alespoň jednomu červenému kusu DVONN.
+Po každém tahu se z desky odstraní všechny sloupce nebo skupiny sloupců, které nejsou spojeny alespoň s jedním červeným kamenem DVONN.
 
-Pokud hráč nemá žádný legální tah, projdou. Passing je legální pouze tehdy, když není k dispozici žádný pohyb. Hra končí, když ani jeden hráč nemá legální tah.
+Hráč vynechá tah pouze tehdy, když nemá žádný přípustný tah. Hra končí, když už nemůže táhnout ani jeden z hráčů.
 
 ## Bodování
 
-Každý hráč skóruje celkovou výšku všech zásobníků, které ovládají. Vyšší skóre vyhrává. Rovné skóre jsou losování.
+Každý hráč sečte výšky všech sloupců, které ovládá. Vítězí hráč s vyšším součtem. Při shodě končí hra remízou.
 
 ## Odkazy
 
 - [Wikipedie](https://en.wikipedia.org/wiki/DVONN)
-- [Board Game Geek](https://boardgamegeek.com/boardgame/2346/dvonn)
-- [Dvonn on gipf.com](https://www.gipf.com/dvonn/)
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/2346/dvonn)
+- [DVONN na gipf.com](https://www.gipf.com/dvonn/)

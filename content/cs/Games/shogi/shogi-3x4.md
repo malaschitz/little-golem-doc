@@ -1,57 +1,57 @@
 ---
 title: "Shogi 3×4"
 weight: 30
-description: "Animal Shogi (Dóbutsu Shógi) na 3 × 4 desce."
+description: "Zvířecí šógi (Dōbutsu Shōgi) na desce 3×4."
 ---
 
-Každý hráč začíná se lva, žirafu, slona a kuřátko. Sente se pohybuje jako první. Šachmat vyhrává. Můžete také vyhrát tím, že přesune svého lva bezpečně na soupeře !.
+Každý hráč začíná se lvem, žirafou, slonem a kuřetem. První tah má hráč označovaný jako sente. Vítězíte, když dáte mat soupeřovu lvu nebo když se svým lvem bezpečně dosáhnete soupeřovy zadní řady.
 
-Na vaší straně, přesunout kus nebo kapka jeden z ruky na prázdné náměstí. Zachycená slepice se stává kuřátko v ruce. Kuře dosažení poslední hodnosti se stane slepicí; kuřátko nesmí klesnout na této hodnosti. Můžete hodit kuřátko na soubor, který již drží jednu z vašich, nebo dát bezprostřední partner s kuřátkem kapku. Little Golem kreslí čtyřnásobné opakování.
+V každém tahu buď přesuňte jednu figuru, nebo nasaďte jednu figuru z ruky na volné pole. Když seberete slepici, dostanete do ruky kuře. Kuře se na poslední řadě promění ve slepici. Přímo na tuto řadu však kuře nasadit nesmíte. Můžete ho nasadit do sloupce, ve kterém už jedno své kuře máte, nebo jeho nasazením dát okamžitý mat. Na Little Golemu končí partie při čtvrtém výskytu stejné pozice remízou.
 
-## Průvodce kusem
+## Přehled figur
 
-Kupředu je **nahoru** Temná dlaždice je počáteční čtverec. **tečka** označuje dosažitelný náměstí, **šipka** znamená jakoukoli vzdálenost na jasné čáře a **diamant** značky skok přes zásahové kusy. Snímky zastavit na prvním obsazeném náměstí. Můžete zachytit protichůdný kus tam.
+Na všech diagramech znamená pohyb **nahoru** tah vpřed. Tmavé pole je výchozí. **Tečka** označuje pole, na které lze táhnout, **šipka** pohyb na libovolnou vzdálenost po volné linii a **kosočtverec** skok přes mezilehlé figury. Při pohybu po přímce se figura musí zastavit nejpozději na prvním obsazeném poli. Stojí-li na něm soupeřova figura, můžete ji sebrat.
 
-### Lvíček
+### Lev · 🦁
 
 {{< shogi-move "king" "Lev · 🦁" >}}
-Kroky jeden čtverec v každém směru. Váš lev musí být v bezpečí, když dosáhne daleké hodnosti vyhrát spolutábořit.
+Táhne o jedno pole kterýmkoli směrem. Chcete-li vyhrát vstupem do soupeřova tábora, musí být váš lev po dosažení poslední řady v bezpečí.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Žirafa
+### Žirafa · 🦒
 
 {{< shogi-move "orthostep" "Žirafa · 🦒" >}}
-Kroky jeden čtverec rovně vpřed, dozadu nebo bokem.
+Táhne o jedno pole přímo vpřed, přímo vzad nebo do strany.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Slon
+### Slon · 🐘
 
-{{< shogi-move "diagstep" "slon · 🐘" >}}
-Kroky jeden čtverec podél jakékoli diagonální.
+{{< shogi-move "diagstep" "Slon · 🐘" >}}
+Táhne o jedno pole kterýmkoli směrem po úhlopříčce.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Chick · ?
+### Kuře · 🐥
 
 {{< shogi-move "pawn" "Kuře · 🐥" >}}
-Kroky jedna čtverec rovně vpřed. Zachycuje stejně jako se pohybuje.
+Táhne o jedno pole přímo vpřed. Stejným způsobem i bere.
 
-Podporuje **slepice** na daleké hodnosti.
+Na poslední řadě se povýší na **slepici**.
 {{< /shogi-move >}}
 
-### Slepice · ?
+### Slepice · 🐔
 
 {{< shogi-move "gold" "Slepice · 🐔" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu, bokem nebo přímo dozadu.
+Táhne o jedno pole přímo vpřed, šikmo vpřed, do strany nebo přímo vzad.
 
-Slepice je povýšená holka.
+Slepice je povýšené kuře. Když ji soupeř sebere, dostane do ruky kuře.
 {{< /shogi-move >}}
 
-## Další informace
+## Další čtení
 
-[Pozadí a příklady na Wikipedii](https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi)
+[Informace o hře a příklady na Wikipedii](https://en.wikipedia.org/wiki/D%C5%8Dbutsu_sh%C5%8Dgi)

@@ -2,51 +2,50 @@
 title: "Tzaar"
 date: 2026-07-08
 weight: 350
-description: "GIFF Project hra o zachycení a posílení stohy."
+description: "Hra z projektu GIPF, ve které berete soupeřovy věže a posilujete vlastní."
 ---
 
-TZAAR je dvouplayerová abstraktní strategická hra od Kris Burm. Je součástí projektu GIFF.
+TZAAR je abstraktní strategická hra pro dva hráče. Jejím autorem je Kris Burm a patří do projektu GIPF.
 
-## kusy
+## Kameny
 
-Každý hráč má tři viditelné typy kusů:
+Každý hráč má tři druhy kamenů.
 
-| Typ | Počet |
+| Druh | Počet |
 | --- | --- |
 | Tzaar | 6 |
 | Tzarra | 9 |
-| Totte. | 15 |
+| Tott | 15 |
 
-Stacks mohou obsahovat jakoukoli směs typů, ale pouze horní část typu záleží na "musí držet všechny tři typy" pravidlo.
+Ve věži se mohou libovolně kombinovat různé druhy kamenů. Pro pravidlo, podle kterého musíte mít na desce viditelné všechny tři druhy, se však počítá jen vrchní kámen každé věže.
 
 ## Pravidla
 
-Little Golem používá náhodnou variantu nastavení. Bílá dělá první krok.
+Na Little Golemu se hraje s náhodným rozestavením. Začíná bílý.
 
-Prvním tahem hry je jeden dopad. Každý pozdější obrat má dva kroky:
+Úplně první tah se skládá z jediného braní. Každý další tah má dva kroky.
 
-1. První krok musí zachytit soupeře kus nebo zásobník.
-2. Druhý krok může opět zachytit, stohovat na jeden z vašich vlastních kusů nebo
-   stohy nebo průchody.
+1. Nejprve musíte vzít soupeřův kámen nebo věž.
+2. Poté můžete znovu brát, posílit vlastní kámen či věž nebo druhý krok vynechat.
 
-Všechen pohyb je v přímce podél deskové linie. Kousek nebo stoh se může pohybovat přes libovolný počet prázdných prostor, ale musí zastavit na prvním obsazeném prostoru v tomto směru. Nemůže skákat přes obsazený prostor.
+Kameny i věže se pohybují přímo po čarách na desce. Mohou přejít přes libovolný počet volných polí, ale musí se zastavit na prvním obsazeném poli v daném směru. Obsazené pole nelze přeskočit.
 
-Chcete-li zachytit, přesunout na soupeře stack. Stoh může zachytit pouze stoh stejné nebo nižší výšky. Zachycený zásobník je odstraněn a pohybující se zásobník udržuje svou výšku.
+Při braní se přesuňte na soupeřovu věž. Můžete vzít jen věž, která je stejně vysoká jako vaše nebo nižší. Soupeřovu věž odstraňte. Výška vaší věže se nemění.
 
-Chcete-li posílit, přesuňte se na jeden z vlastních stohů. Pohybující se stack je umístěn na vrcholu a výšky jsou přidány. Nesmíte posílit způsobem, který skrývá poslední viditelný kus jednoho z vašich tří typů.
+Při posílení přesuňte jednu svou věž na druhou. Přesouvaná věž se položí nahoru a výšky se sečtou. Posílením nesmíte zakrýt poslední viditelný kámen některého ze svých tří druhů.
 
 ## Vítězství
 
-Vyhrajete, pokud váš soupeř:
+Vyhráváte, jakmile nastane jedna z těchto situací.
 
-- nemá žádný viditelný kus jednoho ze tří typů
-- nemůže provést povinný dopad na začátku jejich natáčení
+- Soupeř už nemá na desce žádný viditelný kámen některého ze tří druhů.
+- Soupeř nemůže na začátku svého tahu provést povinné braní.
 
-## Varianta na Little Golem
+## Varianta na Little Golemu
 
-Little Golem podporuje `Random` nastavení.
+Little Golem nabízí náhodné rozestavení (`Random`).
 
 ## Odkazy
 
 - [TZAAR na Wikipedii](https://en.wikipedia.org/wiki/TZAAR)
-- [TZAAR na paluběGameGeek](https://boardgamegeek.com/boardgame/31999/tzaar)
+- [TZAAR na BoardGameGeeku](https://boardgamegeek.com/boardgame/31999/tzaar)

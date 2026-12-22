@@ -2,81 +2,72 @@
 title: "Dáma"
 date: 2021-07-26
 weight: 90
-description: "Klasická desková hra"
+description: "Klasická desková hra pro dva hráče."
 lastmod: 2026-10-30
 ---
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e5/Courbet_-_The_Draughts_Players%2C_1844.jpg)
-[Gustave Courbet](https://en.wikipedia.org/wiki/Gustave_Courbet) The Draughts Players 1844
+[Gustave Courbet](https://en.wikipedia.org/wiki/Gustave_Courbet) – Hráči dámy (The Draughts Players), 1844
 
-![Drahokamy v aplikaci Little Golem](/games/draughts-app.png)
+![Dáma v aplikaci Little Golem](/games/draughts-app.png)
 
 ## Varianty
 
-Na Malém Golemě se hraje několik variant.
+Na Little Golemu se hraje několik variant dámy.
 
-### English Draughts 
+### Anglická dáma
 
-Anglické průvany, také zvané dáma nebo rovnou dáma, se hrají na
-8x8 deska s 12 muži na stranu. Pouze tmavé čtverce jsou použity. Černé pohyby první na Little Golem.
+Anglická dáma, známá také jako checkers nebo straight checkers, se hraje na desce 8×8. Každý hráč má na začátku 12 kamenů. Hraje se pouze na tmavých polích. Na Little Golemu začíná černý.
 
-Muži pohybovat jeden čtverec diagonálně dopředu na prázdné náměstí. Muži zachytit skokem diagonálně dopředu přes sousední nepřátelský kus do prázdného náměstí za ním.Kings pohybovat jeden náměstí diagonálně v každém směru a zachytit jeden náměstí v libovolném úhlopříčce směru.
+Obyčejný kámen se posouvá o jedno pole šikmo vpřed na volné pole. Bere skokem šikmo vpřed přes sousední soupeřův kámen na volné pole bezprostředně za ním. Dáma se pohybuje o jedno pole šikmo kterýmkoli směrem a ve všech čtyřech směrech může také přeskakovat sousední soupeřovy kameny.
 
-Zachycení je povinné. Je-li k dispozici několik záběrů, Little Golem umožňuje jakékoliv zachycovací čára v anglických průvanech; pravidlo maximálního zachycení se na tuto variantu nevztahuje. Více skoků se provádí v jednom kroku, kdy stejný kus může pokračovat v zachycení.
+Braní je povinné. Máte-li na výběr více možností braní, můžete si v anglické dámě na Little Golemu zvolit kteroukoli z nich. Nemusíte zvolit tu, při které seberete nejvíce kamenů. Může-li stejný kámen po skoku pokračovat v braní, musí skákat dál v rámci téhož tahu.
 
-Muž, který dosáhne daleké řady je povýšen na krále. Hráč prohraje, když nemá žádný legální tah vlevo.
+Kámen, který dosáhne protější krajní řady, se promění v dámu. Hráč, který nemá žádný přípustný tah, prohrává.
 
-Pro English Draughts Championship turnaje na Little Golem, hry použít náhodné tři-pohybové otvory z oficiálních turnajů paluby. Ostatní turnaje a obyčejné hry používat GAYP, "Jděte, jak si přejete".
+V mistrovských turnajích v anglické dámě na Little Golemu se první tři tahy losují z oficiální turnajové sady zahájení. V ostatních turnajích a běžných partiích se hraje s volným zahájením (GAYP, „go as you please“).
 
 #### Odkazy
 
 - [Wikipedie](https://en.wikipedia.org/wiki/English_draughts)
-- [WCDF](https://wcdf.net/) - Světová dáma a Draughtsova federace
-- [Board Game Geek](https://boardgamegeek.com/boardgame/2083/checkers)
+- [WCDF](https://wcdf.net/) – World Checkers and Draughts Federation
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/2083/checkers)
 
-### Mezinárodní ponory
+### Mezinárodní dáma
 
-Mezinárodní draughts se hraje na desce 10x10 s 20 muži na straně. Pouze tmavé čtverce jsou použity. Bílé pohyby první na Little Golem.
+Mezinárodní dáma se hraje na desce 10×10 s 20 kameny na každé straně. Hraje se pouze na tmavých polích. Na Little Golemu začíná bílý.
 
-Muži pohybovat jeden čtverec diagonálně dopředu na prázdné náměstí. Muži zachytit diagonálně dopředu nebo dozadu skokem nad jedním sousedním nepřítelem kus na prázdné náměstí za ním.
+Obyčejný kámen se posouvá o jedno pole šikmo vpřed na volné pole. Bere šikmo vpřed i vzad skokem přes sousední soupeřův kámen na volné pole bezprostředně za ním.
 
-Králové jsou létající králové: pohybují jakoukoli vzdálenost diagonálně přes prázdné čtverce.
-Zachytí tím, že přeskočí jednoho nepřítele kus na diagonálu a přistání na každém prázdném náměstí za ním na stejné úhlopříčce.
+Dáma má dlouhý dosah. Po úhlopříčce se může posunout přes libovolný počet volných polí. Bere tak, že přeskočí jeden soupeřův kámen a dopadne na kterékoli volné pole za ním na téže úhlopříčce.
 
-Zachycení je povinné. Když je více než jeden dopadení je možné, Little Golem vyžaduje řádek, který zachytí maximální počet kusů. Muž podporuje, když dosáhne daleké řady. Hráč prohraje, když nemají žádný legální tah vlevo.
+Braní je povinné. Máte-li na výběr více možností, musíte na Little Golemu zvolit takovou, při které seberete největší možný počet kamenů. Kámen se na protější krajní řadě promění v dámu. Hráč, který nemá žádný přípustný tah, prohrává.
 
 #### Odkazy
 
 - [Wikipedie](https://en.wikipedia.org/wiki/International_draughts)
-- [Board Game Geek](https://boardgamegeek.com/boardgame/26952/international-checkers)
-- [FMJD](https://www.fmjd.org/) - Federace světových průvanů
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/26952/international-checkers)
+- [FMJD](https://www.fmjd.org/) – Světová federace dámy
 
 ### Dameo
 
-Dameo je abstraktní strategická desková hra pro dva hráče vynalezené Christianem Freelingem v roce 2000. Jedná se o variantu herních tahů (nebo dáma) a hraje se na 8×8 checkered gameboard.
+Dameo je abstraktní strategická desková hra pro dva hráče, kterou v roce 2000 vymyslel Christian Freeling. Jde o variantu dámy na šachovnici 8×8.
 
-Dameo se hraje na šachovnici 8×8 s 18 kusy na hráče. Každý hráč je uspořádán tak, aby spodní tři řádky, z pohledu hráče, jsou vyplněny od a1 do h1, b2 do g2, a c3 do f3, tvoří výrazný lichoběžník tvaru.
+Každý hráč má 18 kamenů rozmístěných do tvaru lichoběžníku ve třech nejbližších řadách. Z pohledu každého hráče jsou obsazena pole a1 až h1, b2 až g2 a c3 až f3.
 
-![dameo](https://upload.wikimedia.org/wikipedia/commons/a/a1/Dameo_init_config.PNG)
+![Výchozí postavení ve hře Dameo](https://upload.wikimedia.org/wikipedia/commons/a/a1/Dameo_init_config.PNG)
 
-- Bílé pohyby první na Malém Golemovi.
-- Muži jdou vpřed, buď rovně, nebo diagonálně dopředu.
-- Řada přilehlých přátelských mužů může provést lineární pohyb: zadní člověk se pohybuje
-  podél čáry k prvnímu prázdnému náměstí za přátelskou linií.
-- Zachycení jsou pouze ortogonální. Muž zachytí jeden čtverec dopředu, dozadu nebo
-  bokem skákání sousední nepřátelský kus.
-- Králové pohybovat jakoukoli vzdálenost v osmi směrech. Králové zachytit ortogonálně podle
-  Dlouhý skok přes jednoho nepřítele kousek na prázdné náměstí za ním.
-- Zachycení je povinné. Little Golem umožňuje jakýkoliv právní záznam v
-  Dameo; nefiltruje se do maximálního zachytávání stejným způsobem jako
-  Mezinárodní ponory.
-- Zachycené kusy jsou odstraněny na konci pohybu. Stejný nepřátelský kus může
-  nebýt zachycen dvakrát v jednom kroku.
-- Muž podporuje, když dosáhne daleké řady. Hráč prohraje, když nemá
-  zákonný tah vlevo.
+- Na Little Golemu začíná bílý.
+- Obyčejné kameny se pohybují přímo nebo šikmo vpřed.
+- Tvoří-li vlastní obyčejné kameny souvislou řadu, můžete zadní kámen přesunout ve směru této řady na první volné pole za ní.
+- Brát lze pouze vodorovně nebo svisle. Obyčejný kámen přeskočí sousední soupeřův kámen vpřed, vzad nebo do strany na volné pole bezprostředně za ním.
+- Dáma se pohybuje o libovolný počet polí v osmi směrech. Bere dlouhým skokem vodorovně nebo svisle přes jeden soupeřův kámen na volné pole za ním.
+- Braní je povinné. V Dameu na Little Golemu si můžete vybrat kteroukoli přípustnou posloupnost skoků. Pravidlo o maximálním počtu sebraných kamenů z mezinárodní dámy zde neplatí.
+- Sebrané kameny se odstraňují až na konci tahu. Tentýž soupeřův kámen nesmíte v jednom tahu sebrat dvakrát.
+- Kámen se na protější krajní řadě promění v dámu. Hráč, který nemá žádný přípustný tah, prohrává.
 
 #### Odkazy
 
 - [Wikipedie](https://en.wikipedia.org/wiki/International_draughts)
-- [Board Game Geek](https://boardgamegeek.com/boardgame/24698/dameo)
-- [Dameo on Mindsports](https://www.mindsports.nl/index.php/arena/dameo)
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/24698/dameo)
+- [Dameo na webu Mindsports](https://www.mindsports.nl/index.php/arena/dameo)

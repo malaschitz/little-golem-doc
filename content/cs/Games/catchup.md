@@ -2,43 +2,45 @@
 title: "Catchup"
 date: 2021-07-26
 weight: 40
-description: "Vynalezl Nick Bentley v roce 2010"
+description: "Hru vymyslel Nick Bentley v roce 2010."
 lastmod: 2026-10-30
 ---
 
-**Dohonění** je jednoduchá abstraktní hra s ďábelskou dynamikou. Cílem je mít největší skupinu kamenů na palubě, když deska je plná kamenů, ale jak se dostanete blíž k vítězství, váš soupeř dostane silnější. Zatímco většina kamenné výměny hry jsou o pozici, Catchup je o načasování, pozici a vzájemné hře mezi nimi.
+**Catchup** je jednoduchá abstraktní hra s ďábelským háčkem. Jakmile se deska zaplní, musíte na ní mít největší skupinu kamenů. Čím blíž jste ale k vítězství, tím víc možností dostává soupeř. Zatímco ve většině her s pokládáním kamenů záleží především na jejich rozmístění, v Catchupu je stejně důležité vystihnout správnou chvíli, kdy kámen na zvolené pole položit.
 
-### Definice:
+### Základní pojmy
 
-1. Skupina ? je sada spojených, stejně jako-barevné kameny na desce. Jeden kámen je také považován za skupinu.
+1. **Skupinu** tvoří vzájemně propojené kameny stejné barvy. Za skupinu se považuje i jediný kámen.
+2. **Skóre** odpovídá počtu kamenů ve vaší největší skupině. Oba hráči začínají se skóre 1.
 
-2. Skóre - vaše skóre je počet kamenů obsažených ve vaší největší skupině. Na začátku hry, oba hráči skóre jsou nastaveny na 1.
+### Pravidla
 
-### Pravidla:
+1. Jeden hráč má bílé kameny, druhý černé. Bílý zahájí hru položením jednoho kamene na libovolné volné pole.
+2. Na tahu je nyní černý a dál se hráči střídají. V každém tahu můžete položit jeden nebo dva kameny. Až tři kameny smíte položit tehdy, pokud se soupeřovo skóre v jeho posledním tahu zvýšilo a na začátku vašeho tahu je alespoň tak vysoké jako vaše.
+3. Pokud se vaše skóre změnilo, přesuňte po tahu svou figurku na odpovídající políčko bodovací stupnice.
+4. Hra končí zaplněním desky. Vítězí hráč s největší skupinou. Jsou-li největší skupiny obou hráčů stejně velké, porovnejte jejich druhé největší skupiny a tak dále, dokud nenajdete dvojici různých velikostí. Vyhrává hráč, kterému patří větší skupina z této dvojice.
 
-1. Jeden hráč vlastní bílé kameny a druhý vlastní černou. Začíná bílý umístěním 1 kámen na jakékoliv prázdné místo.
+## Varianty
 
-2. Od té doby, počínaje černou, hráči se střídají. Na vašem tahu, můžete umístit 1 nebo 2 kameny, nebo až do 3, pokud váš soupeř skóre zvýšil na jejich poslední zatáčce a je, na začátku svého tahu, větší než nebo rovná vašemu skóre.
+Na Little Golemu se hrají tři varianty, které se liší hrací deskou.
 
-3. Poté, co jste na řadě, pokud se vaše skóre změnilo, přesunout pěšce na odpovídající místo na bodovací trati.
-
-4. Hra končí, když deska je plná. Hráč s největší skupinou vyhrává. Pokud hráči jsou největší skupiny stejné velikosti, porovnejte své druhé největší skupiny, a tak dále, dokud nepřijdete na pár, který není ve stejné velikosti. Kdo vlastní větší ze dvou vyhraje.
-
-## Varianty Tři varianty s různými deskami se hrají na Little Golem.
 ### Standardní hra na desce velikosti 5
+
 ![](/games/catchup01.png)
 
-### Hra na náhodné desce
+### Hra na náhodně vygenerované desce
+
 ![](/games/catchup02.png)
 
 ### Hra na desce velikosti 7
+
 ![](/games/catchup03.png)
 
-## Dřívější hry
+## Starší partie
 
-Uložené hry označené **STANDARD** Ocenění dalšího hráče až do tří kamenů, kdy největší skupina na tabuli rostla, a jinak až dva po otevření. **RANDOM** zachovává svou původní vygenerovanou desku. Nové nabídky využívají výše uvedené varianty.
+V uložených partiích označených **STANDARD** mohl hráč po zahájení položit až tři kameny, pokud se v předchozím tahu zvětšila největší skupina na desce. Jinak mohl položit nejvýše dva. Partie označené **RANDOM** si zachovávají původní náhodně vygenerovanou desku. Pro nové nabídky platí výše uvedené varianty.
 
 ## Odkazy
 
-- [Článek Nicka Bentleyho](https://www.nickbentley.games/my-best-game-i-suspect-ketchup/) - pravidla, odkazy a materiály pro tisk a hru
-- [Board Game Geek](https://boardgamegeek.com/boardgame/68199/catchup)
+- [Článek Nicka Bentleyho](https://www.nickbentley.games/my-best-game-i-suspect-ketchup/) – pravidla, odkazy a podklady k vytištění hry
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/68199/catchup)

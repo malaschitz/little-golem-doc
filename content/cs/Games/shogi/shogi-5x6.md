@@ -1,65 +1,65 @@
 ---
 title: "Shogi 5×6"
 weight: 40
-description: "5 × 6 desk. Propagační zóna pokrývá nejdál dvě řady."
+description: "Deska 5×6. Zónu povýšení tvoří dvě nejvzdálenější řady."
 ---
 
-Každý hráč začíná jedním králem, dvěma zlatými, dvěma stříbrnými a třemi pěšáky na tabuli.
+Každý hráč má na začátku na desce krále, dva zlaté generály, dva stříbrné generály a tři pěšce.
 
-Sente se pohybuje první. Každá zatáčka, přesunout jeden kus nebo kapka jeden z ruky na prázdné náměstí. Šachmat vyhrává. Váš tah musí opustit svého krále v bezpečí. Little Golem kreslí hru na čtyřnásobné opakování. Chycení povýšený kus vrátí do své původní podobě ve vaší ruce.
+První tah má hráč označovaný jako sente. V každém tahu buď přesuňte jednu figuru na desce, nebo nasaďte jednu figuru z ruky na volné pole. Vyhráváte, když dáte soupeřovu králi mat. Váš vlastní král musí být po tahu v bezpečí. Když seberete povýšenou figuru, dostanete ji do ruky v původní podobě. Na Little Golemu končí partie při čtvrtém výskytu stejné pozice remízou.
 
-## Kapky a propagace
+## Nasazování a povyšování
 
-Pěšák kapka je nelegální na poslední hodnosti, na souboru obsahující jeden z vašich nepovzbuzených pěšců, nebo v případě, že pokles dává okamžité checkmate. Kousek může podporovat, když jeho pohyb začíná nebo končí v propagační zóně (nejdále dvě řady). Kapka umístí nepropagovaný kus.
+Pěšce nesmíte nasadit na poslední řadu ani do sloupce, ve kterém už máte nepovýšeného pěšce. Nasazením pěšce také nesmíte dát okamžitý mat. Figuru můžete povýšit, pokud její tah začíná nebo končí v zóně povýšení. Tu tvoří dvě nejvzdálenější řady. Figuru z ruky nasazujete vždy nepovýšenou.
 
-## Průvodce kusem
+## Přehled figur
 
-Kupředu je **nahoru** Temná dlaždice je počáteční čtverec. **tečka** označuje dosažitelný náměstí, **šipka** znamená jakoukoli vzdálenost na jasné čáře a **diamant** značky skok přes zásahové kusy. Snímky zastavit na prvním obsazeném náměstí. Můžete zachytit protichůdný kus tam.
+Na všech diagramech znamená pohyb **nahoru** tah vpřed. Tmavé pole je výchozí. **Tečka** označuje pole, na které lze táhnout, **šipka** pohyb na libovolnou vzdálenost po volné linii a **kosočtverec** skok přes mezilehlé figury. Při pohybu po přímce se figura musí zastavit nejpozději na prvním obsazeném poli. Stojí-li na něm soupeřova figura, můžete ji sebrat.
 
-### King · (K)
+### Král · 王 (K)
 
 {{< shogi-move "king" "Král · 王 (K)" >}}
-Kroky jeden čtverec v každém směru. Je to královský kus.
+Táhne o jedno pole kterýmkoli směrem. Je to královská figura.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Zlato obecné · ‹ (G)
+### Zlatý generál · 金 (G)
 
 {{< shogi-move "gold" "Zlatý generál · 金 (G)" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu, bokem nebo přímo dozadu.
+Táhne o jedno pole přímo vpřed, šikmo vpřed, do strany nebo přímo vzad.
 
-Nepropaguje.
+Nepovyšuje se.
 {{< /shogi-move >}}
 
-### Stříbrný obecný · chlorethyl (S)
+### Stříbrný generál · 銀 (S)
 
 {{< shogi-move "silver" "Stříbrný generál · 銀 (S)" >}}
-Kroky jeden čtverec rovně dopředu nebo podél jakékoli diagonální.
+Táhne o jedno pole přímo vpřed nebo kterýmkoli směrem po úhlopříčce.
 
-Podporuje **Podporované stříbro**.
+Po povýšení se pohybuje jako zlatý generál (viz **povýšený stříbrný generál**).
 {{< /shogi-move >}}
 
-### Pěšec · ? ? (P)
+### Pěšec · 歩 (P)
 
 {{< shogi-move "pawn" "Pěšec · 歩 (P)" >}}
-Kroky jedna čtverec rovně vpřed. Zachycuje stejně jako se pohybuje.
+Táhne o jedno pole přímo vpřed. Stejným způsobem i bere.
 
-Podporuje **Tokin**. Propagace je povinná na poslední pozici.
+Povyšuje se na **tokina**. Na poslední řadě je povýšení povinné.
 {{< /shogi-move >}}
 
-### Podporováno stříbro · xxxx (+S)
+### Povýšený stříbrný generál · 全 (+S)
 
-{{< shogi-move "gold" "Podporované stříbro · 全 (+S)" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu, bokem nebo přímo dozadu.
+{{< shogi-move "gold" "Povýšený stříbrný generál · 全 (+S)" >}}
+Táhne o jedno pole přímo vpřed, šikmo vpřed, do strany nebo přímo vzad.
 
-Při zachycení se vrací soupeři ruku jako **Stříbro obecné**.
+Když ho soupeř sebere, dostane do ruky **stříbrného generála**.
 {{< /shogi-move >}}
 
-### Tokin · ∞ (+P)
+### Tokin · と (+P)
 
 {{< shogi-move "gold" "Tokin · と (+P)" >}}
-Kroky jeden čtverec rovně vpřed, diagonálně dopředu, bokem nebo přímo dozadu.
+Táhne o jedno pole přímo vpřed, šikmo vpřed, do strany nebo přímo vzad.
 
-Při zachycení se vrací soupeři ruku jako **pěšák**.
+Když ho soupeř sebere, dostane do ruky **pěšce**.
 {{< /shogi-move >}}

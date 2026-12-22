@@ -2,75 +2,62 @@
 title: "Turnaje"
 linkTitle: "Turnaje"
 weight: 8
-description: "Popis turnaje"
+description: "Typy turnajů a jejich pravidla"
 lastmod: 2026-11-05
 ---
 
-Little Golem běží turnaje pro každou hru:
+Little Golem pořádá pro každou hru několik typů turnajů.
 
-* Mistrovství světa
-* [Liga rychlosti](speed-league/) (přichází)
+* Mistrovství
+* [Rychlá liga](speed-league/) (připravuje se)
 * Žebříček
 * Uživatelské turnaje
 
-Hráči mohou také použít Čekárna pro hodnocené příležitostné hry.
+V čekárně si také můžete najít soupeře pro hodnocenou partii mimo turnaj.
 
-Viz [časové kontroly a dovolená](/cs/time/). Speed League používá své vlastní rychlejší hodiny.
+Podívejte se na [časové limity a pravidla dovolené](/cs/time/). Rychlá liga má vlastní, kratší časový limit.
 
-## Mistrovství světa
+## Mistrovství
 
-Mistrovství je hlavní typ turnaje na LG.
-Hráči jsou rozděleni do skupin v každé lize.
-V první lize je jen jedna skupina.
-Ve druhé lize jsou dvě skupiny.
-Ve třetí lize jsou čtyři skupiny, a tak dále.
-Mistrovství se hraje jako dvojitý round-robin.
+Mistrovství je hlavním typem turnaje na Little Golemu. Hráči jsou v každé lize rozděleni do skupin. První liga má jedinou skupinu, druhá dvě, třetí čtyři a tak dále. Ve skupině hraje každý s každým dvakrát.
 
-Vítězem první ligy je šampion.
+Vítěz první ligy získává titul mistra.
 
-• **Top 2** hráči v každé skupině postupují do další vyšší ligy. 
-Hráči končí tak nízko jako **pátý** zůstat ve své současné lize.
+**První dva** hráči každé skupiny postupují do vyšší ligy. Hráči na třetím až **pátém místě** zůstávají ve své lize.
 
-Nový šampionát začíná pro každou variantu dvakrát ročně. [kalendář](calendar/) uvádí počáteční data pro každou variantu.
+Pro každou variantu začíná nové mistrovství dvakrát ročně. Termíny pro jednotlivé varianty najdete v [kalendáři](calendar/).
 
+## Rychlá liga
 
-## Liga rychlosti
+Rychlá liga je připravovaná pravidelná soutěž pro hráče, kteří chtějí táhnout častěji. Plánují se skupiny po pěti hráčích, ve kterých každý sehraje s každým soupeřem dvě partie. **Na začátku máte 72 hodin a po každém tahu získáte 24 hodin navíc, nejvýše však do 72 hodin.** Hraje se **bez dovolené**.
 
-Speed League je nadcházející opakující se soutěž pro hráče, kteří dávají přednost častější tahy. Plánovaný formát je pět hráčů skupin, se dvěma hrami proti každému soupeři, pomocí **72 hodiny + 24 hodin na otočku, limitováno 72 hodin**. **Žádná dovolená:** dovolená není prodloužení těchto hodin.
-Cílem prvního startu je **15 listopad 2026**.
-Viz [Liga rychlosti](speed-league/) pro návrh a podrobnosti, které mají být ještě oznámeny.
+Předběžným termínem zahájení je **15. listopad 2026**. Návrh pravidel a přehled dosud otevřených otázek najdete na stránce [Rychlá liga](speed-league/).
 
-## Žebříček 
+## Žebříček
 
-Každá hra má probíhající žebříček turnaj.
-Hráči jsou zařazeni do seznamu.
-Hráči mohou vyzvat soupeře až do CEIL(SQRT(pozice))) místa nad nimi.
-Příklad:
+V každé hře probíhá nepřetržitý žebříčkový turnaj. Podle svého pořadí můžete vyzvat soupeře, kteří jsou v žebříčku nad vámi. Největší přípustný rozdíl v pořadí získáte tak, že odmocníte číslo svého místa v žebříčku a výsledek zaokrouhlíte nahoru. Tabulka ukazuje příklady pro prvních deset míst.
 
-| Poloha | CEIL(SQRT(pozice))) | Může to být výzva |
+| Vaše místo | CEIL(SQRT(pozice)) | Koho můžete vyzvat |
 |----------|----------------------|---------------|
-|    1     |          -           |       -       |
-|    2     |          2           |       1       |
-|    3     |          2           |      1-2      |
-|    4     |          2           |      2-3      |
-|    5     |          3           |      2-4      |
-|    6     |          3           |      3-5      |
-|    7     |          3           |      4-6      |
-|    8     |          3           |      5-7      |
-|    9     |          3           |      6-8      |
-|    10    |          4           |      6-9      |
+| 1 | – | – |
+| 2 | 2 | 1 |
+| 3 | 2 | 1–2 |
+| 4 | 2 | 2–3 |
+| 5 | 3 | 2–4 |
+| 6 | 3 | 3–5 |
+| 7 | 3 | 4–6 |
+| 8 | 3 | 5–7 |
+| 9 | 3 | 6–8 |
+| 10 | 4 | 6–9 |
 
-Pokud vyzyvatel vyhraje hru, vyzyvatel předběhne soupeře.
-Každý hráč může vyzvat maximálně jednoho hráče a zároveň bránit dva hráče.
-Nový žebříček hra se stejným soupeřem je možné pouze 21 dní po jejich předchozí hře.
-Hra začíná okamžitě, když se hráč registruje pro turnaj.
-Hry jsou spuštěny automaticky.
-Hráči vždy vyzvou hráče v nejvyšší dostupné pozici.
+Pokud vyzyvatel zvítězí, posune se v žebříčku před poraženého soupeře. Současně můžete vyzvat nejvýše jednoho hráče a obhajovat své místo proti nejvýše dvěma vyzyvatelům. Novou žebříčkovou partii se stejným soupeřem můžete zahájit nejdříve 21 dní po předchozí vzájemné partii.
+
+První partie začne hned po přihlášení do turnaje. Partie se zahajují automaticky a výzva vždy směřuje k nejvýše postavenému dostupnému soupeři.
 
 ## Čekárna
 
-Čekárna se používá pro hodnocené příležitostné hry. Hra začíná, když jiný hráč přijímá otevřený požadavek.
+V čekárně se domlouvají hodnocené partie mimo turnaje. Partie začne, jakmile vaši otevřenou výzvu přijme jiný hráč.
 
 ## Uživatelské turnaje
 
-Hráči si mohou vytvořit vlastní round-robin turnaje.
+Hráči mohou zakládat vlastní turnaje systémem každý s každým.

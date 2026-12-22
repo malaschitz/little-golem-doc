@@ -2,41 +2,40 @@
 title: "Morelli"
 date: 2026-07-08
 weight: 220
-description: "Střed-závod abstraktní strategická hra."
+description: "Abstraktní strategická hra, ve které soupeříte o střed desky."
 ---
 
-Morelli je dvou hráč abstraktní strategická hra. Černý tahy první.
+Morelli je abstraktní strategická hra pro dva hráče. Začíná černý.
 
-## Rozestavení
+## Výchozí postavení
 
-Little Golem používá náhodné nastavení na hraně desky. Černé a bílé kameny jsou umístěny na párovaných protilehlých okrajových buněk. Centrum začíná prázdné a je klíčovým čtverec hry.
+Na Little Golemu se kameny náhodně rozmístí po okraji desky. Černé a bílé kameny se pokládají ve dvojicích na protilehlá krajní pole. Středové pole je na začátku prázdné a má pro hru zásadní význam.
 
 ## Pohyb
 
-Přesuňte jeden z vašich kamenů v přímé linii směrem ke středu. Pohyb může být ortogonální nebo diagonální a může překročit libovolný počet prázdných buněk, ale nemůže skákat přes kámen.
+Přesuňte jeden ze svých kamenů v přímé linii směrem ke středu. Můžete táhnout vodorovně, svisle nebo šikmo přes libovolný počet volných polí. Kameny přeskakovat nesmíte.
 
-Pohyb musí striktně snížit vzdálenost kamene od středu. Kámen se nemusí pohybovat na střed náměstí.
+Po tahu musí být kámen blíže ke středu než před tahem. Na samotné středové pole vstoupit nesmí.
 
-## Chycení
+## Obracení kamenů
 
-Po pohybu, protihráč kameny mohou být převedeny strážce zachytit. Pokud soupeř kámen je přilehlý k pohyblivému kameni a další buňka ve stejné linii obsahuje jeden z vašich kamenů, soupeř kámen se obrací na barvu.
-Tohle se kontroluje ve všech osmi směrech.
+Po tahu můžete změnit barvu soupeřových kamenů tak, že je sevřete mezi dva své kameny. Pokud vedle právě přesunutého kamene leží soupeřův kámen a hned za ním ve stejném směru další váš kámen, obrátí se soupeřův kámen na vaši barvu. Tato podmínka se kontroluje ve všech osmi směrech.
 
-## Morelliho náměstí
+## Morelliho čtverec
 
-Pokud pohybující se nebo přeměněný kámen dokončí čtyřnásobnou rotační sestavu kolem centra, centrum se stane vyznačeno pro tohoto hráče.
+Morelliho čtverec tvoří čtyři kameny téže barvy rozmístěné kolem středu desky tak, že po otočení o 90° zaujmou stejná čtyři pole. Pokud přesunutým nebo obráceným kamenem takový čtverec dokončíte, středové pole se označí vaší barvou.
 
-Hra končí, když hráč na pohyb nemá žádný legální tah. Hráč, který vlastní střed značky vyhrává. Pokud nikdo vlastní centrum, hra je losování.
+Hra končí, když hráč na tahu nemá žádný přípustný tah. Vyhrává ten, komu patří značka uprostřed desky. Pokud střed nikomu nepatří, hra končí remízou.
 
-## Varianty na Little Golem
+## Varianty na Little Golemu
 
-| Varianta | Hrací deska |
+| Varianta | Deska |
 | --- | --- |
-| Velikost 9 | 9x9 |
-| Velikost 11 | 11x11 |
-| Velikost 13 | 13x13 |
-| Velikost 31 | 31x31 |
+| Velikost 9 | 9×9 |
+| Velikost 11 | 11×11 |
+| Velikost 13 | 13×13 |
+| Velikost 31 | 31×31 |
 
 ## Odkazy
 
-- [Morelli na paluběGameGeek](https://boardgamegeek.com/boardgame/103830/morelli)
+- [Morelli na BoardGameGeeku](https://boardgamegeek.com/boardgame/103830/morelli)

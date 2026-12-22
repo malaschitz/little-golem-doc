@@ -2,22 +2,28 @@
 title: "Amazonky"
 date: 2021-07-26
 weight: 10
-description: "Hra Amazonek je dvou-player abstraktní strategie hra vynalezl v roce 1988 Walter Zamkauskas z Argentiny."
+description: "Abstraktní strategickou hru Amazonky pro dva hráče vymyslel v roce 1988 Argentinec Walter Zamkauskas."
 lastmod: 2026-10-30
 ---
-## Pravidla 
 
-White se pohybuje první, a hráči alternativní pohyby poté. Každý pohyb se skládá ze dvou částí. Za prvé, jeden se pohybuje jeden z vlastních Amazonky jeden nebo více prázdných čtverců v přímé linii (orthogonálně nebo diagonálně), přesně jako královna pohybuje v šachu; to nemusí překročit nebo vstoupit na náměstí obsazený amazonu buď barvy nebo šipky. Za druhé, po pohybu, Amazonka střílí šipku z jeho přistávací čtverec na jiné náměstí, pomocí jiné Queen-jako pohyb. Tento šíp může cestovat v jakémkoli ortogonální nebo diagonální směru (i pozpátku podél stejné cesty Amazon právě cestoval, do nebo přes počáteční náměstí, pokud je žádoucí). Šipka, jako amazon, nemůže přejít nebo vstoupit do náměstí, kde další šipka přistála nebo amazon obou barev stojanů.
+## Pravidla
+
+Začíná bílý, poté se hráči v tazích střídají. Každý tah má dvě části.
+
+1. Přesuňte jednu ze svých amazonek o jedno nebo více polí v přímé linii. Amazonka se pohybuje jako šachová dáma, tedy vodorovně, svisle nebo šikmo. Na pole obsazené šípem nebo amazonkou kterékoli barvy nesmí vstoupit ani přes ně přejít.
+2. Z nového pole vystřelte šíp na jiné pole. I šíp se pohybuje jako šachová dáma. Můžete jej vystřelit i zpět po dráze, kterou amazonka právě prošla, a zasáhnout tak její výchozí pole nebo je přeletět. Stejně jako amazonka nesmí ani šíp dopadnout na pole obsazené jiným šípem nebo amazonkou kterékoli barvy ani přes takové pole přeletět.
+
+Pole, na které šíp dopadne, se označí a po zbytek hry je nepoužitelné. Vítězí hráč, který jako poslední dokáže provést tah. Remíza není možná.
 
 ![](/games/amzn01.png)
 
 ## Varianty
 
-Dvě varianty se hrají na Little Golem: standardní hra a **Křížová varianta**, která používá jinou výchozí polohu.
+Na Little Golemu se hraje standardní hra a **křížová varianta**, která se liší výchozím postavením.
 
 ![](/games/amzn02.png)
 
 ## Odkazy
 
-- [Wikipedie](https://en.wikipedia.org/wiki/Game_of_the_Amazons) - Pravidla, historie
-- [Board Game Geek](https://boardgamegeek.com/boardgame/2125/amazons)
+- [Wikipedie](https://en.wikipedia.org/wiki/Game_of_the_Amazons) – pravidla a historie
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/2125/amazons)

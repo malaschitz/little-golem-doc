@@ -3,114 +3,111 @@ title: "Backgammon"
 date: 2026-10-19
 lastmod: 2026-10-30
 weight: 20
-description: "Pravidla, ovládání, počítačoví protivníci a herní analýza."
+description: "Pravidla, ovládání, počítačoví soupeři a analýza partií."
 ---
 
-Backgammon je závod pro dva hráče, kombinující dáma hrát s kostkami a v zápase, rozhodnutí o zdvojnásobení kostky. Classic Backgammon má dva hlavní formáty:
+V backgammonu dva hráči závodí, kdo jako první vyvede všechny své kameny z desky. O kolik polí se kameny mohou posunout, určují kostky. V zápasech hráči také rozhodují, kdy použít zdvojnásobovací kostku. Klasický backgammon má dva hlavní formáty.
 
-| Formát | Hrací deska | Třídění a zdvojnásobení |
+| Formát | Hrací deska | Bodování a zdvojnásobování |
 | --- | --- | --- |
-| Jedna hra | Zelený | Jedna hra, bez dvojnásobné kostky. První hráč, který snese všech patnáct dáma vyhrává. |
-| 7-bodová shoda | Oranžová | Sekvence her, dokud hráč nedosáhne alespoň sedm bodů, s dvojitou kostkou a Crawford pravidlo. |
+| Jedna partie | Zelená | Hraje se bez zdvojnásobovací kostky. Vyhrává ten, kdo jako první vyvede všech patnáct kamenů. |
+| Zápas do 7 bodů | Oranžová | Partie se hrají tak dlouho, dokud jeden z hráčů nezíská alespoň sedm bodů. Používá se zdvojnásobovací kostka a platí Crawfordovo pravidlo. |
 
-Oba formáty podporují počítačové soupeře a analýzu dokončených her.
+V obou formátech můžete hrát proti počítači a nechat si analyzovat dohrané partie.
 
-![Backgammon sedmibodová shoda s oběma barvami dámy a dvojnásobnou kostkou](/games/backgammon-board.png)
+![Zápas v backgammonu do sedmi bodů s kameny obou barev a zdvojnásobovací kostkou](/games/backgammon-board.png)
 
-*Sedmibodová shoda na oranžové desce.*
+*Zápas do sedmi bodů na oranžové desce. Zdvojnásobovací kostka právě ukazuje 2.*
 
-## Alternativní výchozí pozice
+## Jiná výchozí postavení
 
-V jediné hře nebo sedmibodový zápas si vyberte nastavení při tvorbě nabídky. Počítejte body z vlastní domácí desky.
+Při vytváření nabídky jedné partie i zápasu do sedmi bodů si můžete vybrat výchozí postavení. Pole číslujte od jedničky na své domácí desce.
 
-- **[Nackgammon předseda](https://nackbg.com/nackgammon/)**, navržen Nack Ballard, začíná se dvěma dámami každý na 24 a 23, čtyři na 13, tři na 8 a čtyři na 6. Máte čtyři dámy přinést z soupeřova domácí desku.
-- **Hypergammon** Začínáme pouze se třemi dámami na hráče, každý na 24, 23 a 22. Odneste všechny tři vyhrát hru.
+- **[Nackgammon](https://nackbg.com/nackgammon/)** navrhl Nack Ballard. Na polích 24 a 23 máte po dvou kamenech, na poli 13 čtyři, na poli 8 tři a na poli 6 čtyři. Ze soupeřovy domácí desky tak musíte dostat čtyři kameny.
+- V **Hypergammonu** začíná každý hráč s pouhými třemi kameny, po jednom na polích 24, 23 a 22. K vítězství je třeba vyvést všechny tři.
 
 ## Acey-Deucey
 
-![Acey-Deucey v Little Golem s patnácti dámami v každé rezervaci](/games/acey-deucey.png)
+![Acey-Deucey na Little Golemu s patnácti kameny v záloze každého hráče](/games/acey-deucey.png)
 
-Jedná se o jednobodovou hru bez dvojnásobné kostky. Oba hráči začínají se všemi 15 dámami v rezervě. Otevírací role rozhodne, kdo začne. Vítěz válí obě kostky znovu a může začít s dvojitými.
+Hraje se o jeden bod bez zdvojnásobovací kostky. Oba hráči začínají se všemi 15 kameny v záloze. Úvodní hod určí, kdo začne. Vítěz úvodního hodu hodí znovu oběma kostkami, takže mu hned v prvním tahu mohou padnout dvě stejná čísla.
 
-Zadejte šacher ze své rezervy, jak byste chtěli z baru. Můžete předem dámu již ve hře, zatímco některé jsou stále v rezervě. Šachovnice, která byla zasažena musí znovu vstoupit první.
+Kameny ze zálohy nasazujte stejně jako z přepážky. I když ještě máte některé kameny v záloze, můžete už posouvat kameny na desce. Vyhozený kámen však musíte vrátit do hry přednostně.
 
-Když hraješ **Obě části a součásti 2.12.2011**, vyberte si dvojitou . Například, vyberte dvojité čtyřky a hrát až čtyři tahy po čtyřech pips . Dokončit všechny čtyři rolovat znovu . Pokud můžete hrát pouze tři , vaše řada končí . První hráč, který snese všech 15 vítězství.
+Pokud zahrajete **obě čísla z hodu 2–1**, zvolte si libovolnou dvojici stejných čísel. Vyberete-li si například dvě čtyřky, můžete zahrát až čtyři posuny o čtyři pole. Podaří-li se vám zahrát všechny čtyři, házíte znovu. Můžete-li zahrát jen tři, váš tah končí. Vítězí ten, kdo jako první vyvede všech 15 kamenů.
 
-[Více o Acey-Deucey](https://en.wikipedia.org/wiki/Acey-deucey) · [Backgammon na paluběGameGeek](https://boardgamegeek.com/boardgame/2397/backgammon)
+[Více o Acey-Deucey](https://en.wikipedia.org/wiki/Acey-deucey) · [Backgammon na BoardGameGeeku](https://boardgamegeek.com/boardgame/2397/backgammon)
 
-## Přesun dámy v klasické Backgammon
+## Pohyb kamenů v klasickém backgammonu
 
-Každý hráč má patnáct dáma. Z pohledu tohoto hráče, začít se dvěma na bod 24, pět na 13, tři na 8 a pět na 6, pohybující se směrem k bodu 1.
-Každý hráč hodí jeden zemřít ke startu; vazby jsou převálcovány. Vyšší válec začíná pomocí obou kostek. Později zatáčí používat dvě kostky; dvojité umožňují čtyři pohyby.
+Každý hráč má patnáct kamenů. Ze svého pohledu začínáte se dvěma kameny na poli 24, pěti na poli 13, třemi na poli 8 a pěti na poli 6. Postupujete směrem k poli 1.
 
-Šachovnice může přistát na prázdném místě, přátelský bod nebo jediný protichůdný checker. Osamělý soupeř checker je hit do baru a musí znovu vstoupit, než ostatní dámy pohybovat. Dva nebo více protilehlé dámy blokovat bod.
-Použijte co nejvíce kostek, jak legálně je to možné. Pokud kostky ukazují různé hodnoty a pouze jeden může být použit, použijte vyšší, pokud je to možné. Odstavení začíná pouze tehdy, když všechny zbývající dámy jsou v domácí desce. Převýšený zemře může nést pouze checker nejvzdálenější od výjezdu. První hráč, který snese všechny dámy vyhrává.
+Na začátku hodí každý hráč jednou kostkou. Padnou-li stejná čísla, hod se opakuje. Začíná hráč, kterému padlo vyšší číslo, a použije výsledky obou kostek. V dalších tazích házíte dvěma kostkami. Padnou-li dvě stejná čísla, můžete se posunout celkem čtyřikrát.
 
-## Bodování zápasu a zdvojnásobení kostky
+Kámen můžete přesunout na prázdné pole, na pole obsazené vlastními kameny nebo na pole s jediným soupeřovým kamenem. Osamocený soupeřův kámen tím vyhodíte na přepážku (bar). Soupeř jej musí vrátit do hry dříve, než pohne ostatními kameny. Dva nebo více soupeřových kamenů pole blokují.
 
-V sedmibodovém zápase, obyčejná výhra skóre jeden bod, gammon dva (ztroskotanec nese žádný), a backgammon tři (také prohrávající checker na baru nebo ve vítězově domácí desce), vynásobené zdvojnásobením kostky.
-Před válcováním, hráč může nabídnout dvojnásobek, pokud je kostka soustředěná nebo vlastněna tímto hráčem. Přijetí zdvojnásobí svou hodnotu a dává vlastnictví přijímajícímu hráči. Odmítnutí ztratí hru v její předchozí hodnotě.
-Další dvojníky jsou zakázány, když současná kostka již zaručuje zápas s vítězem jedné hry.
-První hráč, který dosáhne alespoň sedm bodů vyhraje zápas.
+Musíte využít co nejvíce hozených čísel. Pokud padnou různá čísla a lze využít jen jedno z nich, musíte zahrát vyšší, je-li to možné. Kameny smíte začít vyvádět až ve chvíli, kdy máte všechny zbývající kameny na své domácí desce. Číslem vyšším, než je k vyvedení potřeba, smíte vyvést pouze kámen nejvzdálenější od východu. Vyhrává ten, kdo jako první vyvede všechny kameny.
+
+## Bodování zápasu a zdvojnásobovací kostka
+
+V zápase do sedmi bodů získáte za běžnou výhru jeden bod. Pokud soupeř nevyvedl ani jeden kámen, získáte dva body (gammon). Má-li navíc alespoň jeden kámen na přepážce nebo na vaší domácí desce, získáte tři body (backgammon). Počet bodů se násobí hodnotou zdvojnásobovací kostky.
+
+Před hodem můžete nabídnout zdvojnásobení, pokud je zdvojnásobovací kostka uprostřed nebo patří vám. Přijme-li soupeř nabídku, hodnota kostky se zdvojnásobí a kostka připadne soupeři. Pokud nabídku odmítne, prohrává partii za dosavadní hodnotu kostky.
+
+Další zdvojnásobení není možné, pokud už současná hodnota kostky stačí kterémukoli z hráčů k tomu, aby vítězstvím v této partii vyhrál celý zápas. Zápas vyhrává hráč, který jako první získá alespoň sedm bodů.
 
 ### Crawfordovo pravidlo
 
-Když jeden hráč první dosáhne šest bodů, další hra je hra Crawford: zdvojnásobení je zakázáno pouze pro tuto hru. Krychle se vrací v následujících hrách. Každá nová hra začíná s středovou kostkou hodnoty jedna. Little Golem nepoužívá Jacoby pravidlo, bobři nebo automatické dvojité.
+Jakmile některý z hráčů jako první dosáhne šesti bodů, následuje Crawfordova partie. Pouze v této partii je zdvojnásobování zakázáno. V dalších partiích se kostka opět používá. Na začátku každé nové partie leží uprostřed a má hodnotu jedna. Na Little Golemu neplatí Jacobyho pravidlo a nepoužívají se okamžitá opětovná zdvojnásobení (beaver) ani automatická zdvojnásobení.
 
-## Hrajeme na malém Golemovi
+## Jak hrát na Little Golemu
 
-### Rolling a výběr kostky objednávky
+### Hod a pořadí kostek
 
-Otevírací role je automatická. Při pozdějších zatáčkách se kostka automaticky hodí, když nemáte žádné právní rozhodnutí zdvojnásobení. Pokud můžete nabídnout dvojnásobek, vyberte si mezi kostkou a **Roll**, který se objeví na tabuli, kde kostky obvykle sedět.
+Úvodní hod proběhne automaticky. V dalších tazích se kostky hodí automaticky vždy, když nemůžete nabídnout zdvojnásobení. Pokud ho nabídnout můžete, vyberte buď zdvojnásobovací kostku, nebo tlačítko **Hodit kostkami**, které se objeví na desce tam, kde obvykle leží kostky.
 
-Nové role zobrazí vyšší zemřít jako první. Klepněte nebo klepněte na kostky pro výměnu jejich objednávky. Znovuotevření hry zachovává roli, která již byla provedena; to vám nedá další role nebo jinou příležitost zdvojnásobit před ní.
+Po hodu se jako první zobrazí kostka s vyšším číslem. Klepnutím na kostky jejich pořadí prohodíte. Když partii znovu otevřete, výsledek hodu zůstane stejný. Nemůžete házet znovu ani dodatečně nabídnout zdvojnásobení před tímto hodem.
 
-### Pohyb a posílání otoček
+### Příprava a odeslání tahu
 
-1. Klepněte na tlačítko nebo klepněte na některou z vašich dáma. Pohybuje se pomocí první dostupné zemřít
-   v zobrazeném pořadí, nebo druhý zemře, pokud první nemůže být legálně
-   použitý z tohoto bodu. Není nutné vybrat cíl.
-2. Pokračujte v pohybu, dokud nepoužijete všechny kostky, které mohou být legálně
-   hrano. Použité kostky vyblednout. Dvojitý poskytuje čtyři tahy.
-3. Použití **Vrátit tah** na tabuli k revizi neodeslat checker tah.
-4. Dokončený tah odešlete tlačítkem **Odeslat tah** pod hrou.
+1. Klepněte na jeden ze svých kamenů. Posune se podle první dostupné kostky v zobrazeném pořadí. Pokud ji z daného pole nelze použít, použije se druhá kostka. Cílové pole nemusíte vybírat.
+2. Pokračujte, dokud nevyužijete všechny kostky, které lze podle pravidel zahrát. Použité kostky vyblednou. Dvě stejná čísla umožňují čtyři posuny.
+3. Neodeslaný posun kamene můžete opravit tlačítkem **Zpět** na desce.
+4. Celý tah odešlete tlačítkem **Odeslat tah** pod deskou.
 
-Můžete také táhnout dámu do legálního cíle. Zadejte dámu z baru před přesunem jiných, při odjezdu můžete klepnout na šachovnici nebo ji přetáhněte do svého **Vypnout** tácek. Rozhraní vynucuje požadavek použít co nejvíce kostek, včetně pravidla vyšší-die. Pokud žádný checker může pohybovat, použijte **Poslat pohyb** předložit nucenou propustku.
+Kámen můžete také přetáhnout na povolené cílové pole. Nejprve vraťte do hry všechny kameny z přepážky, teprve poté táhněte ostatními. Při vyvádění na kámen klepněte nebo jej přetáhněte do své přihrádky **Venku**. Aplikace dohlíží na využití co největšího počtu kostek i na dodržení pravidla o vyšším čísle. Pokud nemůžete pohnout žádným kamenem, potvrďte povinné vynechání tahu tlačítkem **Odeslat tah**.
 
-Stěhování dáma na tabuli připravuje na řadu, neposílá každý jednotlivý checker přesunout na soupeře. Rolling je zaznamenán okamžitě.
+Přesouváním kamenů na desce si tah připravujete. Jednotlivé posuny se soupeři průběžně neodesílají. Hod kostkami se však zaznamená okamžitě.
 
-### Nabídka a reakce na dvojitou
+### Jak nabídnout zdvojnásobení a jak na nabídku odpovědět
 
-V 7-bod zápas, klikněte nebo klepněte na dvojnásobek kostky před válcováním připravit dvojité, pak stiskněte **Poslat pohyb**. Použití **Zrušit** zahodit neposlané rozhodnutí o krychle.
+V zápase do sedmi bodů připravíte nabídku zdvojnásobení klepnutím na zdvojnásobovací kostku před hodem. Poté stiskněte **Odeslat tah**. Neodeslané rozhodnutí můžete zrušit tlačítkem **Zrušit**.
 
-Když váš soupeř nabízí dvojitý, vyberte na palubě:
+Nabídne-li zdvojnásobení soupeř, vyberte na desce jednu z možností.
 
-- **Vezměte si**: přijmout novou hodnotu a převzít vlastnictví kostky.
-- **Drop**: Připusťte aktuální hru při předchozí hodnotě kostky.
+- **Přijmout** – souhlasíte s novou hodnotou a přebíráte kostku.
+- **Odmítnout** – vzdáváte aktuální partii za dosavadní hodnotu kostky.
 
-Potvrďte buď odpověď s **Poslat pohyb**. Po převzetí, hráč, který nabídl dvojitý pokračuje svůj obrat a role; přijímající hráč se okamžitě nepohybuje.
+Odpověď potvrďte tlačítkem **Odeslat tah**. Po přijetí nabídky pokračuje ve svém tahu hráč, který zdvojnásobení nabídl, a hází kostkami. Hráč, který nabídku přijal, tedy ještě není na tahu.
 
-Krychle začíná v centru. Po přijetí dvojité, se pohybuje na straně přijímajícího hráče, ukazující, kdo může nabídnout další dvojnásobek. Je soustředěný, zatímco nabídka čeká odpověď. Během hry Crawford nelze použít. Jednotlivé hry nezobrazují zdvojnásobení kostky.
+Na začátku leží kostka uprostřed. Po přijetí nabídky se přesune na stranu hráče, který ji přijal. Tím ukazuje, kdo může nabídnout další zdvojnásobení. Dokud nabídka čeká na odpověď, leží kostka uprostřed. V Crawfordově partii ji nelze použít. V samostatných partiích se zdvojnásobovací kostka nezobrazuje.
 
-## Hrát proti robotovi
+## Hra proti robotovi
 
-Little Golem nabízí pět úrovní počítače-oponent poháněných GNU Backgammon pro oba formáty. Přihlaste se, otevřete **Roboti**, vybrat **Backgammon**, vybrat formát a soupeře, pak vyberte **Hrát**.
+V obou formátech nabízí Little Golem pět úrovní počítačových soupeřů, kteří používají program GNU Backgammon. Přihlaste se, otevřete **Roboti**, vyberte **Backgammon**, zvolte formát a soupeře a stiskněte **Hrát**.
 
-Úroveň používá různé nastavení motoru. Hodnocení zobrazené na soupeřových karet jsou jejich aktuální Little Golem hodnocení, ne pevné Elo slibuje pro úroveň motoru. Bots dodržovat stejná pravidla jako lidské hráče, včetně krychle rozhodnutí v 7-bod zápas.
+Jednotlivé úrovně se liší nastavením programu. Na kartách soupeřů vidíte jejich aktuální rating na Little Golemu. Jednotlivým úrovním tedy není pevně přiřazena konkrétní hodnota Elo. Pro roboty platí stejná pravidla jako pro lidské hráče, včetně rozhodování o zdvojnásobení v zápase do sedmi bodů.
 
-## Analýza dokončené hry
+## Analýza dohrané partie
 
-GNU Backgammon analýza je k dispozici pro dokončení jednotlivých her a dokončena
-7-bod zápasy. Povolit čas pro zpracování po dokončení hry. Otevřít dokončenou hru vidět její hodnotící panel, nebo použití **Učení → Moje analýzy**
-najít hry, jejichž analýza je připravena. Pokud panel je skrytý, nechte celou obrazovku.
+Program GNU Backgammon dokáže analyzovat dohrané samostatné partie i dokončené zápasy do sedmi bodů. Zpracování po skončení hry chvíli trvá. Panel s hodnocením zobrazíte otevřením dohrané partie. Hry s hotovou analýzou najdete také v nabídce **Výuka → Moje analýzy**. Pokud panel nevidíte, ukončete zobrazení desky na celou obrazovku.
 
-Pro analyzované rozhodnutí můžete porovnat pohyb hraný s doporučeným tahem motoru a dalšími alternativami. Analýza shody také hodnotí rozhodnutí kostky: zda se otáčet nebo zdvojnásobit, a zda vzít nebo kapka.
+U každého analyzovaného rozhodnutí můžete porovnat zahraný tah s doporučením programu i dalšími možnostmi. U zápasů program hodnotí také rozhodnutí, zda hodit kostkami, nebo nabídnout zdvojnásobení a zda nabídku přijmout, nebo odmítnout.
 
-Hodnocení používá **šance vítězné utkání (MWC)**: odhadovaná pravděpodobnost vítězství. Pro jednu hru, to je šance na výhru této hry; pro 7-bodový zápas, to zahrnuje zápas skóre, kostka a Crawford stát.
-Graf ukazuje šanci hráče 1. Individuální porovnání rozhodnutí využít perspektivu hráče dělat toto rozhodnutí.
+Hodnocení udává odhadovanou **pravděpodobnost výhry v zápase (MWC)**. U samostatné partie jde o šanci vyhrát právě tuto partii. U zápasu do sedmi bodů se zohledňuje i průběžné skóre, stav zdvojnásobovací kostky a platnost Crawfordova pravidla. Graf ukazuje šanci hráče číslo 1. Jednotlivé možnosti se vždy porovnávají z pohledu hráče, který se rozhodoval.
 
-Ztráta rozhodnutí je vyjádřena v procentních bodech vzhledem k preferované volbě motoru ve stejné pozici, se stejnou kostkou. Změna grafu po role může také odrážet štěstí kostky, takže by neměla být automaticky čtena jako hrací chyba.
+Ztráta způsobená rozhodnutím se udává v procentních bodech oproti nejlepší volbě podle programu ve stejné pozici a při stejném hodu. Změnu grafu po hodu může způsobit i štěstí při házení kostkami, takže nemusí jít o chybu ve hře.
 
-• **Analýza** tlačítko otevře místní desku, kde můžete zkoumat pohyby. Nepožaduje ani nespustí hodnocení serveru GNU Backgammon.
+Tlačítkem **Analyzovat** otevřete místní desku, na které můžete zkoušet různé tahy. Tlačítko neodesílá požadavek na server ani na něm nespouští hodnocení programem GNU Backgammon.
 
-Odkaz na pravidla: [USBGF](https://usbgf.org/backgammon-basics-how-to-play/).
+Podrobná pravidla najdete na webu [USBGF](https://usbgf.org/backgammon-basics-how-to-play/).

@@ -2,85 +2,87 @@
 title: "Slither"
 date: 2021-07-26
 weight: 310
-description: "Dynamická hra pro připojení dvou hráčů od Coreyho L. Clarka, která má také pokročilou variantu."
+description: "Dynamická spojovací hra pro dva hráče od Coreyho L. Clarka. Existuje i varianta pro pokročilé."
 lastmod: 2026-10-30
 ---
 
-## Slither (od Corey L. Clark)
+## Slither (autor Corey L. Clark)
 
-Slither je dynamické připojení hra pro dva hráče, White a Black. Slither byl koncipován jako jednoduché řešení problému crosscuts nebo slepé uličky ve hře náměstí-board připojení. Pokročilý Slither byl navržen jako způsob, jak se vypořádat s některými problémy hry Slither na vysoké úrovni hry.
+Slither je dynamická spojovací hra pro dva hráče, bílého a černého. Vznikla jako jednoduché řešení problému křížení a patových situací ve spojovacích hrách na čtvercové desce. Varianta Advanced Slither řeší některé problémy, které se v původní hře projevovaly na nejvyšší úrovni.
 
-Žádná verze Slither nemůže skončit v remíze. Slither byl navržen **Corey L. Clark** v roce 2010 a později revidován jeho vynálezem **Advanced Slither** v roce 2018.
+Ani jedna verze nemůže skončit remízou. **Corey L. Clark** navrhl Slither v roce 2010 a v roce 2018 pravidla přepracoval do podoby **Advanced Slither**.
 
-Pro nového hráče, každá verze Slither otevře svět zmatených taktických a strategických možností, s minimální sadou pravidel.
+Obě verze mají jen několik pravidel, ale i začátečníkům nabízejí překvapivě mnoho taktických a strategických možností.
 
 ---
 
-Little Golem nabízí 9×9 a 13×13 desek. Stejný cíl připojení platí pro oba.
+Na Little Golemu se hraje na deskách 9 × 9 a 13 × 13. Cíl hry je v obou případech stejný.
 
 ## Pravidla
 
-### Materiály
+### Herní materiál
 
-Použijte čtvercovou desku a dodávku kamenů ve dvou barvách, s dostatkem kamenů pro každého hráče pokrýt polovinu desky. Můžete také najít něco k označení hrany hráče.
+Připravte si čtvercovou desku a kameny ve dvou barvách. Každý hráč by měl mít dost kamenů na pokrytí poloviny desky. Hodí se také označit, které strany desky komu patří.
 
 ### Cíl hry
 
-Cílem Slither je vytvořit nepřerušený ortogonální řetězec kusů spojující vaše označené hrany desky. Černá si klade za cíl spojit horní a dolní část a bílá se snaží propojit levé a pravé strany.
+Spojte své dvě strany desky nepřerušeným řetězcem vlastních kamenů. Kameny v řetězci musí sousedit vodorovně nebo svisle. Černý spojuje horní a dolní stranu, bílý levou a pravou.
 
-![fig 1. Příklad hry, kde White vyhrál](slither-win.svg)
+![Obr. 1. Příklad partie, ve které zvítězil bílý](slither-win.svg)
 
-### Hra
+### Průběh hry
 
-Hra se hraje na křižovatkách desky. Začneme s Blackem, na otočce, hráč musí umístit kámen své barvy na prázdné křižovatce desky.
+Hraje se na průsečících čar na desce. Začíná černý. V každém tahu musíte položit jeden kámen své barvy na volný průsečík.
 
-Hráč může také volitelně přesunout kámen své barvy, který je již na desce do ortogonálně nebo diagonálně přilehlé průsečíku. Tyto akce mohou být prováděny v jakémkoli pořadí, ale na konci zatáčky, všechny dva diagonálně přilehlé kameny barvy hráče musí být ortogonálně přilehlé k podobné-barevné běžné kámen.
+Navíc můžete jeden vlastní kámen, který už na desce leží, přesunout na sousední průsečík vodorovně, svisle nebo šikmo. Obě akce můžete provést v libovolném pořadí. Na konci tahu však pro každou dvojici vašich kamenů, které spolu sousedí šikmo, platí jedno omezení. Oba musí vodorovně nebo svisle sousedit s týmž třetím kamenem vaší barvy.
 
-![Obr. 2. Nelegální a právní pozice pro Blackův pohyb](slither-legal-shapes.svg)
+![Obr. 2. Nepřípustné a přípustné pozice po tahu černého](slither-legal-shapes.svg)
 
-#### Nucený průchod
+#### Povinné vynechání tahu
 
-V (spíše nepravděpodobné) případě, že hráč nemá žádný legální pohyb na své straně, musí projít jejich tah. Průchod je jinak přísně zakázáno.
+Ve vzácném případě, kdy nemáte žádný přípustný tah, musíte tah vynechat. Jinak je vynechání tahu zakázáno.
 
 ---
 
 ## Advanced Slither
 
-Sezónní hráči Slither nebo dokonce nováčci mohou chtít vyzkoušet pokročilou formu Slither, která přidává podmínku v kamenném pohybu. Tato forma hry oba přidává statičtější charakter hrát flexibilnější možná větší strategický rozsah a dodává mnoho taktické dynamiky chybí z originálu. Pokročilý Slither, stejně jako jeho předchůdce, nemůže skončit losováním.
+Zkušení hráči i nováčci mohou vyzkoušet pokročilou variantu, která přidává podmínku pro přesun kamene. Pozice jsou díky ní stálejší, což může dát větší prostor strategii. Zároveň vzniká mnoho nových taktických možností. Stejně jako původní hra nemůže ani Advanced Slither skončit remízou.
 
-### Dodatečná pravidla
+### Doplňující pravidla
 
-**Pohyb:**  
-V Advanced Slither, kameny musí být vždy přesunuty **předchozí** na umístění. Kámen se může pohybovat pouze tehdy, pokud před jeho pohybem, je ve skupině (orthogonally contiguous set) z kamenů skládajících se z barev obou hráčů.
+**Přesun kamene**
 
-![fig 3. Příklady mobilních a imobilních kamenů na Black's rund](slither-mobile-stones.svg)
+V Advanced Slither musíte případný přesun provést vždy **před položením** nového kamene. Přesunout smíte jen kámen, který už před přesunem patří do skupiny obsahující obě barvy. Skupinu tvoří kameny propojené vodorovně nebo svisle.
 
-**Pie Rule:**  
-Vzhledem ke svému prokázanému nedostatku účinnosti v klasickém Slither, *Pie Rule* se objeví zde. Toto pravidlo snižuje výhodu Black s extra kámen na desce. Na první otočce, White Player může rozhodnout hrát jako Černá místo toho, aby jejich vlastní pohyb pomocí bílých kusů.
+![Obr. 3. Příklady kamenů, které černý ve svém tahu smí a nesmí přesunout](slither-mobile-stones.svg)
+
+**Pravidlo výměny stran**
+
+Pravidlo výměny stran (*Pie Rule*) se v klasickém Slitheru neosvědčilo, proto se používá až v této variantě. Zmírňuje výhodu černého, který má na desce o kámen víc. Bílý se ve svém prvním tahu může místo hry bílými kameny rozhodnout, že bude dál hrát za černého.
 
 ---
 
 ## Strategie
 
-Dobrá strategie ve Slitheru je vytvořit flexibilní tvary pro sebe při využívání nepružných tvarů svého soupeře.
+Snažte se tvořit pružná seskupení kamenů a využívat toho, že soupeřovy kameny mají omezené možnosti pohybu.
 
-*Obr. 2* ukazuje některé příklady velmi nepružných tvarů pro Černou, které White využívá tím, že hrozí, že prořízne. Obecně platí, neflexibilita pochází z toho, že vaše kameny rozprostírá jeden průsečík. Kameny rytířský pohyb od sebe jsou velmi flexibilní kontrastem.
+Na *obr. 2* je několik příkladů, kdy bílý využívá nepružného uspořádání černých kamenů a hrozí, že mezi nimi prorazí. Možnosti pohybu obvykle omezíte tím, že mezi svými kameny necháte jeden volný průsečík. Velmi pružné jsou naopak dvojice kamenů vzdálené od sebe o skok šachového jezdce.
 
-Dobrá taktika ve Slither je rozdělit váš pohyb a umístění akce mezi dvě místa. Pokud můžete přesunout kámen nebo umístit kámen v pozici, kde to bude trvat jak umístění **a** pohyb vašeho soupeře proti němu, budete moci použít svůj druhý tah získat místní výhodu někde jinde.
+Vyplatí se přesouvat kámen v jedné části desky a pokládat nový v jiné. Zkuste kámen položit nebo přesunout tak, aby soupeř musel v odpovědi nový kámen položit **a zároveň** jiný přesunout. Druhou ze svých akcí pak můžete využít k získání místní převahy jinde.
 
-### Pokročilá strategie Slither
+### Strategie v Advanced Slither
 
-Pokud hrajete Advanced Slither, existují také strategické pojmy:
+V pokročilé variantě můžete využít i následující postup.
 
-- využívání kamenů váš soupeř nemůže dobře využít, a  
-- k nim připevnit velkou skupinu vlastních kamenů, aby ** aktivovaly * * tyto kameny, což umožňuje jejich pohyb v následných zatáčkách.
+- Najděte soupeřovy kameny, které soupeř nedokáže dobře využít.
+- Připojte k nim velkou skupinu svých kamenů. Tím vlastní kameny *„aktivujete“* a budete je moci v dalších tazích přesouvat.
 
-To je obzvláště efektivní, pokud můžete přišít tyto kameny dolů, takže nemohou deaktivovat vaše kameny tím, že se od nich vzdálí.
+Tato strategie je obzvlášť účinná, pokud soupeřovy kameny dokážete zablokovat. Soupeř se pak nemůže vzdálit a připravit vaše kameny o možnost pohybu.
 
 ---
 
 ## Odkazy
 
-- [Board Game Geek](https://boardgamegeek.com/boardgame/75957/slither)
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/75957/slither)
 
 © 2021 Corey Lapinas Clark

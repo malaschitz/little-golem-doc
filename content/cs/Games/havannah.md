@@ -5,29 +5,27 @@ weight: 170
 description: "Spojovací hra Christiana Freelinga."
 ---
 
-Havannah je dva hráči připojení hra hrál na šestiúhelníkové desce. Černá pohybuje první.
+Havannah je spojovací hra pro dva hráče na šestiúhelníkové desce. Začíná černý.
 
 ## Pravidla
 
-Hráči alternativní umístění jeden kámen své barvy na žádné prázdné buňky. Kameny se nepohybují a nejsou zachyceny.
+Hráči se střídají a v každém tahu položí jeden kámen své barvy na libovolné volné pole. Kameny se nepřesouvají ani neberou.
 
-Po Blackově prvním kroku, White může hrát směnu a převzít Blackovu první pozici.
+Po prvním tahu černého může bílý využít pravidlo výměny a převzít výchozí pozici černého.
 
 ## Vítězství
 
-Hráč vyhraje okamžitě tím, že vytvoří některou z těchto struktur s připojenými kameny své barvy:
+Jakmile ze vzájemně propojených kamenů své barvy vytvoříte kterýkoli z následujících útvarů, okamžitě vítězíte.
 
-- **Prsten**: smyčka, která obklopuje alespoň jednu buňku.
-  prázdné nebo obsazené.
-- **Most**: spojení mezi dvěma rohovými buňkami.
-- **Vidlice**: spojení mezi třemi stranami. Rohové buňky se nepočítají jako
-  boky pro účely vidličky.
+- **Kruh** je uzavřená smyčka kolem alespoň jednoho pole. Obklopené pole může být prázdné i obsazené.
+- **Most** spojuje kterákoli dvě rohová pole.
+- **Vidlice** spojuje kterékoli tři strany desky. Pro účely vidlice se rohová pole nepočítají k žádné straně.
 
-## Varianty na Little Golem
+## Varianty na Little Golemu
 
-Little Golem podporuje velikost desek 4 až 10.
+Na Little Golemu můžete hrát na deskách velikosti 4 až 10.
 
 ## Odkazy
 
 - [Havannah na Wikipedii](https://en.wikipedia.org/wiki/Havannah)
-- [Havannah on Mindsports](https://mindsports.nl/index.php/arena/havannah)
+- [Havannah na webu Mindsports](https://mindsports.nl/index.php/arena/havannah)

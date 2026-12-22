@@ -1,61 +1,61 @@
 ---
-title: "Lyngk"
+title: "LYNGK"
 date: 2026-07-08
 weight: 200
-description: "GIFF projekt stohování hry s barevnými nároky."
+description: "Hra z projektu GIPF, ve které stavíte sloupce kamenů a zabíráte si barvy."
 ---
 
-LYNGK je dvou hráč abstraktní strategie hra od Kris Burm. Little Golem hraje `Stack6` varianta.
+LYNGK je abstraktní strategická hra pro dva hráče od Krise Burma. Na Little Golemu se hraje varianta `Stack6`.
 
-## Rozestavení
+## Výchozí postavení
 
-Tabule je naplněna náhodným mixem barevných kamenů. Barvy jsou bílé, černé, červené, modré, zelené a šedé. Šedá je neutrální a nelze tvrdit,.
+Celá deska je zaplněná náhodně rozmístěnými kameny šesti barev. Kameny jsou bílé, černé, červené, modré, zelené a šedé. Šedá je neutrální a nelze si ji zabrat.
 
-White se pohybuje jako první.
+Začíná bílý.
 
-## Barevné tvrzení
+## Zabírání barev
 
-Během hry, každý hráč může nárokovat až dvě ne-šedé barvy. Barva může být nárokována pouze jedním hráčem.
+Každý hráč si během hry může zabrat až dvě barvy kromě šedé. Každá barva může patřit jen jednomu hráči.
 
-Barevné tvrzení je provedeno spolu s pohybem nebo průchodem. Jakmile si nárokujete barvu, stohy topped podle této barvy jsou vaše.
+Barvu si můžete zabrat současně s přesunem nebo s vynecháním tahu. Jakmile si barvu zaberete, patří vám všechny sloupce, které mají nahoře kámen této barvy.
 
 ## Pohyb
 
-Na otočku, přesunout jeden stoh v přímé linii podél deskové linie na první obsazený stack v tomto směru. Prázdné prostory mohou být překračovány; obsazené stohy nemusí být skákat.
+V každém tahu přesuňte jeden sloupec v přímé linii po čáře na desce k prvnímu dalšímu sloupci v daném směru. Volná pole můžete přejít, obsazená pole však nesmíte přeskočit.
 
-Můžete se pohybovat:
+Přesunout můžete dva druhy sloupců.
 
-- stoh navrch jedné z vašich barev.
-- stoh zakončený nevyzývanou nešedou barvou
+- Sloupce s horním kamenem jedné z barev, které jste si zabrali.
+- Sloupce s horním kamenem dosud nezabrané barvy s výjimkou šedé.
 
-Pohybující se stoh je umístěn na vrcholu cílového stacku.
+Přesouvaný sloupec položte na cílový sloupec.
 
-Kombinovaný stack nemusí obsahovat stejnou ne-šedou barvu dvakrát. Šedé kameny mohou opakovat. Na Little Golem, stoh může obsahovat maximálně šest kamenů.
+Ve spojeném sloupci se žádná barva kromě šedé nesmí opakovat. Šedých kamenů v něm může být více. Na Little Golemu smí mít sloupec nejvýše šest kamenů.
 
-Je-li pohybující se stack je neutrální, nemusí být přesunut na vyšší stack.
+Neutrální sloupec nesmíte přesunout na vyšší sloupec.
 
-Průchod je povolen pouze tehdy, není-li k dispozici žádný legální pohyb.
+Tah lze vynechat pouze tehdy, když nemáte žádný přípustný tah.
 
 ## Vítězství a bodování
 
-V roce `Stack6`, hráč vyhraje okamžitě vytvořením stohu šesti kamenů navrch jednou ze svých barev.
+Ve variantě `Stack6` okamžitě vítězíte, jakmile vytvoříte sloupec šesti kamenů, který má nahoře kámen jedné z vašich zabraných barev.
 
-Jakmile čtyři barvy byly uplatněny a ani jeden hráč nemá legální tah, hra je skórována stohy topped podle požadovaných barev. Taller stacks jsou cennější:
+Jakmile jsou zabrané čtyři barvy a ani jeden hráč už nemůže táhnout, spočítají se body. Každému hráči se započítají sloupce s kamenem některé z jeho barev nahoře. Vyšší sloupce mají větší hodnotu.
 
-| Výška | Body |
-| --- | --- |
+| Výška sloupce | Body |
+| --- | ---: |
 | 1 | 1 |
 | 2 | 10 |
 | 3 | 100 |
-| 4 | 1000 |
-| 5 | 10000 |
+| 4 | 1 000 |
+| 5 | 10 000 |
 
-Vyšší skóre vyhrává. Rovné skóre jsou losování.
+Vítězí hráč s vyšším počtem bodů. Při shodě končí hra remízou.
 
-## Varianta na Little Golem
+## Varianta na Little Golemu
 
-Podpora malého Golema `Stack6`.
+Little Golem podporuje variantu `Stack6`.
 
 ## Odkazy
 
-- [Board Game Geek](https://boardgamegeek.com/boardgame/217083/lyngk)
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/217083/lyngk)

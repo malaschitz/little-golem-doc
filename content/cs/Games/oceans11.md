@@ -1,57 +1,60 @@
 ---
-title: "Oceány 11"
+title: "Oceans 11"
 date: 2022-08-28
 weight: 230
-description: "Dvou-hráč hra pomocí pokerových rukou vynalezl Eliott Adkins."
+description: "Karetní hra pro dva hráče, ve které rozhodují pokerové kombinace. Autorem je Eliott Adkins."
 lastmod: 2026-10-30
 ---
-## Pravidla (od pagat.com)
 
-### Úvod Dvouhráč hra pomocí pokerových rukou.
-Místo sázení, hráči musí rozhodnout, jak nasadit své 54 karet vyhrát nejlepší z 11 pokerových rukou.
+## Pravidla (podle pagat.com)
 
-### Paluba
-Hra používá dva standardní mezinárodní 54 karet paluby (52 karet a 2 vtipy), jeden pro každého hráče.\
-Karty mají své obvyklé pořadí jako v Pokeru.
+### Úvod
 
-### Objekt hry Buď první hráč vyhrát 6 rukou pokeru.
+Ve hře Oceans 11 spolu dva hráči soupeří v pokeru. Místo sázení se rozhodují, jak nejlépe využít svých 54 karet, aby vyhráli většinu z 11 kol.
 
-### Hrát Chcete-li začít, každý hráč zamíchá své jednotlivé paluby, a otočí horní karty tváří nahoru.  
-Tyto karty tvoří začátek každého hráče pokerové ruky, a jsou porovnány.
+### Balíčky karet
 
-Pokaždé, když je karta odhalena, up-karty jsou ve srovnání s tím, který hráč má silnější pokerovou ruku.  
-Hráč se slabší rukou si musí vybrat mezi dvěma možnostmi:
+Každý hráč má vlastní standardní balíček 54 karet (52 karet a 2 žolíky). Karty mají stejné pořadí jako v pokeru.
 
-- Deal další kartu z jejich balíčku a přidejte ji do řady face-up karet před nimi, aby se pokusili zlepšit své pokerové ruky.
-- Přidej ruku k druhému hráči.
+### Cíl hry
 
-Pokud hráč rozdá jinou kartu, řádky up-karty jsou opět ve srovnání s tím, který hráč je slabší, a spodní ruka má opět stejné možnosti jako výše.  
-Pokud dva hráči mají stejně vysoké ruce, oba musí rozdávat další karty face-up.
+Jako první vyhrajte 6 kol.
 
-To pokračuje, dokud jeden z hráčů nepřipustí. 
-Všechny face-up karty jsou pak vyřazeny, a nebude znovu hrát. 
-Normální praxe je pro hráče, který vyhrál ruku (nepřipustil) umístit jednu z použitých karet kromě jejich šrotu hromadu, aby sledoval počet vyhraných rukou. 
-Každý hráč pak rozdá další kartu své paluby lícem nahoru a spustí další ruku.
+### Průběh hry
 
-Neexistuje žádný limit na počet karet hráče se slabší rukou může odhalit ve snaze vyhrát ruku, kromě toho, že hráč, který vyprší z karet je nucen přiznat, nemá žádné další karty k řešení.
+Oba hráči si zamíchají vlastní balíček a otočí vrchní kartu lícem nahoru. Tím každý založí svou řadu karet. Obě karty se porovnají.
 
-### Porovnání rukou Při porovnávání rukou, každý hráč dělá své nejlepší pět karet poker ruka z řady karet před nimi. 
-Pokud je méně než pět karet, ruka se řadí, jako by zbývající karty jsou bezcenné non-soutěžní karty bez hodnosti a žádný oblek.
+Po každém otočení karty se porovnají vyložené karty obou hráčů, aby se určilo, kdo má silnější pokerovou kombinaci. Hráč se slabší kombinací má dvě možnosti.
 
-### Konec hry První hráč vyhrát 6 rukou je vítězem hry. 
-Z toho vyplývá, že jakmile hráč je na 5 vítězstvích, jejich soupeř nemůže přijmout ruku brzy, pokud jim dojdou karty. Když hráč dojde z karet, jejich soupeř vyhraje současnou ruku a pak může vyhrát další ruce tím, že prostě hraje jednu kartu ze svého skladu, tak dlouho, jak jejich akcie trvá. Pokud oba hráči dojdou karty, hráč s nejvíce vyhrává je šampion.\
-Pokud vyhrají stejný počet rukou, hra je losování.
+- Otočí další kartu ze svého balíčku a přidá ji do své řady ve snaze vylepšit si kombinaci.
+- Vzdá kolo ve prospěch soupeře.
+
+Po otočení další karty se kombinace znovu porovnají a hráč se slabší kombinací má opět stejnou volbu. Pokud jsou obě kombinace stejně silné, musí oba hráči otočit po jedné další kartě.
+
+Takto se pokračuje, dokud jeden z hráčů kolo nevzdá. Všechny vyložené karty se pak odloží a do hry se už nevracejí. Vítěz kola si obvykle jednu z použitých karet odloží stranou, aby měl přehled o počtu vyhraných kol. Další kolo zahájí oba hráči otočením vrchní karty ze svého balíčku.
+
+Hráč se slabší kombinací může ve snaze vyhrát kolo otočit libovolný počet karet. Jakmile mu však karty dojdou a nemá už co otočit, musí kolo vzdát.
+
+### Porovnávání kombinací
+
+Každému hráči se počítá nejlepší pokerová kombinace, kterou lze sestavit z pěti karet v jeho řadě. Má-li jich méně než pět, hodnotí se kombinace tak, jako by chybějící karty neměly hodnotu ani barvu a s žádnou další kartou netvořily kombinaci.
+
+### Konec hry
+
+Vyhrává ten, kdo jako první vyhraje 6 kol. Jakmile tedy jeden z hráčů získá páté vítězství, jeho soupeř už nesmí kolo předčasně vzdát, ledaže mu dojdou karty.
+
+Když hráči dojdou karty, soupeř vyhrává právě hrané kolo. Dokud má v balíčku karty, stačí mu k vítězství v každém dalším kole otočit jedinou kartu. Pokud karty dojdou oběma hráčům, vítězí ten, kdo vyhrál více kol. Při shodném počtu vítězství končí hra remízou.
 
 ## Varianty
 
-Na LittleGolemu se základní varianta hraje se 2 divokými kartami (jokery). Další možné varianty jsou:
-- hrát bez divokých karet (52 karet paluba)
-- dvojky jsou také divoké karty
-- hrát s 65 kartami (5 obleky) pro 13 rukou místo 11
-- mini verze, ve které každý hráč má polovinu paluby (26 karet) pro 5 rukou, nebo 27 karet s jedním žolíkem na palubě.
+V základní variantě na Little Golemu mohou 2 žolíci nahradit libovolnou kartu. Hrát lze i v dalších variantách.
+
+- Bez žolíků, s balíčkem 52 karet.
+- S dvojkami, které také slouží jako žolíci.
+- S 65 kartami v 5 barvách na 13 kol místo 11.
+- V miniverzi na 5 kol má každý hráč polovinu balíčku (26 karet), případně 27 karet včetně jednoho žolíka.
 
 ## Odkazy
 
-- [Pagat](https://www.pagat.com/invented/oceans11.html) - Pravidla, informace
-- [Board Game Geek](https://boardgamegeek.com/boardgame/348352/oceans-eleven)
-
+- [Pagat](https://www.pagat.com/invented/oceans11.html) – pravidla a další informace
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/348352/oceans-eleven)

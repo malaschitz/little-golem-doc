@@ -1,38 +1,38 @@
 ---
-title: "Dýňový rummy"
+title: "Tile Rummy"
 weight: 338
-description: "Vybudovat běhy a skupiny, otevřít s 30 body a přeskupit tabulku vyprázdnit regál."
+description: "Skládejte postupky a skupiny, poprvé vyložte alespoň 30 bodů a přeskupujte kameny na stole, dokud nevyprázdníte stojánek."
 ---
 
-Dva nebo čtyři hráči soutěžit individuálně o jednu dohodu. Každý začíná se 14 dlaždic. Sada obsahuje dvě kopie každého čísla od 1 do 13 ve čtyřech barvách, plus dva žolíky. Zbývající dlaždice tvoří skladem.
+Dva nebo čtyři hráči hrají každý za sebe na jedno rozdání. Každý dostane 14 kamenů. Sada obsahuje čísla od 1 do 13 ve čtyřech barvách, každé číslo v každé barvě dvakrát, a dva žolíky. Zbývající kameny tvoří zásobu na dobírání.
 
-## Tvoje první hra
+## První vyložení
 
-Použití **Nová sada** položit jednu nebo více kombinací z vašeho regálu v hodnotě alespoň **30 body ve stejném pořadí**. Každé číslo se počítá v nominální hodnotě. Vtipálek bere hodnotu dlaždice, kterou představuje.
+Pomocí volby **Nová sada** vyložte ze svého stojánku jednu nebo více kombinací v celkové hodnotě alespoň **30 bodů v jediném tahu**. Každé číslo má svou číselnou hodnotu. Žolík má hodnotu kamene, který nahrazuje.
 
-- A **spustit** obsahuje nejméně tři po sobě jdoucí čísla v jedné barvě. A 1 přichází před 2. Běh se zastaví na 13.
-- A **skupina** obsahuje tři nebo čtyři kopie stejného čísla v různých barvách.
+- **Postupku** tvoří alespoň tři po sobě jdoucí čísla stejné barvy. Jednička patří před dvojku a nejvyšší možné číslo je 13.
+- **Skupinu** tvoří tři nebo čtyři kameny se stejným číslem v různých barvách.
 
-Například modrá 90.01.2011 se otevírá přesně s 30 body. Tři různé barvy 8s dávají 24, takže budete potřebovat další kombinaci z vašeho regálu otevřít s nimi.
+Například modrá postupka 9–10–11 dá přesně 30 bodů a k prvnímu vyložení stačí. Tři osmičky různých barev dají jen 24 bodů, takže byste k nim museli ze stojánku vyložit ještě další kombinaci.
 
-## Použití stolu
+## Hra s vyloženými kameny
 
-Od další zatáčky můžete rozšířit, rozdělit nebo kombinovat sady. Zahrajte si alespoň jednu dlaždici ze svého stojanu a nechte každou dlaždici již na stole v platné kombinaci. Pokud uvolníte žolík, použijte ji v nové kombinaci na tomto otočení.
+Od svého příštího tahu můžete sady na stole rozšiřovat, rozdělovat i spojovat. Musíte přitom přidat alespoň jeden kámen ze svého stojánku. Na konci tahu musí být každý kámen na stole součástí platné kombinace. Pokud uvolníte žolíka, musíte ho ještě v témže tahu použít v nové kombinaci.
 
-![Čtyři hráči Tile Rummy pozice s osmi sadami, deset dlaždic ve vašem regálu a 32 na skladě](/games/tile-rummy.png)
+![Partie Tile Rummy pro čtyři hráče s osmi sadami na stole, deseti kameny na stojánku a 32 kameny v zásobě](/games/tile-rummy.png)
 
-*Pokud jste již otevřeli, vložte červenou 4 před červenou 5.12.2016/1997/1998 a modrou 4 před modrou 5.6.2016/1997. Můžete také přidat černou 1 do skupiny tří 1s. Tvary pod čísly pomáhají rozlišit barvy.*
+*Pokud už máte první vyložení za sebou, přidejte červenou 4 před červenou postupku 5–6–7–8 a modrou 4 před modrou postupku 5–6–7. Ke skupině tří jedniček můžete přidat také černou 1. Tvary pod čísly pomáhají rozlišit barvy.*
 
-Vybrat **Remíza** Chcete-li vzít jednu dlaždici a ukončit svou řadu. Jakmile je sklad prázdný, hrát, pokud můžete. Pass pouze tehdy, když nemáte žádnou právní hru.
+Volbou **Dobrat** si vezmete jeden kámen a ukončíte tah. Jakmile zásoba dojde, musíte hrát, pokud můžete. Tah vynechte pouze tehdy, když nemáte žádný přípustný tah.
 
-## Dokončuji dohodu.
+## Konec rozdání
 
-Vyprázdněte svůj stojan vyhrát. Každý soupeř ztratí hodnotu svých zbývajících dlaždic a vítěz získá součet těchto ztrát. Žolík zůstal na rack náklady **30 body**.
+Vyhrává ten, kdo jako první vyprázdní stojánek. Každému soupeři se odečte hodnota zbývajících kamenů a vítěz získá součet těchto ztrát. Za žolíka, který zůstane na stojánku, se odečítá **30 bodů**.
 
-Pokud je každý blokován, vyhrává nejnižší rack. Každý jiný hráč ztrácí rozdíl mezi jejich celkový a nejnižší součet. Svázaný vítězi sdílet první místo a rozdělit body.
+Pokud už nikdo nemůže hrát, vyhrává hráč s nejnižším součtem hodnot na stojánku. Ostatní ztratí tolik bodů, kolik činí rozdíl mezi jejich součtem a nejnižším součtem. Při shodě na prvním místě se vítězové o prvenství i body podělí.
 
 ## Další informace
 
-Tile Rummy následuje dlaždice hra vyvinutá [Ephraim Hertzano](https://en.wikipedia.org/wiki/Ephraim_Hertzano). Přečti si: [historie Rummikubu](https://rummikub.com/history/) nebo prozkoumávat [Wikipedie](https://en.wikipedia.org/wiki/Rummikub) a [BoardGameGeek](https://boardgamegeek.com/boardgame/811/rummikub).
+Tile Rummy vychází ze hry, kterou vytvořil [Ephraim Hertzano](https://en.wikipedia.org/wiki/Ephraim_Hertzano). Přečtěte si [historii Rummikubu](https://rummikub.com/history/) nebo navštivte [Wikipedii](https://en.wikipedia.org/wiki/Rummikub) a [BoardGameGeek](https://boardgamegeek.com/boardgame/811/rummikub).
 
-[Zahrajte Tile Rummy na malém Golem](https://www.littlegolem.net/web/catalogue/tilerummy)
+[Zahrajte si Tile Rummy na Little Golemu](https://www.littlegolem.net/web/catalogue/tilerummy)

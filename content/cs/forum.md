@@ -2,12 +2,12 @@
 title: "Fórum"
 date: 2021-07-19
 weight: 10
-description: "Fórum o malém Golemovi"
+description: "Diskusní fórum na Little Golemu"
 lastmod: 2026-10-30
 ---
 
-Diskusní fórum je rozděleno do obecné sekce a samostatných fór pro jednotlivé hry.
+Diskusní fórum se dělí na obecnou část a samostatná fóra pro jednotlivé hry.
 
-Hry specifické fóra jsou užitečné pro pravidla otázky, diskuse turnajů a zpětnou vazbu varianty. Obecné fórum se používá pro celostránková témata.
+Na fórech jednotlivých her se můžete ptát na pravidla, diskutovat o turnajích a psát připomínky k variantám. Do obecné části patří témata, která se týkají celého webu.
 
-Posty mohou používat základní **Markdown** Syntaxe. Krátký odkaz na syntaxi je k dispozici v [Markdown Guide](https://www.markdownguide.org/basic-syntax/).
+V příspěvcích můžete používat základní formátování v jazyce **Markdown**. Stručný přehled zápisu najdete v příručce [Markdown Guide](https://www.markdownguide.org/basic-syntax/).

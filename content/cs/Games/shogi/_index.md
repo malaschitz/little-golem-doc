@@ -1,7 +1,7 @@
 ---
 title: "Shogi"
 weight: 290
-description: "Japonské šachy a jeho varianty na Little Golem."
+description: "Japonské šachy a jejich varianty na Little Golemu."
 ---
 
-Vyberte si variantu pro své nastavení, propagační pravidla a ilustrovaný kus průvodce. Královský kousek je král ve standardním Shogi, fénix v Tori Shogi a lev v Animal Shogi. V Chu Shogi, povýšený opilý slon se stává druhým královským dílem, a zachycené kousky nechat hrát trvale.
+Vyberte si variantu šógi. U každé najdete výchozí postavení, pravidla povyšování a ilustrovaný přehled figur. Ve standardních šógi je královskou figurou král, v Tori Shogi fénix a v Animal Shogi lev. V Chu Shogi se povýšením opilého slona získává druhá královská figura a sebrané figury se už do hry nevracejí.

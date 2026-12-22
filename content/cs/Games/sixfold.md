@@ -2,68 +2,62 @@
 title: "Sixfold"
 date: 2026-03-20
 weight: 300
-description: "Dvou-hráč abstraktní hra na 36 aktivních buněk se šesti barvami, šest tvarů, a náhodně vybrané uspořádání desky."
+description: "Abstraktní hra pro dva hráče se šesti barvami a šesti tvary na náhodně vybrané desce s 36 hracími poli."
 ---
 
-## Šestkrát.
+## Sixfold
 
-Sixfold je dvou-player abstraktní připojení a seskupování hra hraná na přesně 36 aktivních buněk.
-Ve hře je 36 unikátních kamenů, každý tvořený jednou ze 6 barev a jedním z 6 tvarů.
+V této abstraktní hře pro dva hráče spojujete kameny do skupin na desce s přesně 36 hracími poli. Každý z 36 kamenů představuje jedinečnou kombinaci jedné ze šesti barev a jednoho ze šesti tvarů.
 
 ![](/games/sixfold01.png)
 
-Tyto dvě role jsou:
+Hráči si rozdělí dvě role.
 
-- `Shapes`
-- `Colors`
+- Tvary (`Shapes`)
+- Barvy (`Colors`)
 
-The Shapes player se pohybuje první.
+Začíná hráč, který hraje za tvary.
 
-## Otočit strukturu
+## Průběh tahu
 
-Na začátku hry je deska prázdná a 6 náhodných kamenů je odhaleno v nabídce.
+Na začátku hry je deska prázdná a v nabídce je odkryto šest náhodných kamenů.
 
-Na každém kroku hráč:
+1. Nejprve můžete jeden kámen na desce přesunout v přímém směru podle tvaru desky.
+2. Poté musíte na volné hrací pole položit jeden kámen z nabídky.
 
-1. může volitelně přesunout jeden kámen již na desce v přímce podél aktuální geometrie desky
-2. musí jeden z nabízených kamenů umístit do prázdné aktivní buňky
+Po každém položení se nabídka doplní na šest kamenů, dokud zásoba kamenů nedojde.
 
-Po umístění je nabídka znovu naplněna na 6 kamenů, dokud není vyčerpána sekvence losování.
+## Náhodný výběr desky
 
-## Náhodné uspořádání tabule
+Tvar desky se vybírá náhodně při přípravě hry. Jednotlivé tvary se samostatně jako varianty nevybírají.
 
-Rozložení desky není samostatná varianta.
-Je vybrána náhodně jako součást tahu nastavení.
+V každé partii se použije jedna ze čtyř desek.
 
-Každé šestinásobné náhodné nastavení používá jeden z těchto 4 rozložení:
+- Čtverec (`Square`) má rozměry 6 × 6 polí.
+- Šestiúhelník (`Hex`) má šest směrů sousedství a chybí v něm středové pole.
+- Kříž (`Cross`) vznikne z desky 7 × 7 odstraněním tří polí v každém rohu a jednoho pole uprostřed.
+- Trojúhelník (`Triangle`) tvoří šestiúhelníková pole uspořádaná do rovnoramenného trojúhelníku o straně 8 polí, podobně jako ve hře WYPS.
 
-- `Square`: 6x6 deska
-- `Hex`: hex-styl adjacency v 6 směrech, se střed buňky odstraněny
-- `Cross`: 7x7 deska s rohové triády odstraněny a střed buňky odstraněny
-- `Triangle`: trojúhelníková deska na bázi hexagonu s boční délkou 8, podobně jako desky trojúhelníku WYPS
-
-Všechny čtyři rozvržení obsahují přesně 36 aktivních buněk.
+Na všech čtyřech deskách je přesně 36 hracích polí.
 
 ## Pohyb
 
-Pokud se hráč rozhodne přesunout kámen před umístěním, kámen se pohybuje rovně až do zablokování:
+Pokud se před položením nového kamene rozhodnete přesunout kámen na desce, posuňte ho v přímém směru co nejdál. Zastaví ho až jedna z těchto překážek.
 
-- hrana desky
-- neaktivní buňka
-- další kámen.
+- Okraj desky
+- Nehratelné pole
+- Jiný kámen
 
-Na čtvercové a příčné desky pohyb používá 4 ortogonální směry.
+Na čtvercové desce a na kříži se lze pohybovat ve čtyřech směrech, tedy vodorovně a svisle.
 
-Na hex a trojúhelníkových deskách, pohyb používá 6 hex-styl směru.
+Na šestiúhelníkové a trojúhelníkové desce se lze pohybovat v šesti směrech podle šestiúhelníkové sítě.
 
 ## Bodování
 
-Scoring je hodnocen po umístění posledního kamene.
+Po položení posledního kamene se spočítají body.
 
-Tvary a barvy skóre nezávisle.
-Pro každou připojenou skupinu velikostí `N`, skóre je:
+Jeden hráč boduje za skupiny stejného tvaru, druhý za skupiny stejné barvy. Za každou souvislou skupinu `N` kamenů získá hráč tento počet bodů.
 
 `N * (N - 1) / 2`
 
-Hráč s vyšším celkovým skóre vyhrává.
-Pokud jsou obě součty stejné, hra je losování.
+Vyhrává hráč s vyšším celkovým skóre. Při rovnosti bodů končí hra remízou.

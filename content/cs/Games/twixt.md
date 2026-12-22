@@ -2,49 +2,48 @@
 title: "Twixt"
 date: 2026-07-08
 weight: 340
-description: "Spojení od Alexe Randolpha."
+description: "Spojovací hra od Alexe Randolpha."
 ---
 
-Twixt je dva hráči připojení hra. Na Little Golem se hraje jako Twixt PP.
+Twixt je spojovací hra pro dva hráče. Na Little Golemu se hraje ve variantě Twixt PP.
 
-## Cíl
+## Cíl hry
 
-Bílá se snaží spojit horní a spodní strany desky. Černá se snaží připojit levé a pravé strany.
+Bílý se snaží spojit horní a dolní stranu desky. Černý spojuje levou a pravou stranu.
 
-První hráč, který vytvoří řetězec svých vlastních propojených kolíků mezi oběma stranami, vyhrává.
+Vyhrává ten, kdo jako první propojí své dvě strany nepřerušeným řetězcem vlastních kolíků.
 
 ## Pravidla
 
-White se pohybuje první. Na otočku, umístit jeden kolík vaší barvy na prázdné díře.
+Začíná bílý. V každém tahu zasuňte jeden kolík své barvy do volného otvoru.
 
-Nesmíte umístit kolík:
+Kolík nesmíte umístit na žádné z těchto míst.
 
-- na rohu
-- na oponentových hraničních řadách
-- na okupované díře
+- Do rohu desky
+- Do krajních řad soupeře
+- Do obsazeného otvoru
 
-Po umístění kolíku, Little Golem automaticky vytvoří odkazy z tohoto kolíku na přátelské kolíky rytířův přesun pryč, pokud nový odkaz nepřejde soupeř odkaz.
+Little Golem automaticky spojí nový kolík s vašimi kolíky, které jsou od něj vzdálené o skok šachového jezdce. Spoj vznikne pouze tehdy, když nekříží žádný soupeřův spoj.
 
-Spojka spojuje dva přátelské kolíky oddělené dvěma otvory v jednom směru a jednu otvor v kolmém směru. Odkazy tvoří připojení síť používanou pro výhru.
+Spoj tedy propojuje dva vlastní kolíky vzdálené o dva otvory v jednom směru a o jeden otvor ve směru kolmém. Spoje tvoří síť, podle níž se určuje vítězství.
 
-Můžete odstranit své vlastní odkazy jako součást stěhování do vaší sítě. Nesmíte odstranit protivníky odkazy.
+Ve svém tahu můžete vlastní spoje odstranit a síť tak upravit. Soupeřovy spoje odstraňovat nesmíte.
 
-## Přepnout pohyb
+## Výměna stran
 
-Po prvním kroku White, Black může hrát swapový pohyb. Pokud černé swapy, otvírací kolík se zrcadlí přes hlavní diagonálu a stává Černý kolík.
-White pak jde dál.
+Po prvním tahu bílého může černý zvolit výměnu stran. Úvodní kolík se pak zrcadlově přesune podle hlavní úhlopříčky a změní barvu na černou. Na tahu je poté bílý.
 
-## Varianty na Little Golem
+## Varianty na Little Golemu
 
 | Varianta | Hrací deska |
 | --- | --- |
-| Velikost 24 | 24x24 |
-| Velikost 30 | 30x30 |
-| Velikost 48 | 48x48 |
+| Velikost 24 | 24 × 24 |
+| Velikost 30 | 30 × 30 |
+| Velikost 48 | 48 × 48 |
 
-Varianta velikosti 24 nabízí také desky ze strany 8, 9, 10, 12, 14, 16, 18, 20 nebo 22 pod **Subvariantní**.
+U velikosti 24 najdete pod volbou **Podvarianta** také desky o straně 8, 9, 10, 12, 14, 16, 18, 20 nebo 22.
 
 ## Odkazy
 
 - [Twixt na Wikipedii](https://en.wikipedia.org/wiki/TwixT)
-- [Twixt on BoardGameGeek](https://boardgamegeek.com/boardgame/949/twixt)
+- [Twixt na BoardGameGeeku](https://boardgamegeek.com/boardgame/949/twixt)

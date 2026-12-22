@@ -1,74 +1,68 @@
 ---
-title: "Pouliční fotbal"
+title: "StreetSoccer"
 date: 2021-07-26
 weight: 320
 description: ""
 lastmod: 2026-10-30
 ---
 
-StreetSoccer je dvou-player fotbalová hra Corné van Moorsel. Little Golem používá odkaz online tok z Java implementace.
+StreetSoccer je fotbalová desková hra pro dva hráče. Jejím autorem je Corné van Moorsel. Na Little Golemu se hraje podle původní online verze v Javě.
 
 ![StreetSoccer v aplikaci Little Golem](/games/soccer-app.png)
 
 ## Rozestavení
 
-Žlutá začíná na spodní brance a červená začíná na vrcholu gólu. Každý hráč má pět hráčů na hřišti, včetně jednoho držitele. Na začátku, držitel a jeden hráč v poli jsou již umístěny. První fáze je komprimována do dvou tahů nastavení:
+Žlutí začínají u dolní branky, červení u horní. Každý tým má na hřišti pět fotbalistů včetně brankáře. Brankář a jeden hráč v poli už stojí na svých místech. K dokončení rozestavení stačí dva úvodní tahy.
 
-- Žlutá místa tři hráči navíc na legální prázdné pole.
-- Červená místa tři extra hráči na poli legální prázdné pole.
-- Každá sestava musí umístit alespoň jednoho hráče do soupeřovy poloviny.
-- Hráči nemusí být umístěny do středu kruhu.
-- Pouze strážce může obsadit dvě hlídací pole před vlastním cílem,
-  kromě toho, kdy míč je tam.
+- Žlutí rozmístí na povolená volná pole tři další hráče v poli.
+- Červení rozmístí na povolená volná pole tři další hráče v poli.
+- Každý tým musí umístit alespoň jednoho hráče na soupeřovu polovinu.
+- Do středového kruhu hráče umístit nesmíte.
+- Na dvou brankářských polích přímo před vlastní brankou smí stát jen brankář. Výjimkou je situace, kdy je na daném poli míč.
 
-Po obou nastavení se pohybuje, Žlutá odstartuje. Výkop zemře je generován z prvních dvou virtuálních kostek jako absolutní rozdíl mezi nimi, ignorující nula.
-Výkop umísťuje pouze míč, nemůže skórovat gól.
+Po obou úvodních tazích vykopávají žlutí. Hodnota pro výkop se určí jako absolutní rozdíl výsledků prvních dvou virtuálních kostek. Nulový rozdíl se nepočítá. Při výkopu se pouze umístí míč a nelze vstřelit gól.
 
 ## Tah
 
-Každá normální zatáčka je poháněna deterministickým die rollem z 1 na 6. Hráč si vybere jeden ze svých pěti kousků a pohybuje se ortogonálně přesně podle hodnoty umírání. Pohybující se hráč může změnit směr mezi kroky, ale nesmí se pohybovat přes obsazená pole.
+Každý běžný tah určuje hod kostkou od 1 do 6, jehož výsledek se počítá deterministicky. Vyberte jednu ze svých pěti figurek a posuňte ji vodorovně nebo svisle o přesný počet kroků podle hodu. Mezi kroky můžete měnit směr, ale nesmíte procházet přes obsazená pole.
 
-Pokud pohybující se hráč dosáhne míč před použitím všech schodů zemřít, hráč se zastaví na míčku a kopne ho.Nepoužitý pohyb určuje délku kopu;
-Little Golem počítá všechny legální míčové destinace.
+Pokud figurka dorazí k míči dříve, než vyčerpá všechny kroky, zastaví se na poli s míčem a kopne do něj. Počet zbývajících kroků určuje délku kopu. Little Golem vypočítá všechna přípustná cílová pole pro míč.
 
-## Pohyb koule
+## Pohyb míče
 
-Míč se může pohybovat v osmi rovných nebo diagonálních směrech. Během jednoho kopu to může udělat jeden směr změny: od přímé na diagonální, nebo od úhlopříčky k přímé. Míč nemusí projít přes soupeře.
+Míč se může pohybovat v osmi směrech, tedy vodorovně, svisle i šikmo. Během jednoho kopu může jednou změnit směr z přímého na šikmý nebo naopak. Nesmí projít přes soupeřovu figurku.
 
-Pokud míč dosáhne přátelského hráče, že hráč okamžitě přesměruje jej:
-zbývající kick vzdálenost pokračuje z tohoto hráče pole, opět s novým výběrem směru a jednu povolenou změnu směru. Tak se zachází s průchody.
+Pokud míč dorazí ke spoluhráči, ten ho okamžitě pošle dál. Zbývající vzdálenost se počítá od jeho pole. Směr kopu můžete zvolit znovu a opět ho jednou změnit. Takto fungují přihrávky.
 
-Pohyb musí také nechat míč dosažitelný pro soupeře. Little Golem odmítá pohyby, které obklopují míč tak pevně, že soupeř nemůže dosáhnout.
+Po tahu musí míč zůstat dostupný i pro soupeře. Little Golem odmítne tah, kterým byste míč obklíčili tak těsně, že by se k němu soupeř nemohl dostat.
 
-## Cíle a restart
+## Góly a rozehrávka
 
-Gól je vstřelen, když míč projde soupeře koncové čáře přes brankovou oblast. Na Little Golem, cíl ústa je čtyři centrální sloupce, a poslední pole před koncovou čárou musí být jedním ze dvou polí přímo před gólem.
+Gól vstřelíte, když míč překročí soupeřovu koncovou čáru v prostoru branky. Na Little Golemu zabírá branka čtyři prostřední sloupce. Posledním polem míče před překročením čáry musí být jedno ze dvou polí přímo před brankou.
 
-Po gólu, další zatáčka je restart. Hlídač je umístěn na jednom ze dvou hlídacích polí a pak kopne míč zpět do hry. After-Goal kopy používají smrt od 2 do 6.
+Po gólu následuje rozehrávka. Brankáře postavíte na jedno ze dvou brankářských polí a odtud vykopnete míč zpět do hry. Pro výkop po gólu se používá kostka s hodnotami od 2 do 6.
 
-## Konec hry a turnaj bodů
+## Konec hry a turnajové body
 
-Normální hra končí po 52 on-line tahy. Pokud skóre není svázané, vůdce vyhrává. Pokud je skóre vázáno, náhlá smrt začíná a trvá maximálně 20
-Další pohyby. Jakýkoliv gól v náhlé smrti vyhraje okamžitě. Pokud nikdo skóre v náhlé smrti, hráč, který vstřelil poslední gól vyhrává; pokud nebyl žádný cíl, hra je kreslena.
+Základní hrací doba v online verzi končí po 52 tazích. Vyhrává tým, který vede. Při nerozhodném skóre následuje prodloužení na nejvýše 20 dalších tahů. První gól v prodloužení okamžitě rozhodne o vítězi. Pokud v prodloužení gól nepadne, vyhrává tým, který skóroval jako poslední v základní hrací době. Zápas bez gólu končí remízou.
 
-Turnaj bodování následuje odkaz StreetSoccer systém:
+Turnajové body se přidělují podle původních pravidel hry StreetSoccer.
 
-- Normální-time vítězství: 5 turnaj ukazuje na vítěze, 0 na poraženého.
-- Náhlá smrt výhra: 4 body vítězi, 1 poraženému.
-- Nerozhodnutá hra s cíli: 3 body pro hráče, který vstřelil poslední, 2 na
-  jiný hráč.
-- Bezvýsledná nerozhodnutá hra: 2 body pro každého hráče.
+- Výhra v základní hrací době přináší vítězi 5 bodů a poraženému 0.
+- Za výhru gólem v prodloužení získá vítěz 4 body a poražený 1.
+- Při nerozhodném skóre s góly získá hráč, který skóroval jako poslední, 3 body a soupeř 2.
+- Při bezbrankové remíze získají oba hráči po 2 bodech.
 
-## Zápis o pohybu
+## Zápis tahů
 
-Zápis pohybu kompatibilní s Javou je:
+Zápis je kompatibilní s původní verzí v Javě.
 
-- `Pabcdef` pro nastavení umístění tří hráčů.
-- `Bxy` pro první výkop.
-- `Mabcd` pro pohyb pouze pro hráče.
-- `Mabcd|Bxy` pro pohyb hráče následovaný kopem míče.
-- `Pxy|Buv` pro after-Goal brankář umístění a míč kop.
+- `Pabcdef` označuje úvodní rozmístění tří hráčů.
+- `Bxy` označuje první výkop.
+- `Mabcd` označuje samotný pohyb hráče.
+- `Mabcd|Bxy` označuje pohyb hráče následovaný kopem do míče.
+- `Pxy|Buv` označuje umístění brankáře a výkop po gólu.
 
 ## Odkazy
 
-- [Board Game Geek](https://boardgamegeek.com/boardgame/3421/streetsoccer)
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/3421/streetsoccer)

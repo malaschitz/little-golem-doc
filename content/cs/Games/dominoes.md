@@ -1,35 +1,35 @@
 ---
-title: "Dominoes"
+title: "Domino"
 weight: 85
-description: "Skóre násobky pěti se dvěma hráči nebo rotovat partnery ve čtyř-hráč bloku."
+description: "Ve dvou hráčích bodujte za násobky pěti. Ve variantě Block pro čtyři hráče se vám budou střídat spoluhráči."
 ---
 
-Obě hry používají 28 dlaždice dvou-šest sady. Každý hráč trvá sedm. Blank počítá jako nula. Zápas jedna polovina dlaždice na otevřený konec se stejným počtem pips.
+Obě varianty se hrají se sadou 28 kamenů od dvou prázdných políček po dvě šestky. Každý hráč si vezme sedm kamenů. Prázdné políčko má hodnotu nula. K volnému konci řetězce přiložte kámen tou polovinou, která má stejný počet oček jako tento konec.
 
-## Všechny pětky · dva hráči
+## All Fives · dva hráči
 
-Zbylých 14 dlaždic tvoří skladem. Náhodně zvolený hráč se otevře s jakoukoli dlaždicí. Po každé hře, sečte exponované konce. Pokud je celkem pozitivní násobek pěti, skóre, že mnoho bodů okamžitě. Například, s 4 a 3 zobrazení, hraní 3.12.2016 listy 4 a 6, bodování **10 body**.
+Zbývajících 14 kamenů tvoří zásobu. Náhodně vybraný hráč zahájí hru libovolným kamenem. Po každém přiložení sečtěte očka na volných koncích. Je-li součet kladným násobkem pěti, získáte ihned příslušný počet bodů. Jsou-li například na koncích 4 a 3 a přiložíte kámen 3–6, zůstanou na koncích 4 a 6 a získáte **10 bodů**.
 
-Obsažená dvojitá hodnota obou polovin. Prvním dvojníkem je *spinner*. Jakmile se dlaždice dotkne každého konce spinneru, můžete také stavět z jeho dvou stran. Spočítejte volné konce všech větví.
+U kamene se stejným počtem oček na obou polovinách (dubletu) se na volném konci počítají obě poloviny. První položený dublet se nazývá *spinner*. Jakmile je k oběma jeho koncům přiložen po jednom kameni, můžete navazovat i z obou stran. Do součtu zahrňte volné konce všech větví.
 
-Pokud nemůžete hrát, kreslit, dokud nenajdete shodu nebo nevyčerpat akcii. Přehrajte odpovídající losování na stejné otočce. Pass, pokud je sklad prázdný a stále nemůžete hrát.
+Pokud nemůžete hrát, dobírejte kameny, dokud nenajdete vhodný kámen nebo nevyčerpáte zásobu. Vhodný kámen přiložte ještě v témže tahu. Pokud už v zásobě nic není a stále nemůžete hrát, tah vynechte.
 
-Vyprázdněte svůj stojan skóre zbývající soupeře pips, zaokrouhlený na nejbližších pět, a otevřít další dohodu. Pokud oba hráči projít, hráč s méně pips vydělá bonus. Remíza vydělává ani jeden hráč bonus. Po bloku další otvírák je vybrán náhodně. První hráč dosáhnout **150 body** Okamžitě vyhrává.
+Když se zbavíte všech kamenů, získáte navíc tolik bodů, kolik oček zbývá soupeři, po zaokrouhlení na nejbližší násobek pěti. Další kolo zahajujete vy. Pokud oba hráči vynechají tah, získá prémii hráč s menším počtem zbývajících oček. Při shodě nezíská prémii nikdo. Po zablokování hry se začínající hráč dalšího kola určí náhodně. Jakmile někdo dosáhne **150 bodů**, okamžitě vítězí.
 
-## Blok · čtyři hráči
+## Block · čtyři hráči
 
-Partneři sedět naproti sobě. Hráč drží dvou-šest musí otevřít s ním.Všechny dlaždice jsou ve hře, takže projít, pokud nemůžete zápas ani jeden konec.
+Spoluhráči sedí naproti sobě. Hráč s dvojitou šestkou jí musí zahájit hru. Všechny kameny jsou rozdané, takže pokud nemůžete přiložit kámen ani k jednomu konci, tah vynechte.
 
-![Blok v aplikaci Little Golem, ukazuje řetězec s pěti a tři exponované](/games/domino-block.png)
+![Varianta Block v aplikaci Little Golem s pětkou a trojkou na volných koncích řetězce](/games/domino-block.png)
 
-*Následujte řetěz kolem ohybu. Hráč 1 může hrát na 5 na konci krátké řady nebo 3 na pravé straně dlouhé řady. Barvy určují, kdo hrál každý dlaždice.*
+*Všimněte si, jak se řetězec stáčí. Hráč 1 může přiložit kámen k pětce na konci krátké řady nebo k trojce vpravo na konci dlouhé řady. Barvy označují, kdo který kámen položil.*
 
-Když někdo jde ven, každý partner na vítězné straně skóre celkové pips vlevo ve všech regálech. Čtyři po sobě jdoucí průsmyky končí blokovaný obchod. Partnerství drží méně pips vyhrává dohodu. Remíza skóre nula.
+Když se některý hráč zbaví všech kamenů, každý člen vítězné dvojice získá tolik bodů, kolik oček celkem zůstalo ve všech zásobnících. Čtyři vynechané tahy za sebou znamenají, že je hra zablokovaná a kolo končí. Vítězí dvojice s menším počtem zbývajících oček. Při shodě nezíská nikdo žádné body.
 
-V lobby nebo žebříček zápas budete hrát tři nabídky, partnerství každý soupeř jednou. Vlastní celkový určuje své místo. Turnajové nabídky běží souběžně, takže zkontrolujte svého partnera na každé desce.
+V zápase z herny nebo v žebříčkovém zápase odehrajete tři kola. S každým z ostatních hráčů utvoříte jednou dvojici. O vašem umístění rozhoduje váš vlastní celkový počet bodů. V turnajích se kola hrají souběžně, takže si na každé desce ověřte, kdo je vaším spoluhráčem.
 
-## Hraní dlaždic
+## Jak přiložit kámen
 
-Vyberte dlaždici a klepněte na zvýrazněný konec, nebo přetáhněte dlaždice tam. Jediné legální umístění se objeví automaticky. Zkontrolujte náhled a vyberte **Odeslat** potvrdit nebo **Zrušit** Chcete-li vrátit dlaždice do vašeho regálu. Malé tečky označit protihráče hry od vaší poslední zatáčce.
+Vyberte kámen a klepněte na zvýrazněný konec nebo na něj kámen přetáhněte. Pokud existuje jediné možné umístění, zobrazí se automaticky. Zkontrolujte náhled a potvrďte tah tlačítkem **Odeslat**, případně vraťte kámen do zásobníku tlačítkem **Zrušit**. Malé tečky označují kameny, které soupeři přiložili od vašeho posledního tahu.
 
-[Zahrajte Dominoes](https://www.littlegolem.net/web/catalogue/dominoes) · [John McLeod Pagat průvodce domino hry](https://www.pagat.com/domino/) · [Pravidla všech pěti](https://www.pagat.com/domino/cross/all_fives.html) · [Wikipedie](https://en.wikipedia.org/wiki/Dominoes) · [BoardGameGeek](https://boardgamegeek.com/boardgame/2394/dominoes)
+[Zahrát si domino](https://www.littlegolem.net/web/catalogue/dominoes) · [Průvodce dominovými hrami od Johna McLeoda na webu Pagat](https://www.pagat.com/domino/) · [Pravidla All Fives](https://www.pagat.com/domino/cross/all_fives.html) · [Wikipedie](https://en.wikipedia.org/wiki/Dominoes) · [BoardGameGeek](https://boardgamegeek.com/boardgame/2394/dominoes)

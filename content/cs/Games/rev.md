@@ -2,47 +2,45 @@
 title: "Reversi"
 date: 2026-07-08
 weight: 280
-description: "Disk-flipping strategie hra hrála na několika deskových velikostí."
+description: "Strategická hra s otáčením kamenů na deskách různých velikostí."
 ---
 
-Reversi je dvouhráč strategická hra hraná s černými a bílými disky.
-Černé pohyby první.
+Reversi je strategická hra pro dva hráče s černými a bílými kameny. Začíná černý.
 
 ## Pravidla
 
-Na hrací desce hra začíná se čtyřmi disky uprostřed desky: dvě černé a dvě bílé na protilehlé diagonály.
+Na začátku partie leží uprostřed čtvercové desky čtyři kameny. Dva černé jsou na jedné úhlopříčce a dva bílé na druhé.
 
-Na každém zatáčce hráč umístí jeden disk své barvy na prázdném náměstí. Pohyb musí obletovat alespoň jednu přímou čáru soupeře disky. Řádka je přetažena, když nově umístěný disk a další disk pohybující se barvy uzavřít jeden nebo více soupeře disky horizontálně, vertikálně, nebo diagonálně.
+V každém tahu položte na volné pole jeden kámen své barvy. Novým kamenem musíte uzavřít alespoň jednu souvislou řadu soupeřových kamenů. Řada je uzavřená, pokud mezi nově položeným kamenem a jiným vaším kamenem leží vodorovně, svisle nebo šikmo jeden či více soupeřových kamenů bez mezer.
 
-Všechny obklíčené soupeře disky jsou přesměrovány do barvy pohybujícího se hráče.
+Všechny takto uzavřené soupeřovy kameny otočte na svou barvu.
 
-Pokud hráč nemá žádný legální tah, projdou. Passing je legální pouze tehdy, když není k dispozici žádný pohyb. Hra končí, když ani jeden hráč nemá legální tah.
+Pokud nemáte žádný přípustný tah, musíte tah vynechat. V ostatních případech tah vynechat nesmíte. Jakmile nemůže táhnout ani jeden hráč, hra končí.
 
-Hráč s více disky na desce vyhrává. Pokud oba hráči mají stejný počet disků, hra je losování.
+Vyhrává ten, kdo má na desce více kamenů. Při shodném počtu kamenů končí partie remízou.
 
-## Varianty na Little Golem
+## Varianty na Little Golemu
 
 | Varianta | Hrací deska |
 | --- | --- |
-| Velikost 6x6 | 6x6 |
-| Velikost 8x8 | 8x8 |
-| Velikost 10x10 | 10x10 |
-| Velikost 12x12 | 12x12 |
+| Velikost 6 × 6 | 6 × 6 |
+| Velikost 8 × 8 | 8 × 8 |
+| Velikost 10 × 10 | 10 × 10 |
+| Velikost 12 × 12 | 12 × 12 |
 
-Každá z těchto čtyř velikostí také nabízí **Roh** (jeden nehratelný čtverec v každém rohu) a **Diamant** (tři nehratelné čtverce na každém rohu). Ze standardní varianty 8×8 můžete místo toho vybrat plnou 14×14, 16×16, 18×18 nebo 20×20 desku.
+U všech čtyř velikostí můžete zvolit také variantu **Roh** (v každém rohu chybí jedno pole) nebo **Diamant** (v každém rohu chybějí tři pole). U standardní varianty 8 × 8 si můžete místo toho vybrat plnou desku o rozměrech 14 × 14, 16 × 16, 18 × 18 nebo 20 × 20.
 
 ### Antireversi
 
-Vybrat **Antireversi** pod 8×8. Stále musíte hrát, pokud můžete a přehodit každý disk, který uzavřete. Hráč s **méně disků** na konci vyhrává. Rovné počty jsou losování. Tato varianta má své vlastní hodnocení.
+U velikosti 8 × 8 zvolte **Antireversi**. Stále platí, že musíte táhnout, kdykoli můžete, a otočit všechny uzavřené kameny. Vyhrává však ten, kdo má na konci **méně kamenů**. Při shodě končí partie remízou. Tato varianta má vlastní rating.
 
 ### HexReversi
 
-![HexReversi otevření s právními pohyby zvýrazněny v světle zelené](/games/hexreversi.png)
+![Úvodní pozice v HexReversi se světle zeleně vyznačenými možnými tahy](/games/hexreversi.png)
 
-Šest disků obklopuje středovou díru a dva další sedět za tímto kroužkem. Deska má šest buněk podél každého okraje. Podívejte se na záběry podél některého ze šesti přímých směrů. Díra přeruší linii, takže nemůžete zachytit přes něj. Obvyklé pravidlo průchodu platí a větší počet disků vyhrává.
+Šest kamenů obklopuje otvor uprostřed desky a další dva leží vně tohoto kruhu. Podél každé strany desky je šest polí. Soupeřovy kameny můžete uzavírat v kterémkoli ze šesti přímých směrů. Otvor řadu přerušuje, takže přes něj kameny uzavřít nelze. Tah se vynechává podle běžných pravidel a vítězí hráč s větším počtem kamenů.
 
 ## Odkazy
 
-- [Othello na paluběGameGeek](https://boardgamegeek.com/boardgame/2389/othello)
-
+- [Othello na BoardGameGeeku](https://boardgamegeek.com/boardgame/2389/othello)
 - [Reversi na Wikipedii](https://en.wikipedia.org/wiki/Reversi)

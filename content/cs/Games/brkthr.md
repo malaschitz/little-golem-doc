@@ -2,30 +2,26 @@
 title: "Breakthrough"
 date: 2021-07-26
 weight: 30
-description: "Průlom je abstraktní strategická desková hra vynalezená Danem Troykou v roce 2000."
+description: "Breakthrough je abstraktní strategická desková hra, kterou v roce 2000 vymyslel Dan Troyka."
 lastmod: 2026-10-30
 ---
 
 ## Pravidla
 
-Průlom byl původně hrál na 7×7 desce se 14 kusy na hráče; nicméně, protože vyhrál
-2001 8×8 Game Design Soutěž sponzorovaná Abstract Games Magazine a Strategy Gaming Society, 8×8 verze s 16 kusů na hráče je považována za standardní. Pokročilí hráči mohou těšit složitější 10×10 verze s 30 kusy na hráče.
-Standardní hra začíná prvními dvěma řadami před každým hráčem naplněnými jejich kousky (viz obrázek).
-Hráči střídavě pohybovat jeden ze svých vlastních kusů na zatáčku, snaží se dostat na opačné straně desky.
-První hráč, který to udělá, bude prohlášen za vítěze.
+Hra Breakthrough se původně hrála na desce 7×7 se 14 kameny na každé straně. V roce 2001 zvítězila v soutěži 8×8 Game Design Competition, kterou sponzorovaly časopis Abstract Games Magazine a organizace Strategy Gaming Society. Od té doby se za standardní považuje verze na desce 8×8 se 16 kameny pro každého hráče. Pokročilí hráči mohou vyzkoušet náročnější verzi na desce 10×10 se 30 kameny na každé straně.
+
+Na začátku standardní hry zaplní každý hráč svými kameny dvě nejbližší řady (viz obrázek). Hráči se střídají a v každém tahu posunou jeden ze svých kamenů. Vyhrává ten, kdo jako první dosáhne některým ze svých kamenů protějšího okraje desky.
 
 ![](/games/brkthr01.png)
 
-Kousek se může pohybovat dopředu nebo diagonálně dopředu do sousední prázdné buňky. Alternativně, to může zachytit nepřátelský kus diagonálně vpřed (jako šachové pěšce dělat).
-Zachycení není povinné ani nemůže být připoutáno.
-Na obrázku, kus **1** může volně pohybovat, zatímco kus **2**
-má dva ze tří možných tahů blokovaných přátelskými kousky. **3** může pohybovat přímo dopředu nebo zachytit některý z nepřátel kousků, zatímco kus **4** může zachytit nebo se pohybovat diagonálně, ale není schopen pohnout vpřed.
-Všimněte si, že bílé kusy se pohybují a zachycují v opačném směru.
+Kámen se může posunout na sousední volné pole přímo nebo šikmo vpřed. Šikmo vpřed může také vzít soupeřův kámen, stejně jako pěšec v šachu. Braní není povinné a v jednom tahu nelze vzít více kamenů.
+
+Na obrázku se kámen **1** může pohybovat volně, zatímco kameni **2** brání ve dvou ze tří možných tahů vlastní kameny. Kámen **3** může postoupit přímo vpřed nebo vzít kterýkoli z obou soupeřových kamenů. Kámen **4** může brát nebo se posunout šikmo, ale přímo vpřed nemůže. Všimněte si, že bílé kameny se pohybují a berou opačným směrem.
 
 ![](/games/brkthr02.png)
 
 ## Odkazy
 
-- [Základní úvod](/games/brkthr.pdf) - Šestistránkový úvod do hry Carlos Luna-Mota. ([link github](https://github.com/CarlosLunaMota/Breakthrough/))
-- [Board Game Geek](https://boardgamegeek.com/boardgame/3825/breakthrough)
+- [Úvod do hry](/games/brkthr.pdf) – šestistránková příručka, jejímž autorem je Carlos Luna-Mota ([GitHub](https://github.com/CarlosLunaMota/Breakthrough/))
+- [BoardGameGeek](https://boardgamegeek.com/boardgame/3825/breakthrough)
 - [Wikipedie](https://en.wikipedia.org/wiki/Breakthrough_(board_game))

@@ -5,9 +5,8 @@ weight: 98
 description: "Informace o stavu služby Little Golem"
 ---
 
-Little Golem se skládá z veřejné dokumentace, webové/mobilní aplikace a herního API. Pracovní dokumentace stránka sama o sobě nepotvrzuje, že aplikace a API jsou k dispozici.
+Little Golem tvoří veřejná dokumentace, webová a mobilní aplikace a herní rozhraní API. I když se dokumentace načte, aplikace nebo API mohou být nedostupné.
 
-Plánovaná údržba a známé servisní-široké incidenty jsou zde oznámeny v případě potřeby. Pokud problém není uveden, zkuste aplikaci znovu a pak použijte
-[kontaktní stránka](/cs/contact/) s přibližným časem a akcí, která selhala.
+Podle potřeby zde oznamujeme plánovanou údržbu a známé problémy, které se týkají celé služby. Pokud zde svůj problém nenajdete, zkuste aplikaci použít znovu. Pokud problém přetrvává, napište nám prostřednictvím [kontaktní stránky](/cs/contact/). Uveďte přibližný čas a popište, co se nepodařilo.
 
-Nevložte heslo, login token nebo soukromou herní zprávu do hlášení incidentu.
+Do hlášení neuvádějte heslo, přihlašovací token ani soukromou zprávu z partie.

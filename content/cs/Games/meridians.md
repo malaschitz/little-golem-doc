@@ -3,59 +3,45 @@ title: "Meridians"
 date: 2026-10-26
 lastmod: 2026-10-30
 draft: false
-description: "Meridian 114: cesty, skupinové přežití a volba barev."
+description: "Meridians 114 – spojení mezi skupinami, jejich přežití a výběr barev."
 weight: 210
 ---
 
-Meridians od Kanare Kato je vyřazovací hra. Little Golem první formát používá 114-bod deska a koláč otevření. Kameny jsou umístěny na křižovatkách;
-Přilehlé přátelské kameny tvoří skupinu a jeden kámen tvoří skupinu.
-Cesta spojuje různé přátelské skupiny podél přímky jedné nebo více prázdných křižovatek. Skupina žije, pokud některý z jejích kamenů má takovou cestu.
+Autorem hry Meridians je Kanare Kato. Cílem je vyřadit ze hry všechny soupeřovy kameny. První varianta na Little Golemu se hraje na desce se 114 body a při zahájení platí pravidlo výměny barev. Kameny se pokládají na průsečíky a už se nepřesouvají. Sousední kameny stejné barvy tvoří skupinu. Skupinou je i jediný kámen. Dvě různé skupiny téže barvy může spojovat cesta, která vede v přímé linii přes jeden nebo více volných průsečíků. Skupina žije, pokud taková cesta vede od kteréhokoli z jejích kamenů.
 
-První účastník umístí jeden Světlý a jeden Temný kámen. Druhý si vybere Nechte si barvy (světlo zůstává u prvního účastníka) nebo Swap barvy (vyberte si světlo). Světlo pokračuje. Každá barva druhý kámen musí vidět jeho první přes alespoň jeden prázdný bod, aniž by byl přilehlý k němu.
+První hráč položí jeden světlý a jeden tmavý kámen. Druhý hráč se rozhodne, zda ponechá barvy původně přidělené (světlé kameny zůstanou prvnímu hráči), nebo si barvy vymění a vezme si světlé kameny. Pokračuje hráč se světlými kameny. Druhý kámen každé barvy musí mít přímý výhled na první kámen téže barvy přes alespoň jeden volný bod. Nesmí s ním sousedit.
 
-Na každé normální zatáčce, odstranit všechny protichůdné mrtvé skupiny, pak umístit jeden přátelský kámen na prázdné křižovatce viditelné podél mřížky linie z existující přátelský kámen bez zásahu nepřítele. Hrozí skupina dostane svou vlastní otočku obnovit cestu nebo připojit se k živé skupině před odstraněním. Dobrovolný průchod není povolen; když neexistuje umístění, hráč musí projít. Po otevření, hráč bez kamenů ztrácí. Území a vězni nejsou skórovány.
+V každém běžném tahu nejprve odstraňte všechny mrtvé skupiny soupeře. Poté položte vlastní kámen na volný průsečík, na který je po čáře desky vidět od některého z vašich kamenů a v cestě nestojí soupeřův kámen. Ohrožená skupina má před odstraněním ještě jeden vlastní tah na obnovení cesty nebo připojení k živé skupině. Tah musíte vynechat, pokud nemáte kam položit kámen. Dobrovolně tah vynechat nelze. Po zahájení prohrává hráč, kterému nezbyl žádný kámen. Území ani zajaté kameny se nebodují.
 
-Vyberte body na desce, pak použijte standard Odeslat pohyb akci. V otvoru vyberte první bod světla a poté Dark's point. Volba barvy je na desce. Vyčkávání pohybů může být zrušeno před odesláním.
+Vyberte body na desce a použijte obvyklé tlačítko **Odeslat tah**. Při zahájení vyberte nejprve bod pro světlý kámen a poté pro tmavý. Také barvu zvolíte přímo na desce. Připravený tah můžete před odesláním zrušit.
 
-Počítačoví protivníci používají testovanou chráněnou politiku MCTS. Otevření rovnováhy a lidské síly zůstávají pod hodnocením; hladiny nejsou hodnocením člověka.
+Počítačoví soupeři používají otestovanou strategii Biased MCTS s dodatečnými kontrolami. Vyváženost zahájení i síla robotů ve srovnání s lidmi se stále vyhodnocují. Úrovně robotů neodpovídají ratingům lidských hráčů.
 
-[Pravidla vydavatele](https://cdn.shopify.com/s/files/1/0578/3502/8664/files/Meridians_EN.pdf?v=1693585479).
-Povolení k realizaci malého golemu bylo uděleno Kanare.
+[Pravidla od vydavatele](https://cdn.shopify.com/s/files/1/0578/3502/8664/files/Meridians_EN.pdf?v=1693585479).
+Souhlas se zařazením hry na Little Golem udělil Kanare.
 
-![Meridians 114 deska se světlými a tmavými skupinami na křižovatkách](/games/meridians-board.png)
+![Deska Meridians 114 se skupinami světlých a tmavých kamenů na průsečících](/games/meridians-board.png)
 
-*Meridians používá 114 křižovatek. Kameny zůstávají na palubě, zatímco jejich skupiny získat nebo ztratit cestu k sobě navzájem.*
+*V této variantě Meridians má deska 114 průsečíků. Kameny zůstávají na svých místech, zatímco cesty mezi skupinami vznikají a zanikají.*
 
-## Otevírání krok za krokem
+## Zahájení krok za krokem
 
-1. První účastník vybere Whiteův bod a pak Blackův bod. Odeslat
-   Tyto dvě místa dohromady jako jeden úvodní krok.
-2. Druhý účastník volí **Ponechat barvy (černá)** nebo **Přepnout barvy
-   (White)**, pak pošlete tuto volbu . Drží listy White s první
-   Swapping dává White voličovi bez pohybu kamenů.
-3. **White jde dál.**, umísťuje svůj druhý kámen; Černý pak umísťuje druhý.
-   Každý druhý kámen musí být oddělen od prvního alespoň jedním prázdným kamenem
-   Nemohou být přilehlé.
+1. První hráč vybere bod pro bílý kámen a pak bod pro černý kámen. Oba kameny odešle společně jako jeden zahajovací tah.
+2. Druhý hráč vybere **Ponechat barvy (černý)** nebo **Vyměnit barvy (bílý)** a volbu odešle. Při ponechání barev hraje za bílého dál první hráč. Při výměně získá bílé kameny druhý hráč. Kameny na desce zůstanou na místě.
+3. **Na tahu je bílý**, který položí svůj druhý kámen. Poté položí svůj druhý kámen černý. Druhý kámen každé barvy musí ležet na stejné čáře jako první a musí je oddělovat alespoň jeden volný bod. V cestě nesmí stát žádný kámen a oba kameny nesmějí sousedit.
 
-## Pochopení přežití
+## Kdy skupina přežije
 
-Skupina potřebuje cestu k **různé přátelské skupiny**. Dva oddělené přátelské kameny s prázdným bodem mezi nimi se navzájem podporují. Jen dva přilehlé kameny tvoří jednu skupinu, takže se navzájem nepodporují. Zasahující kámen blokuje cestu; vidět další část stejné skupiny je nedostatečné.
+Skupina potřebuje cestu k **jiné skupině stejné barvy**. Dva samostatné kameny stejné barvy s volným bodem mezi nimi se navzájem podporují. Dva sousední kameny tvoří jedinou skupinu, takže se samy o sobě nepodporují. Kámen stojící v cestě ji přeruší. Výhled na jinou část vlastní skupiny nestačí.
 
-Během běžné hry může být legální umístění přilehlé k přátelskému kameni.
-Potřebuje to jen bezútěšnou přímku ke stávajícímu přátelskému kameni.
-Právní umístění a přežití jsou různé podmínky.
+Při běžné hře můžete položit kámen i vedle vlastního kamene. Stačí, aby měl po přímé čáře volný výhled na některý vlastní kámen. Podmínky pro položení kamene se tedy liší od podmínek pro přežití skupiny.
 
-Když váš soupeř řeže poslední cestu vaší skupiny, máte jednu otočku, abyste ji zachránili:
-Obnovte cestu nebo ji připojte k živé skupině. Pokud je stále mrtvá, je odstraněna na začátku soupeře další zatáčce. Little Golem rozhodne, že hranice na konci vaší záchranné otočky, takže další hráč již vidí odstranění.
-Speciální otevření vytváří obě barvy před začátkem běžného odstranění.
+Když soupeř přeruší poslední cestu vaší skupiny, máte jeden tah na její záchranu. Obnovte cestu nebo skupinu připojte k živé skupině. Zůstane-li mrtvá, odstraní se na začátku příštího soupeřova tahu. Little Golem odstranění provede už na konci vašeho tahu na záchranu, takže soupeř uvidí desku bez mrtvých kamenů. Při zvláštním zahájení se nejprve rozmístí kameny obou barev a teprve poté se začnou odstraňovat mrtvé skupiny.
 
-## Posílám a opravuji pohyb
+## Odeslání a oprava tahu
 
-Výběr bodu nebo barvy ji nepodává.Přezkoumejte probíhající pohyb, pak stiskněte **Poslat pohyb**. Barevná volba přenáší explicitně názvy Zanechat nebo přepnout.
-Zrušit probíhající krok před odesláním vybrat znovu. Představenstvo zvládne legální umístění a odstranění. Pass je k dispozici pouze v případě, že žádné umístění neexistuje.
-Můžete také rezignovat.
+Výběrem bodu nebo barvy tah pouze připravíte. Zkontrolujte ho a stiskněte **Odeslat tah**. Při výběru barev je výslovně uvedeno, zda barvy ponecháváte, nebo měníte. Chcete-li volbu změnit, zrušte připravený tah před odesláním. Aplikace kontroluje povolená umístění a odstraňuje mrtvé skupiny. Tah můžete vynechat pouze tehdy, když nemáte kam položit kámen. Partii můžete také vzdát.
 
-## Formáty a počítačové protivníky
+## Formáty a počítačoví soupeři
 
-Standardní deska má **114 body** a používá pravidlo koláče. Vyberte **Malé · 5/6** nebo **Velké · 7/8** pod Subvariant pro jinou velikost desky se stejnými pravidly. GolemBot jedna až pět jsou registrovány pro zkušební hry. Jejich úrovně nejsou kalibrovány lidské hodnocení.
-Automatická analýza dokončených her není v současné době poskytována.
+Standardní deska má **114 bodů** a platí pravidlo výměny barev. V nabídce **Podvarianta** můžete zvolit také velikost **Malá · 5/6** nebo **Velká · 7/8**. Pravidla zůstávají stejná. Pro zkušební partie jsou zaregistrováni roboti GolemBot One až GolemBot Five. Jejich úrovně nejsou kalibrovány podle ratingu lidských hráčů. Automatická analýza dohraných partií zatím není k dispozici.

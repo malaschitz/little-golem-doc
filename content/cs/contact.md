@@ -2,14 +2,11 @@
 title: "Kontakt"
 date: 2026-08-23
 weight: 97
-description: "Kontaktujte Little Golem webmaster"
+description: "Jak kontaktovat správce Little Golemu"
 ---
 
-Podepsané hráči by měli používat
-[Kontaktní webmaster](https://www.littlegolem.net/app/#/contact). Zpráva je doručena prostřednictvím systému Little Golem soukromé zprávy a udržuje žádost připojenou k účtu hráče.
+Pokud jste přihlášeni, použijte volbu [Kontaktovat správce](https://www.littlegolem.net/app/#/contact). Zpráva se odešle prostřednictvím soukromých zpráv na Little Golemu a váš požadavek tak zůstane propojený s vaším účtem.
 
-Pokud se nemůžete přihlásit, pošlete e-mail na [ranka.sro@gmail.com](mailto:ranka.sro@gmail.com).
-Neposílejte ve zprávě hesla nebo jiná tajemství.
+Pokud se nemůžete přihlásit, napište na [ranka.sro@gmail.com](mailto:ranka.sro@gmail.com). Ve zprávě neposílejte hesla ani jiné důvěrné údaje.
 
-Pro zapomenuté heslo použijte nejprve možnost obnovení na
-[přihlašovací stránka](https://www.littlegolem.net/app/#/login).
+Pokud jste zapomněli heslo, zkuste ho nejprve obnovit na [přihlašovací stránce](https://www.littlegolem.net/app/#/login).
