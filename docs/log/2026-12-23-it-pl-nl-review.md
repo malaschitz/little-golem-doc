@@ -1,0 +1,1 @@
+23. 12. 2026 · Používateľ požiadal v chate o jazykovú revíziu talianskej, poľskej a holandskej verzie Little Golemu. V content/{it,pl,nl} a prekladoch rozhrania dokumentácie skontrolujeme pravidlá, terminológiu a pokyny k aplikácii, aby články dávali rovnaké pokyny ako rozhranie.

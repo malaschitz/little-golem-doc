@@ -22,7 +22,7 @@ Na ilustracji czarny połączył oba swoje brzegi i wygrał.
 
 ### Zamiana stron
 
-Po pierwszym ruchu biały może wybrać **Zamiana**, aby zamienić strony. Pierwszy kamień staje się biały i odbija się względem przekątnej. Przykładowo C7 staje się G3. Potem rusza czarny.
+Po pierwszym ruchu biały może zamienić strony, wybierając opcję **Zamiana**. Pierwszy kamień staje się biały i odbija się względem przekątnej. Przykładowo C7 staje się G3. Potem rusza czarny.
 
 ## Warianty
 

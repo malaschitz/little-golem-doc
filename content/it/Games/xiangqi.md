@@ -23,8 +23,8 @@ Ciascuno ha un palazzo 3×3 da cui generale e consiglieri non possono uscire. Il
 | Consigliere | A | Un passo diagonale nel palazzo. |
 | Elefante | B | Esattamente due punti in diagonale. Non salta pezzi né attraversa il fiume. |
 | Cavallo | N | Un passo ortogonale e poi uno diagonale verso l’esterno. Il primo punto deve essere libero. |
-| Carro | R | Qualsiasi distanza ortogonale libera. |
-| Cannone | C | Come il carro senza cattura. Per catturare salta esattamente un pezzo di qualsiasi colore e termina su un avversario. |
+| Carro | R | Qualsiasi distanza in orizzontale o in verticale, senza ostacoli. |
+| Cannone | C | Quando non cattura si muove come il carro. Per catturare salta esattamente un pezzo di qualsiasi colore e prende il posto di un pezzo avversario. |
 | Soldato | P | Un passo avanti e oltre il fiume anche un passo di lato. Mai indietro. |
 
 Non ci sono promozioni nello XiangQi.

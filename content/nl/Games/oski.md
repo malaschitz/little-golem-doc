@@ -8,7 +8,7 @@ lastmod: 2026-12-23
 
 ## Spelregels
 
-Je kunt dit eenvoudige spel ook met pen en papier spelen. De drie middenvelden van het zeshoekige bord kunnen een afwijkende kleur hebben.
+Je kunt dit eenvoudige spel ook met pen en papier spelen. De drie middelste velden van het zeshoekige bord kunnen een andere kleur hebben.
 
 De zeshoek van 19 velden begint met een drieletterwoord dwars door het midden. Het scoort niets maar geldt als gebruikt. De eerste speler krijgt ter compensatie 2½ punten. De variant bepaalt woordenlijst en letters, ongeacht de taal van de app.
 

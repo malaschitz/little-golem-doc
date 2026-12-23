@@ -12,9 +12,9 @@ lastmod: 2026-10-30
 
 Una pila «vede» una cella quando una linea retta le unisce senza pile intermedie. Chi ospita la partita prepara il tavoliere, l’altro sceglie il colore.
 
-Controlla più celle dell’esagono. La misura indica le celle lungo un lato. Al centro inizia una pila neutra di altezza due. Il primo giocatore posa una pietra nera e poi una bianca su celle vuote diverse. Il secondo può giocare con il Nero o scambiare i colori iniziali, lasciando poi la mossa al Bianco.
+Cerca di controllare più celle dell’avversario sull’esagono. La misura indica le celle lungo un lato. Al centro inizia una pila neutra di altezza due. Il primo giocatore posa una pietra nera e poi una bianca su celle vuote diverse. Il secondo può giocare con il Nero o scambiare i colori iniziali, lasciando poi la mossa al Bianco.
 
-Nella versione con apertura obbligatoria non puoi sostituire né la coppia iniziale né la scelta del secondo giocatore con un passaggio. La versione originale di Little Golem accetta passaggi anche in apertura.
+Nella versione con apertura obbligatoria il primo giocatore deve posare la coppia iniziale e il secondo deve scegliere il colore. La versione originale di Little Golem permette di passare anche in apertura.
 
 Dopo la disposizione, una mossa normale posa o sostituisce una pila. L’opzione `swap` scambia i colori iniziali.
 
@@ -22,7 +22,7 @@ Scegli una cella. Guarda verso l’esterno lungo sei rette fermandoti alla prima
 
 Posa su una cella vuota o sostituisci una pila di qualsiasi colore solo con una più alta. Tre tue pile visibili permettono di catturare una torre di due o rinforzare una tua pila di due, ma non di sostituirne una di tre. Le altre altezze restano uguali.
 
-A turno posate una pila o passate. Due passaggi consecutivi concludono la partita. Conta un punto per ogni cella del tuo colore e per ogni cella vuota che vede più pile tue che avversarie. Le celle vuote in parità e la pila neutra non danno punti. Vince il totale maggiore. A parità è patta.
+A turno posate una pila o passate. La partita finisce quando entrambi passano di seguito. Conta un punto per ogni cella del tuo colore e per ogni cella vuota che vede più pile tue che avversarie. Le celle vuote in parità e la pila neutra non danno punti. Vince chi ha il punteggio più alto. A parità è patta.
 
 ## Collegamenti
 

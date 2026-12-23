@@ -20,7 +20,7 @@ Zaczynają białe. W każdej turze umieść jeden własny kołek w wolnym otworz
 Nie można stawiać kołków
 
 - w narożnikach,
-- w skrajnych rzędach przeciwnika,
+- na krawędziach należących do przeciwnika,
 - w zajętych otworach.
 
 W Twixt PP Little Golem automatycznie łączy nowy kołek ze wszystkimi własnymi kołkami odległymi o ruch skoczka, jeśli nowy most nie przecina mostu przeciwnika.

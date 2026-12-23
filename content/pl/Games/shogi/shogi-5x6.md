@@ -6,7 +6,7 @@ description: Na planszy 5 × 6 strefę promocji tworzą dwa najdalsze rzędy.
 
 Każdy gracz ma na początku na planszy króla, dwóch złotych generałów, dwóch srebrnych generałów i trzy piony.
 
-Zaczyna Sente. W każdej turze przesuń jedną bierkę na planszy lub wstaw bierkę z ręki na puste pole. Wygrywasz przez mata. Po Twoim ruchu król musi być bezpieczny. Zbita bierka traci promocję i trafia do Twojej ręki w pierwotnej postaci. Na Little Golem czwarte wystąpienie tej samej pozycji oznacza remis.
+Zaczyna Sente. W każdej turze przesuń jedną bierkę na planszy lub wstaw bierkę z ręki na puste pole. Aby wygrać, zamatuj króla przeciwnika. Po Twoim ruchu król musi być bezpieczny. Zbita bierka traci promocję i trafia do Twojej ręki w pierwotnej postaci. Na Little Golem czwarte wystąpienie tej samej pozycji oznacza remis.
 
 ## Wstawianie i promocja
 

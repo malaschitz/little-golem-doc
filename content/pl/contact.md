@@ -9,4 +9,4 @@ Po zalogowaniu wybierz [Kontakt z administratorem](https://www.littlegolem.net/a
 
 Jeśli nie możesz się zalogować, napisz na adres [ranka.sro@gmail.com](mailto:ranka.sro@gmail.com). Nie wysyłaj haseł ani innych poufnych danych.
 
-Jeśli nie pamiętasz hasła, skorzystaj najpierw z opcji odzyskiwania na [stronie logowania](https://www.littlegolem.net/app/#/login).
+Jeśli nie pamiętasz hasła, najpierw skorzystaj z opcji odzyskiwania hasła na [stronie logowania](https://www.littlegolem.net/app/#/login).

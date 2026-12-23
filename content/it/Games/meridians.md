@@ -9,11 +9,11 @@ weight: 210
 
 Meridians di Kanare Kato è un gioco di eliminazione. Il primo formato di Little Golem usa un tavoliere di 114 punti e l’apertura con regola dello scambio. Le pietre si posano sulle intersezioni e non si muovono. Le pietre adiacenti dello stesso colore formano un gruppo. Anche una pietra isolata è un gruppo.
 
-Un percorso unisce gruppi distinti dello stesso colore lungo una linea retta di una o più intersezioni vuote. Un gruppo vive se una delle sue pietre ha un percorso simile.
+Un percorso unisce gruppi distinti dello stesso colore lungo una linea retta di una o più intersezioni vuote. Un gruppo è vivo se almeno una delle sue pietre è collegata in questo modo a un altro gruppo.
 
 Il primo giocatore posa una pietra chiara e una scura. L’altro sceglie se tenere i colori, lasciando il Chiaro al primo, o scambiarli e prendere il Chiaro. Il Chiaro continua. La seconda pietra di ciascun colore deve vedere la prima oltre almeno un punto vuoto senza esserle adiacente.
 
-Dal Bianco in poi rimuovi prima tutti i gruppi avversari senza percorsi. Se non restano avversari vinci subito. Altrimenti posa una pietra su un punto vuoto visibile lungo una linea della griglia da una tua pietra, senza nemici intermedi. Ora puoi posare anche su punti adiacenti. Devi passare se e solo se non hai pose legali. Territorio e catture non danno punti.
+A partire dal Bianco, all’inizio di ogni turno rimuovi tutti i gruppi avversari privi di collegamenti. Se l’avversario non ha più pietre, vinci subito. Altrimenti posa una pietra su un punto vuoto visibile lungo una linea della griglia da una tua pietra, senza pietre avversarie interposte. Ora puoi posare anche su punti adiacenti. Devi passare se non puoi posare una pietra. Negli altri casi non puoi passare. Territorio e catture non danno punti.
 
 Seleziona i punti sul tavoliere e usa **Invia mossa**. In apertura seleziona prima il punto chiaro e poi quello scuro. La scelta dei colori è sul tavoliere. Prima dell’invio puoi annullare la mossa.
 
@@ -25,7 +25,7 @@ Kanare ha autorizzato l’implementazione su Little Golem.
 
 ![Tavoliere di Meridians 114 con gruppi chiari e scuri sulle intersezioni](/games/meridians-board.png)
 
-*Meridians usa 114 intersezioni. Le pietre restano ferme mentre i gruppi acquistano o perdono percorsi reciproci.*
+*Meridians usa 114 intersezioni. Le pietre restano ferme, ma i collegamenti tra i gruppi possono formarsi o interrompersi.*
 
 ## Apertura passo per passo
 
@@ -47,7 +47,7 @@ L’apertura speciale stabilisce entrambi i colori prima delle normali rimozioni
 
 ## Inviare e correggere una mossa
 
-Selezionare un punto o colore non invia la mossa. Controllala e premi **Invia mossa**. La scelta dei colori indica esplicitamente se mantenerli o scambiarli. Annulla prima dell’invio per scegliere di nuovo. Il tavoliere gestisce pose legali e rimozioni. **Pass** è disponibile solo senza pose legali. Puoi anche abbandonare.
+La selezione di un punto o di un colore non invia la mossa. Controllala e premi **Invia mossa**. La scelta dei colori indica esplicitamente se mantenerli o scambiarli. Annulla prima dell’invio per scegliere di nuovo. Il tavoliere gestisce pose legali e rimozioni. **Pass** è disponibile solo se non puoi posare una pietra. Puoi anche abbandonare.
 
 ## Formati e avversari virtuali
 

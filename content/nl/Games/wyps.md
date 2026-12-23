@@ -56,7 +56,7 @@ Maak een aaneengesloten groep stenen van je kleur die alle drie de zijden van he
 
 ![WYPS 6](/games/wyps06.png)
 
-> Met **SEARCH** verbreekt zwart het atari van wit en maakt zelf atari.
+> Met **SEARCH** verbreekt zwart de verbinding van wit en maakt zelf atari.
 
 ![WYPS 7](/games/wyps07.png)
 

@@ -12,7 +12,7 @@ W grze Cztery w rzędzie dwaj gracze wybierają po jednym kolorze i na przemian 
 
 ## Warianty
 
-Little Golem oferuje cztery rozmiary. Oprócz klasycznego 6×7 dostępne są 8×8, 9×9 i 10×10.
+Na Little Golem oprócz klasycznej planszy 6×7 dostępne są też plansze 8×8, 9×9 i 10×10.
 
 ## Odnośniki
 

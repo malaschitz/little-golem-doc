@@ -8,13 +8,13 @@ lastmod: 2026-10-30
 
 ## Zasady
 
-Zaczynają białe. Gracze na przemian wykonują ruchy złożone z dwóch obowiązkowych części. Najpierw przesuń własną amazonkę jak hetmana w szachach o jedno lub więcej wolnych pól poziomo, pionowo lub po skosie. Nie wolno przeskakiwać zajętych pól ani na nich stawać. Dotyczy to amazonek obu kolorów i strzał. Następnie z nowego pola wystrzel strzałę. Ona też leci jak hetman, może nawet wrócić po przebytej drodze na pole wyjściowe lub dalej. Nie może trafić w amazonkę ani strzałę ani ich przeskoczyć. Pole docelowe pozostaje oznaczone i zablokowane. Wygrywa gracz, który wykona ostatni ruch. Remis jest niemożliwy.
+Zaczynają białe. Gracze na przemian wykonują ruchy złożone z dwóch obowiązkowych części. Najpierw przesuń własną amazonkę jak hetmana w szachach o jedno lub więcej wolnych pól poziomo, pionowo lub po skosie. Nie wolno przeskakiwać zajętych pól ani na nich stawać. Dotyczy to amazonek obu kolorów i strzał. Następnie z nowego pola wystrzel strzałę. Strzała leci w jednym z kierunków ruchu hetmana. Może przelecieć przez pole, z którego ruszyła amazonka, lub się na nim zatrzymać. Nie wolno strzelać na zajęte pola ani ponad przeszkodami. Pole docelowe pozostaje oznaczone i zablokowane. Wygrywa gracz, który wykona ostatni ruch. Remis jest niemożliwy.
 
 ![](/games/amzn01.png)
 
 ## Warianty
 
-Na Little Golem dostępna jest gra standardowa i wariant **Krzyż** z innym ustawieniem początkowym.
+Na Little Golem dostępne są gra standardowa i wariant **Krzyż** z innym ustawieniem początkowym.
 
 ![](/games/amzn02.png)
 

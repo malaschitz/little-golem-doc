@@ -7,11 +7,11 @@ description: Quantum Control standard, disposizione, catture e punteggio nelle s
 weight: 260
 ---
 
-Quantum Control di Néstor Romeral Andrés e Kanare Kato ha 49 caselle giocabili in sette zone da sette e 12 vuoti non occupabili. Il Nero inizia con una pietra, poi dal Bianco in poi si alternano pose di due pietre in zone diverse quando possibile. Riempite tutte le 49 caselle, il Bianco inizia le catture.
+Quantum Control di Néstor Romeral Andrés e Kanare Kato ha 49 caselle giocabili in sette zone da sette e 12 vuoti non occupabili. Il Nero apre con una pietra. A partire dal Bianco, i giocatori posano a turno due pietre, in zone diverse quando possibile. Quando tutte e 49 le caselle sono occupate, il Bianco inizia le catture.
 
-A 49 caselle piene inizia il Bianco. Passa o salta con una pietra. Prima di muoverla conta le pietre adiacenti del tuo colore anche oltre i confini. Salta esattamente di tanti passi in una delle sei direzioni rettilinee su un’avversaria ed eliminala. Supera pietre o vuoti contando ogni vuoto come un passo. Senza pietre alleate adiacenti non puoi saltare.
+Quando tutte e 49 le caselle sono occupate, inizia il Bianco. Passa o salta con una pietra. Prima di muoverla conta le pietre adiacenti del tuo colore anche oltre i confini. Salta di altrettanti passi in una delle sei direzioni, in linea retta. Devi atterrare su una pietra avversaria ed eliminarla. Supera pietre o vuoti contando ogni vuoto come un passo. Senza pietre alleate adiacenti non puoi saltare.
 
-Puoi passare anche se puoi catturare. Fermatevi dopo due passaggi consecutivi o quando nessuno può saltare. Ciascuna zona va al colore con più pietre superstiti. Zone vuote o in parità non valgono. Vince chi ha più zone. A parità vince chi ha effettuato l’ultima cattura.
+Puoi passare anche se puoi catturare. La partita termina quando entrambi passano di seguito o quando nessuno può saltare. Ciascuna zona va al colore con più pietre superstiti. Zone vuote o in parità non valgono. Vince chi ha più zone. A parità vince chi ha effettuato l’ultima cattura.
 
 Il primo formato di Little Golem usa la disposizione standard senza Blitz né scambio. Seleziona le pose oppure origine e destinazione della cattura e usa **Invia mossa**. Puoi annullare le mosse in preparazione. **Pass** è disponibile solo durante le catture.
 
@@ -45,9 +45,9 @@ Le pietre intermedie non bloccano il salto. I vuoti contano per la distanza ma n
 
 ## Passaggi, fine e punteggio
 
-Durante le catture puoi passare anche se hai una presa, e devi passare se non ne hai. Una cattura azzera il conteggio dei passaggi consecutivi. La partita termina dopo due passaggi consecutivi o appena nessuno dei due colori può catturare.
+Nella fase di cattura puoi passare anche se hai una presa disponibile e devi passare se non ne hai. Dopo una cattura il conteggio dei Pass consecutivi riparte da zero. La partita termina quando entrambi passano di seguito o quando nessuno può catturare.
 
-Una zona con tre bianche e due nere appartiene al Bianco. Una con una per colore o senza pietre non appartiene a nessuno. Quattro zone battono tre indipendentemente dal numero totale di pietre. A parità di zone vince chi ha fatto l’**ultima cattura**. Passare non cambia l’autore dell’ultima cattura.
+Una zona con tre bianche e due nere appartiene al Bianco. Una zona con una sola pietra per colore o senza pietre non appartiene a nessuno. Quattro zone battono tre indipendentemente dal numero totale di pietre. A parità di zone vince chi ha fatto l’**ultima cattura**. Passare non cambia l’autore dell’ultima cattura.
 
 ## Inviare e correggere una mossa
 

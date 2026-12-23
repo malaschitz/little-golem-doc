@@ -9,7 +9,7 @@ Little Golem udostępnia asynchroniczne gry planszowe, turnieje i narzędzia kom
 
 ## Konta
 
-Używaj jednego konta na osobę, chyba że administrator zatwierdził dodatkowe konto testowe lub konto bota. Chroń dane logowania i podaj działający adres e-mail do odzyskiwania konta i odbierania powiadomień.
+Każdy gracz może korzystać z jednego konta, chyba że administrator zatwierdził dodatkowe konto testowe lub konto bota. Chroń dane logowania i podaj działający adres e-mail do odzyskiwania konta i odbierania powiadomień.
 
 ## Uczciwa gra
 

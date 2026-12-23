@@ -11,7 +11,7 @@ Sixfold to abstrakcyjna gra dla dwóch osób polegająca na łączeniu elementó
 
 ![](/games/sixfold01.png)
 
-Gracze mają dwie różne role.
+Jeden gracz tworzy grupy kamieni o jednakowym kształcie, a drugi o jednakowym kolorze.
 
 - `Shapes` (kształty)
 - `Colors` (kolory)
@@ -20,20 +20,20 @@ Zaczyna gracz, który zbiera kształty.
 
 ## Przebieg tury
 
-Na początku plansza jest pusta. Do wyboru jest 6 losowo dobranych odkrytych płytek.
+Na początku plansza jest pusta. Do wyboru jest sześć losowo dobranych, odkrytych kamieni.
 
 Wykonaj kolejno następujące czynności.
 
-1. Możesz przesunąć jedną z płytek na planszy w linii prostej.
-2. Musisz wybrać jedną z odkrytych płytek i położyć ją na dozwolonym wolnym polu.
+1. Możesz przesunąć jeden z kamieni na planszy w linii prostej.
+2. Musisz wybrać jeden z odkrytych kamieni i położyć go na dozwolonym wolnym polu.
 
-Uzupełnij wybór do 6 odkrytych płytek, o ile w zapasie są jeszcze płytki.
+Uzupełnij pulę do sześciu odkrytych kamieni, o ile są jeszcze kamienie w zapasie.
 
 ## Losowanie kształtu planszy
 
 Kształt planszy jest losowany podczas przygotowania gry. Nie stanowi osobnego wariantu.
 
-Gra toczy się na jednej z 4 plansz.
+Do gry losuje się jedną z czterech plansz.
 
 - `Square` – kwadrat o wymiarach 6×6 pól
 - `Hex` – pola sześciokątne z sześcioma kierunkami sąsiedztwa, bez środkowego pola
@@ -44,11 +44,11 @@ Na każdej planszy jest dokładnie 36 pól do gry.
 
 ## Ruch
 
-Jeśli przed dołożeniem nowej płytki przesuwasz inną, ślizga się ona prosto aż do napotkania przeszkody.
+Jeśli przed dołożeniem nowego kamienia przesuwasz inny, przesuń go w linii prostej aż do pierwszej przeszkody. Przeszkodami są
 
-- krawędź planszy
-- pole wyłączone z gry
-- inna płytka
+- krawędź planszy,
+- pole wyłączone z gry lub
+- inny kamień.
 
 Na kwadracie i krzyżu ruch jest możliwy w 4 kierunkach, poziomo i pionowo.
 
@@ -56,9 +56,9 @@ Na sześciokącie i trójkącie można się poruszać w 6 kierunkach wzdłuż si
 
 ## Punktacja
 
-Po ułożeniu ostatniej płytki policzcie punkty.
+Po ułożeniu ostatniego kamienia policzcie punkty.
 
-Kształty i kolory punktuje się oddzielnie. Za każdą spójną grupę złożoną z `N` płytek przyznaje się punkty według wzoru
+Kształty i kolory punktuje się oddzielnie. Za każdą spójną grupę złożoną z `N` kamieni przyznaje się punkty według wzoru
 
 `N * (N - 1) / 2`
 

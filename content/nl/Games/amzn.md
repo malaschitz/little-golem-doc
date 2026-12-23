@@ -8,15 +8,15 @@ lastmod: 2026-12-23
 
 ## Spelregels
 
-Op een bord van 10 × 10 heeft elke speler vier amazones. Wit begint. Sluit de amazones van de tegenstander in en houd ruimte voor je eigen stukken. Hierboven zie je de beginstand.
+Op een bord van 10 × 10 heeft elke speler vier amazones. Wit begint. Sluit de amazones van de tegenstander in en houd ruimte voor je eigen stukken. Hieronder zie je de beginstand.
 
-Zowel de amazone als haar pijl volgt dezelfde lijnen als de dame bij het schaken.
+De amazone en haar pijl bewegen allebei als de dame bij het schaken.
 
 Schuif een amazone horizontaal, verticaal of diagonaal een of meer velden naar een vrij veld. Schiet vanaf daar een pijl een of meer velden in een van dezelfde acht richtingen. Ook terug naar of door het zojuist vrijgekomen veld mag. Beide acties zijn verplicht.
 
 De amazone en de pijl mogen nooit over een amazone of pijl springen of erop landen. De pijl blijft liggen en blokkeert zijn veld voorgoed.
 
-Speel om de beurt een volledige beurt. Wie geen amazone meer kan verzetten, verliest. De laatste speler die zet wint. Remise is uitgesloten.
+Verplaats om de beurt een amazone en schiet een pijl. Wie geen amazone meer kan verplaatsen, verliest. De speler die de laatste zet doet, wint. Remise is uitgesloten.
 
 ![Standaardopstelling van Amazones](/games/amzn01.png)
 

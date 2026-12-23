@@ -8,13 +8,13 @@ lastmod: 2026-10-30
 
 ## Polityka prywatności Little Golem
 
-Ta strona wyjaśnia, jak Little Golem korzysta z danych kont i partii w celu prowadzenia serwisu.
+Ta strona wyjaśnia, jak Little Golem wykorzystuje dane dotyczące kont i partii do obsługi serwisu.
 
 ### Dane konta
 
 Do rejestracji potrzebne są nazwa użytkownika i adres e-mail. Konto ma też hasło służące do logowania i odzyskiwania dostępu.
 
-W profilu możesz podać imię i nazwisko, publiczny adres e-mail oraz kraj, a także dodać opis i zdjęcie. Inni gracze widzą te opcjonalne dane na publicznych stronach graczy. Adres e-mail konta służy do powiadomień o koncie i ruchach. Staje się publiczny tylko wtedy, gdy wpiszesz go również w polu publicznego adresu e-mail.
+W profilu możesz podać imię i nazwisko, publiczny adres e-mail oraz kraj, a także dodać opis i zdjęcie. Inni gracze widzą te opcjonalne dane na publicznych stronach graczy. Na adres e-mail powiązany z kontem wysyłamy powiadomienia dotyczące konta i ruchów w partiach. Staje się publiczny tylko wtedy, gdy wpiszesz go również w polu publicznego adresu e-mail.
 
 ### Dane o grze i społeczności
 
@@ -30,7 +30,7 @@ Little Golem nie sprzedaje adresów e-mail graczy.
 
 ### Pliki cookie i dzienniki serwera
 
-Little Golem używa plików cookie i sesji do utrzymania stanu zalogowania oraz obsługi witryny. Dzienniki serwera mogą zawierać dane techniczne, takie jak adres IP, informacje o przeglądarce, żądane strony i czas żądania. Dane te służą do obsługi serwisu, rozwiązywania problemów i zapobiegania nadużyciom.
+Little Golem korzysta z plików cookie i sesji, aby podtrzymywać sesję po zalogowaniu i zapewnić prawidłowe działanie witryny. Dzienniki serwera mogą zawierać dane techniczne, takie jak adres IP, informacje o przeglądarce, żądane strony i czas żądania. Dane te służą do obsługi serwisu, rozwiązywania problemów i zapobiegania nadużyciom.
 
 ### Usługi podmiotów zewnętrznych
 

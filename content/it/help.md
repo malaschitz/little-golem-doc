@@ -7,7 +7,7 @@ description: "Aiuto e domande frequenti su Little Golem"
 
 ## Che cos’è Little Golem?
 
-Little Golem è un sito per giocare a turni a giochi da tavolo e di parole. Mentre l’avversario pensa puoi scollegarti. Quando riapri l’app trovi le partite in cui tocca a te.
+Little Golem è un sito dedicato ai giochi da tavolo e di parole a turni. Mentre l’avversario pensa puoi scollegarti. Quando riapri l’app trovi le partite in cui tocca a te.
 
 ## Dove posso giocare?
 
@@ -21,7 +21,7 @@ Per [invitare un giocatore](https://www.littlegolem.net/web/invitations#invite-p
 
 ## Quanto tempo ho?
 
-Di norma hai una riserva iniziale di 10 giorni. Dopo ogni mossa recuperi 36 ore fino al limite della riserva. Se ti restano giorni di vacanza, la vacanza automatica può evitare una sconfitta per tempo. Vedi [Tempo e vacanze](/it/time/).
+Di norma hai una riserva iniziale di 10 giorni. Dopo ogni mossa recuperi 36 ore fino al limite della riserva. Se ti restano giorni di vacanza, l’uso automatico di un giorno di vacanza può evitarti una sconfitta per tempo scaduto. Vedi [Tempo e vacanze](/it/time/).
 
 ## Dove trovo le regole?
 
@@ -29,11 +29,11 @@ La sezione [Giochi](/it/games/) descrive le regole e le varianti. Anche l’elen
 
 ## Come si calcola il rating?
 
-Le partite classificate usano il sistema Elo di Little Golem. Ogni gioco e variante ha un rating distinto. I gradi kyu e dan sono permanenti. Vedi [Rating](/it/ratings/).
+Le partite valide per il rating usano il sistema Elo di Little Golem. Ogni gioco e variante ha un rating distinto. I gradi kyu e dan sono permanenti. Vedi [Rating](/it/ratings/).
 
 ## Come modifico il profilo e controllo le vacanze?
 
-Apri **Profilo** per gestire l’account, l’avatar e la lista nera. Trovi anche i giorni di vacanza disponibili e lo storico delle vacanze automatiche dell’anno in corso.
+Apri **Profilo** per gestire l’account, l’avatar e l’elenco dei giocatori bloccati. Trovi anche i giorni di vacanza disponibili e lo storico delle vacanze automatiche dell’anno in corso.
 
 ## Come contatto un giocatore o il webmaster?
 

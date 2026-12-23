@@ -7,7 +7,7 @@ description: Meridians 114 – połączenia, przetrwanie grup i wybór koloru.
 weight: 210
 ---
 
-Meridians autorstwa Kanare Kato to gra eliminacyjna. Pierwszy format na Little Golem używa planszy ze 114 przecięciami i reguły zamiany. Kamienie kładzie się na przecięciach i nigdy nie przesuwa. Sąsiednie własne kamienie tworzą grupę, także pojedynczy kamień jest grupą. Ścieżka łączy różne własne grupy w linii prostej przez co najmniej jedno wolne przecięcie. Grupa żyje, jeśli co najmniej jeden jej kamień ma taką ścieżkę.
+Meridians autorstwa Kanare Kato to gra eliminacyjna. W pierwszym wariancie na Little Golem gra się na planszy ze 114 przecięciami. Obowiązuje reguła zamiany. Kamienie kładzie się na przecięciach i nigdy nie przesuwa. Sąsiednie własne kamienie tworzą grupę, także pojedynczy kamień jest grupą. Ścieżka łączy różne własne grupy w linii prostej przez co najmniej jedno wolne przecięcie. Grupa żyje, jeśli co najmniej jeden jej kamień ma taką ścieżkę.
 
 Pierwszy gracz kładzie biały i czarny kamień. Drugi może zachować kolory (biały zostaje u pierwszego) lub je zamienić (biały trafia do drugiego). Potem rusza biały. Drugi kamień każdego koloru musi widzieć pierwszy przez co najmniej jeden wolny punkt i nie może z nim sąsiadować.
 
@@ -43,4 +43,4 @@ Sam wybór punktu lub koloru nie wysyła ruchu. Sprawdź przygotowany ruch i wyb
 
 ## Formaty i komputerowi przeciwnicy
 
-Standardowa plansza ma **114 punktów** i stosuje regułę zamiany. W opcji „Podwariant” ustawienia **Mały · 5/6** lub **Duży · 7/8** zmieniają tylko rozmiar. Do partii próbnych dostępne są GolemBot One do Five. Ich poziomy nie są dopasowane do rankingów ludzi. Obecnie brak automatycznej analizy zakończonych partii.
+Standardowa plansza ma **114 punktów** i stosuje regułę zamiany. W opcji „Podwariant” ustawienia **Mały · 5/6** lub **Duży · 7/8** zmieniają tylko rozmiar. W partiach próbnych możesz wybrać jeden z pięciu botów, od GolemBot One do GolemBot Five. Ich poziomy nie odpowiadają rankingom graczy. Obecnie brak automatycznej analizy zakończonych partii.

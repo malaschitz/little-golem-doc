@@ -11,9 +11,9 @@ Il Mulino comprende tre varianti. Qui trovi le **regole di Little Golem**, inclu
 
 | Variante | Pedine a testa | Tavoliere | Posa e movimento |
 | --- | --- | --- | --- |
-| **9 — Mulino a nove pedine** | 9 | Sabbia | Prima tutte le pose, poi le mosse |
+| **9 — Mulino a nove pedine** | 9 | Sabbia | Prima si posano tutte le pedine, poi si spostano |
 | **10 — Mulino di Lasker** | 10 | Azzurro | Posa o movimento fin dal primo turno |
-| **12 — Morabaraba** | 12 mucche | Lilla | Prima tutte le pose, poi le mosse, con diagonali aggiuntive |
+| **12 — Morabaraba** | 12 mucche | Lilla | Prima si posano tutte le pedine, poi si spostano, con diagonali aggiuntive |
 
 ## Tavoliere e obiettivo
 
@@ -25,13 +25,13 @@ Forma **mulini** allineando tre tue pedine sui tre punti di una linea segnata. U
 
 Dopo una posa o una mossa che completa un mulino rimuovi **una sola** pedina avversaria anche se completi due mulini. Se possibile scegline una esterna ai mulini avversari. Se tutte sono protette puoi prenderne una qualsiasi. Le pedine catturate non tornano in riserva.
 
-La posa o la mossa insieme alla cattura obbligatoria formano **un turno completo**. Devi completare la cattura prima dell’invio. Scegli la pedina da rimuovere e conferma con **Invia**. **Annulla** scarta la bozza.
+Un **turno completo** comprende la posa o lo spostamento e l’eventuale cattura obbligatoria. Devi completare la cattura prima dell’invio. Scegli la pedina da rimuovere e conferma con **Invia**. **Annulla** scarta la bozza.
 
 ## 9 — Mulino a nove pedine
 
 Inizia il Bianco. A turno posate una delle vostre nove pedine su un punto vuoto. Esaurite entrambe le riserve, spostate una pedina lungo una linea fino a un punto libero adiacente.
 
-Con tre pedine esatte puoi invece **volare** su un punto libero qualsiasi. Puoi aprire e richiudere un mulino in turni successivi. Dopo la posa perdi con meno di tre pedine o senza mosse legali.
+Con esattamente tre pedine puoi invece **volare** su un punto libero qualsiasi. Puoi aprire e richiudere un mulino in turni successivi. Dopo la posa perdi con meno di tre pedine o senza mosse legali.
 
 ## 10 — Mulino di Lasker
 
@@ -58,7 +58,7 @@ Nella cronologia **F2** posa una pedina, **G4-F4** la sposta e **F4-G4 xB4** cat
 Queste regole valgono per tutte le varianti.
 
 - **50 mosse individuali senza posa né cattura.** Conta ogni turno completato una volta. Una mossa a testa vale due mosse. Una posa o una cattura azzerano il conteggio. Nel Mulino di Lasker contano anche le mosse con pedine ancora in riserva.
-- **Tre occorrenze della stessa posizione.** Confronta solo posizioni a turno completo e quella iniziale. Devono coincidere punti occupati, giocatore al tratto, riserve e vincoli sulle mosse, incluso in Morabaraba il divieto di ritorno al mulino. Il contatore di patta non fa parte della posizione. Rotazioni e riflessioni non sono identiche. Le occorrenze non devono essere consecutive.
+- **Tre occorrenze della stessa posizione.** Considera solo la posizione iniziale e quelle alla fine di un turno completo. Devono coincidere punti occupati, giocatore al tratto, riserve e vincoli sulle mosse, incluso in Morabaraba il divieto di ritorno al mulino. Il contatore di patta non fa parte della posizione. Le posizioni ruotate o riflesse non sono considerate identiche. Le occorrenze non devono essere consecutive.
 
 Morabaraba ha un limite finale più breve. Esaurite entrambe le riserve, quando uno dei giocatori ha tre mucche esatte, **10 mosse individuali successive senza cattura** danno patta. Il turno che introduce il finale azzera il contatore. Il turno successivo senza presa conta uno. Una cattura azzera il conteggio se la partita continua. I turni precedenti non contano. Il limite di dieci non vale per le varianti 9 e 10.
 

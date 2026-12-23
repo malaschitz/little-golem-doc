@@ -37,7 +37,7 @@ Non viene promosso.
 ### Generale d’oro · 金 (G)
 
 {{< shogi-move "gold" "Generale d’oro · 金 (G)" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 Non viene promosso.
 {{< /shogi-move >}}
@@ -77,7 +77,7 @@ Diventa **cavallo promosso**. La promozione è obbligatoria su entrambe le ultim
 ### Argento promosso · 全 (+S)
 
 {{< shogi-move "gold" "Argento promosso · 全 (+S)" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 Se catturato entra nella mano avversaria come **generale d’argento**.
 {{< /shogi-move >}}
@@ -85,7 +85,7 @@ Se catturato entra nella mano avversaria come **generale d’argento**.
 ### Tokin · と (+P)
 
 {{< shogi-move "gold" "Tokin · と (+P)" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 Se catturato entra nella mano avversaria come **pedone**.
 {{< /shogi-move >}}
@@ -93,7 +93,7 @@ Se catturato entra nella mano avversaria come **pedone**.
 ### Lancia promossa · 杏 (+L)
 
 {{< shogi-move "gold" "Lancia promossa · 杏 (+L)" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 Se catturata entra nella mano avversaria come **lancia**.
 {{< /shogi-move >}}
@@ -101,7 +101,7 @@ Se catturata entra nella mano avversaria come **lancia**.
 ### Cavallo promosso · 圭 (+N)
 
 {{< shogi-move "gold" "Cavallo promosso · 圭 (+N)" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 Se catturato entra nella mano avversaria come **cavallo**.
 {{< /shogi-move >}}

@@ -3,11 +3,11 @@ other = "Szukaj w dokumentacji…"
 [ui_all]
 other = "wszystkie"
 [shogi_move]
-other = "Ruch figury {{ . }} (do przodu oznacza w górę)"
+other = "Ruch bierki {{ . }} (na diagramie naprzód oznacza w górę)"
 [shogi_original]
-other = "Figura przed promocją"
+other = "Bierka przed promocją"
 [shogi_promoted]
-other = "Figura po promocji"
+other = "Bierka po promocji"
 [not_found]
 other = "Nie znaleziono strony"
 [back_to_docs]

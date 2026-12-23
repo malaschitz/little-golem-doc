@@ -16,7 +16,7 @@ TZAAR is een abstract strategiespel voor twee van Kris Burm en hoort bij het GIP
 | Tzarra | 9 |
 | Tott | 15 |
 
-De willekeurige opstelling geeft elk zes Tzaars, negen Tzarras en vijftien Totts. Houd van elk type minstens één zichtbaar. Alleen het bovenste stuk bepaalt kleur en type van de stapel. Alle stukken tellen voor de hoogte.
+Bij de willekeurige opstelling krijgt elke speler zes Tzaars, negen Tzarra’s en vijftien Totts. Houd van elk type minstens één stuk zichtbaar. Alleen het bovenste stuk bepaalt de kleur en het type van de stapel. Alle stukken tellen mee voor de hoogte.
 
 In een stapel mogen alle typen door elkaar voorkomen. Little Golem gebruikt de willekeurige opstelling (`Random`).
 

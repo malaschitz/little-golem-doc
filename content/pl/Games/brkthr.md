@@ -12,7 +12,7 @@ Początkowo w Breakthrough grano na planszy 7×7 z 14 pionami na gracza. Po zwyc
 
 ![](/games/brkthr01.png)
 
-Pion idzie na sąsiednie wolne pole do przodu prosto lub po skosie. Jak pion szachowy może też bić ukośnie naprzód. Bicie jest dobrowolne, wielokrotne bicia zabronione. Na ilustracji pion **1** może ruszyć się swobodnie, a pionowi **2** dwa z trzech ruchów blokują własne piony. Pion **3** może iść prosto naprzód lub zbić jeden z pionów rywala. Pion **4** może bić lub iść po skosie, ale nie na wprost. Białe ruszają się i biją w przeciwnym kierunku.
+Pion idzie na sąsiednie wolne pole do przodu prosto lub po skosie. Jak pion szachowy może też bić ukośnie naprzód. Bicie jest dobrowolne. W jednym ruchu nie wolno bić wielokrotnie. Na ilustracji pion **1** może ruszyć się swobodnie, a pionowi **2** dwa z trzech ruchów blokują własne piony. Pion **3** może iść prosto naprzód lub zbić jeden z pionów rywala. Pion **4** może bić lub iść po skosie, ale nie na wprost. Białe ruszają się i biją w przeciwnym kierunku.
 
 ![](/games/brkthr02.png)
 

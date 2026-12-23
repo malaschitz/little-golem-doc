@@ -16,7 +16,7 @@ Fendo to być może najlepsza gra planszowa Dietera Steina. Łączy bardzo prost
 
 Na kwadratowej planszy 7×7 każdy ma siedem pionów. Na Little Golem czerwony zaczyna na środku lewej krawędzi, a niebieski na środku prawej. Każdy zachowuje sześć pionów w ręku. Obaj korzystają z tych samych płotów.
 
-Ogrodź więcej pól niż rywal. Zamknięty obszar otaczają krawędzie planszy i płoty. Należy on do koloru jedynego pionu w środku. Obszary bez pionu lub z pionami obu stron nie liczą się dla nikogo.
+Ogrodź więcej pól niż rywal. Zamknięty obszar otaczają krawędzie planszy i płoty. Obszar należy do gracza, którego pion znajduje się w środku. Obszary bez pionu lub z pionami obu stron nie liczą się dla nikogo.
 
 W każdej turze wybierz jedną z dwóch czynności.
 
@@ -29,11 +29,11 @@ Następnie postaw płot przy wolnym boku pola docelowego. Nie mogą powstać dwa
 
 Nowy pion możesz postawić na wolnym polu, na które mógłby dotrzeć własny pion z otwartego obszaru w jednym dozwolonym ruchu Fendo. Nie budujesz wtedy płotu.
 
-Gra kończy się po podzieleniu całej planszy na zamknięte obszary. Policz wszystkie pola obszarów swoich pionów. Wyższa suma wygrywa.
+Gra kończy się po podzieleniu całej planszy na zamknięte obszary. Policz wszystkie pola w obszarach zajętych przez Twoje piony. Wygrywa gracz z większą liczbą pól.
 
 ## Uwagi dotyczące Little Golem
 
-Little Golem używa wariantu 7×7. W zapisie partii obowiązuje następująca notacja.
+Na Little Golem gra się na planszy 7×7. W pierwotnej wersji obszar zamyka się także wtedy, gdy jest w nim kilka pionów jednego gracza. W starszych zapisach partii można też spotkać dobrowolne pasowanie. W zapisie partii obowiązuje następująca notacja.
 
 - `A1-B1/e` oznacza ruch z płotem po wschodniej stronie pola docelowego.
 - Pojedyncza współrzędna oznacza wstawienie pionu.

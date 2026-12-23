@@ -20,6 +20,6 @@ Il limite riguarda la riserva di tempo. Una partita o una stagione può durare a
 
 ## Gruppi e stagioni
 
-Un gruppo completo ha **cinque giocatori**. Ciascuno disputa **due partite contro ogni avversario**, per un totale di **otto partite a testa**.
+Un girone completo ha **cinque giocatori**. Ciascuno disputa **due partite contro ogni avversario**, per un totale di **otto partite a testa**.
 
-Chi arriva primo sale di divisione, il secondo e il terzo restano nella stessa divisione e gli altri retrocedono. Per avviare la stagione servono almeno cinque iscritti per variante. Se non si raggiunge il minimo, l’inizio è rinviato.
+Chi arriva primo viene promosso, il secondo e il terzo restano nella stessa serie e gli altri retrocedono. Per avviare la stagione servono almeno cinque iscritti per variante. Se non si raggiunge il minimo, l’inizio è rinviato.

@@ -14,11 +14,11 @@ Inizia il Nero. Unisci i tuoi pezzi in un unico gruppo. Contano le adiacenze ori
 
 ### Movimento
 
-Scegli un tuo pezzo e una riga, colonna o diagonale che lo attraversa. Conta tutti i pezzi dei due colori sull’intera linea, compresi quello che muovi e quelli dietro. Muovi esattamente di tante caselle in uno dei due sensi, senza uscire. Puoi saltare i tuoi pezzi, mai quelli avversari. La destinazione deve essere vuota o occupata da un avversario, che catturi.
+Scegli un tuo pezzo e una riga, colonna o diagonale che lo attraversa. Conta tutti i pezzi dei due colori sull’intera linea, compresi quello che muovi e quelli dietro. Sposta il pezzo di altrettante caselle in uno dei due sensi, senza uscire dal tavoliere. Puoi saltare i tuoi pezzi, mai quelli avversari. La destinazione deve essere vuota o occupata da un pezzo avversario, che catturi.
 
 Dopo ogni mossa controlla entrambi i colori. Vince chi ha i pezzi collegati anche se ha mosso l’avversario. Due collegamenti simultanei danno patta.
 
-La versione originale di Little Golem non permette di passare. È patta alla terza occorrenza della stessa disposizione dopo una mossa, indipendentemente da chi gioca dopo. Nella versione con passaggio obbligatorio devi passare se non hai mosse. Contano anche la posizione iniziale e quelle dopo i passaggi. Per la triplice ripetizione deve essere di turno lo stesso giocatore. Due passaggi da soli non concludono la partita.
+La versione originale di Little Golem non permette di passare. È patta alla terza occorrenza della stessa disposizione dopo una mossa, indipendentemente da chi gioca dopo. Nella variante con Pass obbligatorio devi passare se non hai mosse. Contano anche la posizione iniziale e quelle che si presentano dopo un Pass. Per la triplice ripetizione deve essere di turno lo stesso giocatore. Se entrambi passano, la partita non finisce automaticamente.
 
 ### Posizione iniziale
 

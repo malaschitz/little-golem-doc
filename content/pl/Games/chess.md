@@ -32,13 +32,13 @@ Po dojściu do ostatniego rzędu natychmiast zamień pion na hetmana, wieżę, g
 
 ### Roszada
 
-Raz w partii każda strona może ruszyć jednocześnie królem i wieżą. Żadna z tych figur nie mogła się wcześniej ruszyć. Po krótkiej roszadzie król stoi w swoim pierwszym rzędzie na linii g, a wieża na f. Po długiej król stoi na c, a wieża na d. Wszystkie potrzebne im pola muszą być wolne poza tymi dwiema figurami. Król nie może być szachowany przed roszadą, przechodzić przez atakowane pole ani zakończyć ruchu pod szachem. Pola docelowe obowiązują także wtedy, gdy figura już stoi na swoim polu docelowym.
+Raz w partii każda strona może ruszyć jednocześnie królem i wieżą. Żadna z tych figur nie mogła się wcześniej ruszyć. Po krótkiej roszadzie król stoi w swoim pierwszym rzędzie na linii g, a wieża na f. Po długiej król stoi na c, a wieża na d. Na trasie króla i wieży nie może stać żadna inna bierka. Król nie może być szachowany przed roszadą, przechodzić przez atakowane pole ani zakończyć ruchu pod szachem. Jeśli jedna z figur stoi już na swoim polu docelowym, podczas roszady zostaje na miejscu.
 
 ### Mat i pat
 
 Gdy król jest atakowany, odeprzyj szacha, ruszając królem, bijąc atakującą bierkę lub zasłaniając króla. Po każdym Twoim ruchu własny król musi być bezpieczny. Szach bez dozwolonej odpowiedzi to mat i przegrana. Brak ruchu bez szacha oznacza pat i remis.
 
-Remis jest możliwy za zgodą obu graczy, gdy żadna strona nie może dać mata, przy trzykrotnym wystąpieniu tej samej pozycji z tą samą stroną na ruchu i tymi samymi możliwościami ruchu lub po 50 ruchach każdej strony bez bicia i bez ruchu pionem. Poddanie oznacza przegraną.
+Gracze mogą uzgodnić remis. Remis jest też możliwy, gdy żadna strona nie może dać mata, gdy ta sama pozycja wystąpi po raz trzeci lub gdy obaj gracze wykonają po 50 ruchów bez bicia i bez ruchu pionem. Pozycje są takie same, jeśli ruch przypada tej samej stronie i gracze mają te same możliwości ruchu przy takim samym ustawieniu bierek. Poddanie oznacza przegraną.
 
 ### Szczegółowe zasady i przykłady
 - [Szachy w Wikipedii](https://en.wikipedia.org/wiki/Chess#Rules)
@@ -52,9 +52,9 @@ Remis jest możliwy za zgodą obu graczy, gdy żadna strona nie może dać mata,
 
 Wylosuj jedno z 960 ustawień początkowych. Zaczynają białe. Wykonujcie na przemian po jednym ruchu. Wygrywa ten, kto zamatuje króla rywala. Na szachownicy 8 × 8 czarne figury stoją naprzeciw białych w tych samych kolumnach. Gońce zajmują pola różnych kolorów, a król zaczyna między wieżami. W następnym rzędzie stoi osiem pionów.
 
-Raz w partii każda strona może ruszyć jednocześnie królem i wieżą. Żadna z tych figur nie mogła się wcześniej ruszyć. Po krótkiej roszadzie król stoi w swoim pierwszym rzędzie na linii g, a wieża na f. Po długiej król stoi na c, a wieża na d. Wszystkie potrzebne im pola muszą być wolne poza tymi dwiema figurami.
+Raz w partii każda strona może ruszyć jednocześnie królem i wieżą. Żadna z tych figur nie mogła się wcześniej ruszyć. Po krótkiej roszadzie król stoi w swoim pierwszym rzędzie na linii g, a wieża na f. Po długiej król stoi na c, a wieża na d. Na trasie króla i wieży nie może stać żadna inna bierka.
 
-Król nie może być szachowany przed roszadą, przechodzić przez atakowane pole ani zakończyć ruchu pod szachem. Pola docelowe obowiązują także wtedy, gdy figura już stoi na swoim polu docelowym.
+Król nie może być szachowany przed roszadą, przechodzić przez atakowane pole ani zakończyć ruchu pod szachem. Jeśli jedna z figur stoi już na swoim polu docelowym, podczas roszady zostaje na miejscu.
 
 Do roszady w stronę linii g użyj wieży na prawo od króla z perspektywy białych, a w stronę linii c — wieży po lewej. Król i wieża mogą zamienić się polami. Atak na pola, przez które przechodzi tylko wieża, nie przeszkadza w roszadzie.
 

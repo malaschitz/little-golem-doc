@@ -3,7 +3,7 @@ other = "Cerca nella documentazione…"
 [ui_all]
 other = "tutto"
 [shogi_move]
-other = "Mosse di {{ . }} (in avanti verso l’alto)"
+other = "Mosse di {{ . }} (si avanza verso l’alto)"
 [shogi_original]
 other = "Pezzo iniziale"
 [shogi_promoted]
@@ -27,7 +27,7 @@ other = "Torna in alto"
 [footer_privacy_policy]
 other = "Informativa sulla privacy"
 [post_view_this]
-other = "Mostra il sorgente della pagina"
+other = "Mostra il codice sorgente della pagina"
 [post_create_child_page]
 other = "Crea una sottopagina"
 [post_create_project_issue]

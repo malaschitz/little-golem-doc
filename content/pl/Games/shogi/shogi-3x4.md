@@ -4,7 +4,7 @@ weight: 30
 description: Animal Shogi (Dōbutsu Shōgi) na planszy 3 × 4.
 ---
 
-Każdy gracz zaczyna z lwem, żyrafą, słoniem i kurczakiem. Zaczyna Sente. Wygrywasz przez mata lub bezpieczne dotarcie swoim lwem do pierwszego rzędu rywala.
+Każdy gracz zaczyna z lwem, żyrafą, słoniem i kurczakiem. Zaczyna Sente. Wygrywasz, gdy zamatujesz lwa rywala lub bezpiecznie dotrzesz swoim lwem do pierwszego rzędu przeciwnika.
 
 W swojej turze porusz jedną bierkę albo wstaw bierkę z ręki na puste pole. Zbita kura trafia do ręki jako kurczak. Kurczak dochodzący do ostatniego rzędu staje się kurą. Nie wolno go wstawiać w tym rzędzie. Możesz natomiast wstawić kurczaka w kolumnie, w której masz już kurczaka, lub dać mata przez wstawienie kurczaka. Na Little Golem czwarte wystąpienie tej samej pozycji oznacza remis.
 

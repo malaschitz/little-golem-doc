@@ -1,7 +1,7 @@
 ---
 title: MorphMove
 weight: 223
-description: Kontroluj środkowy krzyż czterema lub ośmioma figurami na stronę. Po każdym ruchu przesunięta figura zmienia kształt.
+description: Walcz o kontrolę nad środkowym krzyżem. Każdy gracz ma cztery lub osiem figur. Po każdym ruchu przesunięta figura zmienia kształt.
 ---
 
 Autorem MorphMove jest [Tiago Simões](https://play.morphmove.com/). We wszystkich wariantach celem jest tych samych pięć oznaczonych pól. Liczby w nazwach wariantów oznaczają liczbę figur na gracza. [MorphMove w BoardGameGeek](https://boardgamegeek.com/boardgame/478560)
@@ -12,19 +12,19 @@ Białe zaczynają z księżycem, rombem i gwiazdą na b1, c1 i d1 oraz trójkąt
 
 Przesuń figurę o jedno pole. Trójkąt idzie prosto naprzód, księżyc po skosie naprzód, romb po skosie, a gwiazda w każdym kierunku. Przesunięta figura zmienia kształt w kolejności trójkąt → księżyc → romb → gwiazda → trójkąt.
 
-Pole docelowe musi być wolne lub zajęte przez figurę rywala. W drugim przypadku obie figury zamieniają się miejscami i obie zmieniają kształt. Rywal nie może natychmiast odwrócić zamiany. Po Twoim ruchu rywal nie może kontrolować trzech lub więcej pól środkowego krzyża. Kto nie ma poprawnego ruchu, przegrywa. Trzecie wystąpienie tej samej pozycji daje remis.
+Pole docelowe musi być wolne lub zajęte przez figurę rywala. W drugim przypadku obie figury zamieniają się miejscami i obie zmieniają kształt. Rywal nie może od razu zamienić tych samych figur z powrotem. Po Twoim ruchu rywal nie może kontrolować trzech lub więcej pól środkowego krzyża. Kto nie ma poprawnego ruchu, przegrywa. Trzecie wystąpienie tej samej pozycji daje remis.
 
 ## Wcześniejszy wariant 6v6
 
 ![Sześć figur na stronę z dwoma rombami obok przedniej gwiazdy](/games/morphmove-default.png)
 
-Zaczynają białe. Każdy ma sześć figur na pięciu kolumnach i siedmiu rzędach. Białe ustawiają trójkąt, gwiazdę i trójkąt na b1, c1, d1 oraz romb, gwiazdę i romb na b2, c2, d2. Czarne mają lustrzane ustawienie w rzędach 7 i 6.
+Zaczynają białe. Każdy gracz ma sześć figur na planszy o pięciu kolumnach i siedmiu rzędach. Białe ustawiają trójkąt, gwiazdę i trójkąt na b1, c1, d1 oraz romb, gwiazdę i romb na b2, c2, d2. Czarne mają lustrzane ustawienie w rzędach 7 i 6.
 
 Rusz figurę o jedno pole. Trójkąty idą prosto naprzód ku pierwszemu rzędowi rywala, romby po skosie, a gwiazdy we wszystkich ośmiu kierunkach. Potem trójkąt staje się rombem, romb gwiazdą, a gwiazda trójkątem.
 
-Przy wejściu na figurę rywala obie figury zamieniają się miejscami i zmieniają kształt. Rywal nie może natychmiast odwrócić zamiany. Własne figury blokują ruch.
+Przy wejściu na figurę rywala obie figury zamieniają się miejscami i zmieniają kształt. Rywal nie może od razu zamienić tych samych figur z powrotem. Własne figury blokują ruch.
 
-Środkowy krzyż tworzą c3, b4, c4, d4 i c5. Aby wygrać, zajmij na koniec tury co najmniej trzy z tych pól i zachowaj co najmniej trzy po odpowiedzi. Kto nie może się ruszyć, przegrywa. Trzecie wystąpienie tej samej pozycji z tą samą stroną na ruchu i prawami zamiany daje remis.
+Środkowy krzyż tworzą c3, b4, c4, d4 i c5. Aby wygrać, zajmij na koniec tury co najmniej trzy z tych pól i zachowaj co najmniej trzy po odpowiedzi. Kto nie może się ruszyć, przegrywa. Remis następuje, jeśli po raz trzeci wystąpi ten sam układ figur, ruch przypada temu samemu graczowi i obowiązują te same prawa zamiany.
 
 [Ilustrowane zasady autora](https://play.morphmove.com/instructions)
 

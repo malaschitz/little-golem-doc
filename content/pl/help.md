@@ -7,7 +7,7 @@ description: "Pomoc i częste pytania o Little Golem"
 
 ## Czym jest Little Golem?
 
-Little Golem to serwis z turowymi grami planszowymi i słownymi. Kiedy przeciwnik się zastanawia, możesz się wylogować. Po powrocie do aplikacji zobaczysz, w których partiach jest Twój ruch.
+Little Golem to serwis z turowymi grami planszowymi i słownymi. Kiedy przeciwnik się zastanawia, możesz się wylogować. Po powrocie do aplikacji zobaczysz, które partie czekają na Twój ruch.
 
 ## Gdzie mogę grać?
 
@@ -15,13 +15,13 @@ Otwórz [aplikację internetową](https://www.littlegolem.net/app/) lub zainstal
 
 ## Jak rozpocząć partię?
 
-Na **liście gier** wybierz grę i wariant. Możesz zapisać się do mistrzostw lub drabinki, wejść do poczekalni albo utworzyć turniej użytkowników, jeśli masz taką opcję na koncie.
+Na **liście gier** wybierz grę i wariant. Możesz zapisać się do mistrzostw lub drabinki, wejść do poczekalni albo utworzyć turniej graczy, jeśli masz członkostwo w Little Golem.
 
 Możesz też [zaprosić gracza](https://www.littlegolem.net/web/invitations#invite-player) z jego profilu lub w sekcji **Zaproszenia**. Wybierz grę i wariant, a następnie wyślij zaproszenie.
 
 ## Ile mam czasu?
 
-Zwykle zaczynasz z zapasem 10 dni. Po każdym ruchu odzyskujesz 36 godzin do wysokości limitu. Jeśli masz jeszcze dni urlopu, automatyczny urlop może zapobiec przegranej na czas. Zobacz [Czas i urlop](/pl/time/).
+Zwykle zaczynasz z zapasem 10 dni. Po każdym ruchu odzyskujesz 36 godzin, ale zapas czasu nie może przekroczyć 10 dni. Jeśli masz jeszcze dni urlopu, automatyczny urlop może zapobiec przegranej na czas. Zobacz [Czas i urlop](/pl/time/).
 
 ## Gdzie znajdę zasady gier?
 

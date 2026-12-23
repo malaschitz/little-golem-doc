@@ -11,11 +11,11 @@ lastmod: 2026-12-23
 
 Wit begint met maan, ruit en ster op b1, c1 en d1 en een driehoek op c2. Zwart staat 180° gedraaid op d7, c7, b7 en c6.
 
-Elk heeft 4 stukken op 5 × 7. Wit begint. Houd minstens drie van de vijf middenvelden (c3, b4, c4, d4, c5) bezet tot en met de tegenzet.
+Elke speler heeft vier stukken op 5 × 7. Wit begint. Houd minstens drie van de vijf middenvelden (c3, b4, c4, d4, c5) bezet tot en met de tegenzet.
 
 Ga één veld verder. Een driehoek gaat vooruit, een maan schuin vooruit, een ruit diagonaal en een ster in elke richting. Na de zet krijgt het stuk de volgende vorm in deze volgorde. Een ster wordt een driehoek.
 
-Ga naar een leeg veld of wissel met een vijand. Beide gewisselde stukken veranderen van vorm. Meteen terugwisselen mag niet. Bezet de ander drie middenvelden, doorbreek dat dan deze beurt of je verliest. Wie geen geldige zet heeft verliest. Driemaal dezelfde stand is remise.
+Ga naar een leeg veld of wissel met een vijand. Beide gewisselde stukken veranderen van vorm. Meteen terugwisselen mag niet. Bezet de ander drie middenvelden, doorbreek dat dan deze beurt of je verliest. Wie geen geldige zet heeft, verliest. Driemaal dezelfde stand is remise.
 
 ## Eerdere variant 6v6
 
@@ -27,7 +27,7 @@ Zet één stuk één veld. Een driehoek gaat recht vooruit, een ruit diagonaal e
 
 Bij een zet op een vijandelijk stuk wisselen beide van plaats en veranderen van vorm. De ander mag niet meteen terugwisselen. Eigen stukken blokkeren.
 
-Bezet bij het einde van je beurt minstens drie velden van het middenkruis (c3, b4, c4, d4 en c5) en houd minstens drie tot na de tegenzet. Wie geen geldige zet heeft verliest. Driemaal dezelfde stand met dezelfde speler aan zet en dezelfde wisselrechten is remise.
+Bezet bij het einde van je beurt minstens drie velden van het middenkruis (c3, b4, c4, d4 en c5) en houd minstens drie tot na de tegenzet. Wie geen geldige zet heeft, verliest. Driemaal dezelfde stand met dezelfde speler aan zet en dezelfde wisselrechten is remise.
 
 [Geïllustreerde regels van de ontwerper](https://play.morphmove.com/instructions)
 

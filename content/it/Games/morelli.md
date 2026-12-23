@@ -13,17 +13,17 @@ Controlla il centro alla fine. Su tavolieri di 9, 11, 13 o 31 caselle per lato i
 
 ## Movimento
 
-Fai scorrere una pietra lungo una riga, colonna o diagonale attraverso caselle libere fino a una casella vuota. La distanza si misura in fasce quadrate concentriche. Termina in una fascia più vicina al centro, mai sul centro stesso. La fascia corrisponde al maggiore degli scarti orizzontale e verticale.
+Fai scorrere una pietra lungo una riga, colonna o diagonale attraverso caselle libere fino a una casella vuota. La distanza si misura in fasce quadrate concentriche. Termina in una fascia più vicina al centro, mai sul centro stesso. La distanza dal centro è la maggiore tra la distanza orizzontale e quella verticale.
 
 Non puoi saltare altre pietre.
 
 ## Catture
 
-Dalla destinazione guarda nelle otto direzioni. Se la pietra adiacente è avversaria e quella subito oltre è tua, gira la pietra avversaria sul tuo colore. Converti tutte quelle in questa situazione. Non puoi prendere insieme due avversarie consecutive.
+Dalla destinazione guarda nelle otto direzioni. Se la pietra adiacente è avversaria e quella subito oltre è tua, gira la pietra avversaria per mostrare il tuo colore. Fai lo stesso con tutte le pietre così racchiuse. Non puoi prendere insieme due avversarie consecutive.
 
 ## Il quadrato di Morelli
 
-Ruota la posizione di ogni pietra mossa o convertita intorno al centro di 90°, 180° e 270°. Se occupi le tre caselle corrispondenti prendi il segnalino centrale. Lo conservi finché l’avversario forma un nuovo insieme analogo. Quando il giocatore di turno non può muovere vince il proprietario del segnalino. Senza segnalino è patta.
+Ruota la posizione di ogni pietra mossa o convertita intorno al centro di 90°, 180° e 270°. Se occupi le tre caselle corrispondenti prendi il segnalino centrale. Lo conservi finché l’avversario non forma un nuovo insieme analogo. Quando il giocatore di turno non può muovere vince il proprietario del segnalino. Senza segnalino è patta.
 
 ## Varianti su Little Golem
 

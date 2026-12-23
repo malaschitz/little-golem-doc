@@ -16,7 +16,7 @@ Obie wersje mają niewiele zasad. Już początkujący gracze stają przed ciekaw
 
 ---
 
-W Little Golem dostępne są plansze 9×9 i 13×13. Cel gry jest w obu rozmiarach taki sam.
+Na Little Golem dostępne są plansze 9×9 i 13×13. Cel gry jest w obu rozmiarach taki sam.
 
 ## Zasady
 
@@ -32,9 +32,9 @@ Połącz swoje krawędzie nieprzerwanym łańcuchem kamieni sąsiadujących pozi
 
 ### Przebieg gry
 
-Gra toczy się na przecięciach linii. Zaczynają czarne. W Little Golem po pierwszym kamieniu białe mogą zamienić strony. Po zamianie ruch mają białe. W każdej turze postaw jeden swój kamień na wolnym przecięciu.
+Gra toczy się na przecięciach linii. Zaczynają czarne. Na Little Golem po pierwszym kamieniu białe mogą zamienić strony. Po zamianie następny kamień nadal kładą białe. W każdej turze postaw jeden swój kamień na wolnym przecięciu.
 
-Dodatkowo możesz przesunąć jeden ze swoich kamieni na sąsiednie przecięcie w poziomie, pionie lub po skosie. Kolejność czynności jest dowolna. Po zakończeniu tury każda para własnych kamieni sąsiadujących po skosie musi mieć wspólnego sąsiada swojego koloru, który przylega do obu kamieni w pionie lub poziomie.
+Dodatkowo możesz przesunąć jeden z kamieni, które były Twoje już na początku tury, na wolne sąsiednie przecięcie w poziomie, pionie lub po skosie. Kolejność czynności jest dowolna. Po zakończeniu tury każda para własnych kamieni sąsiadujących po skosie musi mieć wspólnego sąsiada swojego koloru, który przylega do obu kamieni w pionie lub poziomie.
 
 ![Rys. 2. Niedozwolone i dozwolone pozycje po ruchu czarnych](slither-legal-shapes.svg)
 

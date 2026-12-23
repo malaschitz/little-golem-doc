@@ -15,7 +15,7 @@ Little Golem rozstawia losowo czarne i białe kamienie parami na przeciwległych
 
 Przesuń kamień po linii prostej ku środkowi. Może przejść przez dowolną liczbę wolnych pól poziomo, pionowo lub po skosie, ale nie może przeskoczyć kamienia.
 
-Kamień po ruchu musi stać bliżej środka. Nie wolno wejść na sam środek. Porównaj kwadratowe pierścienie wokół środka. Pole docelowe musi leżeć na bardziej wewnętrznym pierścieniu.
+Kamień po ruchu musi stać bliżej środka. Nie wolno wejść na sam środek. Porównaj kwadratowe pierścienie wokół środka. Pole docelowe musi leżeć na pierścieniu bliższym środka.
 
 ## Bicie
 
@@ -25,7 +25,7 @@ Po ruchu sprawdź osiem kierunków. Jeśli obok przesuniętego kamienia leży ka
 
 Jeśli przesunięty lub odwrócony kamień dopełnia kwadrat z czterech własnych kamieni, który po obrocie o ćwierć koła wokół środka planszy pokrywa się z samym sobą, otrzymujesz znacznik środka.
 
-Gdy gracz na ruchu nie ma dozwolonego ruchu, wygrywa właściciel znacznika środka. Jeśli środek nie ma oznaczenia, pada remis.
+Gdy kolejny gracz nie może się ruszyć, wygrywa właściciel znacznika środka. Jeśli środek nie ma oznaczenia, pada remis.
 
 ## Warianty na Little Golem
 

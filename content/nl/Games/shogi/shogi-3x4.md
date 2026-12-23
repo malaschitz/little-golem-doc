@@ -5,7 +5,7 @@ description: Animal Shogi (Dōbutsu Shōgi) op 3 × 4.
 lastmod: 2026-12-23
 ---
 
-Begin elk met een leeuw, giraf, olifant en kuiken. Sente begint. Mat wint. Verplaats één dier of zet een geslagen dier in.
+Elke speler begint met een leeuw, giraf, olifant en kuiken. Sente begint. Mat wint. Verplaats één dier of zet een geslagen dier in.
 
 Op 3 × 4 stapt de leeuw één veld in elke richting, de giraf recht en de olifant diagonaal. Het kuiken stapt één vooruit. Op de laatste rij wordt het een kip, die overal één stap zet behalve schuin achteruit. Een geslagen kip geeft je een kuiken.
 
@@ -20,7 +20,7 @@ Vooruit is in elk diagram **omhoog**. Het donkere veld is het beginveld. Een **s
 ### Leeuw · 🦁
 
 {{< shogi-move "king" "Leeuw · 🦁" >}}
-Stapt één veld in elke richting. Veilig de overkant bereiken wint ook. Promoveert niet.
+Stapt één veld in elke richting. Je wint ook als de leeuw veilig de overkant bereikt. Promoveert niet.
 {{< /shogi-move >}}
 
 ### Giraf · 🦒
@@ -44,7 +44,7 @@ Stapt één veld recht vooruit. Promoveert tot **kip**. Promotie is verplicht op
 ### Kip · 🐔
 
 {{< shogi-move "gold" "Kip · 🐔" >}}
-Stapt één veld in elke richting behalve schuin achteruit. Na een slag komt dit stuk als **kuiken** in de hand van de ander.
+Stapt één veld in elke richting behalve schuin achteruit. Wordt dit stuk geslagen, dan komt het als **kuiken** in de hand van de ander.
 {{< /shogi-move >}}
 
 ## Meer informatie

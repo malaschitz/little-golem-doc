@@ -2,7 +2,7 @@
 title: Conhex
 date: 2021-07-26
 weight: 60
-description: Gra z 2006 roku, autor Michaił Antonow.
+description: Grę stworzył w 2006 roku Michaił Antonow.
 ---
 
 Conhex to gra połączeniowa dla dwóch osób autorstwa Michaiła Antonowa. Celem jest utworzenie ciągłego łańcucha własnych obszarów między dwoma przypisanymi brzegami. Obszary to wielokąty. Kamienie kładzie się na ich wierzchołkach, a nie wewnątrz.
@@ -28,7 +28,7 @@ Na Little Golem obowiązują następujące zasady.
 
 ## Zamiana stron
 
-Po pierwszym ruchu niebieskiego czerwony może zamiast zwykłego ruchu wybrać `swap`. Kamień zmienia kolor i trafia na odpowiadający mu lustrzany punkt planszy Little Golem. Następny ruch ma niebieski.
+Po pierwszym ruchu niebieskiego czerwony może zamiast zwykłego ruchu wybrać `swap`. Kamień zmienia kolor i trafia na odpowiadający mu lustrzany punkt planszy Little Golem. Następny ruch wykonuje niebieski.
 
 ## Odnośniki
 

@@ -1,7 +1,7 @@
 ---
 title: Domino
 weight: 85
-description: We dwoje punktuj za wielokrotności pięciu albo zagraj w czwórkę w Block ze zmiennymi partnerami.
+description: W grze dwuosobowej zdobywasz punkty za wielokrotności pięciu. W czteroosobowym wariancie Block w każdej rundzie grasz z innym partnerem.
 ---
 
 Obie gry korzystają z 28 kamieni zestawu do podwójnej szóstki. Każdy bierze siedem. Pusta połówka liczy się za zero. Dopasuj połówkę do otwartego końca z taką samą liczbą oczek.
@@ -14,7 +14,7 @@ W otwartym dublecie liczą się obie połówki. Pierwszy dublet to *spinner*. Gd
 
 Gdy nie możesz dołożyć, dobieraj do pierwszego pasującego kamienia i natychmiast go zagraj. Gdy pula jest pusta i ruch niemożliwy, wybierz **Pass**.
 
-Kto wyłoży wszystkie kamienie, otrzymuje sumę oczek rywala zaokrągloną do najbliższej wielokrotności pięciu i zaczyna kolejną rundę. Gdy obaj spasują, premię dostaje gracz z mniejszą liczbą oczek, a przy remisie nikt. Po blokadzie zaczynającego wybiera los. Kto pierwszy osiągnie **150 punktów**, natychmiast wygrywa.
+Kto wyłoży wszystkie kamienie, otrzymuje sumę oczek rywala zaokrągloną do najbliższej wielokrotności pięciu i zaczyna kolejną rundę. Gdy obaj spasują, premię dostaje gracz z mniejszą liczbą oczek, a przy remisie nikt. Po blokadzie losuje się gracza, który rozpocznie następną rundę. Kto pierwszy osiągnie **150 punktów**, natychmiast wygrywa.
 
 ## Block · czterech graczy
 
@@ -24,7 +24,7 @@ Partnerzy siedzą naprzeciw siebie. Posiadacz podwójnej szóstki musi nią zacz
 
 *Śledź łańcuch za zakrętem. Gracz 1 może dołożyć do 5 w krótkim rzędzie lub do 3 po prawej w długim. Kolory pokazują, kto położył który kamień.*
 
-Gdy ktoś wyłoży ostatni kamień, obaj gracze zwycięskiej pary dostają po sumie wszystkich pozostałych oczek. Cztery kolejne pasy kończą zablokowaną rundę. Wygrywa para z mniejszą liczbą oczek. Przy remisie nie ma punktów.
+Gdy ktoś wyłoży ostatni kamień, każdy gracz ze zwycięskiej pary dostaje tyle punktów, ile wynosi suma wszystkich pozostałych oczek. Cztery kolejne pasy kończą zablokowaną rundę. Wygrywa para z mniejszą liczbą oczek. Przy remisie nie ma punktów.
 
 W poczekalni i drabince grasz trzy rundy, po jednej z każdym rywalem jako partnerem. O miejscu decyduje Twój indywidualny wynik. W turnieju rundy toczą się równocześnie. Przy każdym stole sprawdź, kto jest Twoim partnerem.
 

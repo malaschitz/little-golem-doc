@@ -15,9 +15,9 @@ Chi gioca con le forme (`Shapes`) inizia. L’altro gioca con i colori (`Colors`
 
 ## Svolgimento del turno
 
-All’inizio il tavoliere è vuoto e sono in offerta sei pietre casuali.
+All’inizio il tavoliere è vuoto e sono disponibili sei pietre estratte a sorte.
 
-Prima puoi far scorrere in linea retta una pietra qualsiasi già presente. Spostala il più lontano possibile fermandoti subito prima di un’altra pietra, di un vuoto o del bordo. Poi, anche se non hai mosso, posa una pietra offerta su una cella attiva libera. Riporta l’offerta a sei finché dura la riserva. Il turno passa all’altro giocatore.
+Prima puoi far scorrere in linea retta una pietra qualsiasi già presente. Spostala il più lontano possibile fermandoti subito prima di un’altra pietra, di un vuoto o del bordo. Poi, anche se non hai mosso, posa una delle pietre disponibili su una cella giocabile libera. Finché c’è una riserva, pesca una nuova pietra per riportare a sei quelle disponibili. Il turno passa all’altro giocatore.
 
 ## Disposizioni casuali
 
@@ -34,4 +34,4 @@ Se decidi di muovere prima della posa, fai scorrere una pietra in linea retta fi
 
 ## Punteggio
 
-Dopo l’ultima posa individua i gruppi connessi di ogni forma ignorando il colore. Ripeti separatamente per i colori ignorando la forma. Ogni gruppo di n vale n × (n − 1) ÷ 2. Quindi uno vale 0, due 1, tre 3 e quattro 6. Somma i gruppi per giocatore. Vince il totale maggiore. A parità è patta.
+Dopo l’ultima posa individua i gruppi connessi di ogni forma ignorando il colore. Ripeti separatamente per i colori ignorando la forma. Un gruppo di n pietre vale n × (n − 1) ÷ 2 punti. Una pietra isolata vale quindi 0 punti, due pietre 1 punto, tre pietre 3 punti e quattro pietre 6 punti. Somma i punti di ciascun giocatore. Vince chi ha il punteggio più alto. A parità è patta.

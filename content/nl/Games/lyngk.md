@@ -26,7 +26,7 @@ Stapels met bovenop dezelfde door jou gekozen kleur kunnen schakels vormen. Ze z
 
 ## Winst en puntentelling
 
-Maak een stapel van zes met je eigen kleur bovenop en win meteen. Pas alleen als je geen zet hebt. Zijn vier kleuren gekozen en kan niemand meer zetten, tel dan de stapels met je eigen kleuren bovenop. Hoogte één t/m vijf levert respectievelijk 1, 10, 100, 1.000 en 10.000 punten op. Het hoogste totaal wint. Gelijk is remise.
+Maak een stapel van zes met je eigen kleur bovenop en win meteen. Pas alleen als je geen zet hebt. Zijn vier kleuren gekozen en kan niemand meer zetten, tel dan de stapels met je eigen kleuren bovenop. Hoogte één t/m vijf levert respectievelijk 1, 10, 100, 1.000 en 10.000 punten op. Het hoogste totaal wint. Bij een gelijke stand is het remise.
 
 Een stapel van zes met een vrije kleur bovenop wint niet direct. Wordt die kleur later gekozen, dan telt de stapel aan het einde van die beurt voor de eigenaar.
 

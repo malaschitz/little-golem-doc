@@ -16,13 +16,13 @@ Fendo è forse il miglior gioco di Dieter Stein. Riunisce gli ingredienti di un 
 
 Su un tavoliere 7×7 ciascun giocatore ha sette pezzi. Gli steccati sono comuni.
 
-Racchiudi più caselle delle 49 disponibili. Il Rosso parte a metà del bordo sinistro, il Blu a metà del destro. Ciascuno ha altri sei pezzi in mano. Inizia il Rosso. A turno scegliete se muovere con steccato o posare senza steccato.
+Cerca di racchiudere più caselle dell’avversario tra le 49 disponibili. Il Rosso parte a metà del bordo sinistro, il Blu a metà del destro. Ciascuno ha altri sei pezzi in mano. Inizia il Rosso. A ogni turno scegli se muovere un pezzo e costruire uno steccato oppure posare un pezzo senza costruire.
 
-Le vecchie partite di Little Golem possono contenere anche passaggi volontari. Nelle regole standard devi agire se puoi.
+Nelle vecchie partite di Little Golem era possibile passare volontariamente. Secondo le regole standard devi giocare se puoi.
 
 ### Movimento e steccato
 
-Scegli un tuo pezzo nella regione aperta. Resta fermo o scorri in orizzontale o verticale attraverso caselle libere con al massimo una svolta ad angolo retto. Non attraversare steccati, pezzi o regioni chiuse. Poi devi costruire uno steccato su un lato libero tra la casella finale e una adiacente.
+Scegli un tuo pezzo nella regione aperta. Lascialo fermo oppure spostalo in orizzontale o in verticale attraverso caselle libere, con al massimo una svolta ad angolo retto. Non attraversare steccati, pezzi o regioni chiuse. Poi devi costruire uno steccato su un lato libero tra la casella finale e una adiacente.
 
 Non puoi muovere in diagonale. Se resti fermo devi comunque poter costruire uno steccato legale.
 

@@ -5,11 +5,11 @@ description: Op 5 × 6 vormen de verste twee rijen de promotiezone.
 lastmod: 2026-12-23
 ---
 
-Op 5 × 6 begint ieder met een koning, twee gouden, twee zilveren en drie pionnen op het bord. De verste twee rijen zijn de promotiezone.
+Op 5 × 6 begint elke speler met een koning, twee gouden en twee zilveren generaals en drie pionnen op het bord. De verste twee rijen vormen de promotiezone.
 
 Beide spelers beginnen ook met een lans en een paard in de hand. Inzetten mag al in de eerste beurt.
 
-Sente begint. Verplaats om de beurt één stuk of zet een stuk uit je hand in. Vooruit is naar de ander toe. Landen op een vijand slaat die en geeft hem in oorspronkelijke vorm in je hand. Later kan hij voor jou spelen. Eigen stukken blokkeren. Schuivende stukken springen niet.
+Sente begint. Verplaats om de beurt één stuk of zet een stuk uit je hand in. Vooruit is naar de ander toe. Land je op een vijandelijk stuk, dan sla je het en krijg je het in zijn oorspronkelijke vorm in de hand. Later kun je het zelf inzetten. Eigen stukken blokkeren. Schuivende stukken springen niet.
 
 Houd je koninklijke stuk veilig. Beantwoord schaak door te vluchten, de aanvaller te slaan of de aanval te blokkeren. Schaak zonder geldige tegenzet wint.
 
@@ -17,11 +17,11 @@ Volgens de standaardregels is het remise als dezelfde stand viermaal voorkomt, i
 
 ## Inzetten en promotie
 
-Begint of eindigt een zet in de zone, dan mag een geschikt stuk promoveren. Een pion moet op de laatste rij promoveren. Promotie duurt tot de slag. Inzetten kost je beurt en plaatst een ongepromoveerd stuk op een leeg veld.
+Begint of eindigt een zet in de promotiezone, dan mag je een stuk dat daarvoor in aanmerking komt laten promoveren. Een pion moet op de laatste rij promoveren. Een stuk blijft gepromoveerd tot het wordt geslagen. In plaats van te zetten mag je een ongepromoveerd stuk uit je hand op een leeg veld inzetten.
 
 Zet nooit een pion in op de laatste rij, op een lijn met een andere eigen ongepromoveerde pion of om direct mat te geven. Een pion op het bord mag wel mat geven.
 
-De lans schuift recht vooruit. Het paard springt twee rijen vooruit en één lijn opzij. Beide promoveren tot de gang van goud. Een lans moet op de laatste rij promoveren, een paard op de laatste twee. Daar inzetten mag niet.
+De lans schuift recht vooruit. Het paard springt twee rijen vooruit en één lijn opzij. Na promotie bewegen beide als een gouden generaal. Een lans moet op de laatste rij promoveren, een paard op de laatste twee. Daar mag je die stukken ook niet inzetten.
 
 ## Stukkengids
 
@@ -66,23 +66,23 @@ Springt twee velden vooruit en één opzij, ook over bezette velden. Promoveert 
 ### Gepromoveerd zilver · 全 (+S)
 
 {{< shogi-move "gold" "Gepromoveerd zilver · 全 (+S)" >}}
-Beweegt als een gouden generaal. Na een slag komt dit stuk als **zilveren generaal** in de hand van de ander.
+Beweegt als een gouden generaal. Wordt dit stuk geslagen, dan komt het als **zilveren generaal** in de hand van de ander.
 {{< /shogi-move >}}
 
 ### Tokin · と (+P)
 
 {{< shogi-move "gold" "Tokin · と (+P)" >}}
-Beweegt als een gouden generaal. Na een slag komt dit stuk als **pion** in de hand van de ander.
+Beweegt als een gouden generaal. Wordt dit stuk geslagen, dan komt het als **pion** in de hand van de ander.
 {{< /shogi-move >}}
 
 ### Gepromoveerde lans · 杏 (+L)
 
 {{< shogi-move "gold" "Gepromoveerde lans · 杏 (+L)" >}}
-Beweegt als een gouden generaal. Na een slag komt dit stuk als **lans** in de hand van de ander.
+Beweegt als een gouden generaal. Wordt dit stuk geslagen, dan komt het als **lans** in de hand van de ander.
 {{< /shogi-move >}}
 
 ### Gepromoveerd paard · 圭 (+N)
 
 {{< shogi-move "gold" "Gepromoveerd paard · 圭 (+N)" >}}
-Beweegt als een gouden generaal. Na een slag komt dit stuk als **paard** in de hand van de ander.
+Beweegt als een gouden generaal. Wordt dit stuk geslagen, dan komt het als **paard** in de hand van de ander.
 {{< /shogi-move >}}

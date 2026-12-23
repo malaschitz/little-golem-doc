@@ -8,7 +8,7 @@ lastmod: 2026-11-03
 
 ## Zasady
 
-Na przemian łączcie dwie sąsiednie kropki poziomą lub pionową linią. Po zamknięciu kwadratu oznacz go jako własny i narysuj kolejną linię, jeśli zostało miejsce. Pod koniec często powstają długie łańcuchy kwadratów. Po zdobyciu wszystkich kwadratów wygrywa gracz, który ma ich najwięcej.
+Na przemian łączcie dwie sąsiednie kropki poziomą lub pionową linią. Jeśli zamkniesz kwadrat, oznacz go jako swój i narysuj kolejną linię, o ile została wolna krawędź. Pod koniec często powstają długie łańcuchy kwadratów. Po zdobyciu wszystkich kwadratów wygrywa gracz, który ma ich najwięcej.
 
 ![](/games/dots01.png)
 

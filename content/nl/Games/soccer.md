@@ -12,7 +12,7 @@ StreetSoccer is een voetbalspel van Corné van Moorsel. Little Golem gebruikt he
 
 ## Opstelling
 
-Maak meer doelpunten dan de ander. Geel verdedigt onder, rood boven. Elk heeft al een keeper en een veldspeler. Eerst geel en dan rood zet er drie bij op vrije velden buiten de middencirkel, minstens één op de helft van de ander. Houd de twee velden vóór je doel vrij voor de keeper tenzij de bal daar ligt.
+Maak meer doelpunten dan de ander. Geel verdedigt onder, rood boven. Elke ploeg heeft al een keeper en een veldspeler. Eerst geel en dan rood zet er drie bij op vrije velden buiten de middencirkel, minstens één op de helft van de ander. Houd de twee velden vóór je doel vrij voor de keeper tenzij de bal daar ligt.
 
 Elke ploeg telt daarmee vijf spelers inclusief de keeper. De twee opstellingszetten worden gevolgd door de aftrap van geel. Neem het absolute verschil van de eerste twee virtuele dobbelstenen en negeer nul.
 
@@ -26,11 +26,11 @@ Verplaats één speler de hele worp, telkens één veld horizontaal of verticaal
 
 ## Balverplaatsing
 
-Schiet in een van acht richtingen. Per schot mag je eenmaal van recht naar diagonaal of andersom wisselen. De bal mag geen tegenstander passeren. Een ploeggenoot die de bal krijgt schiet met de resterende afstand meteen door. Hij kiest opnieuw richting en mag weer eenmaal wisselen.
+Schiet in een van de acht richtingen. Per schot mag je eenmaal van recht naar diagonaal of andersom wisselen. De bal mag geen tegenstander passeren. Een ploeggenoot die de bal krijgt, schiet met de resterende afstand meteen door. Hij kiest opnieuw richting en mag weer eenmaal wisselen.
 
 Little Golem weigert zetten die de bal zo insluiten dat de andere ploeg er niet meer bij kan.
 
-## Doelpunten en hervatten
+## Doelpunten en spelhervattingen
 
 Passeer de achterlijn van de ander door de middelste vier kolommen vanaf een van de twee velden direct vóór het doel. De ploeg met een tegendoelpunt zet de keeper op een van beide keepersvelden en trapt uit bij een worp van 2 t/m 6.
 

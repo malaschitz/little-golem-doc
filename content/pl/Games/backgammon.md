@@ -6,11 +6,11 @@ weight: 20
 description: Zasady, obsługa, gra z komputerem i analiza partii.
 ---
 
-Backgammon to wyścig dwóch graczy z pionami i kośćmi. W meczu możesz też podnieść stawkę kostką podwajającą. Klasyczny backgammon ma dwa główne formaty.
+W backgammonie dwaj gracze ścigają się, przesuwając swoje piony zgodnie z wynikami rzutów kośćmi. W meczu możesz też podnieść stawkę kostką podwajającą. Klasyczny backgammon ma dwa główne formaty.
 
 | Format | Plansza | Punktacja i podwajanie |
 | --- | --- | --- |
-| Jedna partia | Zielona | Bez kostki podwajającej. Wygrywa ten, kto pierwszy zdejmie wszystkie piętnaście pionów. |
+| Jedna partia | Zielona | Bez kostki podwajającej. Kto pierwszy zdejmie wszystkie piętnaście pionów, wygrywa. Wystarczy jeden punkt, choć gammon może dać dwa punkty, a backgammon trzy. |
 | Mecz do 7 punktów | Pomarańczowa | Kolejne partie z kostką podwajającą i regułą Crawforda, aż ktoś osiągnie co najmniej siedem punktów. |
 
 Oba formaty oferują grę z komputerem i analizy zakończonych partii.
@@ -23,7 +23,7 @@ Oba formaty oferują grę z komputerem i analizy zakończonych partii.
 
 Przy tworzeniu oferty wybierz ustawienie początkowe dla jednej partii lub meczu do siedmiu punktów. Pola licz od własnego domu.
 
-- **[Nackgammon](https://nackbg.com/nackgammon/)** autorstwa Nacka Ballarda zaczyna się z dwoma pionami na 24 i dwoma na 23, czterema na 13, trzema na 8 i czterema na 6. Cztery piony muszą opuścić dom rywala.
+- **[Nackgammon](https://nackbg.com/nackgammon/)** autorstwa Nacka Ballarda ma inne ustawienie początkowe. Każdy gracz ustawia po dwa piony na polach 24 i 23, cztery na 13, trzy na 8 i cztery na 6. Cztery piony muszą opuścić dom rywala.
 - **Hypergammon** zaczyna się tylko z trzema pionami na gracza, po jednym na 24, 23 i 22. Kto zdejmie wszystkie trzy, wygrywa.
 
 ## Acey-Deucey
@@ -32,21 +32,21 @@ Przy tworzeniu oferty wybierz ustawienie początkowe dla jednej partii lub meczu
 
 Gra toczy się do jednego punktu bez kostki podwajającej. Każdy gracz ma na początku wszystkie 15 pionów w rezerwie. Zwycięzca rzutu wstępnego rzuca od nowa obiema kośćmi i może zacząć dubletem.
 
-Piony z rezerwy wchodzą jak z bandy. Nawet przy pełnej lub częściowo pełnej rezerwie możesz przesuwać wprowadzone już piony. Zbite piony mają przy wejściu pierwszeństwo.
+Piony z rezerwy wprowadza się tak samo jak piony z bandy. Nie musisz opróżnić rezerwy, aby ruszyć pionem, który jest już na planszy. Zbite piony mają przy wejściu pierwszeństwo.
 
-Po zagraniu **obu liczb z rzutu 2–1** wybierz dublet. Dublet czwórek pozwala na cztery ruchy po cztery pola. Po wszystkich czterech rzucasz ponownie. Jeśli możliwe są tylko trzy, tura się kończy. Kto pierwszy zdejmie wszystkie 15 pionów, wygrywa.
+Po wykorzystaniu **obu kości z rzutu 2–1** wybierz dublet. Dublet czwórek pozwala na cztery ruchy po cztery pola. Po wszystkich czterech rzucasz ponownie. Jeśli możliwe są tylko trzy, tura się kończy. Kto pierwszy zdejmie wszystkie 15 pionów, wygrywa.
 
 [Więcej o Acey-Deucey](https://en.wikipedia.org/wiki/Acey-deucey) · [Backgammon w BoardGameGeek](https://boardgamegeek.com/boardgame/2397/backgammon)
 
 ## Ruch pionami w klasycznym backgammonie
 
-Każdy gracz przesuwa piętnaście pionów ku polu 1. Z własnej perspektywy dwa zaczynają na 24, pięć na 13, trzy na 8 i pięć na 6. Obaj rzucają po jednej kości, przy remisie ponownie. Gracz z wyższym wynikiem zaczyna obiema wyrzuconymi liczbami. Potem rzuca się obiema kośćmi. Dublet daje cztery ruchy.
+Każdy gracz przesuwa piętnaście pionów ku polu 1. Z własnej perspektywy dwa zaczynają na 24, pięć na 13, trzy na 8 i pięć na 6. Każdy gracz rzuca jedną kością. Przy remisie powtórzcie rzut. Gracz z wyższym wynikiem zaczyna, wykorzystując wyniki z obu kości. Potem rzuca się obiema kośćmi. Dublet daje cztery ruchy.
 
 Możesz wejść na pole puste, zajęte przez własne piony lub jeden pion rywala. Samotny pion rywala trafia na bandę. Zanim poruszysz inne piony, wprowadź wszystkie swoje piony z bandy. Co najmniej dwa piony rywala blokują pole. Wykorzystaj jak najwięcej kości. Gdy z różnych wyników możesz wykorzystać tylko jeden, w miarę możliwości wybierz wyższy. Piony możesz zdejmować dopiero wtedy, gdy wszystkie pozostałe są w domu. Wynikiem wyższym od potrzebnego zdejmiesz tylko pion najdalszy od wyjścia. Wygrywa gracz, który pierwszy zdejmie wszystkie piony.
 
 ## Punktacja meczu i kostka podwajająca
 
-W meczu do siedmiu punktów zwykła wygrana daje jeden punkt, gammon dwa (przegrany niczego nie zdjął), a backgammon trzy (dodatkowo pion przegranego leży na bandzie lub w domu zwycięzcy). Pomnóż wynik przez wartość kostki podwajającej. Przed rzutem możesz zaproponować podwojenie, gdy kostka jest na środku lub należy do Ciebie. Przyjęcie podwaja wartość i przekazuje kostkę przyjmującemu. Kto odmawia, przegrywa partię za dotychczasową stawkę. Jeśli obecna stawka wystarczy obu graczom do wygrania meczu, nie można już podwajać. Wygrywa pierwszy gracz, który osiągnie co najmniej siedem punktów.
+W meczu do siedmiu punktów zwykła wygrana daje jeden punkt, gammon dwa (przegrany niczego nie zdjął), a backgammon trzy (dodatkowo pion przegranego leży na bandzie lub w domu zwycięzcy). Pomnóż wynik przez wartość kostki podwajającej. Przed rzutem możesz zaproponować podwojenie, gdy kostka jest na środku lub należy do Ciebie. Po przyjęciu propozycji stawka się podwaja, a kostka przechodzi do gracza, który przyjął propozycję. Kto odmawia, przegrywa partię za dotychczasową stawkę. Jeśli obecna stawka wystarczy obu graczom do wygrania meczu, nie można już podwajać. Wygrywa pierwszy gracz, który osiągnie co najmniej siedem punktów.
 
 ### Reguła Crawforda
 
@@ -77,8 +77,8 @@ W meczu do 7 punktów przed rzutem dotknij lub kliknij kostkę podwajającą, po
 
 Na propozycję podwojenia możesz odpowiedzieć na planszy na dwa sposoby.
 
-- **Przyjmij** akceptuje nową stawkę i przejmuje kostkę.
-- **Odrzuć** oznacza poddanie partii za starą stawkę.
+- **Przyjmij** – zgadzasz się na nową stawkę i przejmujesz kostkę.
+- **Odrzuć** – poddajesz partię za dotychczasową stawkę.
 
 Potwierdź przyciskiem **Wyślij ruch**. Po przyjęciu proponujący kontynuuje turę i rzuca kośćmi. Przyjmujący jeszcze się nie rusza.
 
@@ -98,7 +98,7 @@ Porównaj wykonany ruch z zaleceniem silnika i innymi możliwościami. W meczu a
 
 **Szansa wygrania meczu (MWC)** to szacowane prawdopodobieństwo zwycięstwa. W pojedynczej partii liczy się jej przebieg, w meczu do 7 punktów także wynik, kostka podwajająca i reguła Crawforda. Wykres pokazuje szanse gracza 1. Poszczególne decyzje porównuje się z punktu widzenia podejmującego je gracza.
 
-Strata na decyzji jest podawana w punktach procentowych względem najlepszego wyboru silnika przy tej samej pozycji i tych samych kościach. Skoki po rzucie mogą wynikać ze szczęścia i nie zawsze oznaczają błąd.
+Stratę wynikającą z decyzji podajemy w punktach procentowych. Porównujemy Twoją decyzję z najlepszym zagraniem według silnika w tej samej pozycji i przy tym samym rzucie. Skoki po rzucie mogą wynikać ze szczęścia i nie zawsze oznaczają błąd.
 
 **Analizuj** otwiera lokalną planszę do wypróbowywania ruchów. Nie zleca ani nie uruchamia analizy GNU Backgammon na serwerze.
 

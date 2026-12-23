@@ -9,7 +9,7 @@ lastmod: 2026-10-30
 ## Zasady
 ![](/games/gwg01.png)
 
-Golem Word Game to gra słowna dla dwóch osób. Szukaj słów na planszy. Usuwane płytki są zastępowane płytkami z woreczka w znanej kolejności. Za użyte płytki zdobywasz punkty według poniższych zasad. Wygrywa wyższy wynik końcowy. Partia ma trzy fazy.
+Golem Word Game to gra słowna dla dwóch osób. Szukaj słów na planszy. Usuwane płytki są zastępowane płytkami z woreczka w znanej kolejności. Za użyte płytki zdobywasz punkty według poniższych zasad. Wygrywa gracz z wyższym wynikiem końcowym. Partia ma trzy fazy.
 
 ### 1. Licytacja
 

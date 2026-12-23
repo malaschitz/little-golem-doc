@@ -12,7 +12,7 @@ Il titolo tedesco ha un doppio senso. Richiama la celebre frase di Einstein «So
 
 Ciascuno dispone di sei cubi numerati da uno a sei, collocati nell’area triangolare del proprio colore agli angoli opposti di una griglia 5×5.
 
-Inizia il Blu. A ogni turno muovi il cubo indicato dal dado. Se manca scegli il numero superstite immediatamente inferiore o superiore. Se restano solo numeri da un lato devi scegliere il più vicino. Con 1, 2 e 6 rimasti, un 4 permette di muovere 2 o 6.
+Inizia il Blu. A ogni turno muovi il cubo indicato dal dado. Se quel cubo è stato eliminato, scegli tra i cubi rimasti quello con il numero immediatamente inferiore o quello con il numero immediatamente superiore. Se restano solo numeri più alti o solo numeri più bassi, devi scegliere il più vicino. Con 1, 2 e 6 rimasti, un 4 permette di muovere 2 o 6.
 
 Il giocatore in alto a sinistra avanza di una casella a destra, in basso o in diagonale in basso a destra. Quello in basso a destra procede verso sinistra, in alto o in diagonale in alto a sinistra. Qualunque cubo sulla destinazione viene rimosso, anche se del proprio colore.
 

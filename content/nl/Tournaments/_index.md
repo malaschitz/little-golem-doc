@@ -14,13 +14,13 @@ In de wachtkamer kun je ook losse partijen met rating spelen. Lees meer over [be
 
 Het kampioenschap is de belangrijkste toernooivorm op Little Golem. De eerste divisie heeft één groep, de tweede twee, de derde vier enzovoort. Iedereen speelt twee keer tegen elke groepsgenoot. De winnaar van de eerste divisie is kampioen.
 
-De **eerste twee** van elke groep promoveren. Wie derde tot en met **vijfde** wordt, blijft in dezelfde divisie.
+In de lagere divisies promoveren de **eerste twee** spelers van elke groep. De nummers drie tot en met **vijf** blijven in dezelfde divisie. De overige spelers degraderen als er een lagere divisie is.
 
 In de [actuele kalender](https://www.littlegolem.net/web/tournaments?tab=calendar) staan de datums per variant. De [historische kalender](calendar/) toont de datums van eerdere edities.
 
 ## Snelle competitie
 
-De [Snelle competitie](speed-league/) is een terugkerend toernooi voor wie vaker wil zetten. Een groep telt gewoonlijk vijf spelers. Je speelt twee partijen tegen elke tegenstander. Je begint met **72 uur en krijgt er per beurt 24 uur bij, tot 72 uur**. Vakantie is uitgesloten.
+De [Snelle competitie](speed-league/) is een terugkerend toernooi voor wie vaker wil zetten. Een groep telt gewoonlijk vijf spelers. Je speelt twee partijen tegen elke tegenstander. Je begint met **72 uur** bedenktijd. Per beurt krijg je er **24 uur** bij, tot maximaal **72 uur**. Vakantie is uitgesloten.
 
 ## Laddercompetitie
 

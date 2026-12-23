@@ -18,7 +18,7 @@ Blauw verbindt onder met boven, rood links met rechts via veroverde gebieden. Bl
 
 Controleer alle vrije gebieden rond het nieuwe hoekpunt. Wie als eerste minstens de helft van de speelbare hoekpunten bezet, behoudt het gebied voorgoed. Twee van vier of drie van vijf volstaan. Eén steen kan meerdere gebieden opleveren.
 
-Gebieden van dezelfde kleur zijn verbonden zodra ze één hoekpunt delen. Wie zo beide eigen kanten verbindt wint meteen. Remise afspreken mag.
+Gebieden van dezelfde kleur zijn verbonden zodra ze één hoekpunt delen. Wie zo de twee eigen randen verbindt, wint meteen. Remise afspreken mag.
 
 Het spel zelf heeft geen gewone remisevoorwaarde.
 

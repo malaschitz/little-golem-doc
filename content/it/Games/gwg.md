@@ -16,11 +16,11 @@ Golem Word Game è un gioco di parole per due giocatori. Cerca parole sul tavoli
 
 L’asta compensa il possibile vantaggio decisivo della prima mossa.
 
-Cento tessere alimentano un tavoliere 5 × 5 e una coda di ricambio. Vince chi totalizza più punti. Per giocare per primo fai offerte a multipli di mezzo punto. Rilancia o passa dopo un’offerta. Chi passa riceve i punti dell’ultima offerta e chi ha offerto di più inizia. L’offerta automatica rilancia fino al limite scelto.
+Si usano cento tessere, in parte sul tavoliere 5 × 5 e in parte in una riserva ordinata. Vince chi totalizza più punti. Per giocare per primo fai offerte a multipli di mezzo punto. Rilancia o passa dopo un’offerta. Chi passa riceve i punti dell’ultima offerta e chi ha offerto di più inizia. L’offerta automatica rilancia fino al limite scelto.
 
 ### 2. Parte centrale
 
-Prendi una tessera o componi una parola inglese attraverso celle collegate. Segui i collegamenti in ordine di lettura senza ripetere celle. Ognuna delle due stelle rappresenta una o più lettere. T, stella e I possono formare TAXI. Rimuovi le tessere scelte e rimpiazzale nell’ordine di selezione a partire dalla testa della coda.
+Prendi una tessera o componi una parola inglese attraverso celle collegate. Segui i collegamenti in ordine di lettura senza ripetere celle. Ognuna delle due stelle rappresenta una o più lettere. T, stella e I possono formare TAXI. Rimuovi le tessere scelte e rimpiazzale nell’ordine di selezione iniziando dalla prima tessera della riserva.
 
 Le due tessere contrassegnate da `*` sono jolly. Per esempio `T*I` può rappresentare TAXI.
 

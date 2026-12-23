@@ -38,13 +38,13 @@ Przeciwnik musi mieć możliwość dotarcia do piłki. Little Golem odrzuca ruch
 
 ## Gole i wznowienie gry
 
-Gol pada, gdy piłka przekroczy linię końcową przeciwnika w obrębie bramki. W Little Golem bramka obejmuje cztery środkowe kolumny. Ostatnie pole przed linią musi być jednym z dwóch pól bezpośrednio przed bramką.
+Gol pada, gdy piłka przekroczy linię końcową przeciwnika w obrębie bramki. Na Little Golem bramka obejmuje cztery środkowe kolumny. Ostatnie pole przed linią musi być jednym z dwóch pól bezpośrednio przed bramką.
 
-Po golu w następnej turze wznów grę. Ustaw bramkarza na jednym z dwóch pól bramkarskich i wykonaj wykop. Obowiązuje rzut od 2 do 6 oczek.
+Po golu grę wznawia drużyna, która straciła bramkę. W następnej turze ustawia bramkarza na jednym z dwóch pól bramkarskich i wykonuje wykop. Obowiązuje rzut od 2 do 6 oczek.
 
 ## Koniec meczu i punkty turniejowe
 
-Regulaminowy czas gry kończy się po 52 ruchach online. Wygrywa drużyna, która prowadzi. Przy remisie rozgrywa się najwyżej 20 dodatkowych ruchów. Pierwszy gol natychmiast kończy dogrywkę. Jeśli w dogrywce nie padnie gol, wygrywa zespół, który strzelił ostatnią bramkę. Bezbramkowy mecz kończy się remisem.
+Regulaminowy czas gry kończy się po 52 ruchach. Wygrywa drużyna, która prowadzi. Przy remisie rozgrywa się najwyżej 20 dodatkowych ruchów. Pierwszy gol natychmiast kończy dogrywkę. Jeśli w dogrywce nie padnie gol, wygrywa zespół, który strzelił ostatnią bramkę. Bezbramkowy mecz kończy się remisem.
 
 Punktacja turniejowa jest zgodna z dotychczasowym systemem StreetSoccer.
 

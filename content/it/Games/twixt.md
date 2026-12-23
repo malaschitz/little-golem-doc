@@ -9,7 +9,7 @@ Twixt è un gioco di connessione per due. Su Little Golem si gioca a Twixt PP.
 
 ## Obiettivo
 
-Il Bianco cerca di collegare alto e basso e il Nero sinistra e destra. Vince chi crea per primo una catena continua di pioli collegati tra i propri due lati.
+Il Bianco cerca di collegare il bordo superiore a quello inferiore, il Nero il bordo sinistro a quello destro. Vince chi crea per primo una catena continua di pioli collegati tra i propri due lati.
 
 ## Regole
 
@@ -19,7 +19,7 @@ Due pioli dello stesso colore possono collegarsi a distanza di due fori in una d
 
 Vinci quando una catena continua di pioli collegati raggiunge un piolo su ciascuno dei tuoi bordi. Ponti che si toccano o incrociano senza un piolo comune non uniscono i percorsi.
 
-Little Golem di norma aggiunge ponti solo dal nuovo piolo. Puoi rimuovere i tuoi ponti prima di posarlo. Rimuovere un ponte che blocca non collega automaticamente due vecchi pioli. Nella versione manuale standard il tavoliere pieno senza catena vincente dà patta. Si può anche concordare la patta.
+Little Golem di norma aggiunge ponti solo dal nuovo piolo. Puoi rimuovere i tuoi ponti prima di posarlo. Rimuovere un ponte che impedisce un collegamento non unisce automaticamente due pioli già presenti. Nella versione manuale standard il tavoliere pieno senza catena vincente dà patta. Si può anche concordare la patta.
 
 Non puoi rimuovere ponti avversari.
 

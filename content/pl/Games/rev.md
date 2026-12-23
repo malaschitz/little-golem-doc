@@ -9,7 +9,7 @@ Reversi to gra strategiczna dla dwóch osób z czarnymi i białymi krążkami. Z
 
 ## Zasady
 
-Na początku na środku kwadratowej planszy są cztery krążki, po dwa czarne i dwa białe naprzeciw siebie po skosie.
+Na czterech środkowych polach kwadratowej planszy leżą dwa czarne i dwa białe krążki. Krążki tego samego koloru sąsiadują po skosie.
 
 W każdej turze połóż jeden własny krążek na wolnym polu. Musisz zamknąć co najmniej jedną prostą linię krążków rywala. Między nowym a innym własnym krążkiem musi leżeć w poziomie, pionie lub po skosie co najmniej jeden krążek rywala.
 
@@ -38,7 +38,7 @@ W rozmiarze 8×8 wybierz **Antireversi**. Nadal musisz zagrać, gdy jest to moż
 
 ![Ustawienie początkowe HexReversi z dozwolonymi ruchami zaznaczonymi jasnozielonym kolorem](/games/hexreversi.png)
 
-Sześć krążków otacza otwór w środku, a dwa kolejne leżą poza tym pierścieniem. Każdy bok planszy ma sześć pól. Można zamykać krążki w sześciu prostych kierunkach. Otwór przerywa linie, nie można więc przez niego zamykać. Obowiązuje zwykła reguła pasowania. Wygrywa ten, kto na koniec ma więcej krążków.
+Sześć krążków otacza otwór w środku, a dwa kolejne leżą poza tym pierścieniem. Każdy bok planszy ma sześć pól. Można zamykać krążki w sześciu prostych kierunkach. Otwór przerywa linię, więc nie da się przez niego odwracać krążków. Obowiązuje zwykła reguła pasowania. Wygrywa ten, kto na koniec ma więcej krążków.
 
 ## Odnośniki
 

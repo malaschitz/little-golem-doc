@@ -9,7 +9,7 @@ weight: 210
 
 Meridians van Kanare Kato is een uitschakelspel. De eerste spelvorm op Little Golem gebruikt 114 snijpunten en een opening met kleurkeuze.
 
-Verwijder alle vijandelijke stenen. Standaard zijn er 114 snijpunten. Klein (5/6) en Groot (7/8) veranderen alleen het bord. Aangrenzende eigen stenen vormen ook om de hoek een groep. Een losse steen is ook een groep. Stenen verplaatsen niet.
+Verwijder alle vijandelijke stenen. Standaard zijn er 114 snijpunten. Klein (5/6) en Groot (7/8) veranderen alleen het bord. Aangrenzende eigen stenen vormen ook om de hoek een groep. Een losse steen is ook een groep. Gelegde stenen blijven liggen.
 
 [Regels van de uitgever](https://cdn.shopify.com/s/files/1/0578/3502/8664/files/Meridians_EN.pdf?v=1693585479). Kanare gaf toestemming voor de uitvoering op Little Golem.
 
@@ -29,9 +29,9 @@ Verwijder alle vijandelijke stenen. Standaard zijn er 114 snijpunten. Klein (5/6
 
 Een groep leeft als een rechte roosterlijn een van haar stenen over minstens één leeg punt met een andere eigen groep verbindt. Een lijn terug naar dezelfde groep telt niet. Verliest een groep het laatste pad, dan heeft ze de volgende eigen beurt om een pad te herstellen of zich bij een levende groep aan te sluiten.
 
-Twee eigen stenen met een leeg punt ertussen steunen elkaar. Twee aangrenzende stenen alleen vormen één groep en steunen elkaar dus niet. Een tussenliggende steen blokkeert een pad. Een geldige plaatsing en overleven zijn verschillende voorwaarden.
+Twee eigen stenen met een leeg punt ertussen steunen elkaar. Twee aangrenzende stenen alleen vormen één groep en steunen elkaar dus niet. Een tussenliggende steen blokkeert een pad. Dat je een steen ergens mag leggen, betekent nog niet dat de groep blijft leven.
 
-Wit begint. Verwijder eerst alle vijandelijke groepen zonder pad. Blijft er geen vijand over, dan win je meteen. Leg anders een steen op een leeg punt dat vanaf een eigen steen langs een roosterlijn zichtbaar is zonder vijand ertussen. Aangrenzend leggen mag nu. Pas uitsluitend en verplicht als je nergens kunt leggen. Gebied en geslagen stenen tellen niet.
+Wit begint. Verwijder eerst alle vijandelijke groepen zonder pad. Blijft er geen vijand over, dan win je meteen. Leg anders een steen op een leeg punt dat vanaf een eigen steen langs een roosterlijn zichtbaar is zonder vijand ertussen. Aangrenzend leggen mag nu. Je moet passen als je nergens kunt leggen. Anders mag je niet passen. Gebied en geslagen stenen tellen niet.
 
 Little Golem gebruikt op alle formaten de opening met beide kleuren en vrije kleurkeuze. Ook bij gescheiden legers worden mogelijke toekomstige zetten niet automatisch geteld. Speel door tot uitschakeling of geef op.
 
@@ -39,7 +39,7 @@ Little Golem verwerkt het verwijderen aan het einde van de reddingsbeurt, zodat 
 
 ## Een zet versturen en verbeteren
 
-Een punt of kleur kiezen verstuurt de zet nog niet. Controleer het voorstel en kies **Zet versturen**. De kleurkeuze vermeldt behouden of wisselen. Annuleer vóór verzending om opnieuw te kiezen. Het bord bewaakt geldige plaatsingen en verwijderingen. **Pass** kan alleen zonder plaatsingsmogelijkheid. Opgeven mag ook.
+Als je een punt of kleur kiest, verstuur je de zet nog niet. Controleer het voorstel en kies **Zet versturen**. De kleurkeuze vermeldt behouden of wisselen. Annuleer vóór verzending om opnieuw te kiezen. Het bord bewaakt geldige plaatsingen en verwijderingen. **Pass** kan alleen zonder plaatsingsmogelijkheid. Opgeven mag ook.
 
 ## Varianten en computertegenstanders
 

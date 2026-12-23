@@ -12,21 +12,21 @@ Nella sala d’attesa puoi anche giocare partite amichevoli valide per il rating
 
 ## Campionato
 
-Il campionato è il torneo principale di Little Golem. La prima divisione ha un gruppo, la seconda due, la terza quattro e così via. Nel gruppo tutti si affrontano due volte. Chi vince la prima divisione è campione.
+Il campionato è il torneo principale di Little Golem. La prima serie ha un girone, la seconda due, la terza quattro e così via. In ogni girone tutti si affrontano due volte. Chi vince la prima serie è campione.
 
-I **primi due** di ogni gruppo salgono di divisione. Chi si classifica dal terzo al **quinto** posto resta nella stessa divisione.
+I **primi due** di ogni girone delle serie inferiori vengono promossi. Chi si classifica dal terzo al **quinto** posto resta nella stessa serie. Gli altri retrocedono se esiste una serie inferiore.
 
 Consulta il [calendario aggiornato](https://www.littlegolem.net/web/tournaments?tab=calendar) per le date delle varianti. Il [calendario storico](calendar/) riporta le date delle edizioni precedenti.
 
 ## Speed League
 
-La [Speed League](speed-league/) è una competizione periodica per chi preferisce giocare più spesso. Di norma i gruppi sono di cinque giocatori e si giocano due partite contro ciascun avversario. Hai **72 ore iniziali e 24 ore in più per turno, fino a 72 ore**. Non sono previste vacanze.
+La [Speed League](speed-league/) è una competizione periodica per chi preferisce giocare più spesso. Di norma i gironi sono di cinque giocatori e si giocano due partite contro ciascun avversario. Hai **72 ore iniziali e 24 ore in più per turno, fino a 72 ore**. Non sono previste vacanze.
 
 ## Torneo a scalata
 
-Ogni gioco ha una classifica permanente. Puoi sfidare chi ti precede di un numero di posti pari al massimo alla radice quadrata della tua posizione arrotondata per eccesso. La tabella mostra alcuni esempi.
+Ogni gioco ha una classifica permanente. Puoi sfidare i giocatori che ti precedono in classifica. Per sapere di quante posizioni puoi risalire al massimo, calcola la radice quadrata della tua posizione e arrotondala per eccesso. La tabella mostra alcuni esempi.
 
-| Posizione | CEIL(SQRT(position)) | Posizioni sfidabili |
+| Posizione | CEIL(SQRT(position)) | Posizioni degli avversari che puoi sfidare |
 |----------|----------------------|---------------|
 |    1     |          -           |       -       |
 |    2     |          2           |       1       |

@@ -16,13 +16,13 @@ lastmod: 2026-12-23
 
 Gebruik een vierkant bord en per kleur genoeg stenen voor de helft van het bord. Markeer eventueel de eigen randen.
 
-Op 9 × 9 of 13 × 13 verbindt zwart boven en onder, wit links en rechts. Een winnende keten loopt ononderbroken via horizontale en verticale buren van je kleur. Zwart begint op een leeg bord. Wit mag wisselen in plaats van antwoorden op de eerste steen. Na wisselen legt wit nog steeds.
+Op 9 × 9 of 13 × 13 verbindt zwart de boven- en onderrand, wit de linker- en rechterrand. Een winnende keten loopt ononderbroken via horizontaal en verticaal aangrenzende stenen van je kleur. Zwart begint op een leeg bord. In plaats van een steen te leggen mag wit na de openingszet van kleur wisselen. Ook na het wisselen is wit aan zet.
 
 ![Afb. 1. Wit heeft gewonnen](slither-win.svg)
 
 ### Spelverloop
 
-Leg om de beurt één steen op een vrij snijpunt. Daarnaast mag je één bestaande eigen steen één stap naar een leeg buurpunt in een van acht richtingen zetten. Kies de volgorde vrij. Er wordt niet geslagen. Alleen in de variant met verplichte pas mag je passen als geen geldige beurt mogelijk is. Bij oorspronkelijk Little Golem kan dat niet.
+Leg om de beurt één steen op een vrij snijpunt. Daarnaast mag je één bestaande eigen steen één stap naar een leeg buurpunt in een van de acht richtingen zetten. Kies de volgorde vrij. Er wordt niet geslagen. Alleen in de variant met verplichte pas mag je passen als geen geldige beurt mogelijk is. Volgens de oorspronkelijke regels van Little Golem mag je niet passen.
 
 Controleer de afgeronde beurt. Bij elk diagonaal paar eigen stenen in 2 × 2 moet minstens één andere hoek ook van jou zijn. Je mag een tijdelijke diagonaal met je andere actie herstellen. Controleer de winnende verbinding na de hele beurt.
 
@@ -30,7 +30,7 @@ Controleer de afgeronde beurt. Bij elk diagonaal paar eigen stenen in 2 × 2 moe
 
 ### Verplicht passen
 
-In de versie met verplichte pas moet je bij uitzondering zonder geldige beurt passen. Vrijwillig passen mag nooit.
+In de variant met verplichte pas moet je passen als je geen geldige beurt kunt spelen. Vrijwillig passen mag nooit.
 
 ## Advanced Slither
 
@@ -44,7 +44,7 @@ Een extra beperking maakt stellingen vaster en schept nieuwe tactische mogelijkh
 
 ## Strategie
 
-Maak je eigen vormen flexibel en benut de starre vormen van de ander. In *afb. 2* dreigt wit door zwakke zwarte vormen heen te breken. Vooral stenen met precies één leeg snijpunt ertussen zijn vaak star. Stenen op een paardensprong afstand bieden juist veel mogelijkheden.
+Maak je eigen vormen flexibel en benut de starre vormen van de ander. In *afb. 2* dreigt wit door zwakke zwarte vormen heen te breken. Vooral stenen met precies één leeg snijpunt ertussen zijn vaak star. Stenen die een paardensprong van elkaar liggen bieden juist veel mogelijkheden.
 
 Verdeel je verplaatsing en plaatsing over twee plekken. Als één actie beide acties van de ander vergt om die tegen te gaan, kun je met je andere actie elders plaatselijk voordeel halen.
 

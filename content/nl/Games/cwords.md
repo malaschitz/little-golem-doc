@@ -7,7 +7,7 @@ lastmod: 2026-12-23
 
 ## Een beurt spelen
 
-Trek elk zeven letters. De woordenlijst en letterwaarden horen bij de gekozen editie. Het eerste woord moet over het midden van het bord van 15 × 15 liggen. Latere woorden moeten aansluiten.
+Elke speler trekt zeven letters. De woordenlijst en letterwaarden horen bij de gekozen editie. Het eerste woord moet over het midden van het bord van 15 × 15 liggen. Latere woorden moeten aansluiten.
 
 Het eerste woord telt minstens twee letters. Lees verticaal omlaag, horizontaal van rechts naar links bij Arabisch en Hebreeuws en anders van links naar rechts. Japans gebruikt hiragana. De Engelse diagrammen tonen de plaatsing. De gekozen woordenlijst blijft gelden als je de taal van de website wijzigt.
 
@@ -23,7 +23,7 @@ Dubbele of driedubbele letterwaarde geldt alleen voor de nieuwe letter. Dubbele 
 
 Ruilen kost je hele beurt. Kies een of meer letters van je rekje. Passen, ruilen en andere zetten zonder punten tellen mee voor de gezamenlijke limiet van zes beurten. Een positieve score zet de teller terug op nul.
 
-Passen mag altijd. Ruilen mag als er vooraf nog minstens zeven letters in de zak zitten. Stop zodra een rekje na aanvullen leeg is of na zes opeenvolgende beurten zonder punten. Trek elk de waarde van je resterende letters af. Wie uitgaat telt die van de ander erbij op. De hoogste score wint. Bij gelijke stand is het remise.
+Passen mag altijd. Ruilen mag als er vooraf nog minstens zeven letters in de zak zitten. Stop zodra een rekje na aanvullen leeg is of na zes opeenvolgende beurten zonder punten. Elke speler trekt de waarde van de overgebleven eigen letters af. Wie uitgaat, telt de waarde van de resterende letters van de ander bij de eigen score op. De hoogste score wint. Bij gelijke stand is het remise.
 
 ## Woordenlijsten
 

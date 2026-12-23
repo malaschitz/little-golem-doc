@@ -11,7 +11,7 @@ Havannah è un gioco di connessione per due su tavoliere esagonale.
 
 Usa un esagono vuoto. La misura da 4 a 10 indica le celle lungo ciascun lato, compresi i due angoli. Inizia il Nero. A turno posate una pietra del vostro colore su una cella vuota. Le pietre con un lato comune sono collegate. Non si muovono né si rimuovono.
 
-Al posto della seconda pietra il Bianco può prendere la prima pietra nera e giocare con il Nero. Il primo giocatore originario muove quindi con il Bianco. La scelta è disponibile una sola volta.
+Al posto della seconda pietra il Bianco può prendere la prima pietra nera e giocare con il Nero. Chi ha aperto la partita muove quindi con il Bianco. La scelta è disponibile una sola volta.
 
 ## Vittoria
 

@@ -14,7 +14,7 @@ Het eerste voorstel noemde **15 november 2026** als beoogde startdatum. Kijk bij
 
 Bij elk spel begint iedere speler met **72 uur** bedenktijd. Na elke beurt komt er **24 uur** bij, tot maximaal **72 uur**.
 
-De limiet geldt voor je voorraad bedenktijd. Een partij of seizoen kan meerdere maanden duren. Het tempo maakt het mogelijk om dagelijks in elke lopende partij te spelen. Je hebt maximaal 72 uur in reserve en krijgt dus niet elke beurt drie nieuwe dagen.
+De limiet geldt voor de resterende bedenktijd op je klok. Een partij of seizoen kan meerdere maanden duren. Het tempo maakt het mogelijk om dagelijks in elke lopende partij te spelen. Je hebt maximaal 72 uur in reserve en krijgt dus niet elke beurt drie nieuwe dagen.
 
 **Geen vakantie.** Vakantiedagen geven geen extra bedenktijd in de Snelle competitie.
 

@@ -26,7 +26,7 @@ Usa un tavoliere quadrato e pietre di due colori sufficienti a coprire metà tav
 
 ### Obiettivo
 
-Crea una catena ortogonale ininterrotta del tuo colore tra i bordi assegnati. Il Nero collega alto e basso e il Bianco sinistra e destra.
+Crea una catena ortogonale ininterrotta del tuo colore tra i bordi assegnati. Il Nero collega il bordo superiore a quello inferiore, il Bianco il bordo sinistro a quello destro.
 
 ![Fig. 1. Esempio di vittoria del Bianco](slither-win.svg)
 
@@ -38,7 +38,7 @@ Si gioca sulle intersezioni a partire dal Nero. Ogni turno devi posare una pietr
 
 #### Passaggio obbligatorio
 
-Nella variante con passaggio obbligatorio, nel raro caso in cui non esista un turno legale devi scegliere **Pass**. Altrimenti è vietato passare. Nella versione originale di Little Golem il passaggio non è previsto.
+Nella variante con Pass obbligatorio, se non hai alcuna mossa legale devi scegliere **Pass**. È una situazione rara e solo in quel caso puoi passare. Nella versione originale di Little Golem non è possibile passare.
 
 ---
 

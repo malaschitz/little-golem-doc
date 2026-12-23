@@ -20,7 +20,7 @@ Zaczyna czarny. Na przemian gracze kładą po jednym własnym kamieniu na wolnym
 - Plansza 19×19.
 - Pierwszy czarny kamień zawsze leży na środku.
 - Drugi czarny kamień musi leżeć poza zaznaczoną w aplikacji strefą zabronioną.
-- Wygrywa pięć lub więcej kamieni w linii.
+- Do wygranej potrzeba co najmniej pięciu kamieni w linii.
 - Po 150 ruchach bez zwycięzcy Little Golem ogłasza remis.
 
 ![](/games/gmk01.png)
@@ -32,8 +32,8 @@ Zaczyna czarny. Na przemian gracze kładą po jednym własnym kamieniu na wolnym
 - Kolory zmieniają się na przemian, zaczynając od czarnego.
 - Drugi gracz może przyjąć kolory albo zamienić je przez `swap`.
 - Potem każdy gracz kładzie jeden kamień na turę.
-- Wygrywa pięć lub więcej kamieni w linii.
-- Nie ma remisu. Kto na swoim ruchu nie może już nigdzie utworzyć piątki, przegrywa.
+- Do wygranej potrzeba co najmniej pięciu kamieni w linii.
+- Nie ma remisu. Jeśli na początku swojej tury nie masz już żadnej możliwości utworzenia piątki, przegrywasz.
 
 ![](/games/gmk02.png)
 
@@ -45,11 +45,11 @@ Gomoku Pro 9×9 stosuje te same zasady Pro na planszy 9×9. Na ilustracji wygryw
 
 ### Freestyle
 
-Czarny może umieścić pierwszy kamień w dowolnym punkcie planszy 19×19. Nie ma zamiany stron ani zakazanych układów. Wygrywa pięć lub więcej kamieni w linii. Pełna plansza bez zwycięzcy oznacza remis.
+Czarny może umieścić pierwszy kamień w dowolnym punkcie planszy 19×19. Nie ma zamiany stron ani zakazanych układów. Do wygranej potrzeba co najmniej pięciu kamieni w linii. Pełna plansza bez zwycięzcy oznacza remis.
 
 ### Swap2
 
-Na planszy 15×15 pierwszy gracz kładzie dwa czarne i jeden biały kamień w kolejności czarny, biały, czarny. Drugi wybiera kolor lub dokłada dwa kamienie, najpierw biały, potem czarny. W drugim przypadku kolor wybiera pierwszy gracz. Następnie ruch ma biały. Do zwycięstwa obie strony potrzebują dokładnie pięciu kamieni w linii. Dłuższa linia jest dozwolona, ale nie wygrywa.
+Na planszy 15×15 pierwszy gracz kładzie dwa czarne i jeden biały kamień w kolejności czarny, biały, czarny. Drugi wybiera kolor lub dokłada dwa kamienie, najpierw biały, potem czarny. W drugim przypadku kolor wybiera pierwszy gracz. Następny ruch wykonuje biały. Do zwycięstwa obie strony potrzebują dokładnie pięciu kamieni w linii. Dłuższa linia jest dozwolona, ale nie wygrywa.
 
 ### Renju
 

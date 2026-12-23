@@ -10,7 +10,7 @@ Połóż znacznik swojego koloru pod jednym z własnych pierścieni i przesuń p
 
 Pięć kolejnych własnych znaczników w linii prostej tworzy rząd. Odłóż te pięć znaczników do wspólnej puli i zdejmij jeden własny pierścień z planszy. Jeśli masz kilka rzędów, wybierz jeden i powtarzaj czynność, dopóki pozostają rzędy. Jeśli powstaną rzędy obu kolorów, najpierw usuń własne. Przeciwnik usuwa swoje przed przesunięciem pierścienia.
 
-W wariancie standardowym wygrywasz natychmiast po zdjęciu trzeciego pierścienia, a w Blitz po utworzeniu pierwszego rzędu. Jeśli po rozliczeniu rzędów wszystkie 51 znaczników znajduje się na planszy, wygrywa osoba, która zdjęła więcej pierścieni. Równy wynik oznacza remis, nawet gdy nikt nie ułożył rzędu.
+W wariancie standardowym wygrywasz natychmiast po zdjęciu trzeciego pierścienia, a w Blitz po utworzeniu pierwszego rzędu. Jeśli po rozliczeniu rzędów na planszy znajduje się komplet 51 znaczników, wygrywa osoba, która zdjęła więcej pierścieni. Równy wynik oznacza remis, nawet gdy nikt nie ułożył rzędu.
 
 [Ilustrowane zasady Krisa Burma](https://www.gipf.com/yinsh/rules/rules.html)
 

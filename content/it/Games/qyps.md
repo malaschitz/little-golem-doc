@@ -24,7 +24,7 @@ Con lato 8 si usano nove colori, 36 tessere e un leggio da cinque per giocatore.
 
 Dopo la distribuzione iniziale scegli tra `swap` e `noswap`.
 
-Il Nero tiene o scambia per intero i leggii iniziali. Inizia il Bianco, poi ci si alterna. Posa una o più tessere dal leggio su celle libere. Puoi includere tessere già presenti. Le celle scelte devono formare un unico percorso senza ripetizioni tra celle con un lato comune. Un colore deve comparire su tutte le tessere. Non basta abbinare ogni coppia adiacente con un colore diverso.
+Il Nero decide se tenere il proprio leggio iniziale o scambiarlo per intero con quello del Bianco. Inizia il Bianco, poi ci si alterna. Posa una o più tessere dal leggio su celle libere. Puoi includere tessere già presenti. Le celle scelte devono formare un unico percorso senza ripetizioni tra celle con un lato comune. Un colore deve comparire su tutte le tessere. Non basta abbinare ogni coppia adiacente con un colore diverso.
 
 ![Percorso con un colore comune](/games/qyps02.png)
 

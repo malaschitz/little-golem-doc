@@ -12,7 +12,7 @@ Begin met een leeg rechtopstaand rooster. De eerste speler krijgt de eerste kleu
 
 Laat om de beurt één schijf in een niet-volle kolom vallen. Ze blijft onderaan of op de hoogste schijf liggen. Gaten laten, schijven verplaatsen of wegnemen en passen mag niet.
 
-Wie als eerste een ononderbroken rij van minstens vier eigen schijven heeft wint direct. Controleer horizontaal, verticaal en beide diagonalen door de laatste schijf. Een vol bord zonder winnende lijn is remise.
+Wie als eerste een ononderbroken rij van minstens vier eigen schijven heeft, wint direct. Controleer horizontaal, verticaal en beide diagonalen door de laatste schijf. Een vol bord zonder winnende lijn is remise.
 
 ## Varianten
 

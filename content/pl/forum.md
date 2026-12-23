@@ -6,7 +6,7 @@ description: "Forum Little Golem"
 lastmod: 2026-10-30
 ---
 
-Forum dyskusyjne dzieli się na część ogólną i osobne fora poszczególnych gier.
+Na Little Golem znajdziesz forum ogólne oraz osobne fora poświęcone poszczególnym grom.
 
 Na forach gier możesz pytać o zasady, rozmawiać o turniejach i zgłaszać uwagi do wariantów. Sprawy dotyczące całego serwisu omawiaj na forum ogólnym.
 

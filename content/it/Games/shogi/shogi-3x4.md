@@ -47,7 +47,7 @@ Sull’ultima traversa diventa **gallina**.
 ### Gallina · 🐔
 
 {{< shogi-move "gold" "Gallina · 🐔" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 È un pulcino promosso. Se catturata torna in mano come pulcino.
 {{< /shogi-move >}}

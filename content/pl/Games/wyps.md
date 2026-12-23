@@ -84,7 +84,7 @@ Wygrywasz, gdy połączysz trzy boki, a przeciwnik nie zdoła przerwać połącz
 
 ## Warianty w Little Golem
 
-Dla angielskiego, rosyjskiego i słowackiego dostępne są boki 5, 8, 11 i 14. Dla niderlandzkiego, francuskiego, niemieckiego, greckiego, włoskiego, japońskiego, polskiego i hiszpańskiego możesz wybrać bok 8 lub 14.
+W wersji angielskiej, rosyjskiej i słowackiej dostępne są plansze o boku długości 5, 8, 11 i 14 pól. W wersji niderlandzkiej, francuskiej, niemieckiej, greckiej, włoskiej, japońskiej, polskiej i hiszpańskiej możesz wybrać bok długości 8 lub 14 pól.
 
 **Wariant liczbowy** ma bok 10 i sześć płytek na stojaku. Środkowy joker zastępuje cyfrę od 1 do 9. **Mały wariant liczbowy** ma bok 7 i siedem płytek na stojaku. W woreczku jest 36 płytek z cyframi od 1 do 6, bez jokera. Po zapełnieniu 28 pól zostaje osiem płytek. W obu wariantach układaj jednakowe cyfry lub ciągi kolejnych cyfr w porządku rosnącym, na przykład 333 lub 456.
 

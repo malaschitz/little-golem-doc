@@ -13,7 +13,7 @@ Conhex è un gioco di connessione per due giocatori di Michail Antonow. L’obie
 
 ## Regole
 
-Il Blu collega basso e alto, il Rosso sinistra e destra, tramite le zone conquistate. Inizia il Blu. A turno posate una pietra su un vertice libero giocabile. I vuoti del disegno non sono giocabili. Le pietre restano sui vertici.
+Il Blu deve collegare il bordo inferiore a quello superiore, il Rosso il bordo sinistro a quello destro, mediante le zone conquistate. Inizia il Blu. A turno posate una pietra su un vertice libero giocabile. Non si può giocare negli spazi vuoti dello schema. Le pietre restano sui vertici.
 
 Controlla tutte le zone libere che toccano il nuovo vertice. Chi occupa per primo almeno metà dei vertici giocabili di una zona la conquista per sempre. Bastano due su quattro o tre su cinque. Una pietra può contribuire a più zone.
 

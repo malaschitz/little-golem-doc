@@ -42,7 +42,7 @@ Ciascuno inizia con quattro dischi. Sei circondano il foro a colori alterni. Alt
 
 Posa un disco per intrappolare uno o più dischi avversari fra questo e un tuo disco. Gira tutte le file racchiuse nelle sei direzioni. Un vuoto o il foro centrale interrompe la fila.
 
-Passa solo senza mosse. Quando nessuno può giocare conta i dischi. A parità è patta.
+Passa solo se non hai mosse legali. Quando nessuno può giocare conta i dischi. A parità è patta.
 
 ## Collegamenti
 

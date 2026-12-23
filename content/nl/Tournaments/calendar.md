@@ -18,7 +18,7 @@ Deze **historische kalender** gaat uit van twee startdatums per jaar voor elke v
 - EinStein würfelt nicht!: Match tot 3 punten, Achteruit slaan
 - Morelli: 9
 - ConHex: ConHex
-- Polyomino: penta
+- Polyomino: Penta
 - Twixt PP: 30
 - Breakthrough: 8
 - Havannah: 6
@@ -31,18 +31,18 @@ Deze **historische kalender** gaat uit van twee startdatums per jaar voor elke v
 - Twixt PP: 24
 - Vier op een rij: 6×7, 10×10
 - Lines of Action: Gemengde beginstelling, Snelle variant, Zwart gat
-- EinStein würfelt nicht!: Partij tot 1 punt, Match tot 7 punten
+- EinStein würfelt nicht!: Partij om 1 punt, Match tot 7 punten
 - Havannah: 10, 7
 - Tumbleweed: 8, 11
 - Dammen: Internationaal dammen
 - WYPS: Duits 8, Frans 14, Spaans 14, Russisch 11, Slowaaks 5, Slowaaks 14, Russisch 8
-- Polyomino: Kleine variant
+- Polyomino: Small
 - OSKI: Italiaans
 - Reversi: 10×10
 - Amazones: 10
 - Kamertje verhuren: 6×6
 - Slither: 9
-- Catchup: Willekeurige beginstelling
+- Catchup: Willekeurig bord
 - Morelli: 13, 31
 
 ## 1 maart en 1 september
@@ -54,7 +54,7 @@ Deze **historische kalender** gaat uit van twee startdatums per jaar voor elke v
 - Golem Word Game: 100 letters
 - EinStein würfelt nicht!: Match tot 11 punten, Zwart gat
 - Slither: 13
-- Polyomino: hexa
+- Polyomino: Hexa
 - Vier op een rij: 8×8
 - Gomoku: Gomoku Pro, Gomoku
 - Kamertje verhuren: 7×7
@@ -65,7 +65,7 @@ Deze **historische kalender** gaat uit van twee startdatums per jaar voor elke v
 - Go: 19×19
 - Shogi: Shogi 5×6, Shogi 5×6 PLUS
 - WYPS: Italiaans 8, Nederlands 14, Tsjechisch 8, Japans 14
-- Polyomino: mini
+- Polyomino: Mini
 - OSKI: Grieks, Engels
 - Twixt PP: 48
 - Reversi: 12×12
@@ -86,7 +86,7 @@ Deze **historische kalender** gaat uit van twee startdatums per jaar voor elke v
 - StreetSoccer: StreetSoccer
 - Havannah: 4
 - XiangQi: XiangQi
-- Schaken: Grand Schaken
+- Schaken: Grand Chess
 - Reversi: 8×8
 - DVONN: DVONN
 - Vier op een rij: 9×9
@@ -98,7 +98,7 @@ Deze **historische kalender** gaat uit van twee startdatums per jaar voor elke v
 - Go: 9×9, 27×27, Go op een torus
 - Schaken: Chess960
 - Shogi: Mini Shogi, Shogi 3×4
-- LYNGK: Stapel van zes stenen
+- LYNGK: Stack6
 - Gomoku: Gomoku Pro 9×9
 - Kamertje verhuren: 4×4, 5×5
 - Lines of Action: 8×8
@@ -107,7 +107,7 @@ Deze **historische kalender** gaat uit van twee startdatums per jaar voor elke v
 - Morelli: 11
 - WYPS: Engels 11, Pools 14, Grieks 8, Cijfervariant, Engels 8
 - OSKI: Duits
-- TZAAR: Willekeurige beginstelling
+- TZAAR: Willekeurige opstelling
 - Catchup: 5
 - Tumbleweed: 6
 - Oceans 11: 54 kaarten

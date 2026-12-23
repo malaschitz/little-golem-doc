@@ -5,27 +5,27 @@ description: Scoor veelvouden van vijf met twee spelers of wissel van partner bi
 lastmod: 2026-12-23
 ---
 
-Beide spellen gebruiken de 28 stenen van een dubbelzespel. Elk krijgt er zeven. Een blanco helft telt als nul. Leg een helft met hetzelfde aantal ogen aan een vrij uiteinde.
+Beide spellen gebruiken de 28 stenen van een dubbelzesspel. Elke speler krijgt er zeven. Een blanco helft telt als nul. Leg een helft met hetzelfde aantal ogen aan een vrij uiteinde.
 
 ## All Fives · twee spelers
 
-Trek elk zeven stenen uit een dubbelzespel. Leg aan een vrij uiteinde aan. Kun je niet, trek dan tot je kunt spelen of de voorraad op is. Pas zo nodig.
+Elke speler trekt zeven stenen uit een dubbelzesspel. Leg een passende steen aan een vrij uiteinde. Kun je nergens aanleggen, trek dan tot je kunt spelen of de voorraad op is. Pas zo nodig.
 
 Scoor de som van de open uiteinden als die een positief veelvoud van vijf is. Tel bij open dubbele stenen beide helften. De eerste dubbele steen opent twee zijtakken zodra beide kanten in de hoofdketen bedekt zijn.
 
 De voorraad telt veertien stenen. Een gelote speler opent met een steen naar keuze. Leg dubbele stenen dwars. Tel van de eerste dubbele steen beide helften zolang één kant in de hoofdketen vrij is. Zijn beide bedekt, dan telt hij niet meer. Van nieuwe takken tellen de uiteinden. Latere dubbele stenen vormen geen takken.
 
-Een getrokken passende steen moet je meteen spelen. Twee passen op rij blokkeren de ronde. Wie uitgaat begint de volgende ronde. Na blokkering wordt opnieuw geloot. Je kunt al 150 bereiken voordat iemand uit is.
+Een getrokken passende steen moet je meteen spelen. Twee passen op rij blokkeren de ronde. Wie uitgaat, begint de volgende ronde. Na blokkering wordt opnieuw geloot. Je kunt al 150 bereiken voordat iemand uit is.
 
-Bij open uiteinden 4 en 3 geeft aanleggen van 3–6 de uiteinden 4 en 6 en dus **10 punten**. De eerste dubbele steen heet de *spinner*.
+Zijn de open uiteinden 4 en 3 en leg je 3–6 aan, dan zijn de nieuwe uiteinden 4 en 6. Dat levert **10 punten** op. De eerste dubbele steen heet de *spinner*.
 
-Wie uitgaat scoort de resterende ogen van de ander, afgerond op het dichtstbijzijnde veelvoud van vijf. Bij blokkering krijgt wie minder ogen heeft die bonus. Bij gelijke stand scoort niemand. Bij 150 win je meteen.
+Wie uitgaat, scoort de resterende ogen van de ander, afgerond op het dichtstbijzijnde veelvoud van vijf. Bij blokkering krijgt wie minder ogen heeft die bonus. Bij gelijke stand scoort niemand. Bij 150 win je meteen.
 
 ## Blokdomino · vier spelers
 
-Vier spelers zitten tegenover hun partner en krijgen elk zeven stenen. Wie dubbel zes heeft opent daarmee.
+Elke speler zit tegenover de eigen partner. Alle vier de spelers krijgen zeven stenen. Wie dubbel zes heeft, begint daarmee.
 
-Leg passend aan een van beide open uiteinden aan. Pas alleen als je nergens kunt aanleggen. Er is geen trekstapel.
+Leg een passende steen aan een van beide open uiteinden. Pas alleen als je nergens kunt aanleggen. Er is geen trekstapel.
 
 ![Blokdomino met een vijf en een drie als vrije uiteinden](/games/domino-block.png)
 

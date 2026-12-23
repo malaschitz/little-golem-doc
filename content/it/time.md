@@ -8,11 +8,11 @@ lastmod: 2026-11-05
 
 Nelle normali partite per corrispondenza ciascun giocatore parte con 240 ore (10 giorni). Dopo ogni turno recupera 36 ore, fino a un massimo di 240 ore.
 
-Se finisci il tempo, usi automaticamente un giorno di **vacanza**. Se non hai più giorni di vacanza, perdi la partita per tempo.
+Se esaurisci il tempo, usi automaticamente un giorno di **vacanza**. Se non hai più giorni di vacanza, perdi la partita per tempo scaduto.
 
 ## Vacanze
 
-Ogni giocatore ha 5 giorni di vacanza all’anno. I membri di Little Golem ne hanno 30.
+Ogni giocatore ha 5 giorni di vacanza all’anno. Gli abbonati a Little Golem ne hanno 30.
 
 Un giorno di vacanza aggiunge 24 ore a tutte le tue partite in corso che prevedono le vacanze. Il saldo è comune a queste partite. Sono escluse le partite della Speed League.
 

@@ -2,11 +2,11 @@
 title: EinStein würfelt nicht!
 date: 2021-07-26
 weight: 110
-description: Gra z 2005 roku, autor Ingo Althöfer.
+description: Grę stworzył w 2005 roku Ingo Althöfer.
 lastmod: 2026-10-30
 ---
 
-Niemiecki tytuł gry ma podwójne znaczenie. Nawiązuje do słynnych słów Einsteina „Jestem przekonany, że On (Bóg) nie gra w kości”. Gdy graczowi zostaje tylko jeden pion, rzeczywiście nie musi już rzucać i może nim od razu ruszyć.
+Niemiecki tytuł gry ma podwójne znaczenie. Nawiązuje do słynnych słów Einsteina „Jestem przekonany, że On (Bóg) nie gra w kości”. Gdy graczowi zostaje tylko jedna kostka, rzeczywiście nie musi już rzucać i może od razu nią ruszyć.
 
 ## Zasady
 

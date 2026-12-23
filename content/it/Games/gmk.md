@@ -19,7 +19,7 @@ Forma una fila ininterrotta del tuo colore su una riga, colonna o diagonale. Ini
 
 Su 19 × 19 il Nero inizia al centro. Il Bianco risponde liberamente. La seconda pietra nera deve essere fuori dal quadrato centrale 7 × 7. Sono esclusi anche i quattro punti a quattro passi esatti in orizzontale o verticale dal centro. Poi il Bianco gioca liberamente e terminano le restrizioni.
 
-Vince una fila di almeno cinque. Little Golem limita la partita a 150 mosse. Raggiunto il limite senza vincitore è patta.
+Vince chi allinea almeno cinque pietre. Little Golem limita la partita a 150 mosse. Raggiunto il limite senza vincitore è patta.
 
 ![Zona vietata alla seconda pietra nera](/games/gmk01.png)
 
@@ -29,7 +29,7 @@ Usa 15 × 15 per Pro e 9 × 9 per Pro 9. Il primo giocatore posa da una a cinque
 
 Puoi scegliere lo scambio con `swap`. Poi si posa una pietra per turno.
 
-Vince una fila di almeno cinque. Non esiste la patta. Perde chi non può più formare un cinque. Cerca un segmento di cinque senza alcuna pietra avversaria, anche ai bordi.
+Vince chi allinea almeno cinque pietre. Non esiste la patta. Perde chi non può più allineare cinque pietre. Cerca, anche ai bordi, un segmento di cinque intersezioni consecutive senza pietre avversarie.
 
 ![Posizione di Gomoku Pro](/games/gmk02.png)
 
@@ -47,9 +47,9 @@ Entrambi i colori vincono con almeno cinque. A tavoliere pieno senza vincitore �
 
 ### Swap2
 
-Swap2 si gioca su 15 × 15. Il primo posa nero, bianco, nero. Il secondo sceglie un colore o aggiunge due pietre, bianca e nera nell’ordine. In tal caso sceglie il primo giocatore. L’altro prende il colore rimasto. Tocca al Bianco.
+Swap2 si gioca su 15 × 15. Il primo giocatore posa tre pietre nell’ordine nero, bianco, nero. Il secondo sceglie un colore o aggiunge due pietre, bianca e nera nell’ordine. In tal caso sceglie il primo giocatore. L’altro prende il colore rimasto. Tocca al Bianco.
 
-Entrambi devono fare esattamente cinque. Una fila più lunga è legale ma non vince. A tavoliere pieno senza fila vincente è patta.
+Per vincere, ciascun giocatore deve allineare esattamente cinque pietre. Una fila più lunga è legale ma non vince. A tavoliere pieno senza fila vincente è patta.
 
 ### Partite registrate di Renju
 

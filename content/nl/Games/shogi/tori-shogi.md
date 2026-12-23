@@ -9,7 +9,7 @@ Beide spelers beginnen met een feniks, een linker- en een rechterkwartel, een va
 
 Verplaats één vogel of zet een geslagen vogel in. Geslagen vogels komen in oorspronkelijke vorm in je hand.
 
-Zet een vogel in oorspronkelijke vorm op een leeg veld. Zet een zwaluw nooit op de laatste rij, voor direct mat of als derde eigen ongepromoveerde zwaluw op dezelfde lijn in.
+Zet een vogel in zijn oorspronkelijke vorm in op een leeg veld. Je mag geen zwaluw inzetten op de laatste rij, om meteen mat te geven of als derde eigen ongepromoveerde zwaluw op dezelfde lijn.
 
 De valk en acht zwaluwen moeten promoveren als een zet in de verste twee rijen begint of eindigt. Geen andere vogel promoveert.
 
@@ -48,7 +48,7 @@ Stapt één veld in elke richting behalve recht achteruit. Promoveert tot **adel
 ### Adelaar · 鵰
 
 {{< shogi-move "toriEagle" "Adelaar · 鵰" >}}
-Schuift recht achteruit of schuin vooruit. Stapt recht vooruit of opzij. Gaat schuin achteruit één of twee velden. Bij twee moet het tussenveld leeg zijn. Na een slag komt dit stuk als **valk** in de hand van de ander.
+Schuift recht achteruit of schuin vooruit. Stapt recht vooruit of opzij. Gaat schuin achteruit één of twee velden. Bij twee moet het tussenveld leeg zijn. Wordt dit stuk geslagen, dan komt het als **valk** in de hand van de ander.
 {{< /shogi-move >}}
 
 ### Kraanvogel · 鶴
@@ -72,7 +72,7 @@ Stapt één veld recht vooruit en slaat op dezelfde manier. Promoveert tot **gan
 ### Gans · 鴈
 
 {{< shogi-move "goose" "Gans · 鴈" >}}
-Springt precies twee velden schuin vooruit of recht achteruit, ook over een bezet veld. Na een slag komt dit stuk als **zwaluw** in de hand van de ander.
+Springt precies twee velden schuin vooruit of recht achteruit, ook over een bezet veld. Wordt dit stuk geslagen, dan komt het als **zwaluw** in de hand van de ander.
 {{< /shogi-move >}}
 
 ## Meer informatie

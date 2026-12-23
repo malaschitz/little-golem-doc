@@ -41,7 +41,7 @@ Nie podlega promocji.
 {{< shogi-move "toriFalcon" "Sokół · 鷹" >}}
 Idzie o jedno pole w dowolnym kierunku z wyjątkiem ruchu prosto w tył.
 
-Po promocji → **orzeł**. Promocja jest obowiązkowa, gdy ruch zaczyna się lub kończy w dwóch ostatnich rzędach.
+Po promocji → **orzeł**. Promocja jest obowiązkowa, gdy ruch zaczyna się lub kończy w jednym z dwóch ostatnich rzędów.
 {{< /shogi-move >}}
 
 ### Orzeł · 鵰
@@ -73,7 +73,7 @@ Nie podlega promocji.
 {{< shogi-move "pawn" "Jaskółka · 燕" >}}
 Idzie o jedno pole prosto naprzód i bije w tym samym kierunku.
 
-Po promocji → **gęś**. Promocja jest obowiązkowa, gdy ruch zaczyna się lub kończy w dwóch ostatnich rzędach.
+Po promocji → **gęś**. Promocja jest obowiązkowa, gdy ruch zaczyna się lub kończy w jednym z dwóch ostatnich rzędów.
 {{< /shogi-move >}}
 
 ### Gęś · 鴈

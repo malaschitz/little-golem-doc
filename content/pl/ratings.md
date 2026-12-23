@@ -8,13 +8,13 @@ lastmod: 2026-10-30
 
 Little Golem korzysta ze standardowego [systemu Elo](https://en.wikipedia.org/wiki/Elo_rating_system), który po raz pierwszy zastosowano w szachach.
 
-Początkowy ranking wynosi 1500. Współczynnik K w pierwszej partii wynosi 60. Po każdej partii maleje o 1, aż osiągnie minimum 30. Ranking nie może spaść poniżej 1000. Obliczamy go do czterech miejsc po przecinku, a wyświetlamy jedno. Po każdej zakończonej partii obok rankingu gracza widać jego zmianę.
+Początkowy ranking wynosi 1500. Współczynnik K w pierwszej partii wynosi 60. Po każdej partii maleje o 1, aż osiągnie minimum 30. Ranking nie może spaść poniżej 1000. Obliczamy go z dokładnością do czterech miejsc po przecinku, a wyświetlamy z dokładnością do jednego. Po każdej zakończonej partii obok rankingu gracza widać jego zmianę.
 
 Ranking może rosnąć i spadać. Little Golem przyznaje też stałe [stopnie kyu i dan](https://en.wikipedia.org/wiki/Dan_(rank)) wzorowane na go, które zachowuje się podobnie jak tytuł arcymistrza w szachach.
 
 Zaczynasz od 20 kyu. Awansujesz, gdy osiągniesz wymagany ranking i liczbę wygranych. Po 1 kyu następuje 1 dan. Zdobyty stopień zachowujesz **na stałe**.
 
-Do 19 kyu potrzeba 1250 punktów i co najmniej jednej wygranej. Do 18 kyu potrzeba o 50 punktów i dwie wygrane więcej, czyli 1300 punktów i co najmniej trzech zwycięstw. Progi rosną według tego samego schematu. Do 1 dana potrzeba 2200 punktów i co najmniej 210 zwycięstw.
+Do 19 kyu potrzeba 1250 punktów i co najmniej jednej wygranej. Do 18 kyu potrzeba o 50 punktów i dwie wygrane więcej, czyli 1300 punktów i co najmniej trzech zwycięstw. Progi rosną według tego samego schematu. Aby zdobyć stopień 1 dan, potrzebujesz 2200 punktów i co najmniej 210 zwycięstw.
 
 Przycisk w prawym dolnym rogu strony partii przełącza między rankingiem a stopniem w całym serwisie. Stopień zobaczysz też po najechaniu kursorem na ranking.
 

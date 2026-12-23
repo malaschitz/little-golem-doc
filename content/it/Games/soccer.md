@@ -24,7 +24,7 @@ Il Giallo batte il calcio d’inizio. Il valore è la differenza assoluta fra i 
 
 ## Turno
 
-Ogni turno normale usa un tiro di dado deterministico da 1 a 6. Scegli uno dei cinque pezzi e muovilo in orizzontale o verticale di tanti passi quanto indica il dado. Puoi cambiare direzione tra i passi ma non attraversare caselle occupate.
+In ogni turno normale il risultato del lancio del dado è determinato in modo univoco ed è compreso tra 1 e 6. Scegli uno dei cinque giocatori e spostalo in orizzontale o in verticale di tanti passi quanti ne indica il dado. Puoi cambiare direzione tra i passi ma non attraversare caselle occupate.
 
 Se raggiungi la palla prima di esaurire i passi, il giocatore si ferma sulla palla e tira. I passi rimasti determinano la distanza del tiro. Little Golem calcola tutte le destinazioni legali.
 
@@ -40,7 +40,7 @@ Supera la linea di fondo avversaria attraverso le quattro colonne centrali da un
 
 ## Fine della partita e punti del torneo
 
-I tempi regolamentari terminano dopo 52 mosse online. Vince chi è in vantaggio. In parità si giocano al massimo altre 20 mosse e il primo gol decide subito la partita. Se nessuno segna nei supplementari vince chi ha segnato l’ultimo gol. Senza gol è pareggio.
+I tempi regolamentari terminano dopo 52 mosse online. Vince chi è in vantaggio. In parità si giocano al massimo altre 20 mosse e il primo gol decide subito la partita. Se nessuno segna nei supplementari vince chi ha segnato l’ultimo gol. Se nessuna delle due squadre ha segnato, la partita finisce in pareggio.
 
 Il punteggio segue il sistema originale di StreetSoccer.
 

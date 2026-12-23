@@ -2,7 +2,7 @@
 title: Oceans 11
 date: 2022-08-28
 weight: 230
-description: Gra karciana dla dwóch osób z układami pokerowymi autorstwa Eliotta Adkinsa.
+description: Dwuosobowa gra karciana Eliotta Adkinsa oparta na układach pokerowych.
 lastmod: 2026-10-30
 ---
 
@@ -35,7 +35,7 @@ Gracz ze słabszym układem może odkryć dowolnie wiele kart, ale musi poddać 
 Do porównania każdy wybiera ze swojego rzędu najlepszy pięciokartowy układ pokerowy. Brakujące karty nie mają wartości, rangi ani koloru i nie pasują do żadnej innej karty.
 
 ### Koniec gry
-Kto pierwszy wygra 6 rozdań, wygrywa partię. Gdy gracz wygrał już pięć rozdań, jego rywal może poddać rozdanie tylko wtedy, gdy nie może już dobrać karty. Jeśli jednemu graczowi skończą się karty, drugi wygrywa bieżące rozdanie i za każdą kolejną kartę z talii następne rozdanie. Gdy obie talie są puste, wygrywa gracz z większą liczbą zwycięstw. Przy równości pada remis.
+Kto pierwszy wygra 6 rozdań, wygrywa partię. Gdy gracz wygrał już pięć rozdań, jego rywal może poddać rozdanie tylko wtedy, gdy nie może już dobrać karty. Jeśli gracz ze słabszym układem nie ma już kart do dobrania, drugi wygrywa bieżące rozdanie. Każda kolejna karta, którą odkryje ze swojej talii, daje mu wygraną w następnym rozdaniu. Gdy obie talie są puste, wygrywa gracz z większą liczbą zwycięstw. Przy równości pada remis.
 
 ## Warianty
 

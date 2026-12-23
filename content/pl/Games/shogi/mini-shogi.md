@@ -6,7 +6,7 @@ description: Na planszy 5 × 5 strefą promocji jest tylko ostatni rząd.
 
 Każdy gracz zaczyna z królem, złotym generałem, srebrnym generałem, gońcem, wieżą i pionem.
 
-Zaczyna Sente. W każdej turze przesuń jedną bierkę na planszy lub wstaw bierkę z ręki na puste pole. Wygrywasz przez mata. Po Twoim ruchu król musi być bezpieczny. Zbita bierka traci promocję i trafia do Twojej ręki w pierwotnej postaci.
+Zaczyna Sente. W każdej turze przesuń jedną bierkę na planszy lub wstaw bierkę z ręki na puste pole. Aby wygrać, zamatuj króla przeciwnika. Po Twoim ruchu król musi być bezpieczny. Zbita bierka traci promocję i trafia do Twojej ręki w pierwotnej postaci.
 
 Domyślnie na Little Golem czwarte wystąpienie tej samej pozycji oznacza remis. Według turniejowych zasad powtórzeń przegrywa gracz, który szachował w każdej swojej turze powtarzanej sekwencji. W pozostałych przypadkach przy czwartym wystąpieniu pozycji wygrywa drugi gracz (gote).
 

@@ -32,7 +32,7 @@ Eenmaal per speler mogen de koning en een toren samen zetten als geen van beiden
 
 Staat je koning schaak, verplaats hem dan, sla de aanvaller of plaats er een stuk tussen. Je koning moet na elke zet veilig zijn. Sta je schaak zonder geldige tegenzet, dan sta je mat en verlies je. Heb je zonder schaak geen geldige zet, dan is het pat en dus remise.
 
-Remise kan bij overeenkomst, als geen van beide spelers mat kan zetten, bij driemaal dezelfde stelling met dezelfde speler aan zet en dezelfde rechten of na 50 zetten van elke speler zonder slag of pionzet. Wie opgeeft verliest.
+Remise kan bij overeenkomst, als geen van beide spelers mat kan zetten, bij driemaal dezelfde stelling met dezelfde speler aan zet en dezelfde rechten of na 50 zetten van elke speler zonder slag of pionzet. Wie opgeeft, verliest.
 
 Meer informatie bij [Wikipedia over schaken](https://en.wikipedia.org/wiki/Chess#Rules), [de volledige schaakregels](https://en.wikipedia.org/wiki/Rules_of_chess), [FIDE](https://www.fide.com/) (internationale schaakbond) en [chess.com](https://www.chess.com/learn-how-to-play-chess) (animaties en filmpjes).
 
@@ -46,7 +46,7 @@ Eenmaal per speler mogen de koning en een toren samen zetten als geen van beiden
 
 De koning mag niet schaak staan, een aangevallen veld passeren of schaak komen te staan. De eindvelden gelden ook als een stuk er al staat.
 
-Gebruik vanuit wit gezien de toren rechts van de koning voor rokade naar de g-lijn en die links voor rokade naar de c-lijn. Koning en toren mogen van plaats wisselen. Aanvallen op velden waar alleen de toren langs komt verhinderen rokade niet.
+Gebruik vanuit wit gezien de toren rechts van de koning voor rokade naar de g-lijn en die links voor rokade naar de c-lijn. Koning en toren mogen van plaats wisselen. Aanvallen op velden die alleen de toren passeert, verhinderen de rokade niet.
 
 ![Voorbeeld van een Chess960-beginstand](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Chess960_example_init_position.png/1024px-Chess960_example_init_position.png)
 
@@ -54,7 +54,7 @@ Meer op [Wikipedia](https://en.wikipedia.org/wiki/Fischer_random_chess).
 
 ## Crazyhouse
 
-Crazyhouse lijkt op bughouse maar heeft maar twee spelers nodig.
+Crazyhouse lijkt op bughouse, maar je speelt het met twee spelers.
 
 Elk geslagen stuk verandert van kleur en komt in je hand. Een geslagen gepromoveerde pion wordt weer pion. In plaats van te zetten mag je een stuk uit je hand op een leeg veld plaatsen. Pionnen mogen niet op de eerste of achtste rij. Inzetten kan schaak opheffen, schaak geven of mat zetten.
 
@@ -72,7 +72,7 @@ Op 10 × 10 staan alleen de twee hoektorens op de achterste rij. De overige stuk
 
 Op je achtste en negende rij mag een pion promoveren, op de tiende moet dat. Kies een geslagen eigen stuk dat nog ontbreekt, behalve een pion. Ook de maarschalk en kardinaal mogen. Is er geen geschikt stuk, dan mag de pion de tiende rij niet betreden, ook niet om te slaan. Elke promotie brengt één ontbrekend stuk terug.
 
-Pionnen mogen vanuit de beginrij één of twee velden zetten en en passant slaan.
+Pionnen mogen vanuit de beginrij één of twee velden vooruit. Ze mogen ook en passant slaan.
 
 Lees de uitleg van de auteur op [www.mindsports.nl](https://www.mindsports.nl/index.php/arena/grand-chess/23-about-grand-chess) of bekijk [Wikipedia](https://en.wikipedia.org/wiki/Grand_Chess).
 

@@ -33,7 +33,7 @@ Non viene promosso.
 ### Generale d’oro · 金 (G)
 
 {{< shogi-move "gold" "Generale d’oro · 金 (G)" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 Non viene promosso.
 {{< /shogi-move >}}
@@ -57,7 +57,7 @@ Diventa **tokin**. La promozione è obbligatoria sull’ultima traversa.
 ### Argento promosso · 全 (+S)
 
 {{< shogi-move "gold" "Argento promosso · 全 (+S)" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 Se catturato entra nella mano avversaria come **generale d’argento**.
 {{< /shogi-move >}}
@@ -65,7 +65,7 @@ Se catturato entra nella mano avversaria come **generale d’argento**.
 ### Tokin · と (+P)
 
 {{< shogi-move "gold" "Tokin · と (+P)" >}}
-Fa un passo in avanti diritto o in diagonale, di lato o direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in diagonale all’indietro.
 
 Se catturato entra nella mano avversaria come **pedone**.
 {{< /shogi-move >}}

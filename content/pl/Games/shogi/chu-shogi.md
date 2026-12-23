@@ -18,7 +18,7 @@ Pod planszą otwórz paletę **Wygląd gry**. Na wąskim ekranie otwórz **Opcje
 
 ## Ruch lwem
 
-Lew może skoczyć na dowolne pole w zasięgu dwóch kroków króla albo wykonać dwa kroki króla w jednej turze. Może zbić bierkę w pierwszym kroku i wrócić na pole wyjściowe. Wybierz pole docelowe, a jeśli prowadzi do niego kilka dróg, wskaż bicie. Aby wrócić, ponownie wybierz pole lwa. Wyjście na puste pole i powrót oznacza oddanie ruchu. Zatwierdź cały ruch przyciskiem **Wyślij ruch**.
+Lew może skoczyć na dowolne pole w zasięgu dwóch kroków króla albo wykonać dwa kroki króla w jednej turze. Może zbić bierkę w pierwszym kroku i wrócić na pole wyjściowe. Wybierz pole docelowe, a jeśli prowadzi do niego kilka dróg, wskaż bicie. Aby wrócić, ponownie wybierz pole lwa. Jeśli wyjdziesz na puste pole i wrócisz, oddajesz ruch rywalowi. Zatwierdź cały ruch przyciskiem **Wyślij ruch**.
 
 Przykładowo lew z **f6** może w jednej turze zbić bierkę na **g7**, a następnie drugą na **h7**. Może też bić na **g7** i wrócić na **f6**. Bezpośredni skok z **f6** na **h7** pozostawia bierkę na **g7**.
 
@@ -28,7 +28,7 @@ Dwa sąsiadujące lwy mogą się nawzajem zbić. Z odległości dwóch pól lew 
 
 Cztery początkowe rzędy przeciwnika tworzą strefę promocji. Bierkę można promować, gdy wchodzi do strefy. Jeśli zrezygnujesz z promocji, kolejna okazja nadarzy się przy biciu ze strefy lub po wyjściu z niej i ponownym wejściu. Pion, a w grze korespondencyjnej także lanca, ma dodatkową możliwość promocji w ostatnim rzędzie.
 
-Gracz, który rozpoczął powtarzającą się sekwencję, musi zmienić ruch, zanim pozycja wystąpi po raz czwarty. Obowiązek zmiany ruchu spoczywa w pierwszej kolejności na graczu dającym wiecznego szacha, a następnie na graczu prowadzącym jednostronny atak. Jeśli obaj gracze stale wracają na pole wyjściowe bez bicia, ruch musi zmienić ten, który pierwszy oddał w ten sposób kolejkę.
+Gracz, który rozpoczął powtarzającą się sekwencję, musi zmienić ruch, zanim pozycja wystąpi po raz czwarty. Jeśli jednak jeden z graczy daje wiecznego szacha lub prowadzi jednostronny atak, to on musi zmienić ruch. Pierwszeństwo ma tu wieczny szach. Jeśli obaj gracze stale wracają na pole wyjściowe bez bicia, ruch musi zmienić ten, który pierwszy oddał w ten sposób kolejkę.
 
 Zobacz ilustrowane przykłady bicia lwem i końcówek w [zasadach turniejowych Japońskiej Federacji Chu Shogi](https://www.chushogi-renmei.com/kouza/rule2007.htm).
 

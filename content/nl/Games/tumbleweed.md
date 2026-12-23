@@ -12,7 +12,7 @@ lastmod: 2026-12-23
 
 ## Opstelling
 
-De gastheer stelt het bord op, de gast kiest een kant. De wisselzet heet `swap`.
+De eerste speler stelt het bord op. De tweede kiest een kant. De wisselzet heet `swap`.
 
 Beheers meer velden op de zeshoek. De maat telt de velden per zijde. Middenin staat een neutrale stapel van twee. De eerste speler legt eerst één zwarte en dan één witte steen op verschillende vrije velden. De tweede speelt zwart of wisselt de twee beginkleuren, waarna wit zet.
 
@@ -28,7 +28,7 @@ Plaats op een leeg veld of vervang een stapel van welke kleur ook door een strik
 
 ## Puntentelling
 
-Plaats om de beurt één stapel of pas. Twee passen op rij beëindigen de partij. Tel één punt per eigen bezet veld en per leeg veld dat meer eigen dan vijandelijke stapels ziet. Lege velden met gelijke aantallen en de neutrale stapel tellen niet. Het hoogste totaal wint. Gelijk is remise.
+Plaats om de beurt één stapel of pas. Twee passen op rij beëindigen de partij. Tel één punt per eigen bezet veld en per leeg veld dat meer eigen dan vijandelijke stapels ziet. Lege velden met gelijke aantallen en de neutrale stapel tellen niet. Het hoogste totaal wint. Bij een gelijke stand is het remise.
 
 ## Meer informatie
 

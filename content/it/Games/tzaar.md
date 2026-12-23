@@ -31,7 +31,7 @@ Il foro centrale interrompe ogni linea che lo attraversa. Una pila non può ferm
 
 ## Catture, rinforzi e vittoria
 
-Cattura una pila non più alta della tua rimuovendola e prendendone il posto senza guadagnare altezza. Per rinforzare sovrapponi la tua pila a una tua pila di qualsiasi altezza. Somma le altezze. Non puoi coprire il tuo ultimo pezzo visibile di un tipo.
+Cattura una pila non più alta della tua rimuovendola e prendendone il posto senza guadagnare altezza. Per rinforzare una tua pila, spostane un’altra delle tue sopra di essa, indipendentemente dall’altezza. Le due altezze si sommano. Non puoi coprire il tuo ultimo pezzo visibile di un tipo.
 
 Vinci subito se l’avversario perde l’ultimo pezzo visibile di un tipo o non può effettuare la cattura obbligatoria all’inizio del turno.
 

@@ -18,21 +18,21 @@ lastmod: 2026-12-23
 
 Deze vorm heet ook *checkers* of *straight checkers*.
 
-Zwart begint op 8 × 8. Zet elk 12 schijven op de donkere velden van je eerste drie rijen. Bij Engelse kampioenschappen kunnen de eerste drie zetten al vastliggen door een gelote toernooiopening. Anders is de opening vrij.
+Zwart begint op 8 × 8. Elke speler zet 12 schijven op de donkere velden van de eigen eerste drie rijen. Bij kampioenschappen Engels dammen kunnen de eerste drie zetten al vastliggen door een gelote toernooiopening. Anders is de opening vrij.
 
-Zet een schijf één veld schuin vooruit naar een leeg veld. Sla schuin vooruit over een aangrenzende vijand naar het lege veld er direct achter. Een dam zet en slaat ook schuin achteruit, telkens over één aangrenzende vijand. Een schijf die de overkant bereikt wordt dam en beëindigt de beurt.
+Zet een schijf één veld schuin vooruit naar een leeg veld. Sla schuin vooruit door over een aangrenzend vijandelijk stuk naar het lege veld er direct achter te springen. Een dam mag ook schuin achteruit zetten en slaan. Bij elke sprong sla je één aangrenzend stuk. Bereikt een schijf de overkant, dan wordt het een dam en eindigt de beurt.
 
-Sla als het kan. Ga door met hetzelfde stuk zolang dat kan slaan. Kies een volledige route naar keuze, ook als je elders meer kunt slaan. Je mag een stuk niet tweemaal slaan.
+Slaan is verplicht. Ga met hetzelfde stuk door zolang je kunt slaan. Je mag zelf kiezen welke slagreeks je afmaakt, ook als je elders meer kunt slaan. Je mag hetzelfde stuk niet tweemaal slaan.
 
-Wie geen geldige zet meer heeft verliest. Voor Engelse damkampioenschappen op Little Golem worden de eerste drie zetten uit de officiële verzameling toernooiopeningen geloot. Andere toernooien en gewone partijen beginnen vrij (GAYP, *go as you please*).
+Wie geen geldige zet meer heeft, verliest. Voor kampioenschappen Engels dammen op Little Golem worden de eerste drie zetten uit de officiële verzameling toernooiopeningen geloot. Andere toernooien en gewone partijen beginnen vrij (GAYP, *go as you please*).
 
 [Wikipedia](https://en.wikipedia.org/wiki/English_draughts) · [WCDF](https://wcdf.net/) (World Checkers and Draughts Federation) · [Board Game Geek](https://boardgamegeek.com/boardgame/2083/checkers)
 
 ### Internationaal dammen
 
-Wit begint op 10 × 10. Vul elk de donkere velden van je eerste vier rijen met 20 schijven. De twee middelste rijen blijven leeg. Speel alleen op donkere velden.
+Wit begint op 10 × 10. Elke speler zet 20 schijven op de donkere velden van de eigen eerste vier rijen. De twee middelste rijen blijven leeg. Speel alleen op donkere velden.
 
-Een schijf gaat één veld schuin vooruit. Sla schuin vooruit of achteruit over een aangrenzende vijand naar het lege veld er direct achter. Een dam schuift onbeperkt diagonaal en mag over de eerste vijand op die lijn naar elk vrij veld daarachter tot de volgende hindernis. Een schijf die op de overkant eindigt wordt dam.
+Een schijf gaat één veld schuin vooruit. Sla schuin vooruit of achteruit over een aangrenzende vijand naar het lege veld er direct achter. Een dam schuift onbeperkt diagonaal en mag over de eerste vijand op die lijn naar elk vrij veld daarachter tot de volgende hindernis. Een schijf die de beurt aan de overkant eindigt, wordt een dam.
 
 Slaan is verplicht. Sla zo veel mogelijk stukken in één beurt. Dammen en schijven tellen gelijk. Bij gelijk aantal kies je vrij. Ga door met hetzelfde stuk en verander zo nodig van richting. Geslagen stukken blijven liggen tot het einde van de reeks en mogen niet tweemaal worden geslagen.
 
@@ -52,7 +52,7 @@ Vanuit je eigen kant vormen de velden a1–h1, b2–g2 en c3–f3 een trapezium.
 
 ![Dameo](https://upload.wikimedia.org/wikipedia/commons/a/a1/Dameo_init_config.PNG)
 
-Een schijf gaat één veld recht of schuin vooruit naar een leeg veld. In een aaneengesloten rechte lijn eigen schijven in zo’n richting mag de achterste naar het vrije veld direct voorbij de lijn springen. Een dam schuift in acht richtingen. Een schijf die op de laatste rij eindigt wordt dam.
+Een schijf gaat één veld recht of schuin vooruit naar een leeg veld. In een aaneengesloten rechte lijn eigen schijven in zo’n richting mag de achterste naar het vrije veld direct voorbij de lijn springen. Een dam schuift in acht richtingen. Een schijf die de beurt op de laatste rij eindigt, wordt een dam.
 
 Sla alleen horizontaal of verticaal, in beide richtingen. Een schijf springt over een aangrenzende vijand naar het lege veld er direct achter. Een dam mag over een vrije lijn naderen en op elk vrij veld achter één vijand landen tot de volgende hindernis.
 

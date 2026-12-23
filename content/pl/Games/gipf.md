@@ -21,14 +21,14 @@ Tak wygląda otwarcie wariantu turniejowego. Zobacz [pełne oficjalne zasady](ht
 
 Wybierz punkt na obrzeżu i narysowaną linię do środka. Wsuń pion z rezerwy na pierwsze pole. Jeśli jest zajęte, przesuń wszystkie kolejne przylegające piony niezależnie od koloru o jedno pole do pierwszej luki. **Nie wolno wypchnąć pionu poza planszę.**
 
-W każdej turze musisz wsunąć pion. Zdejmowanie jest skutkiem lub dozwolonym przygotowaniem i nie zastępuje wsunięcia. Przebieg pokazuje [oficjalna instrukcja obrazkowa](https://www.gipf.com/gipf/rules/rules.html).
+W każdej turze musisz wsunąć pion. Piony można czasem zdejmować przed wsunięciem lub po nim. Samo zdjęcie pionów nie zastępuje wsunięcia. Przebieg pokazuje [oficjalna instrukcja obrazkowa](https://www.gipf.com/gipf/rules/rules.html).
 
 ## Rozpatrywanie rzędów
 
 Co najmniej cztery kolejne piony jednego koloru tworzą rząd. Rozpatrz cały nieprzerwany odcinek, w tym wszystkie piony przylegające bezpośrednio na obu końcach. Dopiero wolne pole kończy odcinek.
 
 * Zdejmij wszystkie pojedyncze piony odcinka. Własne wracają do rezerwy, piony rywala odpadają z gry.
-* Dla każdego pionu GIPF zdecyduj osobno, czy zostaje. Odzyskany własny pion GIPF zwraca do rezerwy dwa pojedyncze piony.
+* Dla każdego pionu GIPF zdecyduj osobno, czy zostaje. Gdy odzyskasz własny pion GIPF, do rezerwy wrócą dwa pojedyncze piony.
 * Decyzje te podejmuje **właściciel jednobarwnego rzędu**, nawet jeśli utworzył go rywal.
 * Przy rzędach obu kolorów zaczyna gracz, który wsunął pion. Po każdym rzędzie sprawdź pozycję ponownie. Zdjęcie pionu na przecięciu może zniszczyć drugi rząd, a pozostawienie tam pionu GIPF może go zachować.
 
@@ -40,7 +40,7 @@ Rzędu z samych pionów GIPF nie trzeba rozbierać. Można zostawić go na miejs
 
 Przegrywasz, gdy stracisz ostatni pion GIPF lub nie możesz wsunąć pionu. Przy pustej rezerwie możesz wcześniej odzyskać piony z rzędu z samych pionów GIPF. Gdy obaj gracze tracą jednocześnie ostatni pion GIPF, **wygrywa gracz, który zdejmuje piony** (oficjalne FAQ 10).
 
-Trzykrotne powtórzenie pozycji nie daje automatycznie remisu. Punkt 7 oficjalnego FAQ opisuje zarządzone przez sędziego wznowienie ze zmianą kolorów i pozostałym czasem do namysłu. **Little Golem jeszcze nie uruchamia takiego wznowienia automatycznie.** Przy powtórzeniu pozycji graj dalej.
+Trzykrotne powtórzenie pozycji nie daje automatycznie remisu. Punkt 7 oficjalnego FAQ opisuje wznowienie gry na polecenie sędziego. Gracze zamieniają się kolorami i zachowują pozostały czas do namysłu. **Little Golem jeszcze nie uruchamia takiego wznowienia automatycznie.** Przy powtórzeniu pozycji graj dalej.
 
 ## Obsługa aplikacji Little Golem
 

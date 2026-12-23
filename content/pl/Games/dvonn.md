@@ -2,7 +2,7 @@
 title: DVONN
 date: 2026-07-08
 weight: 100
-description: Gra z 2001 roku, autor Kris Burm.
+description: Grę stworzył w 2001 roku Kris Burm.
 ---
 
 ![](https://m.media-amazon.com/images/I/81zrm8FpCiL._AC_SL1500_.jpg)
@@ -11,7 +11,7 @@ DVONN to gra strategiczna dla dwóch osób, w której zbiera się jak najwięcej
 
 ## Zasady
 
-Na podłużnej sześciokątnej planszy o 49 polach gra się następującymi pionami.
+Na podłużnej sześciokątnej planszy o 49 polach rozstaw następujące piony.
 
 - 23 białe piony,
 - 23 czarne piony,
@@ -41,7 +41,7 @@ Jeśli nie możesz ruszyć żadnego stosu, musisz wybrać **Pass**. W przeciwnym
 
 ## Punktacja
 
-Każdy liczy łączną wysokość swoich stosów. Większa suma wygrywa, przy równości pada remis.
+Każdy gracz sumuje wysokości swoich stosów. Wygrywa gracz z większą sumą. Równe sumy oznaczają remis.
 
 ## Odnośniki
 

@@ -22,14 +22,14 @@ Vinci per primo 6 mani di poker.
 
 ### Svolgimento
 
-Ciascuno mescola il proprio mazzo e scopre la prima carta. Le carte iniziano le due mani di poker e si confrontano. A ogni nuova carta confrontate le file scoperte per stabilire la mano più forte. Chi ha la mano più debole ha due possibilità.
+Ciascuno mescola il proprio mazzo e scopre la prima carta. Le due mani di poker iniziano confrontando queste carte. A ogni nuova carta confrontate le file scoperte per stabilire la mano più forte. Chi ha la mano più debole ha due possibilità.
 
 - Pescare un’altra carta dal proprio mazzo e aggiungerla alla fila scoperta per cercare di migliorare la mano.
 - Concedere la mano all’avversario.
 
-Dopo ogni pescata si confrontano di nuovo le file. Chi è sotto ha ancora le stesse scelte. Se le mani sono pari, entrambi scoprono un’altra carta.
+Dopo ogni pescata si confrontano di nuovo le file. Chi è in svantaggio ha di nuovo le stesse due possibilità. Se le mani sono pari, entrambi scoprono un’altra carta.
 
-Si continua finché qualcuno concede. Tutte le carte scoperte vengono scartate definitivamente. Di solito il vincitore tiene una carta usata separata dagli scarti per contare le mani vinte. Ciascuno scopre poi la carta successiva per iniziare la nuova mano.
+Si continua finché un giocatore non concede la mano all’avversario. Tutte le carte scoperte vengono scartate definitivamente. Di solito il vincitore tiene una carta usata separata dagli scarti per contare le mani vinte. Ciascuno scopre poi la carta successiva per iniziare la nuova mano.
 
 Chi è in svantaggio può scoprire quante carte vuole finché ne ha. Quando non può più pescare deve concedere.
 
@@ -52,7 +52,7 @@ Se sei in svantaggio e non puoi pescare devi lasciare. Quando resta un solo mazz
 Little Golem usa la variante base con 2 jolly. Altre varianti possibili sono le seguenti.
 
 - Senza jolly, con 52 carte.
-- Anche i due fungono da jolly.
+- Anche le carte di valore due fungono da jolly.
 - Con 65 carte di 5 semi per 13 mani invece di 11.
 - Versione mini con mezzo mazzo a testa (26 carte) per 5 mani, oppure 27 carte con un jolly.
 

@@ -14,10 +14,10 @@ Polyomino to prosta gra planszowa z [wielokątami złożonymi z kwadratów](http
 
 - Poza wariantem *Hexa* każdy ma własny zestaw płytek.
 - Pierwszy gracz kładzie niebieską płytkę i pomarańczową innego kształtu.
-- Drugi kontynuuje niebieskimi albo zamienia strony, aby pierwszy gracz kontynuował niebieskimi.
+- Drugi gracz może grać niebieskimi albo zamienić strony. Po zamianie niebieskimi gra pierwszy gracz.
 - Każda następna płytka musi dotykać rogiem co najmniej jednej płytki tego samego koloru. Płytki tego samego koloru nie mogą stykać się bokami.
 - Kto nie może dołożyć płytki, wybiera **Pass**.
-- Gdy obaj nie mogą już dołożyć, wygrywa gracz z największą liczbą wyłożonych płytek.
+- Gdy żaden gracz nie może już dołożyć płytki, wygrywa ten, kto wyłożył ich więcej.
 
 ## Warianty
 

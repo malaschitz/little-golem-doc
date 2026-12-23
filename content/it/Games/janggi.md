@@ -4,7 +4,7 @@ description: Scacchi coreani con punteggio da torneo.
 weight: 172
 ---
 
-Vinci dando scacco matto al generale avversario. Se la partita finisce per passaggi, bikjang, ripetizione o limite di mosse, il vincitore si determina con le regole da torneo seguenti.
+Vinci dando scacco matto al generale avversario. Se entrambi passano di seguito o la partita termina per bikjang, ripetizione o raggiungimento del limite di mosse, si applicano le seguenti regole da torneo per determinare il vincitore.
 
 ## Preparazione
 
@@ -28,9 +28,9 @@ Cattura arrivando su un pezzo avversario. Devi parare lo scacco e non puoi mai e
 
 ## Passaggio, generali contrapposti e punteggio
 
-Puoi passare quando il tuo generale è al sicuro. Due passaggi consecutivi concludono la partita ai punti. Se una mossa lascia i generali di fronte su una colonna libera, l’avversario deve interrompere la linea o accettare il **bikjang** passando. L’accettazione conclude la partita ai punti anche sotto scacco.
+Puoi passare quando il tuo generale è al sicuro. Se entrambi passano di seguito, la partita termina e si contano i punti. Se una mossa lascia i generali di fronte su una colonna libera, l’avversario deve interrompere la linea o accettare il **bikjang** passando. L’accettazione conclude la partita ai punti anche sotto scacco.
 
-Il punteggio è la somma del valore dei **pezzi superstiti**. Cho inizia con **72** e Han con **73,5**, compreso un compenso permanente di 1,5 punti perché muove per secondo. Catturare un soldato di Han porta i totali iniziali a **72–71,5**. Vince il totale maggiore. **Lo scacco matto vince a qualsiasi punteggio.**
+Il punteggio è la somma dei valori dei **pezzi rimasti sul tavoliere**. Cho inizia con **72** e Han con **73,5**, compreso un compenso permanente di 1,5 punti perché muove per secondo. Catturare un soldato di Han porta i totali iniziali a **72–71,5**. Vince chi ha il punteggio più alto. **Chi dà scacco matto vince indipendentemente dal punteggio.**
 
 La terza occorrenza della stessa posizione con lo stesso giocatore al tratto conclude la partita. Se un solo giocatore ha dato scacco perpetuo perde. Altrimenti decidono i punti. Si va ai punti anche dopo 100 semimosse consecutive senza catture.
 

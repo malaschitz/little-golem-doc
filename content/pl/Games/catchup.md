@@ -2,11 +2,11 @@
 title: Catchup
 date: 2021-07-26
 weight: 40
-description: Autor gry z 2010 roku – Nick Bentley.
+description: Grę stworzył w 2010 roku Nick Bentley.
 lastmod: 2026-10-30
 ---
 
-**Catchup** to prosta gra abstrakcyjna z ciekawym pomysłem. Po zapełnieniu planszy liczy się największa grupa. Im bliżej jednak jesteś zwycięstwa, tym silniejszy staje się rywal. Dlatego równie ważny jak pozycja jest właściwy moment na ruch.
+**Catchup** to prosta gra abstrakcyjna z ciekawym pomysłem. Po zapełnieniu planszy liczy się największa grupa. Im bliżej jednak jesteś zwycięstwa, tym silniejszy staje się rywal. Dlatego równie ważny jak sama pozycja jest wybór właściwego momentu na ruch.
 
 ### Pojęcia
 
@@ -22,7 +22,7 @@ lastmod: 2026-10-30
 
 3. Jeśli Twój wynik się zmienił, po turze przesuń znacznik na odpowiednie pole toru punktacji.
 
-4. Po zapełnieniu planszy wygrywa gracz z największą grupą. Przy równości porównajcie drugie co do wielkości grupy i tak dalej. Przy pierwszej różnicy wygrywa gracz z większą grupą.
+4. Po zapełnieniu planszy wygrywa gracz z największą grupą. Jeśli są równe, porównajcie drugie co do wielkości grupy i tak dalej. Przy pierwszej różnicy wygrywa gracz z większą grupą.
 
 ## Warianty
 Little Golem oferuje trzy warianty z różnymi planszami.

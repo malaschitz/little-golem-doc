@@ -16,11 +16,11 @@ Zoek met twee spelers woorden op het bord. De volgorde van de vervangende tegels
 
 De veiling compenseert het soms beslissende voordeel van de eerste zet.
 
-Honderd stenen vormen het bord van 5 × 5 en de aanvulrij. Behaal de meeste punten. Bied in stappen van een half punt op de eerste zet. Verhoog het bod of pas zodra er een bod ligt. Wie past krijgt het laatste bod aan punten en de hoogste bieder begint. Automatisch bieden verhoogt je bod tot de gekozen limiet.
+Honderd stenen vormen het bord van 5 × 5 en de aanvulrij. Behaal de meeste punten. Bied in stappen van een half punt op de eerste zet. Verhoog het bod of pas zodra er een bod ligt. Wie past, krijgt het laatste bod aan punten en de hoogste bieder begint. Automatisch bieden verhoogt je bod tot de gekozen limiet.
 
 ### 2. Middenspel
 
-Neem één steen of vorm een Engels woord via verbonden velden. Volg de verbindingen in leesvolgorde en gebruik elk veld hoogstens eenmaal. Elk van de twee sterren vervangt een of meer letters. T, ster en I kan TAXI vormen. Verwijder de gekozen stenen en vul de velden in dezelfde volgorde aan vanaf het begin van de rij.
+Neem één steen of vorm een Engels woord via verbonden velden. Volg de verbindingen in leesvolgorde en gebruik elk veld hoogstens eenmaal. Elk van de twee sterren vervangt een of meer letters. Met T, een ster en I kun je TAXI vormen. Verwijder de gekozen stenen en vul de velden in dezelfde volgorde aan vanaf het begin van de rij.
 
 Een ster is een joker. Zo kan `T*I` het woord TAXI voorstellen.
 

@@ -11,9 +11,9 @@ Quantum Control, którego autorami są Néstor Romeral Andrés i Kanare Kato, ma
 
 Aby zbić, skocz w jednym z sześciu kierunków dokładnie o tyle pól, ilu własnych sąsiadów ma kamień **przed** ruchem, również za granicami obszarów. Bez własnych sąsiadów kamień nie może się ruszyć. Na polu docelowym musi być kamień rywala, który usuwasz. Możesz przeskakiwać kamienie i luki. Każda luka liczy się jako jedno pole.
 
-W fazie bicia można spasować nawet przy możliwym biciu. Dwa kolejne pasy lub brak możliwości bicia u obu stron kończą partię. Każdy obszar należy do koloru z większą liczbą pozostałych tam kamieni. Puste i remisowe obszary nie liczą się dla nikogo. Wygrywa gracz z większą liczbą obszarów. Przy równości decyduje ostatnie bicie. Pierwszy format na Little Golem używa zwykłego ustawiania bez Blitza i zamiany kolorów.
+W fazie bicia można spasować nawet przy możliwym biciu. Dwa kolejne pasy lub brak możliwości bicia u obu stron kończą partię. Obszar zdobywa gracz, któremu zostało w nim więcej kamieni. Puste i remisowe obszary nie liczą się dla nikogo. Wygrywa gracz z większą liczbą obszarów. Przy równości decyduje ostatnie bicie. Pierwszy format na Little Golem używa zwykłego ustawiania bez Blitza i zamiany kolorów.
 
-Wybierz pola do ustawienia lub początek i cel bicia i wyślij ruch jak zwykle. Przed wysłaniem możesz anulować. Pasowanie jest możliwe tylko w fazie bicia.
+Wskaż pola, na których chcesz położyć kamienie, lub pole początkowe i docelowe bicia. Wyślij ruch jak zwykle. Przed wysłaniem możesz go anulować. Pasowanie jest możliwe tylko w fazie bicia.
 
 Komputerowi rywale używają osobno przetestowanego, rozszerzonego przeszukiwania alfa-beta. Najwyższy poziom ma głębokość 12, limit 200 000 węzłów i sprawdzany w trakcie obliczeń limit 2 sekund. Niższe poziomy nie są dopasowane do rankingów ludzi. Ta implementacja botów nie obejmuje osobnej analizy zakończonych partii.
 
@@ -50,4 +50,4 @@ Przy ustawianiu wybierz wolne pole i ewentualnie drugie. Aby zbić, wybierz swó
 
 Przy opcji **Losowe ustawienie** serwer wykonuje dozwoloną sekwencję ustawiania i partia zaczyna się w powstałej pozycji. W przeciwnym razie gracze sami ustawiają kamienie.
 
-Obowiązuje standardowe Quantum Control bez Blitza i zamiany kolorów. Quantum Leap to osobna gra z innymi zasadami. Do partii próbnych zarejestrowano GolemBot One do Five. Ich poziomy nie odpowiadają rankingom ludzi. Obecnie nie ma analizy zakończonych partii.
+Obowiązuje standardowe Quantum Control bez Blitza i zamiany kolorów. Quantum Leap to osobna gra z innymi zasadami. W partiach próbnych możesz wybrać jeden z pięciu botów, od GolemBot One do GolemBot Five. Ich poziomy nie odpowiadają rankingom graczy. Obecnie nie ma analizy zakończonych partii.

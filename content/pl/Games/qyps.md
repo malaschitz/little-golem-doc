@@ -15,7 +15,7 @@ Gra toczy się na trójkątnej planszy ze specjalnymi płytkami. Mają stronę b
 ![](/games/qyps01.png)
 
 - Liczba kolorów jest o jeden większa od rozmiaru planszy.
-- Występują wszystkie kombinacje kolorów.
+- Każda para różnych kolorów występuje dokładnie raz.
 - Płytek jest tyle samo co pól.
 - Rozmiar stojaka zależy od planszy (3 przy rozmiarze 5, 5 przy rozmiarze 8).
 - Obaj gracze dostają płytki na stojaki. Czarny może zamienić całe stojaki (`swap`) lub pozostawić je bez zmian (`noswap`). Pierwszy wykłada biały.
@@ -26,7 +26,7 @@ Gra toczy się na trójkątnej planszy ze specjalnymi płytkami. Mają stronę b
 
 ![](/games/qyps02.png)
 
-Możesz też używać płytek na planszy. Przy łamanej ścieżce możesz odwrócić jedną wybraną spośród użytych płytek rywala. Gdy wszystkie użyte płytki leżą na prostej, wszystkie płytki rywala na tej ścieżce odwracają się na Twoją stronę.
+Możesz też używać płytek na planszy. Jeśli ścieżka skręca, możesz odwrócić jedną z użytych płytek rywala. Gdy wszystkie użyte płytki leżą na prostej, wszystkie płytki rywala na tej ścieżce odwracają się na Twoją stronę.
 
 ![](/games/qyps03.png)
 

@@ -50,7 +50,7 @@ Gdy przejęto cztery kolory i nikt nie może się ruszyć, liczą się stosy z p
 | 4 | 1000 |
 | 5 | 10000 |
 
-Wyższy wynik wygrywa. Równy oznacza remis.
+Wygrywa gracz z wyższym wynikiem. Równe wyniki oznaczają remis.
 
 ## Wariant na Little Golem
 

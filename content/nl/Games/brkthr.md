@@ -10,7 +10,7 @@ lastmod: 2026-12-23
 
 Breakthrough begon op 7×7 met 14 stukken per speler. Na winst in de 8×8-ontwerpwedstrijd van 2001 van Abstract Games Magazine en de Strategy Gaming Society werd 8×8 met 16 stukken de standaard. Voor gevorderden is er ook 10×10 met 30 stukken.
 
-Vul elk je twee dichtstbijzijnde rijen op 8 × 8 met 16 stukken. Speel naar de overkant. Verplaats om de beurt één stuk.
+Elke speler zet 16 stukken op de twee dichtstbijzijnde rijen van het bord van 8 × 8. Speel naar de overkant. Verplaats om de beurt één stuk.
 
 ![Beginopstelling](/games/brkthr01.png)
 
@@ -18,7 +18,7 @@ Zet één veld recht of schuin vooruit naar een leeg veld. Schuin vooruit mag je
 
 Je wint meteen zodra één stuk de achterste rij van de tegenstander bereikt of je het laatste vijandelijke stuk slaat. Er volgt geen tegenzet.
 
-Stuk **1** kan vrij zetten. Bij **2** blokkeren eigen stukken twee van de drie zetten. **3** kan vooruit of beide vijanden slaan. **4** kan slaan of schuin zetten maar niet recht vooruit. Wit zet en slaat in de andere richting.
+Stuk **1** kan vrij zetten. Bij **2** blokkeren eigen stukken twee van de drie zetten. **3** kan vooruit of één van de twee vijandelijke stukken slaan. **4** kan slaan of schuin zetten, maar niet recht vooruit. Wit zet en slaat in de andere richting.
 
 ![Zetmogelijkheden van de vier stukken](/games/brkthr02.png)
 

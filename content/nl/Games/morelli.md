@@ -18,7 +18,7 @@ Je mag niet over stenen springen.
 
 ## Slaan
 
-Kijk vanaf het doelveld in alle acht richtingen. Staat er direct naast je een vijand en daarachter een eigen steen, draai de vijand dan naar jouw kleur. Draai alle zulke buren om. Twee vijanden op een rij kun je zo niet samen nemen.
+Kijk vanaf het doelveld in alle acht richtingen. Ligt er direct naast je een vijandelijke steen met daarachter een eigen steen, draai de vijandelijke steen dan om. Doe dit in alle richtingen waar dat kan. Je kunt zo geen twee vijandelijke stenen achter elkaar omdraaien.
 
 ## Het Morelli-vierkant
 

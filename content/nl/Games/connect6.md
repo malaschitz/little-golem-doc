@@ -24,7 +24,7 @@ Wit legt twee stenen en markeert één ander vrij punt. Zwart mag dat punt de vo
 
 Wit legt twee stenen en markeert twee andere vrije punten. Alleen de volgende beurt mag zwart daar niet spelen. Daarna verdwijnen de markeringen. Ze tellen niet mee voor een lijn.
 
-Leg daarna om de beurt twee stenen op verschillende vrije snijpunten, dicht bij elkaar of ver uiteen. Stenen blijven liggen. Slaan en passen mag niet. De lijn mag door een of beide nieuwe stenen lopen. Wint niemand uiterlijk in beurt 114, dan is het remise.
+Leg daarna om de beurt twee stenen op verschillende vrije snijpunten, dicht bij elkaar of ver uiteen. Stenen blijven liggen. Slaan en passen zijn niet toegestaan. De lijn mag door een of beide nieuwe stenen lopen. Wint niemand uiterlijk in beurt 114, dan is het remise.
 
 ## Meer informatie
 

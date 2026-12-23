@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 ## Regole
 
-Inizia il Bianco. Ogni mossa ha due parti. Prima muovi un’amazzone come la donna degli scacchi, di una o più caselle libere in linea retta in orizzontale, verticale o diagonale. Poi l’amazzone scocca una freccia dalla casella di arrivo con un altro movimento da donna. Può anche tirare all’indietro sul percorso appena compiuto, fermandosi sulla casella di partenza o attraversandola.
+Inizia il Bianco. Ogni mossa ha due parti. Prima muovi un’amazzone come la donna degli scacchi, di una o più caselle libere in linea retta in orizzontale, verticale o diagonale. Poi l’amazzone scocca una freccia dalla casella di arrivo seguendo le stesse regole di movimento della donna. La freccia può anche ripercorrere a ritroso il tragitto dell’amazzone e fermarsi sulla casella di partenza o attraversarla.
 
 Né l’amazzone né la freccia possono attraversare o occupare una casella già occupata da un’amazzone di qualsiasi colore o da una freccia. La casella in cui cade la freccia rimane bloccata. I giocatori si alternano. Vince chi effettua l’ultima mossa. La patta è impossibile.
 

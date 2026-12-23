@@ -10,7 +10,7 @@ sitemap:
 
 ![Po sześć pionów z każdej strony i figury do ustawienia w pierwszych rzędach](/games/roku-roku.png)
 
-Każdy gracz zaczyna z sześcioma pionami w drugim rzędzie. Na przemian ustawiajcie po jednej figurze na pustym polu własnego pierwszego rzędu. Ustaw króla, złotego generała, srebrnego generała, skoczka, lancę oraz **wieżę albo gońca**. Wyboru między wieżą a gońcem możesz dokonać w dowolnym momencie ustawiania. Przeciwnik wybiera niezależnie.
+Każdy gracz zaczyna z sześcioma pionami w drugim rzędzie. Na przemian ustawiajcie po jednej figurze na pustym polu własnego pierwszego rzędu. Ustaw króla, złotego generała, srebrnego generała, skoczka, lancę oraz **wieżę albo gońca**. Podczas ustawiania figur możesz w dowolnej chwili wybrać wieżę lub gońca. Przeciwnik wybiera niezależnie.
 
 Po ustawieniu dwunastu figur pierwszy gracz rozpoczyna zwykłą grę. Obowiązują [standardowe zasady ruchu, bicia i wstawiania w shogi](/pl/games/shogi/standard/). Strefę promocji tworzą dwa najdalsze rzędy. Aby wygrać, zamatuj króla przeciwnika.
 

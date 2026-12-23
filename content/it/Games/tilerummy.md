@@ -8,7 +8,7 @@ Due o quattro giocatori competono individualmente in una mano. Ciascuno inizia c
 
 ## La prima giocata
 
-Usa **Nuovo gruppo** per calare dal leggio una o più combinazioni da almeno **30 punti nello stesso turno**. Ogni numero vale quanto indica. Il jolly vale la tessera che sostituisce.
+Usa **Nuovo gruppo** per calare dal leggio una o più combinazioni per un totale di almeno **30 punti nello stesso turno**. Ogni tessera numerata vale il numero di punti indicato. Il jolly vale la tessera che sostituisce.
 
 - Una **scala** contiene almeno tre numeri consecutivi dello stesso colore. L’1 precede il 2. La scala si ferma a 13.
 - Un **gruppo** contiene tre o quattro numeri uguali di colori diversi.
@@ -23,13 +23,13 @@ Dal turno successivo puoi allungare, dividere o unire le combinazioni. Gioca alm
 
 *Se hai già aperto, metti il 4 rosso prima della scala rossa 5–6–7–8 e il 4 blu prima della scala blu 5–6–7. Puoi anche aggiungere l’1 nero al gruppo di tre 1. Le forme sotto i numeri aiutano a distinguere i colori.*
 
-Scegli **Pesca** per prendere una tessera e terminare il turno. A riserva vuota gioca se puoi. Passa solo senza mosse legali.
+Scegli **Pesca** per prendere una tessera e terminare il turno. A riserva vuota gioca se puoi. Passa solo se non hai mosse legali.
 
 ## Fine della mano
 
 Svuota il leggio per vincere. Ogni avversario perde il valore delle tessere rimaste e il vincitore guadagna la somma delle perdite. Un jolly rimasto sul leggio costa **30 punti**.
 
-Se tutti sono bloccati vince il totale minore sul leggio. Gli altri perdono la differenza dal minimo. I vincitori a pari merito condividono il primo posto e si dividono i punti.
+Se tutti sono bloccati, vince chi ha sul leggio il totale più basso. Gli altri perdono la differenza dal minimo. I vincitori a pari merito condividono il primo posto e si dividono i punti.
 
 ## Approfondimenti
 

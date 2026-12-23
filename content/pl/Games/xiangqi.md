@@ -5,7 +5,7 @@ weight: 370
 description: Chińskie szachy.
 ---
 
-W xiangqi, zwane też chińskimi szachami, gra się na przecięciach linii planszy 9×10. Zaczynają czerwone.
+Xiangqi to chińska odmiana szachów. Gra toczy się na przecięciach dziewięciu kolumn i dziesięciu rzędów. Zaczyna czerwony.
 
 ## Cel gry
 
@@ -17,7 +17,7 @@ Każdy gracz ma pałac o wymiarach 3×3. Generał i jego doradcy nie mogą go op
 
 Rzeka dzieli planszę na dwie połowy. Słonie nie mogą jej przekroczyć. Żołnierze po przeprawie mogą poruszać się także na boki.
 
-## Kamienie
+## Ruchy figur
 
 | Figura | Symbol | Ruch |
 | --- | --- | --- |

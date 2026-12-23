@@ -28,7 +28,7 @@ Vijf of meer op een rij wint. Little Golem stopt na 150 zetten. Zonder winnaar i
 
 Speel Pro op 15 × 15 en Pro 9 op 9 × 9. De eerste speler legt één tot vijf stenen in afwisselende kleuren, te beginnen met zwart. De tweede mag van kant wisselen of doorspelen. Zet na de opstelling de kleurvolgorde voort.
 
-Vijf of meer op een rij wint. Er is geen remise. Wie nergens meer vijf kan maken verliest. Zoek ook langs de randen naar een rij van vijf zonder vijandelijke steen.
+Vijf of meer op een rij wint. Er is geen remise. Wie nergens meer vijf kan maken, verliest. Zoek ook langs de randen naar een rij van vijf zonder vijandelijke steen.
 
 De wisselzet heet `swap`.
 
@@ -42,7 +42,7 @@ Deze vorm is alleen beschikbaar om na te spelen.
 
 Taraguchi-10 begint midden op 15 × 15. Steen twee t/m vijf komen respectievelijk in de centrale vierkanten van 3 × 3, 5 × 5, 7 × 7 en 9 × 9. Na elk van de eerste vijf plaatsingen mag de volgende speler eenmaal wisselen in plaats van te leggen. Dezelfde kleur blijft aan zet.
 
-Na steen vier mag zwart in plaats van te wisselen of één vijfde steen te leggen overal tien geldige vijfde punten aanbieden. Geen twee mogen gelijkwaardig zijn door een symmetrie die de vier gekleurde stenen behoudt. Wit kiest er één voor zwart en legt de zesde steen vrij. Daarmee eindigt de opening.
+Na de vierde steen heeft zwart nog een optie naast wisselen of een vijfde steen leggen. Zwart mag verspreid over het bord tien geldige plaatsen voor de vijfde steen voorstellen. Geen twee plaatsen mogen door een symmetrie die de vier gekleurde stenen op hun plek laat gelijkwaardig zijn. Wit kiest er één voor zwart en legt daarna de zesde steen op een vrij punt naar keuze. Daarmee eindigt de opening.
 
 Zwart wint met precies vijf. Anders mag zwart met één steen geen zes of meer, twee vieren of twee echte drieën vormen. Een vier kan in één zet vijf worden. Een echte drie kan met een geldige zet een rechte vier met twee open uiteinden worden. Twee winnende uiteinden van dezelfde vier tellen als één vier.
 

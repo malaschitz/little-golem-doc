@@ -14,7 +14,7 @@ Qui trovi le regole dei giochi, le informazioni su tornei e rating e le condizio
 
 # Introduzione
 
-LittleGolem.net è nato nel 2000. Si gioca a turni a giochi da tavolo astratti come scacchi, shogi, Go, dama e Hex, oltre a molti giochi moderni di connessione, di parole e di strategia.
+LittleGolem.net è nato nel 2000. Qui puoi giocare a turni a scacchi, shogi, Go, dama e Hex, oltre a molti giochi moderni di connessione, di parole e di strategia.
 
 Di solito una partita dura diversi giorni. Ciascun giocatore parte con una riserva di 10 giorni e recupera 36 ore dopo ogni mossa, fino al limite iniziale.
 

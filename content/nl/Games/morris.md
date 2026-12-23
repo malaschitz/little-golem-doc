@@ -33,7 +33,7 @@ Met precies drie stenen mag je naar elk vrij punt **vliegen**. Je mag een molen 
 
 ## 10 — Lasker-molenspel
 
-Wit begint. Elk heeft tien stenen. Leg per beurt een steen uit je reserve of schuif een steen op het bord langs een lijn naar een leeg buurpunt. Verplaatsen mag al voordat je reserve op is.
+Wit begint. Elke speler heeft tien stenen. Leg per beurt een steen uit je reserve of schuif een steen op het bord langs een lijn naar een leeg buurpunt. Verplaatsen mag al voordat je reserve op is.
 
 Er is geen aparte plaatsingsfase. Je mag vliegen zodra **je eigen reserve leeg is** en je precies drie stenen op het bord hebt, ook als de ander nog reservestenen heeft. Je verliest met minder dan drie stenen op bord en in reserve samen of zonder geldige actie.
 

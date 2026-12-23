@@ -22,7 +22,7 @@ Do połączenia liczą się sąsiedzi w poziomie, w pionie i po skosie.
 - Jeśli na polu docelowym jest pion rywala, zostaje zbity i usunięty z planszy.
 - Kto ma już tylko jeden pion, wygrywa, bo tworzy on grupę. Jeśli obie strony równocześnie utworzą po jednej grupie, na Little Golem pada **remis**.
 
-W pierwotnym wariancie nie ma pasowania. Trzecie wystąpienie pozycji po ruchu daje remis niezależnie od tego, kto jest na ruchu. W wariancie z obowiązkowym pasem przy braku ruchu musisz wybrać **Pass**. Do trzykrotnego powtórzenia liczą się wtedy też pozycja początkowa i pozycje po pasie. Za każdym razem ta sama strona musi być na ruchu. Same dwa pasy nie kończą gry.
+W pierwotnym wariancie nie ma pasowania. Trzecie wystąpienie pozycji po ruchu daje remis niezależnie od tego, kto ma wykonać ruch. W wariancie z obowiązkowym pasem przy braku ruchu musisz wybrać **Pass**. Do trzykrotnego powtórzenia liczą się wtedy też pozycja początkowa i pozycje po pasie. Za każdym razem ruch musi przypadać tej samej stronie. Same dwa pasy nie kończą gry.
 
 ### Pozycja początkowa
 

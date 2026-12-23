@@ -12,11 +12,11 @@ lastmod: 2026-10-30
 
 Stos „widzi” pole, jeśli na linii prostej między nimi nie ma innego stosu. Gracze na zmianę stawiają własny stos na polu, które widzi co najmniej jeden ich stos. Wysokość nowego stosu jest równa liczbie własnych stosów widzących to pole. Wyższy stos może zastąpić istniejący. W ten sposób można bić stosy przeciwnika lub wzmacniać własne.
 
-W Little Golem na początku na środku stoi neutralny stos o wysokości 2. Pierwszy gracz stawia jeden czarny i jeden biały stos na dwóch wolnych polach. Drugi może przyjąć kolory lub zamienić je ruchem `swap`.
+Na Little Golem na środku planszy stoi początkowo neutralny stos dwóch kamieni. Pierwszy gracz kładzie pojedynczy czarny i pojedynczy biały kamień na dwóch różnych wolnych polach. Drugi może przyjąć kolory lub zamienić je ruchem `swap`.
 
 Następnie w każdej turze możesz postawić stos, zastąpić inny lub wybrać **Pass**. Aby ustalić wysokość, policz własne stosy widoczne w sześciu kierunkach. Musi być widoczny co najmniej jeden własny stos. Na zajętym polu nowy stos musi być wyższy od poprzedniego.
 
-Dwa kolejne ruchy Pass kończą partię. Little Golem liczy zajęte pola oraz kontrolowane puste pola. Puste pole kontroluje gracz, który widzi z niego więcej własnych stosów niż stosów przeciwnika. Wyższa suma wygrywa, a równe wyniki oznaczają remis.
+Dwa kolejne ruchy Pass kończą partię. Little Golem liczy zajęte pola oraz kontrolowane puste pola. Puste pole kontroluje gracz, który widzi z niego więcej własnych stosów niż stosów przeciwnika. Wygrywa gracz z wyższym wynikiem. Równe wyniki oznaczają remis.
 
 ## Odnośniki
 

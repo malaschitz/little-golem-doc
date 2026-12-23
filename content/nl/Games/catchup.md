@@ -10,7 +10,7 @@ lastmod: 2026-12-23
 
 In Catchup gaat het om positie en timing. Wie dichter bij de winst komt, kan de ander een krachtigere beurt geven.
 
-Eindig met de grootste groep. Stenen van één kleur die via gemeenschappelijke zijden verbonden zijn vormen een groep. Een losse steen telt als één. Je score is de grootte van je grootste groep. Beide scores beginnen op één.
+Eindig met de grootste groep. Stenen van dezelfde kleur die via gemeenschappelijke zijden verbonden zijn, vormen een groep. Een losse steen telt als één. Je score is de grootte van je grootste groep. Beide scores beginnen op één.
 
 ## Spelregels
 

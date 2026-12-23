@@ -14,7 +14,7 @@ Si può giocare con una matita e un foglio a griglia esagonale.
 
 ## Regole
 
-Il Nero collega i bordi superiore e inferiore, il Bianco sinistro e destro. Se il tavoliere è ruotato segui i colori dei bordi. Si parte da un rombo vuoto. Inizia il Nero.
+Il Nero collega i bordi superiore e inferiore, il Bianco quelli sinistro e destro. Se il tavoliere è ruotato segui i colori dei bordi. Si parte da un rombo vuoto. Inizia il Nero.
 
 A turno posate una pietra del vostro colore in una cella vuota. Le pietre rimangono fino alla fine. Non si cattura né si passa. Una pietra si collega a quelle dello stesso colore attraverso ciascuno dei sei lati. La catena può curvare o ramificarsi.
 
@@ -26,7 +26,7 @@ Nell’immagine il Nero ha collegato i suoi due lati e ha vinto.
 
 ### Scambio
 
-Solo al secondo turno il Bianco può scegliere lo scambio al posto della posa. La prima pietra diventa bianca e si scambiano riga e colonna. Per esempio C7 diventa G3. Il primo giocatore muove quindi con il Nero. Se il Bianco posa una pietra perde il diritto allo scambio.
+Solo alla seconda mossa della partita il Bianco può scegliere lo scambio invece di posare una pietra. La prima pietra diventa bianca e si scambiano riga e colonna. Per esempio C7 diventa G3. Il primo giocatore muove quindi con il Nero. Se il Bianco posa una pietra perde il diritto allo scambio.
 
 ## Varianti
 

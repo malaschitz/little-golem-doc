@@ -14,7 +14,7 @@ De Deen Piet Hein bedacht Hex in 1942. De Amerikaanse wiskundige John Nash ontde
 
 Zwart verbindt boven en onder, wit links en rechts. Volg bij een gedraaid bord de randkleuren. Begin met een lege ruit. Zwart begint.
 
-Leg om de beurt één eigen steen op een vrij veld. Stenen blijven de rest van de partij liggen. Slaan en passen mag niet. Een steen sluit aan op gelijkgekleurde stenen langs elk van zijn zes zijden. De keten mag buigen of vertakken.
+Leg om de beurt één eigen steen op een vrij veld. Stenen blijven de rest van de partij liggen. Slaan en passen zijn niet toegestaan. Een steen sluit aan op gelijkgekleurde stenen langs elk van zijn zes zijden. De keten mag buigen of vertakken.
 
 Je wint meteen als je keten beide eigen randen raakt. Volg de verbinding via eigen stenen zonder gaten over te steken. Een vol bord heeft altijd een winnaar. Remise bestaat niet.
 

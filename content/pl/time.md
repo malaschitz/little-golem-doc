@@ -12,10 +12,10 @@ Po wyczerpaniu czasu automatycznie wykorzystujesz jeden dzień **urlopu**. Jeśl
 
 ## Urlop
 
-Każdemu graczowi przysługuje 5 dni urlopu rocznie. Członkowie Little Golem mają 30 dni.
+Roczny limit urlopu wynosi 5 dni, a dla członków Little Golem 30 dni.
 
 Dzień urlopu dodaje 24 godziny we wszystkich Twoich trwających partiach, w których można korzystać z urlopu. Pula dni jest wspólna dla tych partii. Nie obejmuje Ligi szybkiej.
 
 ## Liga szybka
 
-W [Lidze szybkiej](/pl/tournaments/speed-league/) masz **72 godziny na początek i 24 godziny po każdej turze, maksymalnie 72 godziny**. Urlop nie wydłuża czasu gry, nawet jeśli został wykorzystany w innej partii.
+W [Lidze szybkiej](/pl/tournaments/speed-league/) na początku masz **72 godziny**, a po każdym ruchu zyskujesz **24 godziny**. Zapas czasu nie może przekroczyć **72 godzin**. Urlop nie wydłuża czasu gry, nawet jeśli został wykorzystany w innej partii.

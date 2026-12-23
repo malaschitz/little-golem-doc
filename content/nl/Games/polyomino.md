@@ -16,7 +16,7 @@ Leg meer tegels dan de ander. Een tegel bestaat uit één of meer vierkanten die
 
 De eerste speler legt op vrije velden een blauwe tegel en een oranje van een andere vorm. De tweede speelt blauw of wisselt en laat de eerste blauw spelen. Wissel daarna van kleur na elke tegel.
 
-Een nieuwe tegel moet minstens één eerdere eigen tegel bij een hoek raken. Een zijde delen met een eigen tegel mag nooit. Vijandelijke tegels mag je vrij raken. Pas als je niets kunt leggen. Twee passen op rij beëindigen de partij. Elke gelegde tegel telt voor één, ongeacht de grootte. Het hoogste aantal wint. Gelijk is remise.
+Een nieuwe tegel moet minstens één eerdere eigen tegel bij een hoek raken. Een zijde delen met een eigen tegel mag nooit. Vijandelijke tegels mag je vrij raken. Pas als je niets kunt leggen. Twee passen op rij beëindigen de partij. Elke gelegde tegel telt voor één, ongeacht de grootte. Het hoogste aantal wint. Bij een gelijke stand is het remise.
 
 ## Varianten
 
@@ -24,15 +24,15 @@ Behalve bij Hexa heeft elke speler een eigen set.
 
 ### Mini
 
-Op 8 × 8 heeft elk negen tegels. Eén los vierkant, één domino, twee vormen van drie vierkanten en vijf van vier.
+Op 8 × 8 heeft elke speler negen tegels. Eén los vierkant, één domino, twee vormen van drie vierkanten en vijf van vier.
 
 ### Small
 
-Op 12 × 12 heeft elk twee exemplaren van de negen vormen met één tot vier vierkanten, dus 18 tegels per speler.
+Op 12 × 12 heeft elke speler twee exemplaren van de negen vormen met één tot vier vierkanten, dus 18 tegels per speler.
 
 ### Penta
 
-Op 14 × 14 heeft elk 21 tegels, één van elke vorm met één tot vijf vierkanten, inclusief alle twaalf pentomino’s.
+Op 14 × 14 heeft elke speler 21 tegels, één van elke vorm met één tot vijf vierkanten, inclusief alle twaalf pentomino’s.
 
 ### Hexa
 

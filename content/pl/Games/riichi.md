@@ -10,15 +10,15 @@ Czterej gracze rozgrywają jedno rozdanie rundy Wschodu. Wschód rozdaje i zaczy
 
 Zestaw 136 kamieni obejmuje trzy kolory liczbowe, cztery wiatry i trzy smoki, każdy kamień w czterech kopiach. Wygrywająca ręka składa się zwykle z czterech zestawów i pary. Zestaw to sekwens trzech kolejnych liczb tego samego koloru, trójka lub zadeklarowana czwórka. Układy specjalne to siedem różnych par i trzynaście sierot.
 
-**Tsumo** daje wygraną z własnego dobrania, **Ron** z cudzego odrzutu. Potrzebujesz punktowanego układu (*yaku*). Wtedy kamienie premiowe dora zwiększają wartość. Jeśli zamkniętej ręce brakuje jednego kamienia, możesz przy odrzucie zadeklarować **Riichi** za 1 000 punktów. Późniejsze odrzuty są zwykle narzucone. Jeśli w Twoich odrzutach jest możliwy zwycięski kamień, obowiązuje Cię *furiten* i możesz wygrać tylko z własnego dobrania. Gdy pomijasz odrzucony przez rywala kamień, który dopełniłby rękę, furiten trwa do następnego dobrania, a po Riichi do końca rozdania.
+**Tsumo** daje wygraną z własnego dobrania, **Ron** z cudzego odrzutu. Potrzebujesz punktowanego układu (*yaku*). Wtedy kamienie premiowe dora zwiększają wartość. Jeśli zamkniętej ręce brakuje jednego kamienia, możesz przy odrzucie zadeklarować **Riichi** za 1 000 punktów. Późniejsze odrzuty są zwykle narzucone. Jeśli wśród Twoich odrzutów jest kamień, który dopełniłby Twoją rękę, obowiązuje Cię *furiten* i możesz wygrać tylko z własnego dobrania. Gdy pomijasz odrzucony przez rywala kamień, który dopełniłby rękę, furiten trwa do następnego dobrania, a po Riichi do końca rozdania.
 
 ## Odpowiedź na odrzut
 
-Przez **Chi** uzupełniasz sekwens odrzutem bezpośredniego poprzednika, przez **Pon** lub **Kan** zbierasz jednakowe kamienie. Wszyscy trzej rywale odpowiadają w ukryciu. Ron ma pierwszeństwo przed Pon i Kan, a te przed Chi. Kilku graczy może wygrać na tym samym odrzucie. Przy opcji **Automatyczny Pass** serwer może spasować za Ciebie po losowym oczekiwaniu do dwóch godzin. W tym czasie Twój zegar nie biegnie.
+Przez **Chi** uzupełniasz sekwens odrzutem bezpośredniego poprzednika, przez **Pon** lub **Kan** zbierasz jednakowe kamienie. Każdy z trzech rywali odpowiada, nie widząc odpowiedzi pozostałych. Ron ma pierwszeństwo przed Pon i Kan, a te przed Chi. Kilku graczy może wygrać na tym samym odrzucie. Przy opcji **Automatyczny Pass** serwer może spasować za Ciebie po losowo wybranym czasie, nie dłuższym niż dwie godziny. W tym czasie Twój zegar nie biegnie.
 
 ## Punktacja i czas
 
-Każde rozdanie zaczyna się od 30 000 punktów na gracza. Yaku i kamienie premiowe dają *han*, kształt ręki może dawać *fu*. Przy Ron płaci odrzucający, przy Tsumo trzej pozostali. Przy remisie łącznie 3 000 punktów może przejść od graczy niegotowych do wygranej do graczy gotowych. Wtedy wpłaty Riichi wracają.
+Każde rozdanie zaczyna się od 30 000 punktów na gracza. Yaku i kamienie premiowe dają *han*, kształt ręki może dawać *fu*. Przy Ron płaci odrzucający, przy Tsumo trzej pozostali. Przy remisie gracze, którym brakuje jednego kamienia do wygranej, mogą otrzymać od pozostałych łącznie 3 000 punktów. Wpłaty Riichi wracają do graczy.
 
 Wygrywa ten, kto na koniec rozdania ma najwięcej punktów. Przy remisie gracze dzielą miejsce. Nie ma kolejnego rozdania z tym samym rozdającym, przenoszenia stawek ani premii za miejsce. Zwykłe stoły w poczekalni są bez rankingu. W turniejach rankingowych liczy się końcowy wynik po zakończeniu gry na wszystkich stołach.
 

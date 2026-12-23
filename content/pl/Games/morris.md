@@ -7,7 +7,7 @@ lastmod: 2026-11-13
 description: Zasady młynka klasycznego, młynka Laskera i Morabaraby na Little Golem.
 ---
 
-Młynek to rodzina gier z trzema wariantami. Tutaj obowiązują **zasady Little Golem**, w tym automatyczne orzekanie remisu. Poniższe ogólne limity remisowe dotyczą wszystkich trzech wariantów.
+Na Little Golem możesz grać w trzy warianty młynka. Tutaj obowiązują **zasady Little Golem**, w tym automatyczne orzekanie remisu. Poniższe ogólne limity remisowe dotyczą wszystkich trzech wariantów.
 
 | Wariant | Piony na gracza | Kolor planszy | Ustawianie i ruch |
 | --- | --- | --- | --- |
@@ -35,13 +35,13 @@ Możesz otworzyć młynek i później znów go zamknąć. Po fazie ustawiania pr
 
 ## 10 – Młynek Laskera
 
-Zaczyna biały. W każdej turze postaw pion z rezerwy na wolnym punkcie lub przesuń własny pion na sąsiedni wolny punkt. Możesz przesuwać piony nawet z pionami w rezerwie. Nie ma osobnej fazy ustawiania.
+Zaczyna biały. W każdej turze postaw pion z rezerwy na wolnym punkcie lub przesuń własny pion na sąsiedni wolny punkt. Możesz przesuwać piony, nawet gdy w rezerwie są jeszcze inne piony. Nie ma osobnej fazy ustawiania.
 
-Gdy **Twoja rezerwa jest pusta** i masz dokładnie trzy piony na planszy, możesz skakać, nawet jeśli rywal nadal ma piony w rezerwie. Przegrywasz, gdy na planszy i w rezerwie masz razem mniej niż trzy piony lub nie masz dozwolonej akcji. Przy zablokowanych pionach nadal możesz dokładać, o ile to możliwe.
+Gdy **Twoja rezerwa jest pusta** i masz dokładnie trzy piony na planszy, możesz skakać, nawet jeśli rywal nadal ma piony w rezerwie. Przegrywasz, gdy na planszy i w rezerwie masz razem mniej niż trzy piony lub nie masz dozwolonej akcji. Jeśli Twoje piony są zablokowane, nadal możesz dołożyć pion z rezerwy na wolny punkt.
 
-## 12 — Morabaraba
+## 12 – Morabaraba
 
-Zaczynają ciemne. Każdy gracz ma dwanaście pionów zwanych krowami. Ustawianie, ruch, skoki i bicie działają jak w wariancie z dziewięcioma pionami, z dodatkowymi narysowanymi połączeniami i młynkami po przekątnych.
+Zaczyna gracz z ciemnymi pionami. Każdy gracz ma dwanaście pionów zwanych krowami. Ustawianie, ruch, skoki i bicie działają jak w wariancie z dziewięcioma pionami, z dodatkowymi narysowanymi połączeniami i młynkami po przekątnych.
 
 Gdy przesuniesz krowę z jednego młynka do drugiego, w najbliższej własnej turze nie możesz natychmiast odwrócić ruchu, by ponownie zamknąć młynek. Na Little Golem dotyczy to też skoków. Pozostałe dozwolone akcje nadal są możliwe.
 
@@ -57,8 +57,8 @@ W historii **F2** oznacza ustawienie, **G4-F4** ruch, a **F4-G4 xB4** dodatkowo 
 
 Te zasady dotyczą wszystkich trzech wariantów.
 
-* **50 pojedynczych ruchów bez ustawienia i bez bicia.** Każda pełna tura liczy się raz. Po jednym ruchu obu graczy to dwa ruchy. Ustawienie lub bicie zeruje licznik. W młynku Laskera liczą się też ruchy przy pionach pozostałych w rezerwie.
-* **Trzy razy ta sama pozycja.** Porównuje się pozycję początkową i pozycje po pełnych turach. Muszą się zgadzać ustawienie, strona na ruchu, rezerwy i ograniczenia ruchu, w Morabarabie także zakaz natychmiastowego powrotu. Licznik remisowy nie jest częścią pozycji. Obroty i odbicia nie liczą się jako ta sama pozycja. Trzy wystąpienia nie muszą następować bezpośrednio po sobie.
+* **50 pojedynczych ruchów bez ustawienia i bez bicia.** Każda pełna tura liczy się raz. Gdy obaj gracze wykonają po jednym ruchu, licznik wzrasta o dwa. Ustawienie lub bicie zeruje licznik. W młynku Laskera liczą się też ruchy przy pionach pozostałych w rezerwie.
+* **Trzy razy ta sama pozycja.** Porównuje się pozycję początkową i pozycje po pełnych turach. Ruch musi przypadać tej samej stronie. Muszą też być identyczne ustawienie pionów, stan rezerw i ograniczenia ruchu, w tym zakaz natychmiastowego powrotu w Morabarabie. Licznik remisowy nie jest częścią pozycji. Obroty i odbicia nie liczą się jako ta sama pozycja. Trzy wystąpienia nie muszą następować bezpośrednio po sobie.
 
 W Morabarabie obowiązuje krótszy limit końcówki. Gdy obie rezerwy są puste i jeden gracz ma dokładnie trzy krowy, **10 kolejnych pojedynczych ruchów bez bicia** daje remis. Na początku końcówki licznik wynosi zero. Kolejny ruch bez bicia zwiększa go do jednego. Bicie zeruje licznik, jeśli gra trwa dalej. Wcześniejsze ruchy się nie liczą. Warianty 9 i 10 nie korzystają z tej zasady dziesięciu ruchów.
 

@@ -15,10 +15,10 @@ Ten **kalendarz historyczny** przewidywał dwa terminy rozpoczęcia w roku dla k
 - WYPS: Włoski 14, Japoński 8, Niderlandzki 8
 - Hex: 19
 - Reversi: 6×6
-- EinStein würfelt nicht!: Mecz do 3 punktów, Bicie do tyłu
+- EinStein würfelt nicht!: Mecz do 3 punktów, Bicie wstecz
 - Morelli: 9
-- ConHex: ConHex
-- Polyomino: penta
+- Conhex: Conhex
+- Polyomino: Penta
 - Twixt PP: 30
 - Breakthrough: 8
 - Havannah: 6
@@ -30,13 +30,13 @@ Ten **kalendarz historyczny** przewidywał dwa terminy rozpoczęcia w roku dla k
 - QYPS: 5
 - Twixt PP: 24
 - Cztery w rzędzie: 6×7, 10×10
-- Lines of Action: Przemieszane ustawienie początkowe, Wariant szybki, Czarna dziura
+- Lines of Action: Scramble, Quick, Czarna dziura
 - EinStein würfelt nicht!: Partia do 1 punktu, Mecz do 7 punktów
 - Havannah: 10, 7
 - Tumbleweed: 8, 11
 - Warcaby: Warcaby międzynarodowe
 - WYPS: Niemiecki 8, Francuski 14, Hiszpański 14, Rosyjski 11, Słowacki 5, Słowacki 14, Rosyjski 8
-- Polyomino: Mały wariant
+- Polyomino: Small
 - OSKI: Włoski
 - Reversi: 10×10
 - Amazonki: 10
@@ -47,14 +47,14 @@ Ten **kalendarz historyczny** przewidywał dwa terminy rozpoczęcia w roku dla k
 
 ## 1 marca i 1 września
 
-- Go: 100 losowych kamieni
+- Go: Random100
 - WYPS: Angielski 14, Angielski 5, Polski 8, Grecki 14
 - OSKI: Francuski, Hiszpański, Słowacki
 - Hex: 13, 15
 - Golem Word Game: 100 liter
 - EinStein würfelt nicht!: Mecz do 11 punktów, Czarna dziura
 - Slither: 13
-- Polyomino: hexa
+- Polyomino: Hexa
 - Cztery w rzędzie: 8×8
 - Gomoku: Gomoku Pro, Gomoku
 - Kropki i kwadraty: 7×7
@@ -65,7 +65,7 @@ Ten **kalendarz historyczny** przewidywał dwa terminy rozpoczęcia w roku dla k
 - Go: 19×19
 - Shogi: Shogi 5×6, Shogi 5×6 PLUS
 - WYPS: Włoski 8, Niderlandzki 14, Czeski 8, Japoński 14
-- Polyomino: mini
+- Polyomino: Mini
 - OSKI: Grecki, Angielski
 - Twixt PP: 48
 - Reversi: 12×12
@@ -85,8 +85,8 @@ Ten **kalendarz historyczny** przewidywał dwa terminy rozpoczęcia w roku dla k
 - Amazonki: Krzyż
 - StreetSoccer: StreetSoccer
 - Havannah: 4
-- XiangQi: XiangQi
-- Szachy: Grand Szachy
+- Xiangqi: Xiangqi
+- Szachy: Grand Chess
 - Reversi: 8×8
 - DVONN: DVONN
 - Cztery w rzędzie: 9×9
@@ -98,7 +98,7 @@ Ten **kalendarz historyczny** przewidywał dwa terminy rozpoczęcia w roku dla k
 - Go: 9×9, 27×27, Go na torusie
 - Szachy: Chess960
 - Shogi: Mini Shogi, Shogi 3×4
-- LYNGK: Stos sześciu pionów
+- LYNGK: Stack6
 - Gomoku: Gomoku Pro 9×9
 - Kropki i kwadraty: 4×4, 5×5
 - Lines of Action: 8×8

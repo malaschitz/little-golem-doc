@@ -20,14 +20,14 @@ Na trzech środkowych polach leży na początku słowo z trzech liter. Słowo po
 
 ### Kolejne ruchy
 
-Na przemian kładźcie po jednej literze na wolnym polu. Ułóż z jej użyciem słowo z co najmniej dwóch liter. Idź po sąsiednich polach, nie używając żadnego dwukrotnie. Długość słowa określa liczbę punktów. Na przykład BYRE daje cztery punkty. Gracz ma teraz 6,5 punktu, cztery za słowo i 2,5 komi.
+Na przemian kładźcie po jednej literze na wolnym polu. Ułóż z jej użyciem słowo z co najmniej dwóch liter. Idź po sąsiednich polach, nie używając żadnego dwukrotnie. Długość słowa określa liczbę punktów. Na przykład BYRE daje cztery punkty. Gracz ma teraz 6,5 punktu. Na tę sumę składają się cztery punkty za słowo oraz 2,5 punktu komi.
 
 
 ![Plansza](/games/oski02.png)
 
 #### Dodatkowe zasady
 
-- Żadne słowo nie może być identyczne z wcześniejszym, zawierać go jako ciągłego fragmentu ani samo być takim fragmentem wcześniejszego słowa. Dotyczy to również słowa początkowego. Po BYE i BYRE nie wolno już zagrać np. ABYE, BYRES, FORBYE, GOODBYE ani UPBYE.
+- Żadne słowo nie może być identyczne z wcześniejszym, zawierać go jako ciągłego fragmentu ani samo być takim fragmentem wcześniejszego słowa. Dotyczy to również słowa początkowego. Po BYE i BYRE nie wolno już zagrać np. ABYE, BYRES, FORBYE, GOODBYE ani UPBYE. Ograniczenie działa też w drugą stronę. Po GOODBYE nie wolno zagrać BYE.
 - Słowo początkowe nie wlicza się do wyniku.
 - Partia kończy się po zapełnieniu planszy.
 - Pierwszy gracz otrzymuje 2,5 punktu komi.

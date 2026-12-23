@@ -6,25 +6,25 @@ description: "Rodzaje turniejów w Little Golem"
 lastmod: 2026-11-05
 ---
 
-W każdej grze Little Golem oferuje mistrzostwa, [Ligę szybką](speed-league/), drabinki i turnieje użytkowników.
+Little Golem oferuje mistrzostwa, [Ligę szybką](speed-league/), drabinki i turnieje graczy.
 
-W poczekalni możesz też rozgrywać partie towarzyskie wliczane do rankingu. Zobacz zasady dotyczące [czasu i urlopu](/pl/time/). W Lidze szybkiej obowiązuje krótszy czas gry.
+W poczekalni możesz też rozgrywać partie rankingowe poza turniejami. Zobacz zasady dotyczące [czasu i urlopu](/pl/time/). W Lidze szybkiej obowiązuje krótszy czas gry.
 
 ## Mistrzostwa
 
 Mistrzostwa to główny rodzaj turnieju w Little Golem. W pierwszej lidze jest jedna grupa, w drugiej dwie, w trzeciej cztery i tak dalej. W grupie każdy gra z każdym dwukrotnie. Zwycięzca pierwszej ligi zostaje mistrzem.
 
-**Dwie pierwsze osoby** w każdej grupie awansują o ligę wyżej. Gracze od trzeciego do **piątego** miejsca włącznie pozostają w tej samej lidze.
+Z każdej grupy niższej ligi awansują **dwie pierwsze osoby**. Gracze z miejsc od trzeciego do **piątego** włącznie pozostają w tej samej lidze, a pozostali spadają zgodnie ze strukturą lig.
 
 Terminy poszczególnych wariantów znajdziesz w [aktualnym kalendarzu](https://www.littlegolem.net/web/tournaments?tab=calendar). [Kalendarz historyczny](calendar/) przedstawia terminy wcześniejszych edycji.
 
 ## Liga szybka
 
-[Liga szybka](speed-league/) to cykliczne rozgrywki dla osób, które wolą częściej wykonywać ruchy. Zwykle w grupie jest pięcioro graczy i każdy rozgrywa po dwie partie z każdym przeciwnikiem. Masz **72 godziny na początek i 24 godziny po każdej turze, maksymalnie 72 godziny**. Urlop nie obowiązuje.
+[Liga szybka](speed-league/) to cykliczne rozgrywki dla osób, które wolą częściej wykonywać ruchy. Grupa liczy zwykle pięć osób. Każdy gracz rozgrywa po dwie partie z każdym przeciwnikiem. Na początku masz **72 godziny**, a po każdym ruchu zyskujesz **24 godziny**. Zapas czasu nie może przekroczyć **72 godzin**. W tych rozgrywkach nie ma urlopu.
 
 ## Drabinka
 
-Każda gra ma stałą drabinkę. Możesz wyzwać gracza, który wyprzedza Cię najwyżej o tyle miejsc, ile wynosi pierwiastek kwadratowy z Twojej pozycji zaokrąglony w górę. Przykłady znajdziesz w tabeli.
+Każda gra ma stałą drabinkę. Aby sprawdzić, o ile miejsc wyżej może być gracz, któremu rzucisz wyzwanie, oblicz pierwiastek kwadratowy z numeru swojego miejsca i zaokrąglij wynik w górę. Przykłady znajdziesz w tabeli.
 
 | Pozycja | CEIL(SQRT(position)) | Możliwe pozycje przeciwnika |
 |----------|----------------------|---------------|
@@ -39,12 +39,12 @@ Każda gra ma stałą drabinkę. Możesz wyzwać gracza, który wyprzedza Cię n
 |    9     |          3           |      6-8      |
 |    10    |          4           |      6-9      |
 
-Jeśli wygrasz jako wyzywający, wyprzedzasz przeciwnika. Jednocześnie możesz wyzwać jedną osobę i bronić się przed najwyżej dwiema. Z tym samym przeciwnikiem możesz ponownie zagrać po 21 dniach od poprzedniej partii. Pierwsza partia zaczyna się w chwili zapisu. System automatycznie wybiera najwyżej sklasyfikowanego dostępnego przeciwnika.
+Jeśli pokonasz gracza, któremu rzucisz wyzwanie, zajmiesz jego miejsce wyżej w tabeli. Możesz jednocześnie rzucić wyzwanie jednej osobie i bronić swojej pozycji przed najwyżej dwiema. Z tym samym przeciwnikiem możesz ponownie zagrać po 21 dniach od poprzedniej partii. Pierwsza partia zaczyna się w chwili zapisu. System automatycznie wybiera najwyżej sklasyfikowanego dostępnego przeciwnika.
 
 ## Poczekalnia
 
-Poczekalnia służy do partii towarzyskich wliczanych do rankingu. Partia rozpoczyna się, gdy inny gracz przyjmie otwartą propozycję gry.
+W poczekalni możesz znaleźć przeciwnika do partii rankingowej poza turniejem. Partia rozpoczyna się, gdy inny gracz przyjmie otwartą propozycję gry.
 
-## Turnieje użytkowników
+## Turnieje graczy
 
-Możesz tworzyć własne turnieje systemem każdy z każdym.
+Członkowie Little Golem mogą organizować własne turnieje w systemie „każdy z każdym”.

@@ -23,7 +23,7 @@ Zwykły pion idzie o jedno wolne pole po skosie naprzód. Bije ukośnie naprzód
 
 Bicie jest obowiązkowe, ale nie trzeba wybierać najdłuższej sekwencji. Jeśli tą samą bierką można bić dalej, trzeba kontynuować w tej samej turze.
 
-Po dojściu do pierwszego rzędu rywala pion zostaje damką. Kto nie ma dozwolonego ruchu, przegrywa.
+Po dojściu do pierwszego rzędu rywala pion zostaje damką, a jego ruch się kończy. Kto nie ma dozwolonego ruchu, przegrywa.
 
 W mistrzostwach warcabów angielskich na Little Golem losuje się trzyruchowe otwarcia z oficjalnego zestawu turniejowego. W innych turniejach i zwykłych partiach otwarcie jest dowolne (GAYP, „go as you please”).
 
@@ -41,7 +41,7 @@ Pion idzie o jedno pole po skosie naprzód. Bije ukośnie naprzód lub w tył, p
 
 Damki chodzą dowolnie daleko po wolnych przekątnych. Biją, przeskakując bierkę rywala i lądując na dowolnym wolnym polu za nią na tej samej przekątnej.
 
-Bicie jest obowiązkowe. Wybierz drogę, która zbija najwięcej bierek rywala. Zwykły pion kończący ruch w ostatnim rzędzie zostaje damką. Kto nie ma ruchu, przegrywa.
+Bicie jest obowiązkowe. Wybierz sekwencję, w której zbijesz najwięcej bierek rywala. Zwykły pion kończący ruch w ostatnim rzędzie zostaje damką. Kto nie ma ruchu, przegrywa.
 
 #### Odnośniki
 
@@ -62,7 +62,7 @@ Na planszy 8×8 każdy gracz ustawia 18 pionów w trapez w trzech dolnych rzęda
 - W ciągłej linii własnych zwykłych pionów tylny może przejść na pierwsze wolne pole tuż za linią.
 - Bicie odbywa się tylko w poziomie lub pionie. Pion przeskakuje sąsiednią bierkę rywala naprzód, w tył lub w bok.
 - Damki chodzą dowolnie daleko w ośmiu kierunkach. Biją w poziomie lub pionie, przeskakując bierkę rywala na wolne pole za nią.
-- Bicie jest obowiązkowe. Kontynuuj tą samą bierką, dopóki możesz. Ze wszystkich możliwych dróg bicia wybierz tę, która zabiera najwięcej bierek rywala. Damka liczy się jako jedna. Przy tej samej maksymalnej liczbie wybór jest dowolny. W starszych partiach na Little Golem mogą występować krótsze sekwencje.
+- Bicie jest obowiązkowe. Kontynuuj tą samą bierką, dopóki możesz. Wybierz sekwencję, w której zbijesz najwięcej bierek rywala. Damka liczy się jako jedna. Przy tej samej maksymalnej liczbie wybór jest dowolny. W starszych partiach na Little Golem mogą występować krótsze sekwencje.
 - Zbite bierki usuwa się na koniec tury. Tej samej bierki nie wolno w jednej turze zbić dwukrotnie.
 - Zwykły pion kończący ruch w ostatnim rzędzie zostaje damką. Kto nie może się ruszyć, przegrywa.
 

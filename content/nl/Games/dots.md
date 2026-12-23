@@ -14,7 +14,7 @@ Verbind twee horizontaal of verticaal aangrenzende stippen langs een vrije zijde
 
 Tegen het einde kun je lange reeksen vakjes achter elkaar sluiten.
 
-Elk vakje levert één punt op voor wie de laatste zijde tekent, ongeacht wie de andere tekende. Als alle lijnen getekend zijn wint de hoogste score. Gelijk is remise.
+Elk vakje levert één punt op voor wie de laatste zijde tekent, ongeacht wie de andere tekende. Als alle lijnen getekend zijn, wint de hoogste score. Bij een gelijke stand is het remise.
 
 ![Kamertje verhuren](/games/dots01.png)
 

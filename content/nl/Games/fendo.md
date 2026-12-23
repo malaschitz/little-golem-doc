@@ -14,7 +14,7 @@ Fendo is een van de sterkste ontwerpen van Dieter Stein. Achter eenvoudige regel
 
 Op Little Golem heeft elke speler zeven stukken op een bord van 7×7.
 
-Sluit het grootste deel van de 49 velden in. Rood begint midden op de linkerrand, blauw midden op de rechterrand. Elk heeft nog zes stukken in de hand. Rood begint. Kies om de beurt tussen verplaatsen met een hek en plaatsen zonder hek.
+Sluit zo veel mogelijk van de 49 velden in. Rood start met één stuk midden op de linkerrand, blauw met één stuk midden op de rechterrand. Elke speler heeft nog zes stukken in de hand. Rood begint. Kies om de beurt tussen verplaatsen met een hek en plaatsen zonder hek.
 
 Oude partijen op Little Golem kunnen een vrijwillige pas bevatten. Volgens de standaardregels moet je spelen als je kunt.
 

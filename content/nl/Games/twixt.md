@@ -10,9 +10,9 @@ Twixt is een spel voor twee. Op Little Golem speel je onder meer Twixt PP.
 
 ## Doel en spelregels
 
-Wit begint en verbindt boven en onder. Zwart verbindt links en rechts. Hoeken ontbreken. Plaats elke beurt één blijvend pennetje in een leeg gat buiten de rand van de ander. Voor zijden 24, 30 en 48 gelden dezelfde zet- en verbindingsregels.
+Wit begint en verbindt de boven- en onderrand. Zwart verbindt de linker- en rechterrand. De hoekgaten ontbreken. Plaats elke beurt één pennetje in een leeg gat. De randen van de tegenstander zijn verboden. Pennetjes blijven staan. Op borden met 24, 30 of 48 gaten per zijde gelden dezelfde regels voor zetten en verbinden.
 
-Twee eigen pennetjes kunnen verbinden op een paardensprong afstand, twee gaten in één richting en één in de andere. Kruis nooit een vijandelijke verbinding. Bij Twixt PP verschijnen alle toegestane verbindingen automatisch en mogen eigen verbindingen kruisen. Bij handmatig verbinden mag je tijdens je beurt eigen verbindingen toevoegen en verwijderen. Kruisen mag dan niet.
+Je kunt twee eigen pennetjes verbinden als ze een paardensprong van elkaar staan (twee gaten in één richting en één in de andere). Kruis nooit een vijandelijke verbinding. Bij Twixt PP verschijnen alle toegestane verbindingen automatisch en mogen eigen verbindingen kruisen. Bij handmatig verbinden mag je tijdens je beurt eigen verbindingen toevoegen en verwijderen. Kruisen mag dan niet.
 
 Je wint zodra een ononderbroken keten van verbonden pennetjes op elk van je beide randen een pennetje bereikt. Rakende of kruisende verbindingen zonder gedeeld pennetje verbinden paden niet.
 

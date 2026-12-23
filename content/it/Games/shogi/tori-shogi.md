@@ -39,7 +39,7 @@ Scorre direttamente in avanti o in diagonale indietro a sinistra. Può fare un p
 ### Falco · 鷹
 
 {{< shogi-move "toriFalcon" "Falco · 鷹" >}}
-Fa un passo in ogni direzione tranne direttamente indietro.
+Fa un passo in qualsiasi direzione tranne che in linea retta all’indietro.
 
 Diventa **aquila**.
 {{< /shogi-move >}}
@@ -47,7 +47,7 @@ Diventa **aquila**.
 ### Aquila · 鵰
 
 {{< shogi-move "toriEagle" "Aquila · 鵰" >}}
-Scorre direttamente indietro o in diagonale avanti. Può fare un passo direttamente avanti o di lato. Su entrambe le diagonali indietro può muovere di una o due case. Per muovere di due case la casa intermedia deve essere libera.
+Scorre all’indietro in linea retta o in avanti in diagonale. Può fare un passo diritto in avanti o di lato. Su entrambe le diagonali indietro può muovere di una o due case. Per muovere di due case la casa intermedia deve essere libera.
 
 Se catturata torna in mano come falco.
 {{< /shogi-move >}}
@@ -55,7 +55,7 @@ Se catturata torna in mano come falco.
 ### Gru · 鶴
 
 {{< shogi-move "crane" "Gru · 鶴" >}}
-Fa un passo direttamente avanti, indietro o lungo qualsiasi diagonale.
+Fa un passo in verticale o lungo una qualsiasi diagonale.
 
 Non viene promossa.
 {{< /shogi-move >}}
@@ -63,9 +63,9 @@ Non viene promossa.
 ### Fagiano · 雉
 
 {{< shogi-move "pheasant" "Fagiano · 雉" >}}
-Salta esattamente due case direttamente avanti o fa un passo diagonale indietro.
+Salta esattamente due case in avanti in linea retta o fa un passo in diagonale all’indietro.
 
-Nel salto in avanti supera una casa occupata. Non viene promosso.
+Nel salto in avanti può superare anche una casa occupata. Non viene promosso.
 {{< /shogi-move >}}
 
 ### Rondine · 燕

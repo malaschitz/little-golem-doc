@@ -5,7 +5,7 @@ weight: 96
 description: "Gebruiksvoorwaarden van Little Golem"
 ---
 
-Little Golem biedt asynchrone bordspellen, toernooien en communicatie met andere spelers. Door de dienst te gebruiken ga je akkoord met de volgende regels.
+Little Golem biedt asynchrone bordspellen, toernooien en communicatie met andere spelers. Door de dienst te gebruiken, ga je akkoord met de volgende regels.
 
 ## Accounts
 
@@ -25,4 +25,4 @@ De beheerder kan inhoud verwijderen of een account beperken als dat nodig is om 
 
 Onderhoud, beveiligingswerkzaamheden en technische storingen kunnen de dienst onderbreken. Functies en voorwaarden kunnen veranderen naarmate Little Golem zich ontwikkelt. Belangrijke wijzigingen horen op de website te worden aangekondigd.
 
-Hoe we accountgegevens en technische gegevens verwerken staat in het [privacybeleid](/nl/privacy/). Stel je vragen via de [contactpagina](/nl/contact/).
+Hoe we accountgegevens en technische gegevens verwerken, staat in het [privacybeleid](/nl/privacy/). Stel je vragen via de [contactpagina](/nl/contact/).

@@ -20,7 +20,7 @@ Little Golem offre diverse varianti della dama.
 
 La dama inglese, detta anche *checkers* o *straight checkers*, si gioca su 8×8 con 12 pedine a testa, solo sulle caselle scure. Su Little Golem inizia il Nero.
 
-Avanza con una pedina di una casella libera in diagonale. Salta in diagonale in avanti un avversario adiacente atterrando sulla casella libera subito oltre. Una dama avanza o salta anche all’indietro in diagonale, sempre sopra un solo avversario adiacente. Raggiungendo l’ultima riga la pedina diventa dama e termina il turno.
+La pedina avanza in diagonale di una casella libera. Per catturare, salta in diagonale in avanti un pezzo avversario adiacente e si ferma sulla casella libera subito oltre. La dama può muoversi e catturare in diagonale anche all’indietro, sempre con un solo passo o un salto sopra un pezzo adiacente alla volta. Raggiungendo l’ultima riga la pedina diventa dama e termina il turno.
 
 Se puoi catturare devi farlo. Continua a saltare con lo stesso pezzo finché può catturare. Puoi scegliere qualsiasi percorso completo anche se un altro prende più pezzi. Non puoi catturare lo stesso pezzo due volte.
 
@@ -36,13 +36,13 @@ Chi resta senza mosse legali perde. Nei tornei di campionato di dama inglese Lit
 
 Inizia il Bianco su 10 × 10. Ciascuno occupa con 20 pedine le caselle scure delle prime quattro righe. Le due righe centrali sono vuote. Si gioca solo sulle caselle scure.
 
-Le pedine avanzano di una casella in diagonale. Per catturare saltano in diagonale in avanti o indietro un avversario adiacente fino alla casella vuota subito oltre. La dama scorre in diagonale a qualsiasi distanza. Può saltare il primo avversario e fermarsi su qualsiasi casella libera oltre di esso prima dell’ostacolo successivo. Una pedina che termina sull’ultima riga diventa dama.
+Le pedine avanzano di una casella in diagonale. Per catturare saltano un pezzo avversario adiacente in diagonale, in avanti o all’indietro, e si fermano sulla casella libera immediatamente successiva. La dama scorre in diagonale a qualsiasi distanza. Può saltare il primo pezzo avversario sulla diagonale e fermarsi su una qualsiasi casella libera oltre quel pezzo, prima dell’ostacolo successivo. Una pedina che termina sull’ultima riga diventa dama.
 
 Se puoi catturare devi prendere il maggior numero possibile di pezzi in un turno, contando dame e pedine allo stesso modo. A parità scegli il percorso. Continua con lo stesso pezzo, cambiando direzione se necessario. I pezzi saltati restano fino al termine della sequenza e non possono essere saltati due volte.
 
-I giocatori si alternano. Vinci catturando l’ultimo pezzo avversario o lasciando l’avversario senza mosse legali. La terza occorrenza della stessa posizione con lo stesso giocatore al tratto dà patta. Nelle regole originali di Little Golem è patta anche dopo oltre 80 semimosse di dama senza catture. Una cattura o una mossa di pedina azzerano il conteggio.
+I giocatori si alternano. Vinci catturando l’ultimo pezzo avversario o lasciando l’avversario senza mosse legali. Se la stessa posizione si presenta per la terza volta con lo stesso giocatore al tratto, la partita è patta. Secondo le regole originali di Little Golem è patta anche quando si superano le 80 semimosse consecutive di sole dame senza catture. Una cattura o una mossa di pedina azzerano il conteggio.
 
-Nelle partite con patte FMJD, 25 mosse a testa di sole dame senza catture danno patta. Contro una dama sola, tre pezzi tra cui almeno una dama fanno scattare un limite di 16 mosse a testa. Con uno o due pezzi tra cui una dama contro una dama sola, il limite è cinque mosse a testa. Una vittoria all’ultima mossa consentita vale.
+Nelle partite che adottano le regole FMJD per la patta, la partita è patta dopo 25 mosse a testa di sole dame senza catture. Contro una dama sola, tre pezzi tra cui almeno una dama fanno scattare un limite di 16 mosse a testa. Con uno o due pezzi tra cui una dama contro una dama sola, il limite è cinque mosse a testa. Una vittoria ottenuta con l’ultima mossa consentita è valida.
 
 #### Collegamenti
 
@@ -58,11 +58,11 @@ Dameo è una variante astratta della dama per due giocatori inventata da Christi
 
 Su Little Golem inizia il Bianco.
 
-La pedina avanza di una casella libera in linea retta o in diagonale. In una fila continua di pedine del proprio colore in una di queste direzioni, quella più arretrata può saltare sulla prima casella libera subito oltre. La dama scorre in otto direzioni. Una pedina che termina sull’ultima riga diventa dama.
+La pedina avanza di una casella, in linea retta o in diagonale, su una casella libera. In una fila continua di pedine del proprio colore in una di queste direzioni, quella più arretrata può saltare sulla prima casella libera subito dopo la fila. La dama scorre in otto direzioni. Una pedina che termina sull’ultima riga diventa dama.
 
-Cattura solo lungo una riga o colonna, in entrambi i sensi. La pedina salta un avversario adiacente fino alla casella vuota subito oltre. La dama può avvicinarsi lungo una linea libera e fermarsi su qualsiasi casella libera oltre un avversario prima dell’ostacolo successivo.
+Cattura solo lungo una riga o colonna, in entrambi i sensi. La pedina salta un pezzo avversario adiacente e si ferma sulla casella vuota immediatamente successiva. La dama può avvicinarsi lungo una linea libera e fermarsi su qualsiasi casella libera oltre il pezzo avversario, prima dell’ostacolo successivo.
 
-La cattura è obbligatoria. Continua con lo stesso pezzo fino a esaurire le catture. Confronta tutti i percorsi di tutti i tuoi pezzi e prendi il maggior numero di pezzi contando la dama come uno. A parità scegli liberamente. I pezzi saltati restano fino a fine turno e non possono essere saltati due volte. Le vecchie partite di Little Golem possono mostrare sequenze più brevi.
+La cattura è obbligatoria. Continua con lo stesso pezzo fino a esaurire le catture. Confronta i percorsi di cattura di tutti i tuoi pezzi e scegli quello che cattura il maggior numero di pezzi avversari. Una dama conta come una pedina. A parità scegli liberamente. I pezzi saltati restano fino a fine turno e non possono essere saltati due volte. Le vecchie partite di Little Golem possono mostrare sequenze più brevi.
 
 Chi resta senza mosse legali perde.
 

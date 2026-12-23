@@ -7,7 +7,7 @@ description: "Hulp en veelgestelde vragen over Little Golem"
 
 ## Wat is Little Golem?
 
-Op Little Golem speel je om de beurt bordspellen en woordspellen. Terwijl je tegenstander nadenkt, kun je offline gaan. Open de app later om te zien in welke partijen je aan zet bent.
+Op Little Golem speel je bordspellen en woordspellen waarbij de spelers om de beurt aan zet zijn. Terwijl je tegenstander nadenkt, kun je offline gaan. Open de app later om te zien in welke partijen je aan zet bent.
 
 ## Waar kan ik spelen?
 
@@ -21,7 +21,7 @@ Om [iemand rechtstreeks uit te nodigen](https://www.littlegolem.net/web/invitati
 
 ## Hoeveel bedenktijd heb ik?
 
-Je begint meestal met 10 dagen bedenktijd. Na elke zet krijg je er 36 uur bij, tot maximaal 10 dagen. Heb je nog vakantiedagen, dan kan automatische vakantie tijdverlies voorkomen. Zie [Bedenktijd en vakantie](/nl/time/).
+Je begint meestal met 10 dagen bedenktijd. Na elke zet krijg je er 36 uur bij, tot maximaal 10 dagen. Heb je nog vakantiedagen, dan kan een automatisch opgenomen vakantiedag voorkomen dat je op tijd verliest. Zie [Bedenktijd en vakantie](/nl/time/).
 
 ## Waar vind ik de spelregels?
 
@@ -29,7 +29,7 @@ Onder [Spellen](/nl/games/) staan de regels en uitleg over varianten. Ook de spe
 
 ## Hoe wordt mijn rating berekend?
 
-Voor partijen met rating gebruikt Little Golem het Elo-systeem. Elk spel en elke variant heeft een eigen rating. Je behoudt je behaalde kyu- en danrangen. Zie [Ratings](/nl/ratings/).
+Voor partijen met rating gebruikt Little Golem het Elo-systeem. Je hebt voor elk spel en elke variant een eigen rating. Je behoudt je behaalde kyu- en danrangen. Zie [Ratings](/nl/ratings/).
 
 ## Hoe wijzig ik mijn profiel en bekijk ik mijn vakantiedagen?
 

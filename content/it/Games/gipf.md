@@ -13,7 +13,7 @@ Little Golem usa l’apertura e le regole di **GIPF Tournament**.
 
 Ci sono 37 punti giocabili e 24 punti d’ingresso lungo il bordo. Ciascuno ha 18 pezzi singoli. Due pezzi impilati formano un **pezzo GIPF**. Costa due pezzi di riserva ma occupa un punto e conta una volta nella formazione di una fila.
 
-Si inizia a tavoliere vuoto. Muove il Bianco. Il primo inserimento di ciascuno deve essere un pezzo GIPF. In seguito ciascuno può continuare a inserire pezzi GIPF o passare ai singoli. **Dopo il primo singolo non puoi più inserire pezzi GIPF.** I giocatori scelgono indipendentemente.
+Si inizia a tavoliere vuoto. Muove il Bianco. Il primo pezzo inserito da ciascun giocatore deve essere un pezzo GIPF. In seguito ciascuno può continuare a inserire pezzi GIPF o passare ai singoli. **Dopo il primo singolo non puoi più inserire pezzi GIPF.** I giocatori scelgono indipendentemente.
 
 Questa è l’apertura da torneo. Consulta le [regole ufficiali complete](https://www.gipf.com/gipf/rules/complete_rules.html).
 
@@ -32,7 +32,7 @@ Quattro o più pezzi consecutivi dello stesso colore formano una fila. Risolvi l
 - Decide il **proprietario della fila** anche se l’ha creata un inserimento avversario.
 - Se entrambi hanno file, risolvi prima quelle di chi ha inserito. Procedi una alla volta ricontrollando il tavoliere. Togliere una fila può distruggerne una incrociata, mentre lasciare un pezzo GIPF all’incrocio può conservarla.
 
-Una fila di soli pezzi GIPF è facoltativa. Puoi lasciarla intatta o togliere uno o più pezzi GIPF. Se sopravvive, il proprietario può recuperarne pezzi prima di un inserimento successivo. Recuperare un doppio non fa perdere il diritto iniziale di giocare altri doppi. Solo inserire un singolo lo fa perdere.
+La rimozione di una fila di soli pezzi GIPF è facoltativa. Puoi lasciarla intatta o togliere uno o più pezzi GIPF. Se la fila rimane, il proprietario può recuperarne i pezzi prima di un inserimento successivo. Recuperare un doppio non fa perdere il diritto iniziale di giocare altri doppi. Solo inserire un singolo lo fa perdere.
 
 Le [FAQ ufficiali](https://www.gipf.com/gipf/faq/faq.html), soprattutto le domande 1, 3, 4, 8 e 9, chiariscono a chi spettano le decisioni e in quale ordine.
 
@@ -40,7 +40,7 @@ Le [FAQ ufficiali](https://www.gipf.com/gipf/faq/faq.html), soprattutto le doman
 
 Perdi se viene rimosso il tuo ultimo pezzo GIPF o se non puoi effettuare l’inserimento obbligatorio. Recuperare pezzi da una fila GIPF facoltativa può rifornire una riserva vuota prima dell’inserimento. Se una rimozione elimina gli ultimi pezzi GIPF di entrambi, **vince chi ha effettuato la rimozione** (FAQ ufficiali, domanda 10).
 
-Non si applicano i limiti di patta di 50 o 10 mosse del Mulino. Tre ripetizioni non producono patta automatica a GIPF. La domanda 7 delle FAQ ufficiali descrive la ripresa disposta dall’arbitro a colori invertiti e con i tempi residui dopo un gioco ripetitivo. **Little Golem non automatizza ancora questa procedura.** Una posizione ripetuta non equivale a una patta conclusa.
+Non si applicano i limiti di patta di 50 o 10 mosse del Mulino. A GIPF la triplice ripetizione della posizione non comporta la patta automatica. La domanda 7 delle FAQ ufficiali descrive la ripresa disposta dall’arbitro a colori invertiti e con i tempi residui dopo un gioco ripetitivo. **Little Golem non automatizza ancora questa procedura.** La ripetizione di una posizione non conclude la partita.
 
 ## Giocare nell’app Little Golem
 

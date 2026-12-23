@@ -16,7 +16,7 @@ WYPS è un gioco di parole astratto per due giocatori.
 
 ### Materiale
 
-Il **tavoliere** è triangolare e le caselle sono esagonali. Le regole sono uguali per tutte le dimensioni.
+Il **tavoliere** è triangolare e le caselle sono esagonali. Le regole sono le stesse per tutte le dimensioni del tavoliere.
 
 > Il Bianco apre con **HIP**.
 
@@ -30,7 +30,7 @@ Ogni giocatore pesca le tessere dal sacchetto, cinque per il lato 8. Il Nero pu�
 
 ### Svolgimento
 
-Inizia il Bianco. Componi una parola con le lettere del leggio e quelle già sul tavoliere. Se usi tessere avversarie, girane una sul tuo colore. Se la parola è in linea retta, gira tutte le tessere avversarie usate. Puoi anche posare una sola lettera senza comporre una parola. A ogni turno devi usare almeno una lettera del leggio.
+Inizia il Bianco. Componi una parola con le lettere del leggio e quelle già sul tavoliere. Se usi tessere avversarie, girane una in modo da mostrare il tuo colore. Se la parola è in linea retta, gira tutte le tessere avversarie usate. Puoi anche posare una sola lettera senza comporre una parola. A ogni turno devi usare almeno una lettera del leggio.
 
 Dopo la mossa riempi il leggio finché ci sono tessere nel sacchetto. Sui tavolieri di lato 5, 8, 11 e 14 il leggio contiene rispettivamente 3, 5, 7 e 9 tessere.
 
@@ -86,7 +86,7 @@ Vinci se colleghi i tre lati e l’avversario non riesce a spezzare il collegame
 
 Per inglese, russo e slovacco puoi scegliere il lato 5, 8, 11 o 14. Per olandese, francese, tedesco, greco, italiano, giapponese, polacco e spagnolo sono disponibili i lati 8 e 14.
 
-La **variante numerica** ha lato 10 e sei tessere sul leggio. Il jolly centrale vale una cifra da 1 a 9. La **variante numerica piccola** ha lato 7 e sette tessere sul leggio. Il sacchetto contiene 36 tessere con cifre da 1 a 6, senza jolly. Quando le 28 caselle sono occupate avanzano otto tessere. In entrambe le varianti gioca cifre uguali o consecutive in ordine crescente, per esempio 333 o 456.
+La **variante numerica** ha lato 10 e sei tessere sul leggio. Il jolly centrale vale una cifra da 1 a 9. La **variante numerica ridotta** ha lato 7 e sette tessere sul leggio. Il sacchetto contiene 36 tessere con cifre da 1 a 6, senza jolly. Quando tutte e 28 le caselle sono occupate, rimangono otto tessere inutilizzate. In entrambe le varianti gioca cifre uguali o consecutive in ordine crescente, per esempio 333 o 456.
 
 ### Dimensioni del tavoliere e distribuzione delle lettere
 

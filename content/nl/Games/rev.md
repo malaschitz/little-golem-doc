@@ -16,7 +16,7 @@ Standaard speel je op 8 × 8. Op 14 × 14, 16 × 16, 18 × 18 en 20 × 20 geldt 
 
 Leg een schijf op een leeg veld. In minstens één van acht rechte richtingen moeten direct ernaast één of meer vijandelijke schijven liggen, zonder gat gevolgd door een eigen schijf. Draai al zulke ingesloten rijen om. Stop bij de eerste eigen schijf. Omgedraaide schijven veroorzaken deze beurt geen verdere omzettingen.
 
-Speel om de beurt. Leg verplicht een schijf als het kan. Pas anders en laat de ander opnieuw spelen. Tel de schijven als niemand meer kan spelen, ook als er lege velden zijn. Gelijk is remise.
+Speel om de beurt. Leg verplicht een schijf als het kan. Pas anders en laat de ander opnieuw spelen. Tel de schijven als niemand meer kan spelen, ook als er lege velden zijn. Bij een gelijke stand is het remise.
 
 ## Varianten op Little Golem
 
@@ -41,11 +41,11 @@ Deze variant heeft een eigen rating.
 
 De zeshoek telt zes velden per zijde. Het midden is een gat. Zwart begint. Eindig met meer eigen schijven.
 
-Elk begint met vier schijven. Zes liggen in afwisselende kleuren om het gat. Twee liggen één stap verder tegenover elkaar zoals afgebeeld. Alleen vanuit de nieuwe schijf worden rijen omgedraaid.
+Elke speler begint met vier schijven. Zes liggen in afwisselende kleuren om het gat. Twee liggen één stap verder tegenover elkaar zoals afgebeeld. Alleen vanuit de nieuwe schijf worden rijen omgedraaid.
 
 Sluit tussen een nieuwe en een eigen schijf een of meer vijandelijke schijven in. Draai alle ingesloten rijen in de zes richtingen om. Een leeg veld of het middengat onderbreekt de rij.
 
-Pas alleen als je geen zet hebt. Tel als niemand meer kan spelen. Gelijk is remise.
+Pas alleen als je geen zet hebt. Tel als niemand meer kan spelen. Bij een gelijke stand is het remise.
 
 ## Meer informatie
 

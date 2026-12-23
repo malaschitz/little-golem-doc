@@ -14,11 +14,11 @@ Un **gruppo** comprende pietre dello stesso colore collegate da lati comuni. Anc
 
 ### Regole
 
-Il Bianco posa una pietra. Dal Nero in poi alternatevi posando una o due pietre su celle vuote qualsiasi. Puoi posarne una terza solo se l’avversario ha aumentato il suo punteggio nell’ultimo turno e ora raggiunge o supera il tuo. Verifica entrambe le condizioni prima della prima posa. Le pietre non si muovono né si catturano.
+Il Bianco posa una pietra. A partire dal Nero, ciascun giocatore posa a turno una o due pietre del proprio colore su celle vuote a scelta. Puoi posarne una terza solo se l’avversario ha aumentato il suo punteggio nell’ultimo turno e ora raggiunge o supera il tuo. Verifica entrambe le condizioni prima di posare la prima pietra. Le pietre non si muovono né si catturano.
 
 Se il punteggio è cambiato a fine turno, sposta il segnalino sul valore corrispondente della pista dei punti.
 
-Fermatevi a tavoliere pieno. Confrontate i gruppi maggiori. A parità confrontate i secondi, poi i terzi e così via. Vince il primo gruppo più grande, contando zero per un gruppo assente. Per esempio 8, 5, 2 batte 8, 4, 4.
+Quando il tavoliere è pieno, confronta i gruppi più grandi dei due giocatori. In caso di parità confronta i secondi per dimensione, poi i terzi e così via. Alla prima differenza vince chi ha il gruppo più grande. Un gruppo mancante vale zero. Per esempio 8, 5, 2 batte 8, 4, 4.
 
 ## Varianti
 

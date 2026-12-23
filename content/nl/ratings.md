@@ -6,7 +6,7 @@ description: "Hoe Little Golem ratings berekent"
 lastmod: 2026-10-30
 ---
 
-Little Golem gebruikt het standaard [Elo-systeem](https://en.wikipedia.org/wiki/Elo_rating_system), dat voor het eerst bij schaken werd toegepast.
+Little Golem gebruikt het gebruikelijke [Elo-systeem](https://en.wikipedia.org/wiki/Elo_rating_system), dat voor het eerst bij schaken werd toegepast.
 
 Je begint met een rating van 1500. De K-factor is bij de eerste partij 60 en daalt na elke partij met 1 tot een minimum van 30. Je rating kan niet onder 1000 zakken. We rekenen met vier decimalen en tonen er één. Na afloop van een partij staat de verandering naast de rating van de speler.
 
