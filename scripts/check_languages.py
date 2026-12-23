@@ -13,7 +13,9 @@ class Page(HTMLParser):
         self.switches = {}
         self.lang = None
         self.redirect = False
-        self.feed(path.read_text(encoding="utf-8"))
+        content = path.read_text(encoding="utf-8")
+        assert "[i18n] " not in content, f"Missing template translation in {path}"
+        self.feed(content)
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -30,7 +32,7 @@ class Page(HTMLParser):
 
 
 root = Path(sys.argv[1])
-languages = ("en", "de", "fr", "es", "cs", "sk")
+languages = ("en", "de", "fr", "es", "it", "pl", "nl", "cs", "sk")
 count = 0
 for path in root.rglob("index.html"):
     relative = path.relative_to(root)

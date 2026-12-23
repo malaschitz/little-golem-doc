@@ -1,0 +1,65 @@
+---
+title: Shogi 5×6
+weight: 40
+description: Na planszy 5 × 6 strefę promocji tworzą dwa najdalsze rzędy.
+---
+
+Każdy gracz ma na początku na planszy króla, dwóch złotych generałów, dwóch srebrnych generałów i trzy piony.
+
+Zaczyna Sente. W każdej turze przesuń jedną bierkę na planszy lub wstaw bierkę z ręki na puste pole. Wygrywasz przez mata. Po Twoim ruchu król musi być bezpieczny. Zbita bierka traci promocję i trafia do Twojej ręki w pierwotnej postaci. Na Little Golem czwarte wystąpienie tej samej pozycji oznacza remis.
+
+## Wstawianie i promocja
+
+Nie wolno wstawiać pionu w ostatnim rzędzie ani w kolumnie, w której stoi już Twój niepromowany pion. Nie wolno też dać mata przez wstawienie pionu. Bierkę można promować, jeśli jej ruch zaczyna się lub kończy w jednym z dwóch najdalszych rzędów. Bierkę z ręki zawsze wstawiasz bez promocji.
+
+## Przewodnik po bierkach
+
+Na każdym diagramie ruch naprzód oznacza ruch **w górę**. Ciemne pole oznacza pozycję wyjściową. **Kropka** wskazuje pole w zasięgu bierki, **strzałka** oznacza ruch o dowolną liczbę pól po wolnej linii, a **romb** skok nad bierkami po drodze. Ruch po linii kończy się najpóźniej na pierwszym zajętym polu. Jeśli stoi tam bierka przeciwnika, można ją zbić.
+
+### Król · 王 (K)
+
+{{< shogi-move "king" "Król · 王 (K)" >}}
+Idzie o jedno pole w dowolnym kierunku. Jest figurą królewską.
+
+Nie podlega promocji.
+{{< /shogi-move >}}
+
+### Złoty generał · 金 (G)
+
+{{< shogi-move "gold" "Złoty generał · 金 (G)" >}}
+Idzie o jedno pole prosto lub ukośnie naprzód, w bok albo prosto w tył.
+
+Nie podlega promocji.
+{{< /shogi-move >}}
+
+### Srebrny generał · 銀 (S)
+
+{{< shogi-move "silver" "Srebrny generał · 銀 (S)" >}}
+Idzie o jedno pole prosto naprzód lub po dowolnej przekątnej.
+
+Po promocji → **promowany srebrny generał**.
+{{< /shogi-move >}}
+
+### Pion · 歩 (P)
+
+{{< shogi-move "pawn" "Pion · 歩 (P)" >}}
+Idzie o jedno pole prosto naprzód. Bije w ten sam sposób.
+
+Po promocji → **tokin**. Promocja jest obowiązkowa w ostatnim rzędzie.
+{{< /shogi-move >}}
+
+### Promowany srebrny generał · 全 (+S)
+
+{{< shogi-move "gold" "Promowany srebrny generał · 全 (+S)" >}}
+Porusza się jak złoty generał, o jedno pole w dowolnym kierunku z wyjątkiem ruchów ukośnie w tył.
+
+Po zbiciu trafia do ręki przeciwnika jako **srebrny generał**.
+{{< /shogi-move >}}
+
+### Tokin · と (+P)
+
+{{< shogi-move "gold" "Tokin · と (+P)" >}}
+Porusza się jak złoty generał, o jedno pole w dowolnym kierunku z wyjątkiem ruchów ukośnie w tył.
+
+Po zbiciu trafia do ręki przeciwnika jako **pion**.
+{{< /shogi-move >}}

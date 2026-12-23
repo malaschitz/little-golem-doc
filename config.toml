@@ -60,7 +60,7 @@ contentDir = "content/sk"
 languageCode = "sk"
 title = "LG-Docs"
 languageName = "Slovenčina"
-weight = 6
+weight = 9
 
 [languages.sk.params]
 description = "Pravidlá hier a pomocník pre hráčov Little Golem"
@@ -73,7 +73,7 @@ contentDir = "content/cs"
 languageCode = "cs"
 title = "LG-Docs"
 languageName = "Čeština"
-weight = 5
+weight = 8
 
 [languages.cs.params]
 description = "Pravidla her a nápověda pro hráče Little Golem"
@@ -134,6 +134,60 @@ time_format_blog = "02/01/2006"
 enable = true
 yes = '¡Nos alegra saberlo! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">¿Cómo podemos mejorar esta página?</a>'
 no = 'Lo sentimos. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">¿Cómo podemos mejorar esta página?</a>'
+
+[languages.it]
+contentDir = "content/it"
+languageCode = "it"
+title = "LG-Docs"
+languageName = "Italiano"
+weight = 5
+
+[languages.it.params]
+description = "Regole dei giochi e guida per i giocatori di Little Golem"
+privacy_policy = "/it/privacy/"
+time_format_default = "02/01/2006"
+time_format_blog = "02/01/2006"
+
+[languages.it.params.ui.feedback]
+enable = true
+yes = 'Ci fa piacere! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Come possiamo migliorare questa pagina?</a>'
+no = 'Ci dispiace. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Come possiamo migliorare questa pagina?</a>'
+
+[languages.pl]
+contentDir = "content/pl"
+languageCode = "pl"
+title = "LG-Docs"
+languageName = "Polski"
+weight = 6
+
+[languages.pl.params]
+description = "Zasady gier i pomoc dla graczy Little Golem"
+privacy_policy = "/pl/privacy/"
+time_format_default = "02.01.2006"
+time_format_blog = "02.01.2006"
+
+[languages.pl.params.ui.feedback]
+enable = true
+yes = 'Dziękujemy! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Jak możemy ulepszyć tę stronę?</a>'
+no = 'Przykro nam. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Jak możemy ulepszyć tę stronę?</a>'
+
+[languages.nl]
+contentDir = "content/nl"
+languageCode = "nl"
+title = "LG-Docs"
+languageName = "Nederlands"
+weight = 7
+
+[languages.nl.params]
+description = "Spelregels en hulp voor spelers van Little Golem"
+privacy_policy = "/nl/privacy/"
+time_format_default = "02-01-2006"
+time_format_blog = "02-01-2006"
+
+[languages.nl.params.ui.feedback]
+enable = true
+yes = 'Fijn om te horen! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Hoe kunnen we deze pagina verbeteren?</a>'
+no = 'Dat vinden we jammer. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Hoe kunnen we deze pagina verbeteren?</a>'
 
 [markup]
   [markup.goldmark]
@@ -248,3 +302,18 @@ lang = "fr"
 source = "content/es"
 target = "content"
 lang = "es"
+
+[[module.mounts]]
+source = "content/it"
+target = "content"
+lang = "it"
+
+[[module.mounts]]
+source = "content/pl"
+target = "content"
+lang = "pl"
+
+[[module.mounts]]
+source = "content/nl"
+target = "content"
+lang = "nl"

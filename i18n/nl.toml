@@ -1,0 +1,48 @@
+[ui_search]
+other = "Documentatie doorzoeken…"
+[ui_all]
+other = "alle"
+[shogi_move]
+other = "Mogelijke zetten van {{ . }} (vooruit is naar boven)"
+[shogi_original]
+other = "Oorspronkelijk stuk"
+[shogi_promoted]
+other = "Gepromoveerd stuk"
+[not_found]
+other = "Pagina niet gevonden"
+[back_to_docs]
+other = "Terug naar de startpagina van de documentatie"
+[post_create_issue]
+other = "Fout in de documentatie melden"
+[print_printable_section]
+other = "Afdrukweergave van de hele sectie, inclusief alle onderliggende pagina’s."
+[print_click_to_print]
+other = "Afdrukken"
+[feedback_positive]
+other = "Ja"
+[on_this_page]
+other = "Op deze pagina"
+[top_of_page]
+other = "Naar boven"
+[footer_privacy_policy]
+other = "Privacybeleid"
+[post_view_this]
+other = "Bron van de pagina bekijken"
+[post_create_child_page]
+other = "Subpagina maken"
+[post_create_project_issue]
+other = "Probleem met het project melden"
+[post_reading_time]
+other = "minuten leestijd"
+[post_less_than_a_minute_read]
+other = "minder dan een minuut"
+[print_show_regular]
+other = "Terug naar de gewone weergave"
+[print_entire_section]
+other = "Hele sectie afdrukken"
+[feedback_title]
+other = "Je mening"
+[feedback_question]
+other = "Was deze pagina nuttig?"
+[feedback_negative]
+other = "Nee"

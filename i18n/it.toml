@@ -1,0 +1,48 @@
+[ui_search]
+other = "Cerca nella documentazione…"
+[ui_all]
+other = "tutto"
+[shogi_move]
+other = "Mosse di {{ . }} (in avanti verso l’alto)"
+[shogi_original]
+other = "Pezzo iniziale"
+[shogi_promoted]
+other = "Pezzo promosso"
+[not_found]
+other = "Pagina non trovata"
+[back_to_docs]
+other = "Torna alla documentazione"
+[post_create_issue]
+other = "Segnala un errore nella documentazione"
+[print_printable_section]
+other = "Versione stampabile dell’intera sezione, incluse le sottopagine."
+[print_click_to_print]
+other = "Stampa"
+[feedback_positive]
+other = "Sì"
+[on_this_page]
+other = "In questa pagina"
+[top_of_page]
+other = "Torna in alto"
+[footer_privacy_policy]
+other = "Informativa sulla privacy"
+[post_view_this]
+other = "Mostra il sorgente della pagina"
+[post_create_child_page]
+other = "Crea una sottopagina"
+[post_create_project_issue]
+other = "Segnala un problema nel progetto"
+[post_reading_time]
+other = "min di lettura"
+[post_less_than_a_minute_read]
+other = "meno di un minuto"
+[print_show_regular]
+other = "Torna alla visualizzazione normale"
+[print_entire_section]
+other = "Stampa l’intera sezione"
+[feedback_title]
+other = "La tua opinione"
+[feedback_question]
+other = "Questa pagina ti è stata utile?"
+[feedback_negative]
+other = "No"
