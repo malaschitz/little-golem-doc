@@ -60,7 +60,7 @@ contentDir = "content/sk"
 languageCode = "sk"
 title = "LG-Docs"
 languageName = "Slovenčina"
-weight = 2
+weight = 6
 
 [languages.sk.params]
 description = "Pravidlá hier a pomocník pre hráčov Little Golem"
@@ -73,7 +73,7 @@ contentDir = "content/cs"
 languageCode = "cs"
 title = "LG-Docs"
 languageName = "Čeština"
-weight = 3
+weight = 5
 
 [languages.cs.params]
 description = "Pravidla her a nápověda pro hráče Little Golem"
@@ -86,7 +86,7 @@ contentDir = "content/de"
 languageCode = "de"
 title = "LG-Docs"
 languageName = "Deutsch"
-weight = 4
+weight = 2
 
 [languages.de.params]
 description = "Spielregeln und Hilfe für Little Golem"
@@ -104,7 +104,7 @@ contentDir = "content/fr"
 languageCode = "fr"
 title = "LG-Docs"
 languageName = "Français"
-weight = 5
+weight = 3
 
 [languages.fr.params]
 description = "Règles des jeux et aide pour les joueurs de Little Golem"
@@ -122,7 +122,7 @@ contentDir = "content/es"
 languageCode = "es"
 title = "LG-Docs"
 languageName = "Español"
-weight = 6
+weight = 4
 
 [languages.es.params]
 description = "Reglas de los juegos y ayuda para los jugadores de Little Golem"

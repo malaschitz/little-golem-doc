@@ -30,7 +30,7 @@ class Page(HTMLParser):
 
 
 root = Path(sys.argv[1])
-languages = ("en", "sk", "cs", "de", "fr", "es")
+languages = ("en", "de", "fr", "es", "cs", "sk")
 count = 0
 for path in root.rglob("index.html"):
     relative = path.relative_to(root)
@@ -44,6 +44,7 @@ for path in root.rglob("index.html"):
     pages["en"] = english
     for lang, page in pages.items():
         assert page.lang == lang, url
+        assert list(page.switches) == [code for code in languages if code != lang], (lang, url)
         for other in languages:
             if other != lang:
                 prefix = "" if other == "en" else "/" + other

@@ -1,0 +1,1 @@
+23. 12. 2026 · Na žiadosť používateľa v chate zjednotíme poradie jazykov v config.toml s webom a v scripts/check_languages.py overíme aj poradie odkazov na každej stránke. Aktuálny jazyk sa v zozname alternatív neopakuje.
