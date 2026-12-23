@@ -22,7 +22,7 @@ Im Bild hat Schwarz seine beiden Seiten verbunden und gewonnen.
 
 ### Seitentausch
 
-Nach dem ersten Zug kann der zweite Spieler mit dem Zug **swap** die Seiten tauschen.
+Nach dem ersten Zug darf Weiß mit **Tauschen** die Seiten wechseln. Der erste Stein wird weiß und an der Diagonalen gespiegelt. So wird etwa C7 zu G3. Danach ist Schwarz am Zug.
 
 ## Varianten
 

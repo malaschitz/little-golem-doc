@@ -9,13 +9,13 @@ lastmod: 2026-11-05
 Little Golem veranstaltet Turniere für jedes Spiel.
 
 * Meisterschaft
-* [Speed League](speed-league/) (geplant)
+* [Speed League](speed-league/)
 * Ranglistenturnier
-* Spielerturniere
+* Nutzerturniere
 
 Im Warteraum können Sie auch gewertete freie Partien spielen.
 
-Siehe [Bedenkzeit und Urlaub](/de/time/). Die Speed League hat eine eigene schnellere Zeitregel.
+Siehe [Bedenkzeit und Urlaub](/de/time/). In der Speed League gelten kürzere Bedenkzeiten.
 
 ## Meisterschaft
 
@@ -25,18 +25,18 @@ Wer die erste Liga gewinnt, ist Meister.
 
 Die **ersten beiden** jeder Gruppe steigen in die nächsthöhere Liga auf. Die übrigen Spieler bis einschließlich Platz **fünf** bleiben in ihrer Liga.
 
-Für jede Variante beginnt zweimal jährlich eine Meisterschaft. Die Termine stehen im [Kalender](calendar/).
+Die Termine für jede Variante finden Sie im [aktuellen Meisterschaftskalender](https://www.littlegolem.net/web/tournaments?tab=calendar). Der [frühere Kalender](calendar/) zeigt die historischen Termine.
 
 
 ## Speed League
 
-Die geplante Speed League ist ein regelmäßiger Wettbewerb für Spieler, die häufiger ziehen möchten. Vorgesehen sind Fünfergruppen mit zwei Partien gegen jeden Gegner und **72 Stunden plus 24 Stunden pro Zug bis maximal 72 Stunden**. **Kein Urlaub**. Urlaub verlängert die Bedenkzeit nicht. Als erster Start ist der **15. November 2026** angestrebt. Unter [Speed League](speed-league/) finden Sie den Vorschlag und die noch offenen Fragen.
+Die [Speed League](speed-league/) richtet sich an Spieler, die häufiger ziehen möchten. In einer regulären Fünfergruppe spielen Sie zwei Partien gegen jeden Gegner. Sie beginnen mit **72 Stunden** Bedenkzeit und erhalten nach jedem Zug **24 Stunden** dazu, bis zu einer Obergrenze von 72 Stunden. Urlaub verlängert die Bedenkzeit nicht.
 
 ## Ranglistenturnier
 
-Für jedes Spiel gibt es ein laufendes Ranglistenturnier. Sie dürfen Spieler herausfordern, die bis zu CEIL(SQRT(position)) Plätze über Ihnen stehen. Beispiele finden Sie in der Tabelle.
+Für jedes Spiel gibt es ein laufendes Ranglistenturnier. Wie weit über Ihnen ein Gegner stehen darf, hängt von Ihrem Platz ab. Ziehen Sie die Quadratwurzel Ihrer Platznummer und runden Sie das Ergebnis auf die nächste ganze Zahl auf. Beispiele finden Sie in der Tabelle.
 
-| Platz | CEIL(SQRT(position)) | Mögliche Gegner |
+| Platz | Maximaler Platzabstand | Mögliche Gegner |
 |----------|----------------------|---------------|
 |    1     |          -           |       -       |
 |    2     |          2           |       1       |
@@ -55,6 +55,6 @@ Gewinnt der Herausforderer, überholt er den Gegner. Jeder kann gleichzeitig hö
 
 Der Warteraum dient gewerteten freien Partien. Eine Partie beginnt, wenn ein anderer Spieler das offene Angebot annimmt.
 
-## Spielerturniere
+## Nutzerturniere
 
-Spieler können eigene Rundenturniere erstellen, in denen jeder gegen jeden spielt.
+Mitglieder können eigene Rundenturniere erstellen, in denen jeder gegen jeden spielt.

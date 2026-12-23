@@ -15,9 +15,9 @@ Schach ist ein klassisches Brettspiel und zählt weltweit zu den beliebtesten Sp
 
 ## Regeln
 
-Beim klassischen Schach spielt man auf 8x8 Feldern. Weiß beginnt. Jede Seite hat einen König, eine Dame, zwei Türme, zwei Läufer, zwei Springer und acht Bauern. Ziel ist es, den gegnerischen König mattzusetzen.
+Beim klassischen Schach spielt man auf 8×8 Feldern. Weiß beginnt. Jede Seite hat einen König, eine Dame, zwei Türme, zwei Läufer, zwei Springer und acht Bauern. Ziel ist es, den gegnerischen König mattzusetzen.
 
-Für die Figuren gelten die üblichen Zugregeln.
+So ziehen die Figuren.
 
 - Der König zieht ein Feld in jede Richtung. Die Rochade ist unter den üblichen Voraussetzungen erlaubt.
 - Die Dame zieht beliebig weit waagerecht, senkrecht oder diagonal.
@@ -41,7 +41,7 @@ Ausführliche Regeln und Beispiele
 
 Nach der kurzen Rochade steht der König wie im klassischen Schach auf der g-Linie und der Turm auf der f-Linie. Nach der langen Rochade steht der König auf der c-Linie und der Turm auf der d-Linie. Weder der König noch der beteiligte Turm dürfen schon gezogen haben. Der König darf weder im Schach stehen noch ein angegriffenes Feld überqueren oder betreten.
 
-![wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Chess960_example_init_position.png/1024px-Chess960_example_init_position.png)
+![Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Chess960_example_init_position.png/1024px-Chess960_example_init_position.png)
 
 Mehr auf [Wikipedia](https://en.wikipedia.org/wiki/Fischer_random_chess).
 
@@ -64,18 +64,18 @@ Mehr auf [Wikipedia](https://en.wikipedia.org/wiki/Crazyhouse).
 
 Grand Chess wurde 1984 vom niederländischen Spieleautor Christian Freeling für ein großes Brett entwickelt. Großmeister Larry Kaufman bezeichnete Grand Chess als „wirklich ausgezeichnetes Spiel, das mehr Anhänger verdient“.
 
-![wikipedia](https://upload.wikimedia.org/wikipedia/commons/a/a6/Grand_Chess_set.jpg)
+![Wikipedia](https://upload.wikimedia.org/wikipedia/commons/a/a6/Grand_Chess_set.jpg)
 
-Grand Chess wird auf 10x10 Feldern gespielt. Zu den üblichen Schachfiguren kommen pro Seite zwei weitere Bauern und zwei Figuren mit kombinierten Zugmöglichkeiten hinzu.
+Grand Chess wird auf 10×10 Feldern gespielt. Zu den üblichen Schachfiguren kommen pro Seite zwei weitere Bauern und zwei Figuren mit kombinierten Zugmöglichkeiten hinzu.
 
 - Der Marschall zieht wie ein Turm oder ein Springer.
 - Der Kardinal zieht wie ein Läufer oder ein Springer.
 
-Es gibt keine Rochade. Bauern dürfen von ihrer Ausgangsreihe ein oder zwei Felder vorziehen und en passant schlagen. Ein Bauer darf sich nur in eine bereits geschlagene Figur der eigenen Farbe umwandeln. Auf der achten und neunten Reihe ist die Umwandlung freiwillig, auf der zehnten Pflicht, sofern eine geschlagene Figur verfügbar ist.
+Es gibt keine Rochade. Bauern dürfen von ihrer Ausgangsreihe ein oder zwei Felder vorziehen und en passant schlagen. Ein Bauer darf sich nur in eine geschlagene eigene Figur außer einem Bauern umwandeln, die noch auf dem Brett fehlt. Auf der achten und neunten Reihe ist die Umwandlung freiwillig, auf der zehnten Pflicht. Steht keine solche Figur zur Verfügung, darf der Bauer auch zum Schlagen nicht auf die zehnte Reihe ziehen.
 
 Am besten informieren Sie sich über Grand Chess direkt auf der Website des Autors [www.mindsports.nl](https://www.mindsports.nl/index.php/arena/grand-chess/23-about-grand-chess).
 
-[wikipedia](https://en.wikipedia.org/wiki/Grand_Chess)
+[Wikipedia](https://en.wikipedia.org/wiki/Grand_Chess)
 
 ## Variante – Seirawan Chess
 

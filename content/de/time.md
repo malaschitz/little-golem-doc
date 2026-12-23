@@ -18,4 +18,4 @@ Ein Urlaubstag verlängert alle dafür zugelassenen laufenden Partien des Spiele
 
 ## Speed League
 
-Die geplante [Speed League](/de/tournaments/speed-league/) spielt schneller mit **72 Stunden zu Beginn und 24 Stunden pro Zug bis maximal 72 Stunden**. **Kein Urlaub**. Auch Urlaub in anderen Partien verlängert diese Bedenkzeit nicht.
+In der [Speed League](/de/tournaments/speed-league/) beginnen Sie mit **72 Stunden** und erhalten **24 Stunden pro Zug** dazu, höchstens bis zu einem Guthaben von 72 Stunden. Urlaub verlängert diese Bedenkzeit nicht.

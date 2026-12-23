@@ -7,6 +7,6 @@ description: "Estado de los servicios de Little Golem"
 
 Little Golem consta de la documentación pública, la aplicación web y móvil y la API de juego. Que la documentación funcione no confirma por sí solo la disponibilidad de la aplicación y la API.
 
-Aquí se anuncian cuando es necesario el mantenimiento previsto y las incidencias conocidas que afectan a todo el servicio. Si su problema no figura aquí, vuelva a probar la aplicación y después indique en la [página de contacto](/es/contact/) la hora aproximada y la acción que falló.
+Aquí se anuncian las tareas de mantenimiento previstas y las incidencias conocidas que afectan a todo el servicio. Si tu problema no figura aquí, vuelve a probar la aplicación y después indica en la [página de contacto](/es/contact/) la hora aproximada y la acción que falló.
 
-No incluya contraseñas, tokens de inicio de sesión ni mensajes privados de partidas en un informe de incidencia.
+No incluyas contraseñas, tokens de inicio de sesión ni mensajes privados de partidas al comunicar una incidencia.

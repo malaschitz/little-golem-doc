@@ -6,13 +6,13 @@ description: Plateau de 9 × 9 cases. La zone de promotion comprend les trois de
 
 Chaque joueur commence avec un roi, une tour, un fou, deux généraux d’or, deux généraux d’argent, deux cavaliers, deux lances et neuf pions.
 
-Sente joue en premier. À chaque tour, déplacez une pièce ou parachutez sur une case libre une pièce que vous avez en main. Le mat donne la victoire. Votre roi ne doit pas être en échec après votre coup. Une pièce promue que vous capturez retrouve sa forme initiale dans votre main.
+Sente joue en premier. À chaque tour, déplacez une pièce ou parachutez sur une case libre une pièce de votre réserve. Le mat donne la victoire. Votre roi ne doit pas être en échec après votre coup. Une pièce promue que vous capturez rejoint votre réserve sous sa forme initiale.
 
 Par défaut, sur Little Golem, la partie est nulle à la quatrième occurrence de la même position. En compétition, le joueur qui a donné échec à chacun de ses coups dans la séquence répétée perd. Sinon, la quatrième occurrence entraîne la nulle.
 
 ## Parachutage et promotion
 
-Vous ne pouvez pas parachuter de pion sur la dernière rangée ni dans une colonne contenant déjà un de vos pions non promus. Il est également interdit de donner mat immédiatement en parachutant un pion. Vous ne pouvez pas parachuter de lance sur la dernière rangée ni de cavalier sur les deux dernières. Une pièce peut être promue si son déplacement commence ou finit dans la zone de promotion (les trois dernières rangées). Une pièce parachutée n’est jamais promue.
+Vous ne pouvez pas parachuter de pion sur la dernière rangée ni dans une colonne contenant déjà un de vos pions non promus. Vous ne pouvez pas non plus faire mat en parachutant un pion. Vous ne pouvez pas parachuter de lance sur la dernière rangée ni de cavalier sur les deux dernières. Une pièce peut être promue si son déplacement commence ou finit dans la zone de promotion (les trois dernières rangées). Une pièce parachutée ne peut pas être promue lors du parachutage.
 
 ## Guide des pièces
 
@@ -87,7 +87,7 @@ Promotion en **Tokin**. La promotion est obligatoire sur la dernière rangée.
 {{< shogi-move "dragonKing" "Roi dragon · 龍 (+R)" >}}
 Sans limite de distance sur une rangée ou une colonne. Peut aussi avancer d’une case en diagonale dans les quatre directions.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**tour**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**tour**).
 {{< /shogi-move >}}
 
 ### Cheval dragon · 馬 (+B)
@@ -95,7 +95,7 @@ Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**t
 {{< shogi-move "dragonHorse" "Cheval dragon · 馬 (+B)" >}}
 Sans limite de distance en diagonale. Peut aussi se déplacer d’une case horizontalement ou verticalement.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**fou**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**fou**).
 {{< /shogi-move >}}
 
 ### Général d’argent promu · 全 (+S)
@@ -103,7 +103,7 @@ Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**f
 {{< shogi-move "gold" "Général d’argent promu · 全 (+S)" >}}
 Une case en avant (tout droit ou en diagonale), sur le côté ou tout droit en arrière.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**général d’argent**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**général d’argent**).
 {{< /shogi-move >}}
 
 ### Cavalier promu · 圭 (+N)
@@ -111,7 +111,7 @@ Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**g
 {{< shogi-move "gold" "Cavalier promu · 圭 (+N)" >}}
 Une case en avant (tout droit ou en diagonale), sur le côté ou tout droit en arrière.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**cavalier**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**cavalier**).
 {{< /shogi-move >}}
 
 ### Lance promue · 杏 (+L)
@@ -119,7 +119,7 @@ Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**c
 {{< shogi-move "gold" "Lance promue · 杏 (+L)" >}}
 Une case en avant (tout droit ou en diagonale), sur le côté ou tout droit en arrière.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**lance**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**lance**).
 {{< /shogi-move >}}
 
 ### Tokin · と (+P)
@@ -127,7 +127,7 @@ Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**l
 {{< shogi-move "gold" "Tokin · と (+P)" >}}
 Une case en avant (tout droit ou en diagonale), sur le côté ou tout droit en arrière.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**pion**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**pion**).
 {{< /shogi-move >}}
 
 ## Pour en savoir plus

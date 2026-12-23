@@ -14,26 +14,26 @@ Fendo es quizá el mejor juego de mesa de Dieter Stein. Reúne las virtudes de u
 
 ## Reglas
 
-Se juega en un tablero cuadrado de 7x7 con siete fichas por jugador. En Little Golem el rojo empieza en la casilla central del borde izquierdo y el azul en la del derecho. Cada uno conserva seis fichas en mano. Las vallas son comunes.
+Se juega en un tablero cuadrado de 7 × 7 con siete fichas por jugador. En Little Golem el rojo empieza en la casilla central del borde izquierdo y el azul en la del derecho. Cada uno conserva seis fichas en mano. Las vallas son comunes.
 
 El objetivo es encerrar más casillas que el rival. Una zona cerrada está delimitada por bordes y vallas. Pertenece al color de la única ficha que contiene. Las zonas sin fichas o con fichas de ambos jugadores no puntúan para nadie.
 
-En cada turno debe elegir una de estas acciones.
+En cada turno debes elegir una de estas acciones.
 
 - Mover una ficha propia en la zona abierta y luego colocar una valla.
 - Añadir una ficha de la mano en una casilla libre válida.
 
 Una ficha recorre cualquier distancia horizontal o vertical por casillas vacías y puede girar en ángulo recto una vez como máximo. No puede cruzar vallas ni fichas, entrar en zonas cerradas ni moverse en diagonal. Puede quedarse en su casilla si allí se puede colocar una valla válida.
 
-A continuación, coloque una valla en un lado libre de la casilla final. La posición debe seguir siendo válida, sin dos zonas abiertas separadas. En la práctica, solo se puede cerrar una zona si contiene exactamente una ficha.
+A continuación, coloca una valla en un lado libre de la casilla final. La posición debe seguir siendo válida, sin dos zonas abiertas separadas. En la práctica, solo se puede cerrar una zona si contiene exactamente una ficha.
 
-Puede añadir una ficha en una casilla libre alcanzable en un movimiento válido desde una ficha propia de la zona abierta. Al añadirla no se coloca valla.
+Puedes añadir una ficha en una casilla libre alcanzable en un movimiento válido desde una ficha propia de la zona abierta. Al añadirla no se coloca valla.
 
-La partida termina cuando todo el tablero queda dividido en zonas cerradas. Sume las casillas de las zonas pertenecientes a sus fichas. Gana el mayor total.
+La partida termina cuando todo el tablero queda dividido en zonas cerradas. Suma las casillas de las zonas que te pertenecen. Gana el mayor total.
 
 ## Notas sobre Little Golem
 
-Little Golem usa la variante 7x7 con la siguiente notación.
+Little Golem usa la variante 7 × 7 con la siguiente notación.
 
 - `A1-B1/e` indica un movimiento con una valla al este de la casilla de destino.
 - Una sola coordenada indica una ficha añadida desde la mano.

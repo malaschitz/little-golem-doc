@@ -6,17 +6,17 @@ aliases:
 description: "El león, las promociones y las reglas de competición en el tablero de 12 × 12."
 ---
 
-Cada jugador empieza con 46 piezas en un tablero de 12 × 12. Seleccione una pieza para ver a qué casillas puede ir. Las piezas capturadas quedan fuera de juego definitivamente. Gana al capturar o dar mate a la última pieza real del rival. El elefante ebrio promociona a príncipe heredero, que puede continuar la partida tras la caída del rey.
+Cada jugador empieza con 46 piezas en un tablero de 12 × 12. Selecciona una pieza para ver a qué casillas puede ir. Las piezas capturadas quedan fuera de juego definitivamente. Ganas al capturar o dar mate a la última pieza real del rival. El elefante ebrio promociona a príncipe heredero, que puede continuar la partida tras la caída del rey.
 
 ![Posición inicial con pictogramas internacionales. El león empieza al lado de la dama.](/games/chu-international.png)
 
 ## Reconocer las piezas
 
-Abra **Aspecto del juego** bajo el tablero. En pantallas estrechas elija el diseño en **Acciones de juego (⋯)**. **Kanji** muestra los caracteres tradicionales y **Pictogramas internacionales** muestra cada pieza y su promoción con dibujos. Las abreviaturas se usan para anotar las jugadas. El **Diagrama de movimientos** se orienta en el sentido de avance de cada pieza. Un círculo indica un paso, una línea un desplazamiento libre de cualquier longitud y una estrella un salto. Para el león se muestran todas las casillas accesibles. A continuación se explican la doble captura y el regreso.
+Abre **Aspecto del juego** bajo el tablero. En pantallas estrechas elige el diseño en **Acciones de la partida (⋯)**. **Kanji** muestra los caracteres tradicionales y la opción **Símbolos internacionales** muestra cada pieza y su promoción con dibujos. Las abreviaturas se usan para anotar las jugadas. El **Diagrama de movimientos** se orienta en el sentido de avance de cada pieza. Un círculo indica un paso, una línea un desplazamiento libre de cualquier longitud y una estrella un salto. Para el león se muestran todas las casillas accesibles. A continuación se explican la doble captura y el regreso.
 
 ## Mover el león
 
-El león puede saltar hasta dos casillas en cualquier dirección o dar dos pasos de rey en un turno. Puede capturar en el primer paso y regresar a su casilla inicial. Elija el destino y luego la captura si hay varias rutas. Para regresar, seleccione de nuevo la casilla del león. Volver por una casilla vacía equivale a pasar. Confirme la jugada completa con **Enviar jugada**.
+El león puede saltar hasta dos casillas en cualquier dirección o dar dos pasos de rey en un turno. Puede capturar en el primer paso y regresar a su casilla inicial. Elige el destino y luego la captura si hay varias rutas. Para regresar, selecciona de nuevo la casilla del león. Volver por una casilla vacía equivale a pasar. Confirma la jugada completa con **Enviar jugada**.
 
 Por ejemplo, un león en **f6** puede capturar una pieza rival en **g7** y otra en **h7** en un turno. También puede capturar en **g7** y volver a **f6**. Un salto directo de **f6** a **h7** deja intacta la pieza de **g7**.
 
@@ -37,9 +37,9 @@ WinBoard también ofrece símbolos gráficos mnemotécnicos para Chu Shogi. [Gu�
 
 ## Guía de piezas
 
-En todos los diagramas se avanza hacia **arriba**. La casilla oscura es la casilla de partida. Un **punto** indica una casilla accesible, una **flecha** un movimiento sin límite de distancia por una línea libre y un **rombo** un salto por encima de las piezas intermedias. El desplazamiento en línea no puede pasar de la primera casilla ocupada. Si hay una pieza rival en esa casilla, puede capturarla.
+En todos los diagramas se avanza hacia **arriba**. La casilla oscura es la casilla de partida. Un **punto** indica una casilla accesible, una **flecha**, un movimiento sin límite de distancia por una línea libre y un **rombo**, un salto por encima de las piezas intermedias. El desplazamiento en línea no puede pasar de la primera casilla ocupada. Si hay una pieza rival en esa casilla, puedes capturarla.
 
-Las imágenes corresponden a **Pictogramas internacionales**. Si una pieza original y una promocionada se mueven igual, se muestran ambas imágenes. Una pieza promocionada conserva sus nuevos movimientos hasta el final. Solo puede promocionar una pieza original. Por ejemplo, una torre original puede convertirse en rey dragón, pero un general de oro ya promocionado a torre no puede volver a promocionar.
+Las imágenes corresponden a **Símbolos internacionales**. Si una pieza original y una promocionada se mueven igual, se muestran ambas imágenes. Una pieza promocionada conserva sus nuevos movimientos hasta el final. Solo puede promocionar una pieza original. Por ejemplo, una torre original puede convertirse en rey dragón, pero un general de oro ya promocionado a torre no puede volver a promocionar.
 
 ### Alfil · 角 (B)
 
@@ -62,7 +62,7 @@ Promociona a **Ciervo volador**.
 {{< shogi-move "copper" "General de cobre · 銅 (C)" "copper" "" >}}
 Una casilla hacia delante en línea recta o en diagonal, o directamente hacia atrás.
 
-Promociona a **Marchador lateral**.
+Promociona a **Móvil lateral**.
 {{< /shogi-move >}}
 
 ### Príncipe heredero · 太 (CP)
@@ -70,7 +70,7 @@ Promociona a **Marchador lateral**.
 {{< shogi-move "crownPrince" "Príncipe heredero · 太 (CP)" "" "drunkElephant_promoted" >}}
 Una casilla en cualquier dirección. Es una segunda pieza real. Si cae el príncipe o el rey, el otro puede continuar la partida.
 
-No admite otra promoción. Pieza de origen → Elefante borracho.
+No admite otra promoción. Pieza de origen → Elefante ebrio.
 {{< /shogi-move >}}
 
 ### Caballo dragón · 馬 (DH)
@@ -86,12 +86,12 @@ Promociona a **Halcón cornudo**. Pieza de origen → Alfil.
 {{< shogi-move "dragonKing" "Rey dragón · 龍 (DK)" "dragonKing" "rook_promoted" >}}
 Cualquier distancia en horizontal o vertical. También puede moverse una casilla en diagonal.
 
-Promociona a **Águila planeadora**. Pieza de origen → Torre.
+Promociona a **Águila en vuelo**. Pieza de origen → Torre.
 {{< /shogi-move >}}
 
-### Elefante borracho · 象 (DE)
+### Elefante ebrio · 象 (DE)
 
-{{< shogi-move "drunkElephant" "Elefante borracho · 象 (DE)" "drunkElephant" "goBetween_promoted" >}}
+{{< shogi-move "drunkElephant" "Elefante ebrio · 象 (DE)" "drunkElephant" "goBetween_promoted" >}}
 Una casilla en cualquier dirección salvo directamente hacia atrás.
 
 Promociona a **Príncipe heredero**. Pieza de origen → Intermediario.
@@ -110,7 +110,7 @@ Promociona a **Alfil**.
 {{< shogi-move "flyingOx" "Buey volador · 牛 (FO)" "" "verticalMover_promoted" >}}
 Cualquier distancia en vertical o en diagonal.
 
-No admite otra promoción. Pieza de origen → Marchador vertical.
+No admite otra promoción. Pieza de origen → Móvil vertical.
 {{< /shogi-move >}}
 
 ### Ciervo volador · 鹿 (FS)
@@ -126,7 +126,7 @@ No admite otra promoción. Pieza de origen → Tigre ciego.
 {{< shogi-move "freeBoar" "Jabalí libre · 猪 (FB)" "" "sideMover_promoted" >}}
 Cualquier distancia en horizontal o en diagonal.
 
-No admite otra promoción. Pieza de origen → Marchador lateral.
+No admite otra promoción. Pieza de origen → Móvil lateral.
 {{< /shogi-move >}}
 
 ### Rey libre (dama) · 奔 (FK)
@@ -142,7 +142,7 @@ No admite otra promoción. Pieza de origen → Fénix.
 {{< shogi-move "goBetween" "Intermediario · 仲 (GB)" "goBetween" "" >}}
 Una casilla directamente hacia delante o hacia atrás.
 
-Promociona a **Elefante borracho**.
+Promociona a **Elefante ebrio**.
 {{< /shogi-move >}}
 
 ### General de oro · 金 (G)
@@ -209,9 +209,9 @@ Una casilla en horizontal o vertical, o un salto de dos casillas en diagonal por
 Promociona a **Rey libre (dama)**.
 {{< /shogi-move >}}
 
-### Carruaje inverso · 反 (RC)
+### Carro inverso · 反 (RC)
 
-{{< shogi-move "reverseChariot" "Carruaje inverso · 反 (RC)" "reverseChariot" "" >}}
+{{< shogi-move "reverseChariot" "Carro inverso · 反 (RC)" "reverseChariot" "" >}}
 Cualquier distancia directamente hacia delante o hacia atrás.
 
 Promociona a **Ballena**.
@@ -225,9 +225,9 @@ Cualquier distancia en horizontal o vertical.
 Promociona a **Rey dragón**. Pieza de origen → General de oro.
 {{< /shogi-move >}}
 
-### Marchador lateral · 横 (SM)
+### Móvil lateral · 横 (SM)
 
-{{< shogi-move "sideMover" "Marchador lateral · 横 (SM)" "sideMover" "copper_promoted" >}}
+{{< shogi-move "sideMover" "Móvil lateral · 横 (SM)" "sideMover" "copper_promoted" >}}
 Cualquier distancia hacia los lados o una casilla directamente hacia delante o hacia atrás.
 
 Promociona a **Jabalí libre**. Pieza de origen → General de cobre.
@@ -238,20 +238,20 @@ Promociona a **Jabalí libre**. Pieza de origen → General de cobre.
 {{< shogi-move "silver" "General de plata · 銀 (S)" "silver" "" >}}
 Una casilla directamente hacia delante o en cualquiera de las cuatro diagonales.
 
-Promociona a **Marchador vertical**.
+Promociona a **Móvil vertical**.
 {{< /shogi-move >}}
 
-### Águila planeadora · 鷲 (SE)
+### Águila en vuelo · 鷲 (SE)
 
-{{< shogi-move "soaringEagle" "Águila planeadora · 鷲 (SE)" "" "dragonKing_promoted" >}}
+{{< shogi-move "soaringEagle" "Águila en vuelo · 鷲 (SE)" "" "dragonKing_promoted" >}}
 Cualquier distancia en horizontal, vertical o por ambas diagonales hacia atrás. En diagonal hacia delante puede dar un paso, saltar dos casillas o capturar en la casilla adyacente y continuar por la misma diagonal o regresar. También puede avanzar a una casilla libre contigua en diagonal y volver para pasar.
 
 No admite otra promoción. Pieza de origen → Rey dragón.
 {{< /shogi-move >}}
 
-### Marchador vertical · 竪 (VM)
+### Móvil vertical · 竪 (VM)
 
-{{< shogi-move "verticalMover" "Marchador vertical · 竪 (VM)" "verticalMover" "silver_promoted" >}}
+{{< shogi-move "verticalMover" "Móvil vertical · 竪 (VM)" "verticalMover" "silver_promoted" >}}
 Cualquier distancia en vertical o una casilla hacia un lado.
 
 Promociona a **Buey volador**. Pieza de origen → General de plata.
@@ -262,7 +262,7 @@ Promociona a **Buey volador**. Pieza de origen → General de plata.
 {{< shogi-move "whale" "Ballena · 鯨 (W)" "" "reverseChariot_promoted" >}}
 Cualquier distancia en vertical o en diagonal hacia atrás.
 
-No admite otra promoción. Pieza de origen → Carruaje inverso.
+No admite otra promoción. Pieza de origen → Carro inverso.
 {{< /shogi-move >}}
 
 ### Caballo blanco · 駒 (WH)

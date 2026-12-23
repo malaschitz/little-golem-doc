@@ -8,7 +8,7 @@ Deux ou quatre joueurs disputent une manche individuelle avec 14 tuiles chacun. 
 
 ## Première pose
 
-Avec **Nouvelle combinaison**, posez des tuiles de votre chevalet en une ou plusieurs combinaisons valant au moins **30 points au même tour**. Chaque nombre vaut sa valeur et un joker celle de la tuile remplacée.
+Avec **Nouvelle combinaison**, posez des tuiles de votre chevalet en une ou plusieurs combinaisons valant au moins **30 points au même tour**. Chaque tuile rapporte le nombre de points qu’elle porte. Le joker prend la valeur de la tuile qu’il remplace.
 
 - Une **suite** comprend au moins trois nombres consécutifs de même couleur. Le 1 précède le 2 et la suite s’arrête au 13.
 - Un **groupe** réunit trois ou quatre tuiles de même numéro et de couleurs différentes.
@@ -23,7 +23,7 @@ Dès le tour suivant, vous pouvez prolonger, scinder ou réunir des combinaisons
 
 *Si vous avez déjà ouvert, placez le 4 rouge devant la suite rouge 5–6–7–8 et le 4 bleu devant la suite bleue 5–6–7. Ajoutez aussi le 1 noir au groupe de trois 1. Les symboles sous les nombres aident à distinguer les couleurs.*
 
-Sélectionnez **Piocher** pour prendre une tuile et terminer le tour. Une fois la pioche vide, jouez si possible. Passez uniquement si aucun coup n’est possible.
+Sélectionnez **Piocher** pour prendre une tuile et terminer le tour. Une fois la pioche vide, jouez si possible. Ne passez votre tour (**Pass**) que si aucun coup n’est possible.
 
 ## Fin de la manche
 
@@ -33,6 +33,6 @@ Si tout le monde est bloqué, le total le plus bas sur un chevalet gagne. Les au
 
 ## Pour en savoir plus
 
-Tile Rummy s’inspire du jeu de [Ephraim Hertzano](https://en.wikipedia.org/wiki/Ephraim_Hertzano). Découvrez [l’histoire du Rummikub](https://rummikub.com/history/), [Wikipédia](https://en.wikipedia.org/wiki/Rummikub) et [BoardGameGeek](https://boardgamegeek.com/boardgame/811/rummikub).
+Tile Rummy s’inspire du jeu d’[Ephraim Hertzano](https://en.wikipedia.org/wiki/Ephraim_Hertzano). Découvrez [l’histoire du Rummikub](https://rummikub.com/history/), [Wikipédia](https://en.wikipedia.org/wiki/Rummikub) et [BoardGameGeek](https://boardgamegeek.com/boardgame/811/rummikub).
 
 [Jouer à Tile Rummy sur Little Golem](https://www.littlegolem.net/web/catalogue/tilerummy)

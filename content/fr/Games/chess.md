@@ -15,7 +15,7 @@ Les échecs sont un grand classique des jeux de société et figurent parmi les 
 
 ## Règles
 
-Les échecs classiques se jouent sur un échiquier de 8x8 cases. Les blancs commencent. Chaque camp dispose d’un roi, d’une dame, de deux tours, de deux fous, de deux cavaliers et de huit pions. Le but est de mettre le roi adverse échec et mat.
+Les échecs classiques se jouent sur un échiquier de 8 × 8 cases. Les Blancs commencent. Chaque camp dispose d’un roi, d’une dame, de deux tours, de deux fous, de deux cavaliers et de huit pions. Le but est de mettre le roi adverse échec et mat.
 
 Les pièces se déplacent selon les règles habituelles.
 
@@ -24,7 +24,7 @@ Les pièces se déplacent selon les règles habituelles.
 - La tour se déplace sans limite de distance à l’horizontale ou à la verticale.
 - Le fou se déplace sans limite de distance en diagonale.
 - Le cavalier saute en L, de deux cases dans une direction et d’une case perpendiculairement.
-- Le pion avance d’une case, ou de deux depuis sa case de départ. Il prend une case en diagonale vers l’avant, peut prendre en passant et est promu sur la dernière rangée.
+- Le pion avance d’une case, ou de deux depuis sa case de départ. Il prend une pièce située une case en diagonale devant lui. La prise en passant est également possible. Le pion est promu lorsqu’il atteint la dernière rangée.
 
 Si le joueur au trait est en échec et n’a aucun coup légal, il est mat et perd la partie. S’il n’a aucun coup légal sans être en échec, il y a pat et la partie est nulle.
 
@@ -39,7 +39,7 @@ Règles détaillées et exemples
 
 Le **Chess960** est aussi appelé **échecs aléatoires Fischer** ou **Chess9LX**. Au Chess960, l’échiquier, les pièces et le but sont ceux des échecs classiques. La disposition des pièces sur la première rangée de chaque camp est tirée au sort. Les fous occupent des cases de couleurs opposées et le roi se trouve entre les deux tours. Les pions occupent les deuxième et septième rangées habituelles.
 
-Après le petit roque, comme aux échecs classiques, le roi est sur la colonne g et la tour sur la colonne f. Après le grand roque, le roi est sur la colonne c et la tour sur la colonne d. Ni le roi ni la tour concernée ne doivent avoir déjà bougé. Le roi ne doit pas être en échec, traverser une case attaquée ou s’y arrêter.
+Après le petit roque, comme aux échecs classiques, le roi est sur la colonne g et la tour sur la colonne f. Après le grand roque, le roi est sur la colonne c et la tour sur la colonne d. Ni le roi ni la tour concernée ne doivent avoir déjà bougé. Le roi ne doit être en échec ni avant ni après le roque. Il ne peut pas non plus traverser de case attaquée.
 
 ![wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Chess960_example_init_position.png/1024px-Chess960_example_init_position.png)
 
@@ -66,12 +66,12 @@ Grand Chess est une variante sur grand échiquier créée en 1984 par le Néerla
 
 ![wikipedia](https://upload.wikimedia.org/wikipedia/commons/a/a6/Grand_Chess_set.jpg)
 
-Grand Chess se joue sur un échiquier de 10x10 cases. Chaque camp possède les pièces habituelles, deux pions supplémentaires et deux pièces combinant plusieurs déplacements.
+Grand Chess se joue sur un échiquier de 10 × 10 cases. Chaque camp possède les pièces habituelles, deux pions supplémentaires et deux pièces combinant plusieurs déplacements.
 
 - Le maréchal se déplace comme une tour ou un cavalier.
 - Le cardinal se déplace comme un fou ou un cavalier.
 
-Le roque est interdit. Les pions peuvent avancer d’une ou deux cases depuis leur rangée de départ et prendre en passant. Un pion peut uniquement être promu en une pièce de sa couleur déjà capturée. La promotion est facultative sur les huitième et neuvième rangées, et obligatoire sur la dixième si une pièce capturée est disponible.
+Le roque est interdit. Les pions peuvent avancer d’une ou deux cases depuis leur rangée de départ et prendre en passant. Un pion ne peut être promu qu’en une pièce de sa couleur déjà capturée et toujours absente, à l’exclusion des pions. La promotion est facultative sur les huitième et neuvième rangées et obligatoire sur la dixième. Si aucune pièce ne peut le remplacer, le pion ne peut pas atteindre cette dernière rangée.
 
 Pour en savoir plus sur Grand Chess, consultez le site de l’auteur [www.mindsports.nl](https://www.mindsports.nl/index.php/arena/grand-chess/23-about-grand-chess).
 

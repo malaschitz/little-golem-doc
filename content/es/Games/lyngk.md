@@ -17,22 +17,22 @@ Empiezan las blancas.
 
 Cada jugador puede reclamar hasta dos colores distintos del gris. Cada color solo puede pertenecer a un jugador.
 
-Reclame un color al mover o pasar. Desde entonces le pertenecen todas las pilas con ese color encima.
+Puedes reclamar un color al mover o pasar. Desde entonces te pertenecen todas las pilas con ese color encima.
 
 ## Movimiento
 
-Mueva una pila en línea recta hasta la primera pila que encuentre. Puede cruzar casillas vacías, pero no saltar pilas.
+Mueve una pila en línea recta hasta la primera pila que encuentres. Puedes cruzar casillas vacías, pero no saltar pilas.
 
-Puede mover
+Puedes mover las siguientes pilas.
 
-- una pila coronada por uno de sus colores,
+- una pila coronada por uno de tus colores,
 - una pila coronada por un color aún libre distinto del gris.
 
-Coloque la pila movida encima de la de destino.
+Coloca la pila movida encima de la de destino.
 
 En la nueva pila ningún color puede repetirse salvo el gris. En Little Golem cada pila admite hasta seis fichas.
 
-Una pila neutral no puede colocarse sobre una más alta.
+Una pila de un color sin reclamar no puede colocarse sobre una más alta.
 
 Solo se puede pasar si no hay ninguna jugada válida.
 

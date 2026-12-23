@@ -17,7 +17,7 @@ Little Golem bietet mehrere Varianten an.
 
 ### Englische Dame
 
-Englische Dame (Checkers oder Straight Checkers) spielt man mit 12 Steinen pro Seite auf den dunklen Feldern eines 8x8-Bretts. Auf Little Golem beginnt Schwarz.
+Englische Dame (Checkers oder Straight Checkers) spielt man mit 12 Steinen pro Seite auf den dunklen Feldern eines 8×8-Bretts. Auf Little Golem beginnt Schwarz.
 
 Ein einfacher Stein zieht ein Feld diagonal vorwärts auf ein leeres Feld. Er schlägt diagonal vorwärts über einen benachbarten gegnerischen Stein auf das freie Feld direkt dahinter. Damen ziehen und schlagen ebenso, aber in alle diagonalen Richtungen.
 
@@ -35,13 +35,13 @@ Bei der Meisterschaft in Englischer Dame auf Little Golem werden Drei-Zug-Eröff
 
 ### Internationale Dame
 
-Internationale Dame spielt man mit 20 Steinen pro Seite auf den dunklen Feldern eines 10x10-Bretts. Auf Little Golem beginnt Weiß.
+Internationale Dame spielt man mit 20 Steinen pro Seite auf den dunklen Feldern eines 10×10-Bretts. Auf Little Golem beginnt Weiß.
 
 Ein Stein zieht ein Feld diagonal vorwärts. Er schlägt diagonal vorwärts oder rückwärts über einen benachbarten gegnerischen Stein auf das freie Feld direkt dahinter.
 
 Damen ziehen beliebig weit auf freien Diagonalen. Sie schlagen durch Überspringen eines gegnerischen Steins und landen auf einem beliebigen freien Feld dahinter auf derselben Diagonale.
 
-Schlagen ist Pflicht. Wählen Sie die Folge, die möglichst viele Steine schlägt. Auf der letzten Reihe wird ein Stein zur Dame. Wer nicht mehr ziehen kann, verliert.
+Schlagen ist Pflicht. Wählen Sie eine Schlagfolge, mit der Sie möglichst viele gegnerische Steine schlagen. Beendet ein einfacher Stein seinen Zug auf der letzten Reihe, wird er zur Dame. Wer nicht mehr ziehen kann, verliert.
 
 #### Links
 
@@ -51,7 +51,7 @@ Schlagen ist Pflicht. Wählen Sie die Folge, die möglichst viele Steine schläg
 
 ### Dameo
 
-Dameo ist ein abstraktes Strategiespiel für zwei von Christian Freeling aus dem Jahr 2000. Diese Damevariante wird auf einem 8×8-Schachbrett gespielt.
+Christian Freeling entwickelte Dameo im Jahr 2000 als abstraktes Strategiespiel für zwei Spieler. Diese Damevariante wird auf einem 8×8-Schachbrett gespielt.
 
 Auf dem 8×8-Brett bilden die 18 Steine jedes Spielers aus seiner Sicht ein Trapez in den unteren drei Reihen, von a1 bis h1, b2 bis g2 und c3 bis f3.
 
@@ -60,11 +60,11 @@ Auf dem 8×8-Brett bilden die 18 Steine jedes Spielers aus seiner Sicht ein Trap
 - Auf Little Golem beginnt Weiß.
 - Steine ziehen gerade oder diagonal vorwärts.
 - Bei einer geschlossenen Reihe eigener einfacher Steine darf der hinterste auf das erste freie Feld hinter der Reihe ziehen.
-- Man schlägt nur waagerecht oder senkrecht. Ein Stein überspringt einen benachbarten Gegner vorwärts, rückwärts oder seitwärts.
+- Man schlägt nur waagerecht oder senkrecht. Ein Stein überspringt einen benachbarten gegnerischen Stein vorwärts, rückwärts oder seitwärts.
 - Damen ziehen beliebig weit in acht Richtungen. Sie schlagen waagerecht oder senkrecht über einen gegnerischen Stein auf ein freies Feld dahinter.
-- Es herrscht Schlagzwang. Anders als bei Internationaler Dame ist jede zulässige Schlagfolge erlaubt.
+- Es herrscht Schlagzwang. Schlagen Sie mit demselben Stein weiter, solange es möglich ist. Wählen Sie unter allen Schlagfolgen diejenige, mit der Sie die meisten gegnerischen Steine schlagen. Eine Dame zählt als ein Stein. Bei gleicher Höchstzahl haben Sie die Wahl. In älteren Partien auf Little Golem können kürzere Schlagfolgen vorkommen.
 - Geschlagene Steine werden am Zugende entfernt. Derselbe Stein darf im selben Zug nur einmal geschlagen werden.
-- Auf der letzten Reihe wird ein Stein zur Dame. Wer nicht mehr ziehen kann, verliert.
+- Beendet ein einfacher Stein seinen Zug auf der letzten Reihe, wird er zur Dame. Wer nicht mehr ziehen kann, verliert.
 
 #### Links
 

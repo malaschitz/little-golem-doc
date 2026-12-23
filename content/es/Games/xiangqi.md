@@ -5,7 +5,7 @@ weight: 370
 description: "Ajedrez chino."
 ---
 
-El XiangQi o ajedrez chino se juega en las intersecciones de un tablero de 9x10. Empiezan las rojas.
+El xiangqi o ajedrez chino se juega en las intersecciones de un tablero de 9 × 10. Empiezan las rojas.
 
 ## Objetivo
 
@@ -13,7 +13,7 @@ El objetivo es dar jaque mate al general rival. Ninguna jugada puede dejar en ja
 
 ## Tablero
 
-Cada jugador tiene un palacio de 3x3. El general y los consejeros no pueden salir de él.
+Cada jugador tiene un palacio de 3 × 3. El general y los consejeros no pueden salir de él.
 
 El río divide el tablero en dos. Los elefantes no pueden cruzarlo. Los soldados que lo cruzan también pueden moverse de lado.
 

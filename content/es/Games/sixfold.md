@@ -7,7 +7,7 @@ description: "Juego abstracto para dos con seis colores y seis formas en un tabl
 
 ## Sixfold
 
-Sixfold es un juego abstracto de conexión y agrupación para dos en exactamente 36 casillas activas. Cada una de las 36 fichas distintas combina uno de 6 colores y una de 6 formas.
+Sixfold es un juego abstracto de conexión y agrupación para dos en exactamente 36 casillas activas. Cada una de las 36 fichas combina uno de los seis colores con una de las seis formas. No hay dos fichas iguales.
 
 ![](/games/sixfold01.png)
 
@@ -22,10 +22,10 @@ Empieza quien juega con las formas.
 
 Al principio el tablero está vacío y se ofrecen 6 fichas al azar boca arriba.
 
-En cada turno el jugador
+En tu turno, sigue estos pasos.
 
-1. puede mover una ficha ya colocada en línea recta según la geometría del tablero,
-2. debe colocar una de las fichas ofrecidas en una casilla activa vacía.
+1. Si quieres, mueve una ficha ya colocada en línea recta según la geometría del tablero.
+2. Debes colocar una de las fichas ofrecidas en una casilla activa vacía.
 
 Tras la colocación se repone la oferta hasta 6 fichas mientras queden fichas para robar.
 
@@ -33,18 +33,18 @@ Tras la colocación se repone la oferta hasta 6 fichas mientras queden fichas pa
 
 La disposición del tablero se elige al azar durante la preparación y no es una variante separada.
 
-Cada preparación elige una de estas 4 formas.
+El tablero puede tener una de estas cuatro formas.
 
-- `Square` – tablero de 6x6
+- `Square` – tablero de 6 × 6
 - `Hex` – adyacencia hexagonal en 6 direcciones, sin casilla central
-- `Cross` – tablero de 7x7 sin las tres casillas de cada esquina ni la central
+- `Cross` – tablero de 7 × 7 sin las tres casillas de cada esquina ni la central
 - `Triangle` – triángulo isósceles de lado 8 con casillas hexagonales, parecido al tablero de WYPS
 
 Las cuatro formas tienen exactamente 36 casillas activas.
 
 ## Movimiento
 
-Si mueve una ficha antes de colocar, avanza en línea recta hasta encontrar
+Si decides mover una ficha antes de colocar otra, deslízala en línea recta hasta llegar a uno de estos obstáculos.
 
 - el borde del tablero,
 - una casilla inactiva,

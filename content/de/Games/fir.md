@@ -12,7 +12,7 @@ Bei Vier gewinnt wählen zwei Spieler je eine Farbe und werfen abwechselnd eine 
 
 ## Varianten
 
-Little Golem bietet vier Größen an. Neben 6x7 (klassisch) gibt es 8x8, 9x9 und 10x10.
+Little Golem bietet vier Größen an. Neben 6×7 (klassisch) gibt es 8×8, 9×9 und 10×10.
 
 ## Links
 

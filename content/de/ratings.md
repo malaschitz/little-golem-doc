@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 Die Berechnung erfolgt nach dem üblichen Elo-System, das zuerst im Schach verwendet wurde. Eine ausführliche Beschreibung finden Sie unter <https://en.wikipedia.org/wiki/Elo_rating_system>.
 
-Auf Little Golem starten Sie mit 1500 Punkten. Der K-Faktor hängt von der Anzahl gespielter Partien ab. Er beginnt bei 60 und sinkt nach jeder Partie um 1, bis er 30 erreicht. Die Wertungszahl kann nicht unter 1000 fallen. Sie wird mit vier Nachkommastellen berechnet und mit einer angezeigt. Nach jeder beendeten Partie erscheint die Änderung neben der Wertungszahl.
+Auf Little Golem starten Sie mit 1500 Punkten. Der K-Faktor hängt von der Anzahl gespielter Partien ab. Er beginnt bei 60 und sinkt nach jeder Partie um 1, bis er 30 erreicht. Die Wertungszahl kann nicht unter 1000 fallen. Sie wird mit vier Nachkommastellen berechnet und mit einer Nachkommastelle angezeigt. Nach jeder beendeten Partie erscheint die Änderung neben der Wertungszahl.
 
 Wertungszahlen steigen und fallen, während etwa der Großmeistertitel im Schach dauerhaft gilt. Little Golem vergibt deshalb auch dauerhafte Ränge nach dem Vorbild des Go. Mehr zu Dan und Kyu unter <https://en.wikipedia.org/wiki/Dan_(rank)>.
 

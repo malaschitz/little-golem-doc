@@ -17,7 +17,7 @@ LittleGolem.net wurde im Jahr 2000 gegründet. Auf der Plattform können Sie run
 
 Die meisten Partien werden über mehrere Tage gespielt. Jeder Spieler startet mit einem Zeitguthaben von 10 Tagen. Nach jedem Zug kommen 36 Stunden hinzu, höchstens bis zum ursprünglichen Zeitlimit.
 
-Die meisten Partien werden in [Turnieren](/de/tournaments/) gespielt. Im Warteraum können Sie auch gewertete Freundschaftspartien spielen.
+Viele Partien werden in [Turnieren](/de/tournaments/) gespielt. Im Warteraum können Sie auch gewertete freie Partien spielen.
 
 ## Erste Schritte
 

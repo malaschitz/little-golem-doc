@@ -10,7 +10,7 @@ Ziehen Sie einen Vogel oder setzen Sie einen geschlagenen Vogel auf ein freies F
 
 ## Figurenübersicht
 
-In allen Diagrammen ist **oben** die Vorwärtsrichtung. Das dunkle Feld ist das Ausgangsfeld. Ein **Punkt** kennzeichnet ein erreichbares Feld, ein **Pfeil** eine beliebige Entfernung auf freier Linie und eine **Raute** einen Sprung über dazwischenstehende Figuren. Ein Zug auf einer Linie endet spätestens auf dem ersten besetzten Feld. Eine gegnerische Figur auf diesem Feld dürfen Sie schlagen.
+In allen Diagrammen ist **oben** die Vorwärtsrichtung. Das dunkle Feld ist das Ausgangsfeld. Ein **Punkt** kennzeichnet ein erreichbares Feld, ein **Pfeil** einen beliebig weiten Zug auf freier Linie und eine **Raute** einen Sprung über dazwischenstehende Figuren. Ein Zug auf einer Linie endet spätestens auf dem ersten besetzten Feld. Eine gegnerische Figur auf diesem Feld dürfen Sie schlagen.
 
 ### Phönix · 鵬
 
@@ -65,7 +65,7 @@ Keine Beförderung möglich.
 {{< shogi-move "pheasant" "Fasan · 雉" >}}
 Springt genau zwei Felder gerade vorwärts oder zieht ein Feld diagonal rückwärts.
 
-Der Sprung überspringt auch ein besetztes Feld. Keine Beförderung.
+Der Fasan darf auch ein besetztes Feld überspringen. Keine Beförderung.
 {{< /shogi-move >}}
 
 ### Schwalbe · 燕

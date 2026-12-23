@@ -1,12 +1,12 @@
 ---
-title: Shogi 3×4
+title: Shogi 3 × 4
 weight: 30
 description: "Shogi des animaux (Dōbutsu Shōgi) sur un plateau de 3 × 4 cases."
 ---
 
 Chaque joueur commence avec un lion, une girafe, un éléphant et un poussin. Sente joue en premier. Vous gagnez en matant le lion adverse ou en amenant votre lion en toute sécurité sur la dernière rangée.
 
-Déplacez une pièce ou parachutez une pièce en main sur une case libre. Une poule capturée redevient un poussin en main. Un poussin qui atteint la dernière rangée devient une poule. Vous ne pouvez pas le parachuter sur cette rangée. Vous pouvez toutefois parachuter un poussin dans une colonne où vous en avez déjà un ou donner mat immédiatement en le parachutant. Sur Little Golem, la quatrième occurrence de la même position entraîne la nulle.
+Déplacez une pièce ou parachutez une pièce en main sur une case libre. Une poule capturée redevient un poussin en main. Un poussin qui atteint la dernière rangée devient une poule. Vous ne pouvez pas le parachuter sur cette rangée. Vous pouvez toutefois parachuter un poussin dans une colonne où vous en avez déjà un ou faire mat en le parachutant. Sur Little Golem, la quatrième occurrence de la même position entraîne la nulle.
 
 ## Guide des pièces
 

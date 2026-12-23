@@ -23,7 +23,7 @@ Sie gewinnen sofort, wenn Sie mit zusammenhängenden eigenen Steinen eine der fo
 
 ## Varianten auf Little Golem
 
-Little Golem bietet Brettgrößen von 4 bis 10 an.
+Die Bretter auf Little Golem haben 4 bis 10 Felder pro Seite, beide Ecken mitgezählt.
 
 ## Links
 

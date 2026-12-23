@@ -16,9 +16,9 @@ lastmod: 2026-10-30
 
 ### Regeln:
 
-1. Ein Spieler hat die weißen, der andere die schwarzen Steine. Weiß beginnt und setzt 1 Stein auf ein beliebiges freies Feld.
+1. Ein Spieler hat die weißen, der andere die schwarzen Steine. Weiß beginnt und setzt einen Stein auf ein beliebiges freies Feld.
 
-2. Nun ist Schwarz an der Reihe, danach wird abwechselnd gespielt. Pro Zug setzen Sie 1 oder 2 Steine. Bis zu 3 sind erlaubt, wenn der Gegner im letzten Zug seine Punktzahl erhöht hat und zu Beginn Ihres Zuges mindestens so viele Punkte hat wie Sie.
+2. Nun ist Schwarz an der Reihe, danach wird abwechselnd gespielt. Pro Zug setzen Sie einen oder zwei Steine. Bis zu drei Steine sind erlaubt, wenn der Gegner im letzten Zug seine Punktzahl erhöht hat und zu Beginn Ihres Zuges mindestens so viele Punkte hat wie Sie.
 
 3. Hat sich Ihre Punktzahl geändert, versetzen Sie nach Ihrem Zug den Zählstein auf das entsprechende Feld der Wertungsleiste.
 

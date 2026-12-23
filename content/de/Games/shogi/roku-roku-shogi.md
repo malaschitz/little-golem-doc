@@ -12,7 +12,7 @@ sitemap:
 
 Jeder Spieler beginnt mit sechs Bauern auf der zweiten Reihe. Setzen Sie abwechselnd je eine Figur auf ein freies Feld der eigenen Grundreihe. Setzen Sie König, Goldgeneral, Silbergeneral, Springer, Lanze und **entweder Turm oder Läufer**. Wann Sie sich für Turm oder Läufer entscheiden, bleibt Ihnen überlassen. Ihr Gegner entscheidet unabhängig davon.
 
-Nach zwölf Platzierungen beginnt der erste Spieler die reguläre Partie. Es gelten die [Standardregeln für Ziehen, Schlagen und Einsetzen](/de/games/shogi/standard/). Die Beförderungszone umfasst die letzten beiden Reihen. Setzen Sie den gegnerischen König matt, um zu gewinnen.
+Sobald alle zwölf Figuren aufgestellt sind, macht der erste Spieler den ersten regulären Zug. Es gelten die [Standardregeln für Ziehen, Schlagen und Einsetzen](/de/games/shogi/standard/). Die Beförderungszone umfasst die letzten beiden Reihen. Setzen Sie den gegnerischen König matt, um zu gewinnen.
 
 Beim vierten Auftreten derselben Stellung verliert, wer ununterbrochen Schach geboten hat. Andernfalls beginnen Sie mit leeren Grundreihen von vorn. Der bisherige zweite Spieler setzt die erste Figur.
 

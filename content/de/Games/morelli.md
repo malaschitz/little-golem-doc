@@ -15,7 +15,7 @@ Little Golem verteilt schwarze und weiße Steine zufällig paarweise auf gegenü
 
 Ziehen Sie einen Stein in gerader Linie zur Mitte hin. Er darf beliebig viele freie Felder waagerecht, senkrecht oder diagonal überqueren, aber keinen Stein überspringen.
 
-Der Stein muss danach näher an der Mitte stehen. Das Mittelfeld selbst darf er nicht betreten.
+Der Stein muss danach näher an der Mitte stehen. Das Mittelfeld selbst darf er nicht betreten. Vergleichen Sie die quadratischen Ringe um die Mitte. Das Zielfeld muss auf einem weiter innen liegenden Ring liegen.
 
 ## Schlagen
 
@@ -31,10 +31,10 @@ Hat der Spieler am Zug keinen zulässigen Zug mehr, gewinnt der Besitzer der Mit
 
 | Variante | Spielbrett |
 | --- | --- |
-| Größe 9 | 9x9 |
-| Größe 11 | 11x11 |
-| Größe 13 | 13x13 |
-| Größe 31 | 31x31 |
+| Größe 9 | 9×9 |
+| Größe 11 | 11×11 |
+| Größe 13 | 13×13 |
+| Größe 31 | 31×31 |
 
 ## Links
 

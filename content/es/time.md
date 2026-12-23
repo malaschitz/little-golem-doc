@@ -18,4 +18,4 @@ Un día de vacaciones añade 24 horas a todas las partidas en curso del jugador 
 
 ## Speed League
 
-La futura [Speed League](/es/tournaments/speed-league/) usa un ritmo más rápido de **72 horas iniciales más 24 horas por turno, con un máximo de 72 horas**. **Sin vacaciones**. Tampoco se amplían estos relojes con vacaciones usadas en otras partidas.
+La [Speed League](/es/tournaments/speed-league/) usa un ritmo más rápido de **72 horas iniciales más 24 horas por turno, con un máximo de 72 horas**. **Sin vacaciones**. Tampoco se amplían estos relojes con vacaciones usadas en otras partidas.

@@ -7,7 +7,7 @@ description: "Un jeu abstrait pour deux avec six couleurs et six formes sur un p
 
 ## Sixfold
 
-Sixfold est un jeu abstrait de connexion et de regroupement pour deux sur exactement 36 cases actives. Les 36 pions uniques combinent chacun une des 6 couleurs et une des 6 formes.
+Sixfold est un jeu abstrait de connexion et de regroupement pour deux joueurs. Le plateau compte 36 cases jouables. Les 36 pions uniques combinent chacun une des 6 couleurs et une des 6 formes.
 
 ![](/games/sixfold01.png)
 
@@ -22,12 +22,12 @@ Le joueur des formes commence.
 
 Au départ, le plateau est vide et 6 pions tirés au hasard sont proposés face visible.
 
-À chaque tour, le joueur
+Chaque tour comporte une action facultative suivie d’une pose obligatoire.
 
-1. peut déplacer un pion déjà en jeu en ligne droite selon la géométrie du plateau,
-2. doit poser un des pions proposés sur une case active libre.
+1. Vous pouvez déplacer un pion déjà en jeu en ligne droite selon la géométrie du plateau,
+2. Posez ensuite un des pions proposés sur une case jouable libre.
 
-Après la pose, l’offre revient à 6 pions tant que la pioche le permet.
+Après la pose, complétez la sélection pour proposer à nouveau six pions tant que la pioche le permet.
 
 ## Plateaux aléatoires
 
@@ -35,9 +35,9 @@ La forme du plateau est tirée au sort à la mise en place et ne constitue pas u
 
 La mise en place choisit une de ces 4 formes.
 
-- `Square` – plateau de 6x6
+- `Square` – plateau de 6 × 6
 - `Hex` – voisinage hexagonal à 6 directions, sans case centrale
-- `Cross` – plateau de 7x7 sans les trois cases de chaque coin ni la case centrale
+- `Cross` – plateau de 7 × 7 sans les trois cases de chaque coin ni la case centrale
 - `Triangle` – triangle isocèle de côté 8 à cases hexagonales, comme les plateaux triangulaires de WYPS
 
 Les quatre formes ont exactement 36 cases actives.

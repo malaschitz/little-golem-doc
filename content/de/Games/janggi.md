@@ -10,7 +10,7 @@ Wer den gegnerischen General mattsetzt, gewinnt. Endet die Partie durch Passen, 
 
 ![Startaufstellung. Han steht in Rot oben, Cho in Blau unten. Jeder General steht im eigenen Palast.](/games/janggi/opening.png)
 
-Gespielt wird auf den Schnittpunkten von neun Linien und zehn Reihen. **Han** (Rot) wählt zuerst die Aufstellung, dann **Cho** (Blau). Cho zieht zuerst. Auf jedem Flügel darf man Pferd und Elefant vertauschen. So stehen jedem Spieler vier Aufstellungen zur Wahl. Wählen Sie unter dem Brett **Startaufstellung wählen** und bestätigen Sie mit **Senden**.
+Gespielt wird auf den Schnittpunkten von neun Linien und zehn Reihen. **Han** (Rot) wählt zuerst die Aufstellung, dann **Cho** (Blau). Cho zieht zuerst. Auf jedem Flügel darf man Pferd und Elefant vertauschen. So stehen jedem Spieler vier Aufstellungen zur Wahl. Wählen Sie unter dem Brett **Startaufstellung wählen** und bestätigen Sie mit **Zug absenden**.
 
 ## Zugweise der Figuren
 
@@ -28,7 +28,7 @@ Wer auf eine gegnerische Figur zieht, schlägt sie. Ein Schach muss abgewehrt we
 
 ## Passen, gegenüberstehende Generäle und Wertung
 
-Sie dürfen passen, wenn Ihr General nicht im Schach steht. Nach zwei aufeinanderfolgenden Pässen entscheiden die Punkte. Stehen sich die Generäle nach einem Zug auf freier Linie gegenüber, muss der Gegner die Sichtlinie unterbrechen oder durch Passen **Bikjang** annehmen. Bei Annahme entscheiden die Punkte, selbst bei gleichzeitigem Schach.
+Wenn Ihr General nicht im Schach steht, dürfen Sie **Pass** wählen. Nach zweimaligem Passen in Folge entscheiden die Punkte. Stehen sich die Generäle nach einem Zug auf freier Linie gegenüber, muss der Gegner die Sichtlinie unterbrechen oder durch Passen **Bikjang** annehmen. Bei Annahme entscheiden die Punkte, selbst bei gleichzeitigem Schach.
 
 Es zählt der Gesamtwert der **verbliebenen Figuren**. Cho beginnt mit **72** Punkten, Han mit **73,5** einschließlich eines festen Zuschlags von 1,5 Punkten für den Nachzug. Verliert Han zu Beginn einen Soldaten, steht es **72–71,5**. Die höhere Punktzahl gewinnt. **Matt gewinnt unabhängig vom Punktestand.**
 

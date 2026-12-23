@@ -13,7 +13,7 @@ Little Golem applique l’ouverture et les règles de **GIPF Tournament**.
 
 Le plateau compte 37 points de jeu et 24 points d’entrée au bord. Chacun a 18 pions simples. Deux pions empilés forment un **pion GIPF**. Il coûte deux pions de réserve mais occupe un seul point et compte une seule fois dans un alignement.
 
-Le plateau est vide et les blancs commencent. Chacun doit introduire un pion GIPF à son premier tour. Ensuite, il peut continuer avec des pions GIPF ou passer aux simples. **Dès votre premier pion simple, vous ne pouvez plus introduire de pion GIPF.** Chacun choisit indépendamment quand changer.
+Le plateau est vide et les Blancs commencent. Chacun doit introduire un pion GIPF à son premier tour. Ensuite, il peut continuer avec des pions GIPF ou passer aux simples. **Dès votre premier pion simple, vous ne pouvez plus introduire de pion GIPF.** Chacun choisit indépendamment quand changer.
 
 C’est l’ouverture de tournoi. Consultez les [règles officielles complètes](https://www.gipf.com/gipf/rules/complete_rules.html).
 
@@ -32,7 +32,7 @@ Quatre pions consécutifs ou plus de même couleur forment un alignement. Traite
 * Le **propriétaire de l’alignement** décide, même si l’adversaire a créé l’alignement.
 * En présence des deux couleurs, traitez d’abord les alignements du joueur qui a introduit le pion. Réévaluez après chaque alignement. Retirer un alignement qui en croise un autre peut le détruire. Laisser un pion GIPF au croisement peut le préserver.
 
-Un alignement composé uniquement de pions GIPF est facultatif. Laissez-le intact ou retirez un ou plusieurs pions GIPF. S’il subsiste, son propriétaire pourra récupérer des pions avant une insertion ultérieure. Reprendre un double ne met pas fin au droit d’introduire des doubles. Seule l’insertion d’un simple y met fin.
+Le retrait d’un alignement composé uniquement de pions GIPF est facultatif. Laissez-le intact ou retirez un ou plusieurs pions GIPF. S’il subsiste, son propriétaire pourra récupérer des pions avant une insertion ultérieure. Reprendre un double ne met pas fin au droit d’introduire des doubles. Seule l’insertion d’un simple y met fin.
 
 La [FAQ officielle](https://www.gipf.com/gipf/faq/faq.html), notamment les questions 1, 3, 4, 8 et 9, précise qui décide et dans quel ordre.
 
@@ -40,7 +40,7 @@ La [FAQ officielle](https://www.gipf.com/gipf/faq/faq.html), notamment les quest
 
 Vous perdez si votre dernier pion GIPF est retiré ou si vous ne pouvez pas effectuer l’insertion obligatoire. Avant l’insertion, récupérer des pions d’un alignement GIPF facultatif peut regarnir votre réserve vide. Si un retrait enlève les derniers pions GIPF des deux joueurs, **le joueur qui effectue le retrait gagne** (FAQ officielle 10).
 
-Les limites de 50 et 10 coups du jeu du moulin ne s’appliquent pas. Trois répétitions ne donnent pas automatiquement une partie nulle. La FAQ officielle 7 décrit une reprise sous arbitrage avec couleurs échangées et temps restants. **Little Golem n’automatise pas encore cette procédure.** Une position répétée ne constitue donc pas une partie nulle terminée.
+Les limites de 50 et 10 coups du jeu du moulin ne s’appliquent pas. Trois répétitions ne donnent pas automatiquement une partie nulle. La FAQ officielle 7 décrit une reprise sous arbitrage avec couleurs échangées et temps restants. **Little Golem n’automatise pas encore cette procédure.** La répétition d’une position ne met donc pas fin à la partie.
 
 ## Jouer dans l’application Little Golem
 

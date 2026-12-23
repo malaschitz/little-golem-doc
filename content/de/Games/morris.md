@@ -25,7 +25,7 @@ Bilden Sie **Mühlen** aus drei eigenen Steinen auf einer markierten geraden Dre
 
 Schließen Sie beim Setzen oder Ziehen eine Mühle, entfernen Sie genau **einen** gegnerischen Stein, auch bei einer Doppelmühle. Wählen Sie nach Möglichkeit einen Stein außerhalb gegnerischer Mühlen. Nur wenn alle in Mühlen stehen, dürfen Sie frei wählen. Geschlagene Steine kehren nie in die Reserve zurück.
 
-Das Setzen oder Ziehen samt vorgeschriebenem Schlag bildet **einen vollständigen Zug**. Wählen Sie vor dem Senden den zu entfernenden Stein und bestätigen Sie mit „Senden“. „Abbrechen“ verwirft den Entwurf.
+Das Setzen oder Ziehen samt vorgeschriebenem Schlag bildet **einen vollständigen Zug**. Wählen Sie vor dem Senden den zu entfernenden Stein und bestätigen Sie mit „Zug absenden“. „Abbrechen“ verwirft den Entwurf.
 
 ## 9 – Klassische Mühle
 
@@ -41,7 +41,7 @@ Sobald **Ihre eigene Reserve leer ist** und Sie genau drei Steine auf dem Brett 
 
 ## 12 — Morabaraba
 
-Dunkel beginnt. Jeder hat zwölf Kühe. Setzen, Ziehen, Springen und Schlagen funktionieren wie bei neun Steinen, ergänzt um die eingezeichneten diagonalen Verbindungen und Mühlen.
+Dunkel beginnt. Jeder Spieler hat zwölf Steine, die sogenannten Kühe. Setzen, Ziehen, Springen und Schlagen funktionieren wie bei neun Steinen, ergänzt um die eingezeichneten diagonalen Verbindungen und Mühlen.
 
 Ziehen Sie eine Kuh aus einer Mühle in eine andere, dürfen Sie diesen Zug im nächsten eigenen Zug nicht sofort umkehren, um wieder eine Mühle zu schließen. Auf Little Golem gilt dies auch beim Springen. Andere zulässige Aktionen bleiben möglich.
 
@@ -49,7 +49,7 @@ Ziehen Sie etwa F4–G4 aus der Mühle F6–F4–F2 in die Mühle G7–G4–G1, 
 
 ## Koordinaten und Bedienung
 
-Das Brett hat Linien **a–g** und Reihen **1–7**, in normaler Ausrichtung liegt a1 links unten. Die Beschriftung dreht sich mit. Klicken Sie Stein und Ziel an oder ziehen Sie den Stein dorthin. Bestätigen Sie mit **Senden**. Wählen Sie bei einer Mühle zuvor den zu schlagenden Stein.
+Das Brett hat Linien **a–g** und Reihen **1–7**, in normaler Ausrichtung liegt a1 links unten. Die Beschriftung dreht sich mit. Klicken Sie Stein und Ziel an oder ziehen Sie den Stein dorthin. Bestätigen Sie mit **Zug absenden**. Wählen Sie bei einer Mühle zuvor den zu schlagenden Stein.
 
 Im Verlauf steht **F2** für Setzen, **G4-F4** für Ziehen und **F4-G4 xB4** zusätzlich für den Schlag auf B4. Ältere Züge verwenden dieselbe Schreibweise.
 
@@ -58,8 +58,8 @@ Im Verlauf steht **F2** für Setzen, **G4-F4** für Ziehen und **F4-G4 xB4** zus
 Diese Regeln gelten für alle drei Varianten.
 
 * **50 Einzelzüge ohne Setzen oder Schlagen.** Jeder vollständige Zug zählt einmal. Ziehen beide je einmal, zählt das als zwei Züge. Setzen oder Schlagen setzt den Zähler auf null. Bei Lasker-Mühle zählen auch Züge mit noch vorhandenen Reservesteinen.
-* **Dreimal dieselbe Stellung.** Verglichen werden die Anfangsstellung und Stellungen nach vollständigen Zügen. Belegung, Spieler am Zug, Reserven und Zugbeschränkungen müssen übereinstimmen, bei Morabaraba auch das Rückkehrverbot. Der Remiszähler gehört nicht zur Stellung. Drehungen und Spiegelungen zählen nicht als gleich. Die drei Vorkommen müssen nicht unmittelbar aufeinanderfolgen.
+* **Dreimal dieselbe Stellung.** Verglichen werden die Anfangsstellung und Stellungen nach vollständigen Zügen. Belegung, Spieler am Zug, Reserven und Zugbeschränkungen müssen übereinstimmen, bei Morabaraba auch das Verbot des sofortigen Rückzugs. Der Remiszähler gehört nicht zur Stellung. Drehungen und Spiegelungen zählen nicht als gleich. Die drei Vorkommen müssen nicht unmittelbar aufeinanderfolgen.
 
-Für Morabaraba gilt eine kürzere Endspielgrenze. Sind beide Reserven leer und hat ein Spieler genau drei Kühe, führen **10 weitere Einzelzüge ohne Schlag** zum Remis. Beim Eintritt ins Endspiel steht der Zähler auf null. Der nächste stille Zug zählt als eins. Ein Schlag setzt ihn bei fortgesetztem Spiel zurück. Frühere Züge zählen nicht. Für die Varianten 9 und 10 gilt diese Zehnzugregel nicht.
+Für Morabaraba gilt eine kürzere Endspielgrenze. Sind beide Reserven leer und hat ein Spieler genau drei Kühe, führen **10 weitere Einzelzüge ohne Schlag** zum Remis. Beim Eintritt ins Endspiel steht der Zähler auf null. Der nächste Zug ohne Schlag erhöht den Zähler auf eins. Ein Schlag setzt ihn bei fortgesetztem Spiel zurück. Frühere Züge zählen nicht. Für die Varianten 9 und 10 gilt diese Zehnzugregel nicht.
 
 Prüfen Sie das Ergebnis erst nach dem ganzen Zug einschließlich Schlag. **Ein Sieg hat Vorrang vor einem Remis.** Ein Schlag beim Erreichen der Grenze setzt den Zähler zurück. Das Remis muss nicht beantragt werden.

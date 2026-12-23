@@ -29,7 +29,7 @@ Jeder zieht Steine aus dem Beutel (fünf bei Größe 8). Schwarz darf die Ablage
 
 ### Spielablauf
 
-Bilden Sie Wörter aus den Buchstaben Ihrer Ablage und denen auf dem Brett. Verwenden Sie gegnerische Buchstaben, drehen Sie einen davon auf Ihre Seite. Statt eines Wortes dürfen Sie auch einen einzelnen Buchstaben legen. In jedem Zug muss mindestens ein Buchstabe von Ihrer Ablage kommen. Ziehen Sie anschließend je nach Brettgröße bis zu sieben Buchstaben nach, solange der Beutel nicht leer ist. Weiß beginnt. Bei einem Wort in gerader Linie drehen Sie alle verwendeten gegnerischen Steine auf Ihre Seite.
+Bilden Sie Wörter aus den Buchstaben Ihrer Ablage und denen auf dem Brett. Verläuft das Wort nicht geradlinig, dürfen Sie einen der verwendeten gegnerischen Buchstaben auf Ihre Seite drehen. Statt eines Wortes dürfen Sie auch einen einzelnen Buchstaben legen. In jedem Zug muss mindestens ein Buchstabe von Ihrer Ablage kommen. Füllen Sie anschließend die Ablagen aus dem Beutel auf, solange noch Buchstaben darin sind. Bei Seitenlängen von 5, 8, 11 und 14 passen jeweils 3, 5, 7 und 9 Steine auf eine Ablage. Weiß beginnt. Bei einem Wort in gerader Linie drehen Sie alle verwendeten gegnerischen Steine auf Ihre Seite.
 
 ![Spielbrett](/games/wyps02.png)
 
@@ -85,7 +85,10 @@ Die Partie endet, sobald eine Gruppe alle drei Seiten verbindet und der Gegner d
 
 Englisch, Russisch und Slowakisch sind mit Seitenlängen 5, 8, 11 und 14 verfügbar, Niederländisch, Französisch, Deutsch, Griechisch, Italienisch, Japanisch, Polnisch und Spanisch mit Seitenlängen 8 und 14.
 
-**Zahlen** verwendet Seitenlänge 10 und sechs Steine pro Ablage, **Zahlen klein** Seitenlänge 7 und sieben Steine. Spielen Sie gleiche oder unmittelbar aufsteigende Ziffern, etwa 333 oder 456. Ein Joker ersetzt eine Ziffer.
+In beiden Zahlenvarianten legen Sie gleiche oder unmittelbar aufsteigende Ziffern, etwa 333 oder 456. Auch eine einzelne Ziffer ist erlaubt.
+
+- **Zahlen** hat Seitenlänge 10, 55 Felder und sechs Steine pro Ablage. In der Mitte liegt ein schwarzer Joker, der für eine beliebige Ziffer stehen kann. Für jede Ziffer von 1 bis 9 gibt es sechs Steine.
+- **Zahlen klein** hat Seitenlänge 7, 28 Felder und sieben Steine pro Ablage. Das Brett ist anfangs leer. Es gibt keinen Joker. Für jede Ziffer von 1 bis 6 gibt es sechs Steine. Ist das Brett voll, bleiben acht der 36 Steine übrig.
 
 ### Brettgrößen und Buchstabenverteilung
 

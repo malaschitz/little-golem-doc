@@ -10,11 +10,11 @@ lastmod: 2026-10-30
 
 ![Tumbleweed en la aplicación Little Golem](/games/tumbleweed-app.png)
 
-Una pila «ve» una casilla si ninguna otra pila interrumpe la línea recta entre ambas. Por turnos, coloque una pila en una casilla visible desde al menos una pila propia. Su altura equivale al número de pilas propias que ven la casilla. Una pila más alta puede sustituir a otra para capturar una pila rival o reforzar una propia.
+Una pila «ve» una casilla si ninguna otra pila interrumpe la línea recta entre ambas. Por turnos, coloca una pila en una casilla visible desde al menos una pila propia. Su altura equivale al número de pilas propias que ven la casilla. Una pila más alta puede sustituir a otra para capturar una pila rival o reforzar una propia.
 
-El anfitrión prepara el tablero y el invitado elige bando. En Little Golem hay una pila neutra de altura 2 en el centro. El primer jugador coloca una pila negra y otra blanca en dos casillas libres. El segundo acepta los colores o los intercambia con `swap`.
+El anfitrión prepara el tablero y el invitado elige bando. En Little Golem hay una pila neutral de altura 2 en el centro. El primer jugador coloca una pila negra y otra blanca en dos casillas libres. El segundo acepta los colores o los intercambia con `swap`.
 
-Luego se coloca o sustituye una pila por turno. Para calcular la altura, cuente las pilas propias visibles en las seis direcciones. El cero no está permitido. Si la casilla está ocupada, la nueva pila debe ser más alta.
+Luego se coloca o sustituye una pila por turno. Para calcular la altura, cuenta las pilas propias visibles en las seis direcciones. El cero no está permitido. Si la casilla está ocupada, la nueva pila debe ser más alta.
 
 Tras dos pases seguidos termina la partida. Little Golem suma las casillas ocupadas y las vacías controladas. Controla una casilla vacía quien tiene más pilas visibles desde ella. Gana el mayor total. Si son iguales, hay empate.
 

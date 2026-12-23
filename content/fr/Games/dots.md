@@ -2,23 +2,23 @@
 title: La Pipopipette
 date: 2021-07-26
 weight: 80
-description: Inventé en 1889 par le mathématicien français François Edouard Anatole Lucas
+description: Jeu inventé en 1889 par le mathématicien français François Édouard Anatole Lucas
 lastmod: 2026-11-03
 ---
 
 ## Règles
 
-À tour de rôle, reliez deux points voisins par un trait horizontal ou vertical. Si vous fermez une case, marquez-la comme vôtre et tracez obligatoirement un autre trait. En fin de partie, on peut ainsi gagner de longues chaînes de cases. Quand toutes les cases sont attribuées, le joueur qui en a le plus gagne.
+À tour de rôle, reliez deux points voisins par un trait horizontal ou vertical. Si vous fermez un ou deux carrés, vous marquez un point par carré et devez rejouer s’il reste un côté libre. En fin de partie, on peut ainsi gagner de longues chaînes de cases. Quand toutes les cases sont attribuées, le joueur qui en a le plus gagne.
 
 ![](/games/dots01.png)
 
 ## Variantes
 
-Little Golem propose des grilles de 4x4, 5x5, 6x6 et 7x7 cases.
+Little Golem propose des grilles de 4 × 4, 5 × 5, 6 × 6 et 7 × 7 cases.
 
 ## Liens
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Dots_and_Boxes)
+- [Wikipédia](https://en.wikipedia.org/wiki/Dots_and_Boxes)
 - [The Dots and Boxes Game: Sophisticated Child's Play](https://www.amazon.com/Dots-Boxes-Game-Sophisticated-Childs/dp/1138427594) – livre d’Elwyn R. Berlekamp
 
 ## Ressources stratégiques

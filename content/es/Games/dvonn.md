@@ -21,9 +21,9 @@ Hay dos fases.
 
 ### Colocación
 
-Se colocan primero las tres fichas DVONN rojas y luego las propias hasta llenar el tablero. En Little Golem las blancas ponen la primera roja y las negras la primera normal. La última casilla libre se asigna automáticamente a las blancas.
+Se colocan primero las tres fichas DVONN rojas y luego las propias hasta llenar el tablero. En Little Golem las blancas ponen la primera roja y las negras, la primera normal. La última casilla libre se asigna automáticamente a las blancas.
 
-Con la **posición aleatoria**, el servidor coloca las 49 fichas y las blancas empiezan la fase de movimiento. Por defecto la colocación es manual.
+Con la **posición aleatoria**, el servidor coloca las 49 fichas y las blancas empiezan la fase de movimiento. Por defecto, la colocación es manual.
 
 ## Movimiento
 

@@ -1,16 +1,16 @@
 ---
-title: Shogi 5×6+
+title: Shogi 5 × 6+
 weight: 41
 description: Plateau de 5 × 6 cases. La zone de promotion comprend les deux dernières rangées.
 ---
 
 Chaque joueur commence avec un roi, deux généraux d’or, deux généraux d’argent et trois pions sur le plateau, ainsi qu’une lance et un cavalier en main.
 
-Sente joue en premier. À chaque tour, déplacez une pièce ou parachutez sur une case libre une pièce que vous avez en main. Le mat donne la victoire. Votre roi ne doit pas être en échec après votre coup. Sur Little Golem, la partie est nulle à la quatrième occurrence de la même position. Une pièce promue que vous capturez retrouve sa forme initiale dans votre main.
+Sente joue en premier. À chaque tour, déplacez une pièce ou parachutez sur une case libre une pièce de votre réserve. Le mat donne la victoire. Votre roi ne doit pas être en échec après votre coup. Sur Little Golem, la partie est nulle à la quatrième occurrence de la même position. Une pièce promue que vous capturez rejoint votre réserve sous sa forme initiale.
 
 ## Parachutage et promotion
 
-Vous ne pouvez pas parachuter de pion sur la dernière rangée ni dans une colonne contenant déjà un de vos pions non promus. Il est également interdit de donner mat immédiatement en parachutant un pion. Vous ne pouvez pas parachuter de lance sur la dernière rangée ni de cavalier sur les deux dernières. Une pièce peut être promue si son déplacement commence ou finit dans la zone de promotion (les deux dernières rangées). Une pièce parachutée n’est jamais promue.
+Vous ne pouvez pas parachuter de pion sur la dernière rangée ni dans une colonne contenant déjà un de vos pions non promus. Vous ne pouvez pas non plus faire mat en parachutant un pion. Vous ne pouvez pas parachuter de lance sur la dernière rangée ni de cavalier sur les deux dernières. Une pièce peut être promue si son déplacement commence ou finit dans la zone de promotion (les deux dernières rangées). Une pièce parachutée ne peut pas être promue lors du parachutage.
 
 ## Guide des pièces
 
@@ -69,7 +69,7 @@ Promotion en **Cavalier promu**. La promotion est obligatoire sur les deux derni
 {{< shogi-move "gold" "Général d’argent promu · 全 (+S)" >}}
 Une case en avant (tout droit ou en diagonale), sur le côté ou tout droit en arrière.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**général d’argent**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**général d’argent**).
 {{< /shogi-move >}}
 
 ### Tokin · と (+P)
@@ -77,7 +77,7 @@ Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**g
 {{< shogi-move "gold" "Tokin · と (+P)" >}}
 Une case en avant (tout droit ou en diagonale), sur le côté ou tout droit en arrière.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**pion**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**pion**).
 {{< /shogi-move >}}
 
 ### Lance promue · 杏 (+L)
@@ -85,7 +85,7 @@ Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**p
 {{< shogi-move "gold" "Lance promue · 杏 (+L)" >}}
 Une case en avant (tout droit ou en diagonale), sur le côté ou tout droit en arrière.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**lance**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**lance**).
 {{< /shogi-move >}}
 
 ### Cavalier promu · 圭 (+N)
@@ -93,5 +93,5 @@ Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**l
 {{< shogi-move "gold" "Cavalier promu · 圭 (+N)" >}}
 Une case en avant (tout droit ou en diagonale), sur le côté ou tout droit en arrière.
 
-Après la capture, la pièce rejoint la main adverse sous sa forme initiale (**cavalier**).
+Une fois capturée, la pièce rejoint la réserve adverse sous sa forme initiale (**cavalier**).
 {{< /shogi-move >}}

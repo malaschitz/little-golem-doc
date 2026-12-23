@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 ## Règles
 
-Blanc commence, puis les joueurs alternent. Chaque tour comporte deux actions. Déplacez d’abord une de vos amazones d’une ou plusieurs cases libres en ligne droite, horizontalement, verticalement ou en diagonale, comme une dame aux échecs. Elle ne peut ni franchir ni occuper une case contenant une flèche ou une amazone de l’un ou l’autre camp. Depuis sa case d’arrivée, tirez ensuite une flèche vers une autre case selon les mêmes règles de déplacement. Elle peut même revenir sur la case de départ ou la dépasser en suivant le trajet inverse. Elle ne peut ni franchir ni atteindre une amazone ou une autre flèche. La case touchée est marquée et reste inutilisable. Le dernier joueur à pouvoir jouer gagne. Il n’y a pas de partie nulle.
+Les Blancs commencent, puis les joueurs alternent. Chaque tour comporte deux actions. Déplacez d’abord une de vos amazones d’une ou plusieurs cases libres en ligne droite, horizontalement, verticalement ou en diagonale, comme une dame aux échecs. Elle ne peut ni franchir ni occuper une case contenant une flèche ou une amazone de l’un ou l’autre camp. Depuis sa case d’arrivée, tirez ensuite une flèche vers une autre case selon les mêmes règles de déplacement. Elle peut même revenir sur la case de départ ou la dépasser en suivant le trajet inverse. Elle ne peut ni franchir ni atteindre une amazone ou une autre flèche. La case touchée est marquée et reste inutilisable. Le dernier à jouer gagne. Il n’y a pas de partie nulle.
 
 ![](/games/amzn01.png)
 

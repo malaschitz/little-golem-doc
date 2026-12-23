@@ -9,15 +9,16 @@ lastmod: 2026-10-30
 ## Bref historique
 
 La première version date de 2002. Sur le serveur Little Golem, le jeu a connu plusieurs règles. Plus de 800 joueurs ont essayé plus de 20 variantes avant la publication des règles définitives.
+
 ## Règles
 
 WYPS est un jeu de lettres abstrait pour deux.
 
-### Composantes
+### Matériel
 
 Le **plateau** triangulaire est composé de cases hexagonales. Les règles sont les mêmes pour toutes les tailles.
 
-> Les blancs ouvrent avec **HIP**.
+> Les Blancs ouvrent avec **HIP**.
 
 ![plateau](/games/wyps01.png)
 
@@ -25,21 +26,21 @@ Chaque tuile porte exactement une lettre et possède deux faces distinctes, une 
 
 ### Échange des côtés
 
-Chacun pioche des tuiles dans le sac (cinq pour la taille 8). Les noirs peuvent intervertir les deux chevalets. L’échange porte toujours sur toutes les lettres.
+Chacun pioche des tuiles dans le sac (cinq pour la taille 8). Les Noirs peuvent intervertir les deux chevalets. L’échange porte toujours sur toutes les lettres.
 
 ### Déroulement de la partie
 
-Formez des mots avec les lettres du chevalet et celles du plateau. Si vous utilisez des lettres adverses, retournez une de ces tuiles de votre côté. Vous pouvez aussi poser une seule lettre au lieu de former un mot. Chaque tour exige au moins une lettre du chevalet. Piochez ensuite jusqu’à sept lettres de remplacement selon la taille du plateau, tant qu’il en reste dans le sac. Les blancs commencent. Si le mot forme une ligne droite, retournez toutes les tuiles adverses utilisées.
+Formez des mots avec les lettres du chevalet et celles du plateau. Si vous utilisez des lettres adverses, retournez une de ces tuiles de votre côté. Vous pouvez aussi poser une seule lettre au lieu de former un mot. Chaque tour exige au moins une lettre du chevalet. Après chaque pose, complétez les chevalets tant que le sac le permet. Pour les plateaux de 5, 8, 11 et 14 cases de côté, chaque chevalet contient respectivement 3, 5, 7 et 9 lettres. Les Blancs commencent. Si le mot forme une ligne droite, retournez toutes les tuiles adverses utilisées.
 
 ![plateau](/games/wyps02.png)
 
 C’est ensuite au joueur suivant.
 
-> Les noirs jouent **CHINA** et retournent une tuile.
+> Les Noirs jouent **CHINA** et retournent une tuile.
 
 ![plateau](/games/wyps03.png)
 
-> Les blancs jouent **ARCH** en ligne droite et retournent toutes les tuiles adverses utilisées.
+> Les Blancs jouent **ARCH** en ligne droite et retournent toutes les tuiles adverses utilisées.
 
 ![plateau](/games/wyps04.png)
 
@@ -49,17 +50,17 @@ C’est ensuite au joueur suivant.
 
 Le but est de former un groupe de tuiles relié aux trois côtés du plateau.
 
-> Les blancs jouent **DOES** et relient les trois côtés.
-> Ce coup s’appelle un **atari** (attaque). Les noirs **doivent** rompre cette connexion.
+> Les Blancs jouent **DOES** et relient les trois côtés.
+> Ce coup s’appelle un **atari** (attaque). Les Noirs **doivent** rompre cette connexion.
 
 ![plateau](/games/wyps06.png)
 
-> Avec **SEARCH**, les noirs brisent l’atari des blancs et créent le leur.
+> Avec **SEARCH**, les Noirs brisent l’atari des Blancs et créent le leur.
 
 ![plateau](/games/wyps07.png)
 
-> Les blancs jouent **CHILD** avec deux lettres du chevalet et deux tuiles adverses.
-> Les blancs peuvent retourner **C** ou **H** de leur côté et choisissent **H**.
+> Les Blancs jouent **CHILD** avec deux lettres du chevalet et deux tuiles adverses.
+> Les Blancs peuvent retourner **C** ou **H** de leur côté et choisissent **H**.
 
 ![plateau](/games/wyps08.png)
 
@@ -77,7 +78,7 @@ Le but est de former un groupe de tuiles relié aux trois côtés du plateau.
 
 La partie continue jusqu’à ce qu’un joueur relie les trois côtés avec son groupe sans que l’adversaire puisse rompre la connexion au tour suivant. Chaque coin appartient aux deux côtés adjacents.
 
-> Les blancs jouent **FLED**. Les noirs ne trouvent pas de réponse et abandonnent. Les blancs gagnent.
+> Les Blancs jouent **FLED**. Les Noirs ne trouvent pas de réponse et abandonnent. Les Blancs gagnent.
 
 ![plateau](/games/wyps14.png)
 
@@ -85,7 +86,10 @@ La partie continue jusqu’à ce qu’un joueur relie les trois côtés avec son
 
 L’anglais, le russe et le slovaque sont disponibles pour les côtés de 5, 8, 11 et 14. Le néerlandais, le français, l’allemand, le grec, l’italien, le japonais, le polonais et l’espagnol le sont pour les côtés de 8 et 14.
 
-**Numérique** se joue avec un côté de 10 et six tuiles par chevalet, **Numérique petit** avec un côté de 7 et sept tuiles. Jouez une série de chiffres identiques ou consécutifs croissants, comme 333 ou 456. Un joker remplace un chiffre.
+Dans les deux variantes numériques, jouez une série de chiffres identiques ou consécutifs dans l’ordre croissant, comme 333 ou 456.
+
+- **Variante numérique**. Le plateau mesure dix cases de côté et chaque chevalet contient six tuiles. Le joker central peut représenter un chiffre différent selon le chemin.
+- **Petite variante numérique**. Le plateau mesure sept cases de côté et chaque chevalet contient sept tuiles. Le sac contient 36 tuiles, soit six exemplaires de chaque chiffre de 1 à 6. Il n’y a pas de joker. Huit tuiles restent inutilisées lorsque les 28 cases sont occupées.
 
 ### Tailles du plateau et répartition des lettres
 

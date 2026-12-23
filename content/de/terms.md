@@ -13,7 +13,7 @@ Nutzen Sie nur ein Konto pro Person, sofern der Administrator kein separates Bot
 
 ## Fair Play
 
-Manipulieren Sie weder Wertungszahlen noch Turnierergebnisse oder fremde Konten. Automatisierung ist nur im Rahmen der veröffentlichten [Bot-Regeln](/de/bots/) erlaubt. Zusätzlich gelten die jeweiligen Spielregeln und Turnierbedingungen.
+Manipulieren Sie keine Wertungszahlen, Turnierergebnisse oder fremden Konten. Automatisierung ist nur im Rahmen der veröffentlichten [Bot-Regeln](/de/bots/) erlaubt. Zusätzlich gelten die jeweiligen Spielregeln und Turnierbedingungen.
 
 ## Nachrichten und öffentliche Inhalte
 

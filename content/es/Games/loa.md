@@ -20,7 +20,8 @@ Movimiento
 - No se puede saltar sobre una ficha rival.
 - Se puede saltar sobre fichas propias.
 - Si hay una ficha rival en la casilla de destino, se captura y se retira del juego.
-- Gana quien se quede con una sola ficha, porque ya forma un grupo. Si una captura conecta a la vez todas las fichas de cada bando, según la regla utilizada gana quien movió o la partida termina en **tablas**.
+- Una sola ficha ya forma un grupo. Si una captura conecta a la vez todas las fichas de cada bando, en Little Golem la partida termina en **tablas**.
+- En las partidas originales de Little Golem no se permite pasar. En la variante con pase obligatorio debes pasar cuando no tengas ninguna jugada legal. Dos pases por sí solos no ponen fin a la partida.
 
 ### Posición inicial
 
@@ -36,7 +37,7 @@ Little Golem ofrece las siguientes variantes de Lines of Action.
 
 ### Variante principal
 
-La variante clásica se juega en un tablero de 8x8.
+La variante clásica se juega en un tablero de 8 × 8.
 
 ![](/games/loa01.png)
 
@@ -54,12 +55,12 @@ Esta variante cambia la posición inicial.
 
 ### Blackhole
 
-Se juega en un tablero de 9x9. Las fichas que llegan al agujero negro del centro desaparecen.
+Se juega en un tablero de 9 × 9. Las fichas que llegan al agujero negro del centro desaparecen.
 
 ![](/games/loa05.png)
 
 
-Al crear una partida estándar de 8×8, también puede elegir 6×6, 12×12 o 18×18 en **Subvariante**.
+Al crear una partida estándar de 8 × 8, también puedes elegir 6 × 6, 12 × 12 o 18 × 18 en **Subvariante**.
 
 ## Enlaces
 - [Wikipedia](https://en.wikipedia.org/wiki/Lines_of_Action)

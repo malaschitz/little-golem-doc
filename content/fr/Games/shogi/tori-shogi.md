@@ -6,7 +6,7 @@ description: "Shogi des oiseaux sur un plateau de 7 × 7 cases."
 
 Chaque joueur commence avec un phénix, une caille gauche et une caille droite, un faucon, deux grues, deux faisans et huit hirondelles. Sente commence. Matez le phénix adverse tout en protégeant le vôtre. Sur Little Golem, la quatrième occurrence de la même position entraîne la nulle.
 
-Déplacez un oiseau ou parachutez un oiseau capturé sur une case libre. Les oiseaux capturés retrouvent leur forme initiale en main. Vous ne pouvez pas parachuter une hirondelle sur la dernière rangée ni donner mat en la parachutant. Vous ne pouvez pas avoir trois hirondelles non promues dans une même colonne. La promotion du faucon et de l’hirondelle est obligatoire si le déplacement commence ou finit dans les deux dernières rangées. Un oiseau parachuté dans cette zone n’est pas promu.
+Déplacez un oiseau ou parachutez un oiseau capturé sur une case libre. Les oiseaux capturés retrouvent leur forme initiale en main. Vous ne pouvez pas parachuter une hirondelle sur la dernière rangée ni faire mat en la parachutant. Vous ne pouvez pas avoir trois hirondelles non promues dans une même colonne. La promotion du faucon et de l’hirondelle est obligatoire si le déplacement commence ou finit dans les deux dernières rangées. Un oiseau parachuté dans cette zone n’est pas promu.
 
 ## Guide des pièces
 

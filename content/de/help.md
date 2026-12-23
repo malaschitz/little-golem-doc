@@ -17,11 +17,11 @@ Nutzen Sie die [Web-App](https://www.littlegolem.net/app/) oder installieren Sie
 
 Öffnen Sie in der App die **Spielliste** und wählen Sie ein Spiel und eine Variante. Sie können sich für eine Meisterschaft oder ein Ranglistenturnier anmelden, den Warteraum nutzen oder, falls Ihr Konto dies erlaubt, ein eigenes Turnier erstellen.
 
-Direkte Einladungen an andere Spieler werden nicht mehr unterstützt.
+Für eine direkte Einladung öffnen Sie das Profil des gewünschten Spielers und wählen **Zu einer Partie einladen**. Wählen Sie anschließend ein Spiel und eine Variante und senden Sie die Einladung.
 
 ## Wie viel Zeit habe ich?
 
-Bei Partien über mehrere Tage beginnen Sie gewöhnlich mit 10 Tagen Zeitguthaben. Nach jedem Zug kommen bis zur Obergrenze 36 Stunden hinzu. Solange Urlaubstage übrig sind, kann automatischer Urlaub eine Zeitüberschreitung hinauszögern. Siehe [Bedenkzeit und Urlaub](/de/time/).
+Bei Partien über mehrere Tage beginnen Sie gewöhnlich mit einem Zeitguthaben von 10 Tagen. Nach jedem Zug erhalten Sie 36 Stunden dazu. Ihr Guthaben kann höchstens 10 Tage betragen. Solange Urlaubstage übrig sind, kann automatischer Urlaub eine Zeitüberschreitung hinauszögern. Siehe [Bedenkzeit und Urlaub](/de/time/).
 
 ## Wo sind die Spielregeln?
 
@@ -33,12 +33,12 @@ Für gewertete Partien verwendet Little Golem das Elo-Verfahren. Jedes Spiel und
 
 ## Wie ändere ich mein Profil und prüfe meine Urlaubstage?
 
-Öffnen Sie in der App **Profil**. Dort finden Sie Kontoeinstellungen, Avatar, Sperrliste, Urlaubskontingent und den Verlauf des automatischen Urlaubs im laufenden Jahr.
+Öffnen Sie in der App Ihr **Profil**. Dort finden Sie Kontoeinstellungen, Avatar, Sperrliste, Urlaubskontingent und den Verlauf des automatischen Urlaubs im laufenden Jahr.
 
 ## Wie kontaktiere ich einen anderen Spieler oder den Webmaster?
 
 Unter **Nachrichten** schreiben Sie anderen Spielern privat. Nutzen Sie **Webmaster kontaktieren** für Supportanfragen. Wenn Sie sich nicht anmelden können, öffnen Sie die [Kontaktseite](/de/contact/).
 
-## Was ist aus Einladungen, Blogs, Gruppen und Abstimmungen geworden?
+## Was ist aus Blogs, Gruppen und Abstimmungen geworden?
 
 Diese früheren Funktionen sind in der aktuellen App nicht mehr aktiv. Ihre Daten können noch in Sicherungskopien oder älteren Datenbankeinträgen enthalten sein.

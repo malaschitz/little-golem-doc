@@ -10,11 +10,11 @@ Sente beginnt. Ziehen Sie pro Zug eine Figur oder setzen Sie eine Figur aus der 
 
 ## Einsetzen und Beförderung
 
-Sie dürfen einen Bauern weder auf der letzten Reihe noch auf einer Linie mit einem eigenen unbeförderten Bauern einsetzen. Das Einsetzen eines Bauern darf den Gegner nicht sofort mattsetzen. Auf der letzten Reihe dürfen Sie keine Lanze einsetzen, auf den letzten beiden Reihen keinen Springer. Eine Figur darf befördert werden, wenn ihr Zug in der Beförderungszone (den letzten beiden Reihen) beginnt oder endet. Figuren aus der Hand werden immer unbefördert eingesetzt.
+Sie dürfen einen Bauern weder auf der letzten Reihe noch auf einer Linie mit einem eigenen unbeförderten Bauern einsetzen. Das Einsetzen eines Bauern darf den Gegner nicht sofort mattsetzen. Auf der letzten Reihe dürfen Sie keine Lanze einsetzen, auf den letzten beiden Reihen keinen Springer. Eine Figur darf befördert werden, wenn ihr Zug in der Beförderungszone (den letzten beiden Reihen) beginnt oder endet. Auf der letzten Reihe müssen Bauern und Lanzen befördert werden, auf den letzten beiden Reihen auch Springer. Figuren aus der Hand werden immer unbefördert eingesetzt.
 
 ## Figurenübersicht
 
-In allen Diagrammen ist **oben** die Vorwärtsrichtung. Das dunkle Feld ist das Ausgangsfeld. Ein **Punkt** kennzeichnet ein erreichbares Feld, ein **Pfeil** eine beliebige Entfernung auf freier Linie und eine **Raute** einen Sprung über dazwischenstehende Figuren. Ein Zug auf einer Linie endet spätestens auf dem ersten besetzten Feld. Eine gegnerische Figur auf diesem Feld dürfen Sie schlagen.
+In allen Diagrammen ist **oben** die Vorwärtsrichtung. Das dunkle Feld ist das Ausgangsfeld. Ein **Punkt** kennzeichnet ein erreichbares Feld, ein **Pfeil** einen beliebig weiten Zug auf freier Linie und eine **Raute** einen Sprung über dazwischenstehende Figuren. Ein Zug auf einer Linie endet spätestens auf dem ersten besetzten Feld. Eine gegnerische Figur auf diesem Feld dürfen Sie schlagen.
 
 ### König · 王 (K)
 
@@ -69,7 +69,7 @@ Beförderung → **Beförderter Springer**. Auf den letzten beiden Reihen ist di
 {{< shogi-move "gold" "Beförderter Silbergeneral · 全 (+S)" >}}
 Ein Feld gerade oder diagonal vorwärts, seitwärts oder gerade rückwärts.
 
-Nach dem Schlagen auf der gegnerischen Hand als **Silbergeneral**.
+Wird die Figur geschlagen, erhält der Gegner sie als **Silbergeneral** auf die Hand.
 {{< /shogi-move >}}
 
 ### Tokin · と (+P)
@@ -77,7 +77,7 @@ Nach dem Schlagen auf der gegnerischen Hand als **Silbergeneral**.
 {{< shogi-move "gold" "Tokin · と (+P)" >}}
 Ein Feld gerade oder diagonal vorwärts, seitwärts oder gerade rückwärts.
 
-Nach dem Schlagen auf der gegnerischen Hand als **Bauer**.
+Wird die Figur geschlagen, erhält der Gegner sie als **Bauer** auf die Hand.
 {{< /shogi-move >}}
 
 ### Beförderte Lanze · 杏 (+L)
@@ -85,7 +85,7 @@ Nach dem Schlagen auf der gegnerischen Hand als **Bauer**.
 {{< shogi-move "gold" "Beförderte Lanze · 杏 (+L)" >}}
 Ein Feld gerade oder diagonal vorwärts, seitwärts oder gerade rückwärts.
 
-Nach dem Schlagen auf der gegnerischen Hand als **Lanze**.
+Wird die Figur geschlagen, erhält der Gegner sie als **Lanze** auf die Hand.
 {{< /shogi-move >}}
 
 ### Beförderter Springer · 圭 (+N)
@@ -93,5 +93,5 @@ Nach dem Schlagen auf der gegnerischen Hand als **Lanze**.
 {{< shogi-move "gold" "Beförderter Springer · 圭 (+N)" >}}
 Ein Feld gerade oder diagonal vorwärts, seitwärts oder gerade rückwärts.
 
-Nach dem Schlagen auf der gegnerischen Hand als **Springer**.
+Wird die Figur geschlagen, erhält der Gegner sie als **Springer** auf die Hand.
 {{< /shogi-move >}}

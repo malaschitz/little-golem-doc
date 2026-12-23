@@ -12,13 +12,13 @@ Les 14 dominos restants forment la pioche. Un joueur tiré au sort commence avec
 
 Un double exposé compte pour ses deux moitiés. Le premier double est le *pivot*. Une fois ses deux extrémités occupées, on peut aussi jouer sur ses côtés. Comptez les bouts libres de toutes les branches.
 
-Si vous ne pouvez pas jouer, piochez jusqu’à trouver un domino jouable et posez-le aussitôt. Si la pioche est vide et que vous restez bloqué, passez.
+Si vous ne pouvez pas jouer, piochez jusqu’à trouver un domino jouable et posez-le aussitôt. Si la pioche est vide et que vous restez bloqué, passez votre tour avec **Pass**.
 
 Videz votre main pour marquer les points restants de l’adversaire arrondis au multiple de cinq le plus proche et ouvrir la manche suivante. Si les deux passent, le bonus revient à celui qui a le moins de points en main, à personne en cas d’égalité. Après un blocage, on tire au sort le premier joueur. Le premier à **150 points** gagne aussitôt.
 
 ## Block · quatre joueurs
 
-Les partenaires se font face. Le détenteur du double-six doit le poser en premier. Tous les dominos sont distribués. Passez si vous ne pouvez jouer à aucun bout.
+Les partenaires se font face. Le détenteur du double-six doit le poser en premier. Tous les dominos sont distribués. Si vous ne pouvez jouer à aucune des deux extrémités, passez votre tour avec **Pass**.
 
 ![Block dans l’application Little Golem avec un cinq et un trois aux extrémités libres](/games/domino-block.png)
 
@@ -26,10 +26,10 @@ Les partenaires se font face. Le détenteur du double-six doit le poser en premi
 
 Quand un joueur vide sa main, chaque partenaire gagnant marque le total des points encore en main. Quatre passes de suite terminent une manche bloquée. La paire qui a le moins de points en main gagne. Une égalité vaut zéro.
 
-Dans le salon ou en échelle, vous jouez trois manches, une avec chaque adversaire comme partenaire. Votre total individuel détermine votre place. En tournoi, les manches se jouent en parallèle. Vérifiez votre partenaire à chaque table.
+Dans le salon ou en tournoi à l’échelle, vous jouez trois manches. Vous faites équipe une fois avec chacun des autres joueurs. Votre total individuel détermine votre place. En tournoi, les manches se jouent en parallèle. Vérifiez votre partenaire à chaque table.
 
 ## Poser un domino
 
-Choisissez un domino et touchez un bout en surbrillance ou faites-y glisser le domino. Un placement unique s’affiche automatiquement. Vérifiez l’aperçu. **Envoyer** confirme, **Annuler** reprend le domino en main. Des petits points signalent les coups adverses depuis votre dernier tour.
+Choisissez un domino et touchez un bout en surbrillance ou faites-y glisser le domino. Un placement unique s’affiche automatiquement. Vérifiez l’aperçu. **Envoyer** confirme, **Annuler** reprend le domino en main. De petits points signalent les coups adverses depuis votre dernier tour.
 
 [Jouer aux dominos](https://www.littlegolem.net/web/catalogue/dominoes) · [Guide des dominos de John McLeod sur Pagat](https://www.pagat.com/domino/) · [Règles de All Fives](https://www.pagat.com/domino/cross/all_fives.html) · [Wikipédia](https://en.wikipedia.org/wiki/Dominoes) · [BoardGameGeek](https://boardgamegeek.com/boardgame/2394/dominoes)

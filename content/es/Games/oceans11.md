@@ -9,7 +9,7 @@ lastmod: 2026-10-30
 ## Reglas (de pagat.com)
 
 ### Introducción
-Juego de póquer para dos. En vez de apostar, administre sus 54 cartas para ganar la mayoría de las 11 manos.
+Juego de póquer para dos. En vez de apostar, administra tus 54 cartas para ganar la mayoría de las 11 manos.
 
 ### Barajas
 Cada jugador usa su propia baraja internacional de 54 cartas (52 cartas y 2 comodines). Las cartas siguen el orden habitual del póquer.
@@ -35,7 +35,7 @@ Quien tenga la mano más débil puede descubrir tantas cartas como quiera para i
 Cada jugador forma la mejor mano de póquer de cinco cartas con su fila. Si faltan cartas, se consideran sin valor, rango ni palo, y sin coincidir con ninguna otra.
 
 ### Fin del juego
-Quien gana primero 6 manos gana la partida. Cuando un jugador suma 5 victorias, el rival solo puede ceder si se queda sin cartas. Al agotarse un mazo, el rival gana la mano en curso y puede ganar una más por cada carta que juegue de su mazo restante. Si ambos agotan sus mazos, gana quien tenga más victorias. Si tienen las mismas, hay empate.
+Gana la partida quien se anote primero 6 manos. Cuando un jugador suma 5 victorias, el rival solo puede ceder si se queda sin cartas. Al agotarse un mazo, el rival gana la mano en curso y puede ganar una más por cada carta que juegue de su mazo restante. Si ambos agotan sus mazos, gana quien tenga más victorias. Si tienen las mismas, hay empate.
 
 ## Variantes
 

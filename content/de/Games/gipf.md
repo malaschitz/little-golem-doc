@@ -32,21 +32,21 @@ Mindestens vier aufeinanderfolgende Steine gleicher Farbe bilden eine Reihe. Beh
 * Diese Entscheidungen trifft der **Besitzer der gleichfarbigen Reihe**, auch wenn der Gegner sie erzeugt hat.
 * Bei Reihen beider Farben beginnt der Spieler, der eingeschoben hat. Prüfen Sie die Lage nach jeder Reihe neu. Das Entfernen an einem Schnittpunkt kann eine andere Reihe zerstören, ein dort belassener GIPF-Stein sie erhalten.
 
-Eine reine GIPF-Reihe ist freiwillig. Lassen Sie sie stehen oder nehmen Sie einen oder mehrere GIPF-Steine heraus. Bleibt die Reihe erhalten, kann ihr Besitzer vor einem späteren Einschieben Steine zurücknehmen. Das Zurücknehmen eines Doppelsteins beendet das Recht auf weitere Doppelsteine nicht. Erst ein eingeschobener Einzelstein tut dies.
+Eine Reihe aus lauter GIPF-Steinen müssen Sie nicht auflösen. Lassen Sie sie stehen oder nehmen Sie einen oder mehrere GIPF-Steine heraus. Bleibt die Reihe erhalten, kann ihr Besitzer vor einem späteren Einschieben Steine zurücknehmen. Das Zurücknehmen eines Doppelsteins beendet das Recht auf weitere Doppelsteine nicht. Erst ein eingeschobener Einzelstein tut dies.
 
 Die [offiziellen FAQ](https://www.gipf.com/gipf/faq/faq.html), besonders Fragen 1, 3, 4, 8 und 9, erläutern Zuständigkeit und Reihenfolge.
 
 ## Sieg und Stellungswiederholung
 
-Sie verlieren, wenn Ihr letzter GIPF-Stein entfernt wird oder Sie keinen Stein einschieben können. Bei leerer Reserve können Sie vorher Steine aus einer freiwilligen GIPF-Reihe zurückholen. Verlieren beide zugleich ihren letzten GIPF-Stein, **gewinnt der Spieler, der die Steine entfernt** (offizielle FAQ 10).
+Sie verlieren, wenn Ihr letzter GIPF-Stein entfernt wird oder Sie keinen Stein einschieben können. Bei leerer Reserve können Sie vorher Steine aus einer Reihe aus lauter GIPF-Steinen zurückholen. Verlieren beide zugleich ihren letzten GIPF-Stein, **gewinnt der Spieler, der die Steine entfernt** (offizielle FAQ 10).
 
-Die Mühle-Remisgrenzen von 50 und 10 Zügen gelten hier nicht. Auch drei Wiederholungen führen nicht automatisch zum Remis. Die offizielle FAQ 7 beschreibt einen vom Schiedsrichter angeordneten Neustart mit vertauschten Farben und verbleibender Bedenkzeit. **Little Golem automatisiert diesen Neustart noch nicht.** Eine wiederholte Stellung ist also kein abgeschlossenes Remis.
+Eine dreifache Stellungswiederholung führt nicht automatisch zum Remis. Die offizielle FAQ 7 beschreibt einen vom Schiedsrichter angeordneten Neustart mit vertauschten Farben und verbleibender Bedenkzeit. **Little Golem automatisiert diesen Neustart noch nicht.** Spielen Sie bei einer Stellungswiederholung also weiter.
 
-## Bedienung der Little Golem-App
+## Bedienung der Little-Golem-App
 
-Wählen Sie Randpunkt und Zielfeld oder ziehen Sie vom Rand zum ersten Feld. Ungültige oder abgebrochene Züge ändern nichts. Rechts oben und unten zeigen nummerierte Steine die Reserven. Links oben wechseln Sie zwischen Einzel- und Doppelsteinen, solange beide erlaubt sind. Bestätigen Sie mit **Senden**.
+Wählen Sie Randpunkt und Zielfeld oder ziehen Sie vom Rand zum ersten Feld. Ungültige oder abgebrochene Züge ändern nichts. Rechts oben und unten zeigen nummerierte Steine die Reserven. Links oben wechseln Sie zwischen Einzel- und Doppelsteinen, solange beide erlaubt sind. Bestätigen Sie mit **Zug absenden**.
 
-Blättern Sie bei Bedarf mit dem Pfeil links oben durch die Reihen. Tippen Sie die gewünschten GIPF-Steine an und wählen Sie rechts oben das Häkchen (**Reihe nehmen**). Einzelsteine werden automatisch erfasst. Rechts unten können Sie reine GIPF-Reihen überspringen (**Reihe stehen lassen**) oder vor dem Einschieben **GIPF zurückholen** wählen. Der Zurückpfeil beendet die Auswahl. Hinweise benennen die Symbole. Die Bedienelemente liegen im Brett, damit es seine Größe behält. Bestätigen Sie mit Senden. Daher kann vor dem nächsten Einschieben noch der andere Spieler am Zug sein.
+Blättern Sie bei Bedarf mit dem Pfeil links oben durch die Reihen. Tippen Sie die gewünschten GIPF-Steine an und wählen Sie rechts oben das Häkchen (**Reihe nehmen**). Einzelsteine werden automatisch erfasst. Rechts unten können Sie reine GIPF-Reihen überspringen (**Reihe stehen lassen**) oder vor dem Einschieben **GIPF zurückholen** wählen. Der Zurückpfeil beendet die Auswahl. Hinweise benennen die Symbole. Die Bedienelemente liegen im Brett, damit es seine Größe behält. Bestätigen Sie mit **Zug absenden**. Daher kann vor dem nächsten Einschieben noch der andere Spieler am Zug sein.
 
 ## Externe Regeln und weitere Informationen
 

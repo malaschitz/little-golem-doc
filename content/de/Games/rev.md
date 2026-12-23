@@ -15,7 +15,7 @@ Setzen Sie pro Zug eine eigene Scheibe auf ein freies Feld. Sie müssen mindeste
 
 Drehen Sie alle eingeschlossenen gegnerischen Scheiben auf Ihre Farbe.
 
-Nur wenn kein Zug möglich ist, müssen Sie passen. Können beide nicht ziehen, endet die Partie.
+Können Sie eine Scheibe legen, müssen Sie das tun. Andernfalls wählen Sie **Pass**. Kann keine Seite mehr legen, endet die Partie.
 
 Wer mehr Scheiben auf dem Brett hat, gewinnt. Bei Gleichstand endet die Partie remis.
 
@@ -23,10 +23,10 @@ Wer mehr Scheiben auf dem Brett hat, gewinnt. Bei Gleichstand endet die Partie r
 
 | Variante | Spielbrett |
 | --- | --- |
-| Größe 6x6 | 6x6 |
-| Größe 8x8 | 8x8 |
-| Größe 10x10 | 10x10 |
-| Größe 12x12 | 12x12 |
+| Größe 6×6 | 6×6 |
+| Größe 8×8 | 8×8 |
+| Größe 10×10 | 10×10 |
+| Größe 12×12 | 12×12 |
 
 Für alle vier Größen gibt es auch **Ecke** (je ein gesperrtes Feld pro Ecke) und **Raute** (je drei). Bei der Standardvariante 8×8 können Sie stattdessen ein volles Brett mit 14×14, 16×16, 18×18 oder 20×20 Feldern wählen.
 
@@ -38,7 +38,7 @@ Wählen Sie unter 8×8 **Antireversi**. Sie müssen weiterhin ziehen, wenn mögl
 
 ![HexReversi-Startaufstellung mit hellgrün markierten zulässigen Zügen](/games/hexreversi.png)
 
-Sechs Scheiben umgeben das Loch in der Mitte, zwei weitere liegen außerhalb dieses Rings. Jede Brettseite hat sechs Felder. Sie können in sechs geraden Richtungen einschließen. Das Loch unterbricht Linien, daher können Sie nicht darüber hinweg einschließen. Es gilt die normale Passregel. Mehr Scheiben gewinnen.
+Sechs Scheiben umgeben das Loch in der Mitte, zwei weitere liegen außerhalb dieses Rings. Jede Brettseite hat sechs Felder. Sie können in sechs geraden Richtungen einschließen. Das Loch unterbricht Linien, daher können Sie nicht darüber hinweg einschließen. Es gilt die normale Passregel. Wer am Ende mehr Scheiben hat, gewinnt.
 
 ## Links
 

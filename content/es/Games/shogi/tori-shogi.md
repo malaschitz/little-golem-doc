@@ -4,13 +4,13 @@ weight: 60
 description: "Shogi de aves en un tablero de 7 × 7."
 ---
 
-Cada bando empieza con un fénix, una codorniz izquierda y una derecha, un halcón, dos grullas, dos faisanes y ocho golondrinas. Sente empieza. Dé mate al fénix rival y proteja el suyo. En Little Golem, la cuarta aparición de una posición da lugar a tablas.
+Cada bando empieza con un fénix, una codorniz izquierda y una derecha, un halcón, dos grullas, dos faisanes y ocho golondrinas. Sente empieza. Da mate al fénix rival y protege el tuyo. En Little Golem, la cuarta aparición de una posición da lugar a tablas.
 
-Mueva un ave o coloque un ave capturada en una casilla libre. Las aves capturadas vuelven a su forma original en la mano. No puede colocar una golondrina de la mano en la última fila ni dar mate al colocarla. Tampoco puede tener tres golondrinas propias sin promocionar en una columna. El halcón y la golondrina deben promocionar si empiezan o terminan su movimiento en las dos últimas filas. Las aves colocadas desde la mano en esa zona no promocionan.
+Mueve un ave o coloca un ave capturada en una casilla libre. Las aves capturadas vuelven a su forma original en la mano. No puedes colocar una golondrina de la mano en la última fila ni dar mate al colocarla. Tampoco puedes tener tres golondrinas propias sin promocionar en una columna. El halcón y la golondrina deben promocionar si empiezan o terminan su movimiento en las dos últimas filas. Las aves colocadas desde la mano en esa zona no promocionan.
 
 ## Guía de piezas
 
-En todos los diagramas se avanza hacia **arriba**. La casilla oscura es la casilla de partida. Un **punto** indica una casilla accesible, una **flecha** un movimiento sin límite de distancia por una línea libre y un **rombo** un salto por encima de las piezas intermedias. El desplazamiento en línea no puede pasar de la primera casilla ocupada. Si hay una pieza rival en esa casilla, puede capturarla.
+En todos los diagramas se avanza hacia **arriba**. La casilla oscura es la casilla de partida. Un **punto** indica una casilla accesible, una **flecha**, un movimiento sin límite de distancia por una línea libre y un **rombo**, un salto por encima de las piezas intermedias. El desplazamiento en línea no puede pasar de la primera casilla ocupada. Si hay una pieza rival en esa casilla, puedes capturarla.
 
 ### Fénix · 鵬
 

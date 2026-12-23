@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 ## Regeln
 
-Ursprünglich wurde Breakthrough auf 7×7 Feldern mit 14 Steinen je Spieler gespielt. Seit dem Sieg bei der von Abstract Games Magazine und der Strategy Gaming Society unterstützten 8×8 Game Design Competition im Jahr 2001 gilt die Version mit 8×8 Feldern und 16 Steinen pro Spieler als Standard. Fortgeschrittene können auf 10×10 Feldern mit je 30 Steinen spielen. Im Standardspiel besetzen die Spieler die beiden Reihen vor sich vollständig (siehe Abbildung). Sie ziehen abwechselnd je einen eigenen Stein. Wer zuerst den gegenüberliegenden Rand erreicht, gewinnt.
+Ursprünglich wurde Breakthrough auf 7×7 Feldern mit 14 Steinen je Spieler gespielt. Seit dem Sieg bei der von Abstract Games Magazine und der Strategy Gaming Society unterstützten 8×8 Game Design Competition im Jahr 2001 gilt die Version mit 8×8 Feldern und 16 Steinen pro Spieler als Standard. Fortgeschrittene können auf 10×10 Feldern mit je 30 Steinen spielen. Im Standardspiel besetzen die Spieler die beiden Reihen vor sich vollständig (siehe Abbildung). Sie ziehen abwechselnd je einen eigenen Stein. Sie gewinnen, sobald einer Ihrer Steine den gegenüberliegenden Rand erreicht oder Sie den letzten gegnerischen Stein schlagen.
 
 ![](/games/brkthr01.png)
 

@@ -26,7 +26,7 @@ Se juega en un tablero triangular con fichas especiales. Cada ficha tiene una ca
 
 ![](/games/qyps02.png)
 
-Puede usar fichas del tablero y elegir una ficha rival utilizada para darle la vuelta a su lado. Si todas las fichas usadas están en línea recta, todas las fichas rivales de esa línea pasan a su lado.
+Puedes incluir fichas del tablero y dar la vuelta a una de las fichas rivales utilizadas para que muestre tu color. Si todas las fichas usadas están en línea recta, todas las fichas rivales de esa línea pasan a tu color.
 
 ![](/games/qyps03.png)
 

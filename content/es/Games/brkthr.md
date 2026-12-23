@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 ## Reglas
 
-Breakthrough se jugaba originalmente en un tablero de 7×7 con 14 fichas por jugador. Desde que ganó en 2001 el concurso de diseño de juegos 8×8 patrocinado por Abstract Games Magazine y la Strategy Gaming Society, se considera estándar la versión de 8×8 con 16 fichas por jugador. Para jugadores avanzados existe una versión más compleja de 10×10 con 30 fichas por jugador. En la partida estándar cada jugador ocupa sus dos primeras filas (véase la imagen). Por turnos, cada uno mueve una ficha propia. Gana quien llegue antes al borde opuesto.
+Breakthrough se jugaba originalmente en un tablero de 7 × 7 con 14 fichas por jugador. Desde que ganó en 2001 el concurso de diseño de juegos 8 × 8 patrocinado por Abstract Games Magazine y la Strategy Gaming Society, se considera estándar la versión de 8 × 8 con 16 fichas por jugador. Para jugadores avanzados existe una versión más compleja de 10 × 10 con 30 fichas por jugador. En la partida estándar cada jugador ocupa sus dos primeras filas (véase la imagen). Por turnos, cada uno mueve una ficha propia. Gana quien llegue antes al borde opuesto.
 
 ![](/games/brkthr01.png)
 

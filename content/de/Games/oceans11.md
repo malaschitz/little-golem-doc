@@ -35,11 +35,11 @@ Wer die schwächere Hand hat, darf beliebig viele Karten aufdecken, muss aber au
 Für den Vergleich bildet jeder aus seiner Reihe die beste Pokerhand mit fünf Karten. Fehlende Karten gelten als wertlos, ohne Rang oder Farbe und ohne Übereinstimmung mit anderen Karten.
 
 ### Ende des Spiels
-Wer zuerst 6 Hände gewinnt, gewinnt die Partie. Bei 5 Siegen darf der Gegner nur noch aufgeben, wenn er keine Karten mehr hat. Gehen einem Spieler die Karten aus, gewinnt der andere die laufende Hand und mit jeder weiteren Karte aus seinem Stapel eine weitere Hand. Sind beide Stapel leer, gewinnt der Spieler mit mehr Siegen. Bei Gleichstand endet die Partie remis.
+Wer zuerst 6 Hände gewinnt, gewinnt die Partie. Hat ein Spieler bereits fünf Hände gewonnen, darf sein Gegner nur dann eine Hand aufgeben, wenn er keine Karten mehr ziehen kann. Gehen einem Spieler die Karten aus, gewinnt der andere die laufende Hand und mit jeder weiteren Karte aus seinem Stapel eine weitere Hand. Sind beide Stapel leer, gewinnt der Spieler mit mehr Siegen. Bei Gleichstand endet die Partie remis.
 
 ## Varianten
 
-Die Grundvariante auf Little Golem hat 2 Joker. Weitere mögliche Varianten sind
+Auf Little Golem spielt jeder mit zwei Jokern. Außerhalb der Plattform gibt es weitere Varianten.
 - ohne Joker (52 Karten),
 - auch Zweien als Joker,
 - 65 Karten (5 Farben) für 13 statt 11 Hände,

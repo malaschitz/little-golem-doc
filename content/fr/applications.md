@@ -11,4 +11,4 @@ Un même compte Little Golem fonctionne dans les applications web et mobiles.
 - [Installer Little Golem depuis Google Play](https://play.google.com/store/apps/details?id=mobi.ranka.fgolem)
 - [Installer Little Golem depuis l’App Store d’Apple](https://apps.apple.com/app/little-golem/id1193062465)
 
-La documentation publique reste accessible sans connexion à un compte.
+Vous pouvez consulter la documentation sans vous connecter.

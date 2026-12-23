@@ -21,7 +21,7 @@ Le plateau compte 24 points sur trois carrés emboîtés reliés par les milieux
 
 Formez des **moulins** en occupant avec vos pions les trois points d’une ligne droite marquée. Fermer un moulin permet de retirer un pion adverse. Vous gagnez si l’adversaire dispose de moins de trois pions ou n’a plus d’action légale.
 
-## Prendre des pierres
+## Prendre un pion
 
 Après avoir fermé un moulin par pose ou déplacement, retirez exactement **un** pion adverse, même si vous fermez deux moulins. Choisissez un pion hors moulin s’il en existe. Si tous sont dans des moulins, le choix est libre. Les pions pris ne retournent jamais en réserve.
 
@@ -29,19 +29,19 @@ La pose ou le déplacement et la prise obligatoire constituent **un tour complet
 
 ## 9 – Moulin à neuf pions
 
-Les blancs commencent sur un plateau vide. Posez à tour de rôle un pion de réserve sur un point libre. Une fois les deux réserves vides, déplacez un pion le long d’une ligne vers un point voisin libre. Avec exactement trois pions, vous pouvez **voler** vers tout point libre.
+Les Blancs commencent sur un plateau vide. Posez à tour de rôle un pion de réserve sur un point libre. Une fois les deux réserves vides, déplacez un pion le long d’une ligne vers un point voisin libre. Avec exactement trois pions, vous pouvez **voler** vers tout point libre.
 
 Vous pouvez ouvrir un moulin et le refermer plus tard. Après la pose, qui a moins de trois pions ou ne peut plus jouer perd.
 
 ## 10 – Moulin de Lasker
 
-Les blancs commencent. À chaque tour, posez un pion de réserve sur un point libre ou déplacez un des vôtres sur un point voisin libre. Vous pouvez bouger même avec des pions en réserve. Il n’y a pas de phase de pose séparée.
+Les Blancs commencent. À chaque tour, posez un pion de réserve sur un point libre ou déplacez un des vôtres sur un point voisin libre. Vous pouvez bouger même avec des pions en réserve. Il n’y a pas de phase de pose séparée.
 
 Vous pouvez voler dès que **votre réserve est vide** et qu’il vous reste exactement trois pions en jeu, même si l’adversaire en garde en réserve. Vous perdez avec moins de trois pions au total, plateau et réserve compris, ou sans action légale. Des pions bloqués ne vous font pas perdre si une pose reste possible.
 
 ## 12 — Morabaraba
 
-Les foncées commencent. Chacun a douze vaches. Pose, déplacement, vol et prise suivent les règles du moulin à neuf pions, avec les connexions et moulins diagonaux supplémentaires du plateau.
+Le camp foncé commence. Chaque joueur dispose de douze pions, appelés « vaches ». Pose, déplacement, vol et prise suivent les règles du moulin à neuf pions, avec les connexions et moulins diagonaux supplémentaires du plateau.
 
 Si vous transférez une vache d’un moulin à un autre, vous ne pouvez pas inverser ce déplacement dès votre tour suivant pour reformer un moulin. Little Golem applique aussi cette restriction en vol. Vous pouvez effectuer une autre action légale.
 
@@ -58,7 +58,7 @@ Dans l’historique, **F2** indique une pose, **G4-F4** un déplacement et **F4-
 Ces règles s’appliquent aux trois variantes.
 
 * **50 coups individuels sans pose ni prise.** Chaque tour complet compte une fois. Si chacun joue une fois, cela fait deux coups. Une pose ou une prise remet le compteur à zéro. Au moulin de Lasker, les déplacements avec des pions en réserve comptent aussi.
-* **Trois occurrences de la même position.** Comparez la position initiale et celles après chaque tour complet. Occupation, joueur au trait, réserves et restrictions de jeu doivent être identiques, y compris les interdictions de retour au moulin de Morabaraba. Le compteur de nulle ne fait pas partie de la position. Rotations et symétries ne sont pas identiques. Les trois occurrences peuvent être espacées.
+* **Trois occurrences de la même position.** Comparez la position initiale et celles après chaque tour complet. Occupation, joueur au trait, réserves et restrictions de jeu doivent être identiques, y compris les interdictions de retour au moulin de Morabaraba. Le compteur de nulle ne fait pas partie de la position. Deux positions obtenues l’une à partir de l’autre par rotation ou symétrie ne comptent pas comme identiques. Les trois occurrences peuvent être espacées.
 
 Morabaraba a une limite de finale plus courte. Quand les deux réserves sont vides et qu’un joueur a exactement trois vaches, **10 coups individuels supplémentaires sans prise** donnent la nulle. Le tour qui ouvre cette finale met le compteur à zéro. Le prochain coup sans prise compte pour un. Une prise le remet à zéro si le jeu continue. Les coups antérieurs ne comptent pas. Cette limite ne s’applique pas aux variantes 9 et 10.
 

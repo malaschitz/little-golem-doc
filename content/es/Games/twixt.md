@@ -9,13 +9,13 @@ Twixt es un juego de conexión para dos jugadores. En Little Golem se juega a Tw
 
 ## Objetivo
 
-Las blancas intentan unir los bordes superior e inferior y las negras el izquierdo y el derecho.
+Las blancas intentan unir los bordes superior e inferior y las negras, el izquierdo y el derecho.
 
 Gana quien primero una sus dos lados mediante una cadena continua de clavijas propias unidas por puentes.
 
 ## Reglas
 
-Empiezan las blancas. En cada turno coloque una clavija de su color en un agujero libre.
+Empiezan las blancas. En cada turno coloca una clavija de tu color en un agujero libre.
 
 No se pueden poner clavijas
 
@@ -27,7 +27,7 @@ Little Golem une automáticamente la nueva clavija con las propias que estén a 
 
 Un puente une dos clavijas propias separadas por dos agujeros en una dirección y uno en la perpendicular. Los puentes forman la red necesaria para ganar.
 
-Durante su turno puede retirar puentes propios para reorganizar su red. No puede retirar los del rival.
+En tu turno puedes retirar puentes propios para reorganizar tu red. No puedes retirar los del rival.
 
 ## Cambio de bando
 
@@ -37,9 +37,9 @@ Tras la primera jugada blanca, las negras pueden optar por el intercambio. La cl
 
 | Variante | Tablero |
 | --- | --- |
-| Tamaño 24 | 24x24 |
-| Tamaño 30 | 30x30 |
-| Tamaño 48 | 48x48 |
+| Tamaño 24 | 24 × 24 |
+| Tamaño 30 | 30 × 30 |
+| Tamaño 48 | 48 × 48 |
 
 En el tamaño 24, **Subvariante** también permite elegir lados de 8, 9, 10, 12, 14, 16, 18, 20 o 22.
 

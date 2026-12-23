@@ -14,8 +14,8 @@ Si le temps est dépassé, un jour de **vacances** est utilisé automatiquement.
 
 Chaque joueur dispose de 5 jours de vacances par an. Les membres de Little Golem en ont 30.
 
-Un jour de vacances ajoute 24 heures à toutes les parties du joueur qui autorisent les vacances. Le solde est donc commun à ces parties en cours. Les parties de Speed League sont exclues.
+Un jour de vacances ajoute 24 heures à toutes les parties du joueur qui autorisent les vacances. Le solde est donc commun à ces parties en cours. Cette règle ne s’applique pas aux parties de la Ligue rapide.
 
-## Speed League
+## Ligue rapide (Speed League)
 
-La future [Speed League](/fr/tournaments/speed-league/) adopte une cadence plus rapide de **72 heures au départ, plus 24 heures par tour, avec un plafond de 72 heures**. **Pas de vacances**. Les vacances prises dans d’autres parties ne prolongent pas non plus ces pendules.
+Dans la [Ligue rapide](/fr/tournaments/speed-league/), chaque joueur dispose de **72 heures au départ** et récupère **24 heures après chaque coup**, dans la limite de **72 heures**. Les vacances ne s’appliquent pas, même lorsqu’un jour de vacances est utilisé dans une autre partie.

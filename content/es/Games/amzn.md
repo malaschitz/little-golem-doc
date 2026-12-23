@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 ## Reglas
 
-Empiezan las blancas y después los jugadores se alternan. Cada turno consta de dos acciones. Primero mueva una amazona propia una o más casillas libres en línea recta, horizontal, vertical o diagonal, como la dama de ajedrez. No puede atravesar ni ocupar una casilla con una flecha o una amazona de cualquier color. Desde su nueva casilla dispare una flecha hacia otra casilla siguiendo las mismas reglas de movimiento. Puede incluso volver por el mismo camino hasta la casilla de partida o más allá. No puede atravesar ni alcanzar otras flechas ni amazonas. La casilla donde cae queda marcada e inutilizable. Gana quien pueda hacer la última jugada. No hay empate.
+Empiezan las blancas y después se alternan los turnos. Cada turno consta de dos acciones. Primero mueve una de tus amazonas una o más casillas en horizontal, vertical o diagonal, como la dama de ajedrez. No puedes atravesar ni ocupar una casilla con una flecha o una amazona de cualquier color. Desde la nueva casilla, dispara una flecha siguiendo las mismas reglas de movimiento. La flecha puede recorrer en sentido inverso el camino de la amazona hasta la casilla de partida o más allá. No puede atravesar ni alcanzar otras flechas ni amazonas. La casilla donde cae queda bloqueada para siempre. Gana quien haga la última jugada posible. No hay empate.
 
 ![](/games/amzn01.png)
 

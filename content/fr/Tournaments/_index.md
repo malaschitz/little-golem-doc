@@ -9,13 +9,13 @@ lastmod: 2026-11-05
 Little Golem organise des tournois pour chaque jeu.
 
 * Championnat
-* [Speed League](speed-league/) (à venir)
-* Tournoi en échelle
-* Tournois des joueurs
+* [Ligue rapide](speed-league/)
+* Tournoi à l’échelle
+* Tournois personnalisés
 
 La salle d’attente permet aussi de disputer des parties amicales qui comptent pour le classement.
 
-Voir [Temps de réflexion et vacances](/fr/time/). La Speed League a sa propre cadence, plus rapide.
+Voir [Temps de réflexion et vacances](/fr/time/). La Ligue rapide a sa propre cadence.
 
 ## Championnat
 
@@ -25,18 +25,18 @@ Le vainqueur de la première division est champion.
 
 Les **deux premiers** de chaque groupe montent d’une division. Les suivants, jusqu’à la **cinquième** place incluse, restent dans leur division.
 
-Deux championnats commencent chaque année pour chaque variante. Le [calendrier](calendar/) en indique les dates.
+Consultez le [calendrier](calendar/) pour connaître la date annuelle prévue pour chaque variante et les éventuelles épreuves supplémentaires.
 
 
-## Speed League
+## Ligue rapide (Speed League)
 
-La Speed League sera une compétition régulière pour ceux qui préfèrent jouer plus souvent. Le projet prévoit des groupes de cinq, deux parties contre chaque adversaire et **72 heures plus 24 heures par tour, dans la limite de 72 heures**. **Pas de vacances**. Les vacances ne prolongent pas ces pendules. Le premier départ est envisagé le **15 novembre 2026**. Consultez [Speed League](speed-league/) pour le projet et les détails à confirmer.
+La [Ligue rapide](speed-league/) s’adresse aux joueurs qui souhaitent jouer plus souvent. Dans un groupe de cinq, chacun dispute deux parties contre chaque adversaire. Vous disposez de **72 heures au départ** et récupérez **24 heures par coup**, dans la limite de **72 heures**. Les vacances ne s’appliquent pas.
 
-## Tournoi en échelle
+## Tournoi à l’échelle
 
-Chaque jeu possède un tournoi permanent en échelle. Les joueurs sont classés dans une liste et peuvent défier les adversaires situés jusqu’à CEIL(SQRT(position)) places plus haut. Le tableau donne des exemples.
+Dans ce tournoi permanent, vous pouvez défier des joueurs mieux classés. Pour connaître le nombre de places que vous pouvez remonter en un seul défi, prenez la racine carrée de votre position et arrondissez-la à l’entier supérieur. Le tableau donne quelques exemples.
 
-| Position | CEIL(SQRT(position)) | Positions à défier |
+| Position | Écart maximal | Positions accessibles |
 |----------|----------------------|---------------|
 |    1     |          -           |       -       |
 |    2     |          2           |       1       |
@@ -49,12 +49,12 @@ Chaque jeu possède un tournoi permanent en échelle. Les joueurs sont classés 
 |    9     |          3           |      6-8      |
 |    10    |          4           |      6-9      |
 
-Si le challenger gagne, il dépasse son adversaire. Chacun peut défier au plus un joueur et se défendre contre deux joueurs au maximum en même temps. Il faut attendre 21 jours après la dernière partie pour rejouer contre le même adversaire. La première partie commence dès l’inscription. Les parties démarrent automatiquement et le défi vise toujours le joueur disponible le mieux classé.
+Si le joueur qui lance le défi gagne, il dépasse son adversaire. Chacun peut défier au plus un joueur et se défendre contre deux joueurs au maximum en même temps. Il faut attendre 21 jours après la dernière partie pour rejouer contre le même adversaire. La première partie commence dès l’inscription. Les parties démarrent automatiquement et le défi vise toujours le joueur disponible le mieux classé.
 
 ## Salle d’attente
 
 La salle d’attente permet de jouer des parties amicales classées. Une partie commence dès qu’un autre joueur accepte l’offre ouverte.
 
-## Tournois des joueurs
+## Tournois personnalisés
 
-Les joueurs peuvent créer leurs propres tournois toutes rondes.
+Les membres peuvent créer des tournois toutes rondes, où chacun affronte tous ses adversaires.

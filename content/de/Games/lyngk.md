@@ -23,7 +23,7 @@ Beanspruchen Sie eine Farbe zusammen mit einem Zug oder beim Passen. Alle Stapel
 
 Ziehen Sie einen Stapel gerade entlang einer Brettlinie bis zum ersten anderen Stapel. Leere Felder dürfen überquert, Stapel nicht übersprungen werden.
 
-Sie dürfen folgende Stapel ziehen
+Sie dürfen zwei Arten von Stapeln ziehen.
 
 - Stapel mit einer eigenen Farbe oben,
 - Stapel mit einer noch freien Farbe außer Grau oben.
@@ -32,7 +32,7 @@ Setzen Sie den bewegten Stapel auf den Zielstapel.
 
 Im neuen Stapel darf jede Farbe außer Grau nur einmal vorkommen. Grau darf sich wiederholen. Auf Little Golem ist ein Stapel höchstens sechs Steine hoch.
 
-Ein neutraler Stapel darf nicht auf einen höheren ziehen.
+Ein Stapel, dessen oberste Farbe noch niemand beansprucht hat, darf nicht auf einen höheren Stapel ziehen. Für einen Stapel mit einer eigenen Farbe oben gilt diese Einschränkung nicht.
 
 Passen ist nur erlaubt, wenn kein Zug möglich ist.
 

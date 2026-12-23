@@ -16,17 +16,17 @@ Un crayon et du papier quadrillé en hexagones suffisent pour jouer.
 
 Chaque joueur doit relier deux côtés opposés du plateau qui lui sont attribués. À tour de rôle, posez une pierre de votre couleur sur une case libre de votre choix. Une fois posée, une pierre ne peut être ni déplacée ni retirée. Le premier à relier ses deux côtés par une chaîne de pierres adjacentes de sa couleur gagne. La géométrie du plateau exclut toute partie nulle.
 
-Sur l’image, Noir a relié ses deux côtés et remporté la partie.
+Sur l’image, les Noirs ont relié leurs deux côtés et remporté la partie.
 
 ![Partie de Hex](/games/hex02.png)
 
 ### Échange des côtés
 
-Après le premier coup, le deuxième joueur peut choisir **swap** pour échanger les côtés.
+Après le premier coup, le deuxième joueur peut échanger les camps. La pierre devient blanche et ses coordonnées sont interverties. Par exemple, C7 devient G3.
 
 ## Variantes
 
-Dans le salon, choisissez la taille 11, 13, 15 ou 19. Pour la taille standard 13, l’option **Sous-variante** permet aussi de choisir un plateau de 7×7, 9×9 ou 17×17 cases. L’objectif et la règle d’échange sont les mêmes pour toutes les tailles.
+Dans le salon, choisissez la taille 11, 13, 15 ou 19. Pour la taille standard 13, l’option **Sous-variante** permet aussi de choisir un plateau de 7 × 7, 9 × 9 ou 17 × 17 cases. L’objectif et la règle d’échange sont les mêmes pour toutes les tailles.
 
 ## Liens
 

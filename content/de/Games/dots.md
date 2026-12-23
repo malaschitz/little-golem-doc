@@ -8,13 +8,13 @@ lastmod: 2026-11-03
 
 ## Regeln
 
-Verbinden Sie abwechselnd zwei benachbarte Punkte mit einer waagerechten oder senkrechten Linie. Wenn Sie ein Kästchen schließen, markieren Sie es als Ihr eigenes und müssen einen weiteren Strich ziehen. Gegen Ende entstehen oft lange Ketten von Kästchen. Sobald alle Kästchen vergeben sind, gewinnt der Spieler mit den meisten Kästchen.
+Verbinden Sie abwechselnd zwei benachbarte Punkte mit einer waagerechten oder senkrechten Linie. Wenn Sie ein Kästchen schließen, markieren Sie es als Ihr eigenes und müssen einen weiteren Strich ziehen, sofern noch Platz dafür ist. Gegen Ende entstehen oft lange Ketten von Kästchen. Sobald alle Kästchen vergeben sind, gewinnt der Spieler mit den meisten Kästchen.
 
 ![](/games/dots01.png)
 
 ## Varianten
 
-Auf Little Golem stehen Bretter der Größen 4x4, 5x5, 6x6 und 7x7 zur Verfügung.
+Auf Little Golem stehen Bretter der Größen 4×4, 5×5, 6×6 und 7×7 zur Verfügung.
 
 ## Links
 

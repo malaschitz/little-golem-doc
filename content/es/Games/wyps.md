@@ -29,7 +29,7 @@ Cada jugador roba fichas de la bolsa (cinco para el tamaño 8). Las negras puede
 
 ### Desarrollo de la partida
 
-Forme palabras con letras del atril y del tablero. Si usa letras rivales, dé la vuelta a una de esas fichas para mostrar su lado. En vez de formar una palabra, puede colocar una sola letra. En cada turno debe usar al menos una letra del atril. Después reponga hasta siete letras según el tamaño del tablero, mientras queden fichas en la bolsa. Empiezan las blancas. Si forma una palabra en línea recta, dé la vuelta a todas las fichas rivales utilizadas.
+Empiezan las blancas. Forma palabras con letras del atril y del tablero. Si usas fichas rivales, da la vuelta a una de ellas para que muestre tu color. Si la palabra está en línea recta, da la vuelta a todas las fichas rivales utilizadas. En vez de formar una palabra, puedes colocar una sola letra. En cada turno debes usar al menos una letra del atril. Después repón las fichas mientras queden en la bolsa. En los tableros de 5, 8, 11 y 14 casillas por lado, cada atril tiene capacidad para 3, 5, 7 y 9 fichas, respectivamente.
 
 ![tablero](/games/wyps02.png)
 
@@ -85,7 +85,7 @@ La partida continúa hasta que un grupo conecte los tres lados y el rival no pue
 
 El inglés, el ruso y el eslovaco están disponibles con lados de 5, 8, 11 y 14. El neerlandés, el francés, el alemán, el griego, el italiano, el japonés, el polaco y el español, con lados de 8 y 14.
 
-**Numérico** usa lados de 10 y seis fichas por atril. **Numérico pequeño** usa lados de 7 y siete fichas. Juegue una serie de cifras iguales o consecutivas en orden ascendente, como 333 o 456. Un comodín puede sustituir una cifra.
+En **Numérico** hay 10 casillas por lado y seis fichas por atril. El comodín central puede representar cualquier cifra del 1 al 9. En **Numérico pequeño** hay 7 casillas por lado y siete fichas por atril. La bolsa contiene 36 fichas con cifras del 1 al 6 y no hay comodín. Sobran ocho fichas al llenarse las 28 casillas. En ambas variantes se juega una serie de cifras iguales o consecutivas en orden ascendente, como 333 o 456.
 
 ### Tamaños del tablero y distribución de las letras
 

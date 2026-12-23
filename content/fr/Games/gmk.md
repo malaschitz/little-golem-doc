@@ -11,13 +11,13 @@ Le gomoku, ou « cinq en ligne », est un jeu de stratégie abstrait connu sous 
 
 ## Règles
 
-Les noirs commencent. À tour de rôle, posez une pierre de votre couleur sur une intersection libre. Le premier à aligner cinq pierres consécutives à l’horizontale, à la verticale ou en diagonale gagne.
+Les Noirs commencent. À tour de rôle, posez une pierre de votre couleur sur une intersection libre. Le premier à aligner cinq pierres consécutives à l’horizontale, à la verticale ou en diagonale gagne.
 
 ## Variantes
 
 ### Gomoku
 
-- Plateau de 19x19.
+- Plateau de 19 × 19.
 - La première pierre noire est toujours au centre.
 - La deuxième pierre noire doit se trouver hors de la zone interdite indiquée dans l’application.
 - Un alignement de cinq pierres ou plus gagne.
@@ -27,7 +27,7 @@ Les noirs commencent. À tour de rôle, posez une pierre de votre couleur sur un
 
 ### Gomoku Pro
 
-- Plateau de 15x15.
+- Plateau de 15 × 15.
 - Le premier joueur pose 1, 2, 3, 4 ou 5 pierres.
 - Les couleurs alternent en commençant par le noir.
 - Le second joueur peut accepter les couleurs ou jouer `swap` pour les échanger.
@@ -37,16 +37,16 @@ Les noirs commencent. À tour de rôle, posez une pierre de votre couleur sur un
 
 ![](/games/gmk02.png)
 
-### Gomoku Pro 9x9
+### Gomoku Pro 9 × 9
 
-Le Gomoku Pro 9x9 reprend les règles Pro sur un plateau de 9x9. Sur l’image, les noirs gagnent.
+Le Gomoku Pro 9 × 9 reprend les règles Pro sur un plateau de 9 × 9. Sur l’image, les Noirs gagnent.
 
 ![](/games/gmk03.png)
 
-### Parties de renju enregistrées
+### Parties de Renju enregistrées
 
-Le Renju sur 15×15 avec l’ouverture Taraguchi-10 est disponible en rediffusion uniquement. Les noirs gagnent avec exactement cinq pierres. Les lignes plus longues, doubles quatre et doubles trois font l’objet de restrictions. Les blancs gagnent avec cinq pierres ou plus.
+Les parties enregistrées de Renju sur 15 × 15 utilisent l’ouverture Taraguchi-10. Les Noirs gagnent avec exactement cinq pierres. Les lignes plus longues, doubles quatre et doubles trois font l’objet de restrictions. Les Blancs gagnent avec cinq pierres ou plus. Une fois les six premières pierres posées, chacun peut passer son tour (**Pass**). Deux passes consécutives donnent la nulle.
 
 ## Liens
 
-[Wikipedia](https://en.wikipedia.org/wiki/Gomoku#Tournament_Opening_Rules)
+[Wikipédia](https://en.wikipedia.org/wiki/Gomoku#Tournament_Opening_Rules)

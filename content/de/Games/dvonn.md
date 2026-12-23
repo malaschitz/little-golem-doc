@@ -23,7 +23,7 @@ Es gibt zwei Phasen.
 
 Zuerst werden die drei roten DVONN-Steine gesetzt, dann eigene Steine, bis das Brett voll ist. Auf Little Golem setzt Weiß den ersten roten, Schwarz den ersten normalen Stein. Der letzte freie Platz geht automatisch an Weiß.
 
-Bei **Zufälliger Aufstellung** setzt der Server alle 49 Steine und Weiß beginnt die Zugphase. Standardmäßig setzt man selbst.
+Mit der Option **Zufällige Aufstellung** setzt der Server alle 49 Steine und Weiß beginnt die Zugphase. Standardmäßig setzt man selbst.
 
 ## Bewegung
 
@@ -37,7 +37,7 @@ Einzelne rote DVONN-Steine gehören niemandem und ziehen nicht selbst. In einem 
 
 Entfernen Sie nach jedem Zug alle Stapel und Gruppen ohne Verbindung zu mindestens einem roten DVONN-Stein.
 
-Nur wer nicht ziehen kann, muss passen. Können beide nicht ziehen, endet die Partie.
+Können Sie keinen Stapel ziehen, müssen Sie **Pass** wählen. Sonst ist Passen ausgeschlossen. Können beide nicht ziehen, endet die Partie.
 
 ## Wertung
 

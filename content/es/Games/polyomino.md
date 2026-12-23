@@ -21,10 +21,10 @@ Polyomino es un juego de mesa sencillo con [poliominós](https://en.wikipedia.or
 
 ## Variantes
 
-Mini. En 8x8 cada jugador tiene 1 monominó, 1 dominó, 2 trominós y 5 tetrominós.
+Mini. En 8 × 8 cada jugador tiene 1 monominó, 1 dominó, 2 trominós y 5 tetrominós.
 
-Small. En 12x12 cada jugador tiene dos conjuntos de la variante Mini.
+Small. En 12 × 12 cada jugador tiene dos conjuntos de la variante Mini.
 
-Penta. En 14x14 cada jugador tiene 1 monominó, 1 dominó, 2 trominós, 5 tetrominós y 12 pentominós.
+Penta. En 14 × 14 cada jugador tiene 1 monominó, 1 dominó, 2 trominós, 5 tetrominós y 12 pentominós.
 
-Hexa. En 20x20 ambos comparten un solo conjunto de 1 monominó, 1 dominó, 2 trominós, 5 tetrominós, 12 pentominós y 35 hexominós.
+Hexa. En 20 × 20 ambos comparten un solo conjunto de 1 monominó, 1 dominó, 2 trominós, 5 tetrominós, 12 pentominós y 35 hexominós.

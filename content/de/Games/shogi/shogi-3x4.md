@@ -10,7 +10,7 @@ Ziehen Sie eine Figur oder setzen Sie eine Figur aus der Hand auf ein freies Fel
 
 ## Figurenübersicht
 
-In allen Diagrammen ist **oben** die Vorwärtsrichtung. Das dunkle Feld ist das Ausgangsfeld. Ein **Punkt** kennzeichnet ein erreichbares Feld, ein **Pfeil** eine beliebige Entfernung auf freier Linie und eine **Raute** einen Sprung über dazwischenstehende Figuren. Ein Zug auf einer Linie endet spätestens auf dem ersten besetzten Feld. Eine gegnerische Figur auf diesem Feld dürfen Sie schlagen.
+In allen Diagrammen ist **oben** die Vorwärtsrichtung. Das dunkle Feld ist das Ausgangsfeld. Ein **Punkt** kennzeichnet ein erreichbares Feld, ein **Pfeil** einen beliebig weiten Zug auf freier Linie und eine **Raute** einen Sprung über dazwischenstehende Figuren. Ein Zug auf einer Linie endet spätestens auf dem ersten besetzten Feld. Eine gegnerische Figur auf diesem Feld dürfen Sie schlagen.
 
 ### Löwe · 🦁
 

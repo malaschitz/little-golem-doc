@@ -6,7 +6,7 @@ description: "Ein dynamisches Verbindungsspiel für zwei von Corey L. Clark mit 
 lastmod: 2026-10-30
 ---
 
-## Slither (von Corey L.) Clark
+## Slither von Corey L. Clark
 
 Slither ist ein dynamisches Verbindungsspiel für zwei, Weiß und Schwarz. Die Idee war eine einfache Lösung für Überkreuzstellungen und Blockaden in Verbindungsspielen auf quadratischen Brettern. Advanced Slither sollte einige Probleme auf hohem Spielniveau lösen.
 
@@ -32,7 +32,7 @@ Verbinden Sie Ihre beiden Ränder mit einer lückenlosen Kette waagerecht oder s
 
 ### Spielablauf
 
-Gespielt wird auf den Schnittpunkten. Schwarz beginnt. Setzen Sie pro Zug einen eigenen Stein auf einen freien Schnittpunkt.
+Gespielt wird auf den Schnittpunkten. Schwarz beginnt. Auf Little Golem kann Weiß nach dem ersten Stein die Seiten tauschen. Nach dem Tausch ist Weiß am Zug. Setzen Sie pro Zug einen eigenen Stein auf einen freien Schnittpunkt.
 
 Zusätzlich dürfen Sie einen bereits liegenden eigenen Stein auf einen waagerecht, senkrecht oder diagonal benachbarten Schnittpunkt ziehen. Die Reihenfolge ist frei. Am Zugende müssen je zwei diagonal benachbarte eigene Steine einen gemeinsamen eigenen Nachbarn haben, der an beide waagerecht oder senkrecht angrenzt.
 
@@ -40,7 +40,7 @@ Zusätzlich dürfen Sie einen bereits liegenden eigenen Stein auf einen waagerec
 
 #### Erzwungenes Passen
 
-Im unwahrscheinlichen Fall, dass kein Zug möglich ist, müssen Sie passen. Sonst ist Passen verboten.
+In der ursprünglichen Variante von Little Golem ist Passen ausgeschlossen. In der Variante mit Passpflicht müssen Sie **Pass** wählen, wenn kein gültiger Zug möglich ist. Ist ein Zug möglich, dürfen Sie nicht passen.
 
 ---
 
@@ -50,7 +50,7 @@ Erfahrene Spieler und Anfänger können die erweiterte Form mit einer zusätzlic
 
 ### Zusatzregeln
 
-**Bewegen**. In Advanced Slither müssen Sie einen Stein immer **vor** dem Setzen bewegen. Er muss vor dem Bewegen zu einer waagerecht oder senkrecht zusammenhängenden Gruppe gehören, in der beide Farben vertreten sind.
+**Bewegen**. In Advanced Slither müssen Sie einen Stein immer **vor** dem Setzen bewegen. Er muss vor dem Bewegen zu einer über waagerechte oder senkrechte Nachbarschaften verbundenen Gruppe gehören, in der beide Farben vertreten sind.
 
 ![Abb. 3. Bewegliche und unbewegliche Steine im Zug von Schwarz](slither-mobile-stones.svg)
 

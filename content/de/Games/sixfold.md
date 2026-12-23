@@ -7,7 +7,7 @@ description: "Ein abstraktes Spiel für zwei mit sechs Farben und sechs Formen a
 
 ## Sixfold
 
-Sixfold ist ein abstraktes Verbindungs- und Gruppenspiel für zwei auf genau 36 aktiven Feldern. Die 36 verschiedenen Steine kombinieren jeweils eine von 6 Farben mit einer von 6 Formen.
+Sixfold ist ein abstraktes Verbindungs- und Gruppenspiel für zwei auf 36 bespielbaren Feldern. Jede Kombination aus einer der sechs Farben und einer der sechs Formen kommt genau einmal vor.
 
 ![](/games/sixfold01.png)
 
@@ -25,7 +25,7 @@ Das Brett ist anfangs leer. In der Auslage liegen 6 zufällig gezogene Steine of
 So verläuft ein Zug.
 
 1. Sie dürfen einen bereits liegenden Stein entlang einer geraden Brettlinie bewegen.
-2. Sie müssen einen Stein aus der Auslage auf ein freies aktives Feld setzen.
+2. Sie müssen einen Stein aus der Auslage auf ein freies bespielbares Feld setzen.
 
 Füllen Sie die Auslage danach wieder auf 6 Steine auf, solange noch Steine nachgezogen werden können.
 
@@ -35,19 +35,19 @@ Die Brettform wird beim Aufbau zufällig bestimmt und ist keine eigene Variante.
 
 Bei jedem Aufbau wird eine dieser 4 Formen gewählt.
 
-- `Square` – Brett mit 6x6 Feldern
+- `Square` – Brett mit 6×6 Feldern
 - `Hex` – Sechseckfelder mit 6 Nachbarrichtungen, ohne Mittelfeld
-- `Cross` – 7x7 ohne die drei Felder jeder Ecke und ohne Mitte
+- `Cross` – 7×7 ohne die drei Felder jeder Ecke und ohne Mitte
 - `Triangle` – gleichschenkliges Dreieck aus Sechseckfeldern mit Seitenlänge 8, ähnlich wie bei WYPS
 
-Alle vier Formen haben genau 36 aktive Felder.
+Alle vier Formen haben genau 36 bespielbare Felder.
 
 ## Bewegung
 
 Ziehen Sie vor dem Setzen einen Stein, gleitet er geradeaus bis zu einem Hindernis.
 
 - Brettrand
-- inaktives Feld
+- nicht bespielbares Feld
 - anderer Stein
 
 Auf Quadrat und Kreuz gibt es 4 waagerechte und senkrechte Zugrichtungen.

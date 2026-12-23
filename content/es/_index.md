@@ -9,15 +9,15 @@ cascade:
     path: /**
 ---
 
-Aquí encontrará los juegos, torneos, puntuaciones y normas de uso de las cuentas de Little Golem.
+Aquí encontrarás las reglas de los juegos, información sobre los torneos y las puntuaciones, y las normas de uso de las cuentas de Little Golem.
 
-# Sinopsis
+# Introducción
 
-LittleGolem.net fue fundada en 2000. Es un sitio de juegos de mesa abstractos por turnos, como ajedrez, shogi, go, damas y hex, además de muchos juegos modernos de conexión, palabras y estrategia.
+LittleGolem.net nació en el año 2000. Es un sitio de juegos de mesa abstractos por turnos, como ajedrez, shogi, go, damas y hex, además de muchos juegos modernos de conexión, palabras y estrategia.
 
 Las partidas suelen durar varios días. Cada jugador empieza con una reserva de 10 días y recupera 36 horas tras cada jugada, sin superar el límite inicial.
 
-La mayoría de las partidas se juegan en [torneos](/es/tournaments/). También puede usar la sala de espera para jugar partidas amistosas puntuables.
+La mayoría de las partidas se juegan en [torneos](/es/tournaments/). También puedes usar la sala de espera para jugar partidas amistosas puntuables.
 
 ## Por dónde empezar
 

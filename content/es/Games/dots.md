@@ -8,13 +8,13 @@ lastmod: 2026-11-03
 
 ## Reglas
 
-Por turnos, una dos puntos vecinos con una línea horizontal o vertical. Si cierra una caja, márquela como suya y trace obligatoriamente otra línea. Al final se pueden completar largas cadenas de cajas. Cuando todas tengan dueño, gana quien tenga más.
+En tu turno, une dos puntos vecinos con una línea horizontal o vertical. Si cierras una caja, márcala como tuya y traza otra línea obligatoriamente. Al final se pueden completar largas cadenas de cajas. Cuando todas tengan dueño, gana quien tenga más.
 
 ![](/games/dots01.png)
 
 ## Variantes
 
-Little Golem ofrece tableros de 4x4, 5x5, 6x6 y 7x7.
+Little Golem ofrece tableros de 4 × 4, 5 × 5, 6 × 6 y 7 × 7.
 
 ## Enlaces
 

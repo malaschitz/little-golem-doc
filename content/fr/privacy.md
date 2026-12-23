@@ -14,7 +14,7 @@ Cette page résume comment Little Golem utilise les données de compte et de jeu
 
 L’inscription nécessite un identifiant et une adresse e-mail. Le compte possède également un mot de passe utilisé pour la connexion et la récupération du compte.
 
-Le profil peut contenir des renseignements facultatifs tels que nom réel, adresse e-mail publique, pays, texte et photo de profil. Les autres joueurs voient ces champs lorsqu’ils figurent sur les pages publiques des joueurs. Little Golem utilise l’adresse e-mail du compte pour les notifications de compte et de coups. Elle n’est affichée comme adresse publique que si le joueur la saisit dans le champ prévu à cet effet.
+Le profil peut inclure des informations facultatives comme le nom réel, une adresse e-mail publique, le pays, un texte de présentation et une photo. Les autres joueurs voient ces champs lorsqu’ils figurent sur les pages publiques des joueurs. Little Golem utilise l’adresse e-mail du compte pour les notifications relatives au compte et les rappels de jeu. Elle n’est affichée comme adresse publique que si le joueur la saisit dans le champ prévu à cet effet.
 
 ### Données de jeu et de communauté
 
@@ -24,7 +24,7 @@ Les joueurs devraient éviter de transmettre des informations très sensibles da
 
 ### Courriel
 
-Les adresses e-mail servent à l’accès au compte, à la réinitialisation du mot de passe et aux notifications de coups et du service. Les joueurs peuvent désactiver les notifications de coups dans leur profil.
+Les adresses e-mail servent à l’accès au compte, à la réinitialisation du mot de passe et aux rappels de jeu et aux notifications du service. Les joueurs peuvent désactiver les rappels de jeu dans leur profil.
 
 Little Golem ne vend pas les adresses e-mail des joueurs.
 

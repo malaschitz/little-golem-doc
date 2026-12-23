@@ -7,7 +7,7 @@ description: Aide et questions fréquentes pour Little Golem
 
 ## Qu’est-ce que Little Golem ?
 
-Little Golem propose des jeux de société et de lettres au tour par tour en différé. Inutile de rester connecté pendant que votre adversaire réfléchit. Revenez dans l’application pour voir où c’est à vous de jouer.
+Little Golem propose des jeux de société et des jeux de lettres par correspondance. Inutile de rester connecté pendant que votre adversaire réfléchit. En rouvrant l’application, vous verrez dans quelles parties vous avez la main.
 
 ## Où puis-je jouer ?
 
@@ -15,9 +15,9 @@ Utilisez l’[application web](https://www.littlegolem.net/app/) ou installez un
 
 ## Comment commencer une partie ?
 
-Ouvrez la **Liste des jeux** dans l’application, puis choisissez un jeu et une variante. Inscrivez-vous au championnat ou à un tournoi en échelle, rejoignez la salle d’attente ou créez votre propre tournoi si votre compte le permet.
+Dans l’application, ouvrez **Jeux et variantes**, puis choisissez un jeu et une variante. Inscrivez-vous au championnat ou à un tournoi à l’échelle, rejoignez la salle d’attente ou créez votre propre tournoi si votre compte le permet.
 
-Il n’est plus possible d’inviter directement un autre joueur.
+Vous pouvez aussi [inviter un joueur](https://www.littlegolem.net/web/invitations#invite-player). Recherchez votre adversaire, choisissez le jeu et la variante, puis indiquez si la partie compte pour le classement et qui jouera en premier. Vérifiez les options avant d’envoyer l’invitation.
 
 ## Combien de temps ai-je ?
 
@@ -33,12 +33,12 @@ Les parties classées utilisent le calcul Elo de Little Golem. Chaque jeu et cha
 
 ## Comment modifier mon profil ou consulter mes jours de vacances ?
 
-Ouvrez **Profil** dans l’application. Vous y trouverez les réglages du compte et de l’avatar, la liste noire, le nombre de jours de vacances et l’historique des vacances automatiques de l’année en cours.
+Ouvrez **Profil** dans l’application. Vous y trouverez les réglages du compte et de l’avatar, la liste des joueurs bloqués, le nombre de jours de vacances et l’historique des vacances automatiques de l’année en cours.
 
 ## Comment puis-je contacter un autre joueur ou le webmaster ?
 
 Utilisez **Messages** pour écrire en privé à un joueur et **Contacter le webmaster** pour demander de l’aide. Si vous ne pouvez pas vous connecter, consultez la [page de contact](/fr/contact/).
 
-## Que sont devenus les invitations, blogs, groupes et votes ?
+## Que sont devenus les blogs, les groupes et les votes ?
 
 Ces anciennes fonctions ne sont plus disponibles dans l’application actuelle. Des données peuvent subsister dans les sauvegardes ou les anciens enregistrements de la base de données.

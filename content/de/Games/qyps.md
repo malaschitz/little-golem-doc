@@ -10,7 +10,7 @@ lastmod: 2026-10-30
 
 Gespielt wird auf einem Dreiecksbrett mit besonderen Steinen. Sie haben eine weiße und eine schwarze Seite und tragen jeweils zwei verschiedene Farben. Jede Brettgröße ist möglich.
 
-![QYPS in der Little Golem App](/games/qyps-app.png)
+![QYPS in der Little-Golem-App](/games/qyps-app.png)
 
 ![](/games/qyps01.png)
 
@@ -18,7 +18,7 @@ Gespielt wird auf einem Dreiecksbrett mit besonderen Steinen. Sie haben eine wei
 - Alle Farbkombinationen kommen vor.
 - Es gibt so viele Steine wie Felder.
 - Die Ablagegröße hängt vom Brett ab (3 bei Größe 5, 5 bei Größe 8).
-- Jeder erhält eigene Steine auf seiner Ablage. Danach wählt man `swap` oder `noswap`.
+- Beide Spieler erhalten Steine auf ihre Ablage. Schwarz kann die beiden Ablagen vollständig tauschen (`swap`) oder unverändert lassen (`noswap`). Weiß legt zuerst.
 - Pro Zug dürfen Sie mehrere Steine legen. Mindestens einer muss von Ihrer Ablage kommen.
 - Alle verwendeten Steine bilden einen zusammenhängenden Weg aus neu gelegten und gegebenenfalls bereits liegenden Steinen.
 - Alle müssen mindestens eine Farbe gemeinsam haben.
@@ -26,7 +26,7 @@ Gespielt wird auf einem Dreiecksbrett mit besonderen Steinen. Sie haben eine wei
 
 ![](/games/qyps02.png)
 
-Sie können auch Steine auf dem Brett nutzen. Drehen Sie einen verwendeten gegnerischen Stein nach Wahl auf Ihre Seite. Liegen alle verwendeten Steine in gerader Linie, werden alle gegnerischen Steine dieser Linie auf Ihre Seite gedreht.
+Sie können auch Steine auf dem Brett nutzen. Bei einem Weg mit Knick dürfen Sie einen der verwendeten gegnerischen Steine Ihrer Wahl umdrehen. Liegen alle verwendeten Steine in gerader Linie, werden alle gegnerischen Steine dieser Linie auf Ihre Seite gedreht.
 
 ![](/games/qyps03.png)
 

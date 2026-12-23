@@ -6,25 +6,25 @@ description: ''
 lastmod: 2026-10-30
 ---
 
-StreetSoccer est un jeu de football sur plateau pour deux créé par Corné van Moorsel. Little Golem conserve le déroulement en ligne de la version Java.
+StreetSoccer est un jeu de football sur plateau pour deux créé par Corné van Moorsel. Sur Little Golem, un match se joue au tour par tour.
 
 ![StreetSoccer dans l'application Little Golem](/games/soccer-app.png)
 
 ## Mise en place
 
-Les jaunes commencent devant le but du bas et les rouges devant celui du haut. Chaque équipe compte cinq joueurs, gardien compris. Le gardien et un joueur de champ sont déjà en place. La mise en place se fait en deux coups.
+Les Jaunes commencent devant le but du bas et les Rouges devant celui du haut. Chaque équipe compte cinq joueurs, gardien compris. Le gardien et un joueur de champ sont déjà en place. La mise en place se fait en deux coups.
 
-- Les jaunes placent trois joueurs de champ supplémentaires sur des cases libres autorisées.
-- Les rouges placent trois joueurs de champ supplémentaires sur des cases libres autorisées.
+- Les Jaunes placent trois joueurs de champ supplémentaires sur des cases libres autorisées.
+- Les Rouges placent trois joueurs de champ supplémentaires sur des cases libres autorisées.
 - Chaque équipe doit placer au moins un joueur dans la moitié adverse.
 - Le rond central doit rester libre.
 - Seul le gardien peut occuper les deux cases devant son but, sauf si le ballon s’y trouve.
 
-Les jaunes donnent ensuite le coup d’envoi. La valeur du dé correspond à la différence absolue entre les deux premiers dés virtuels, en ignorant zéro. Le coup d’envoi place uniquement le ballon et ne peut pas marquer de but.
+Les Jaunes donnent ensuite le coup d’envoi. La distance à parcourir correspond à la différence entre les résultats de deux dés. Si les deux dés donnent le même résultat, le lancer est répété. Seul le ballon se déplace. Il est impossible de marquer directement sur le coup d’envoi.
 
 ## Tour
 
-Chaque tour normal utilise un jet de dé déterministe de 1 à 6. Déplacez un de vos cinq joueurs horizontalement ou verticalement du nombre exact de pas indiqué. Vous pouvez changer de direction entre les pas, sans traverser de case occupée.
+À chaque tour normal, le dé indique un nombre de 1 à 6. Déplacez un de vos cinq joueurs horizontalement ou verticalement du nombre exact de pas indiqué. Vous pouvez changer de direction entre les pas, sans traverser de case occupée.
 
 Si le joueur atteint le ballon avant d’avoir épuisé ses pas, il s’arrête sur le ballon et tire. Les pas restants déterminent la portée. Little Golem calcule toutes les destinations possibles du ballon.
 
@@ -44,7 +44,7 @@ Après un but, le tour suivant remet le ballon en jeu. Placez le gardien sur une
 
 ## Fin du match et points de tournoi
 
-Le temps réglementaire dure 52 coups en ligne. L’équipe en tête gagne. À égalité, la prolongation dure au plus 20 coups et le premier but donne la victoire immédiate. Sans but en prolongation, la dernière équipe à avoir marqué gagne. Si aucun but n’a été marqué, le match est nul.
+Le temps réglementaire dure 52 coups. L’équipe en tête gagne. À égalité, la prolongation dure au plus 20 coups et le premier but donne la victoire immédiate. Sans but en prolongation, la dernière équipe à avoir marqué gagne. Si aucun but n’a été marqué, le match est nul.
 
 Les tournois suivent le barème historique de StreetSoccer.
 

@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 StreetSoccer ist ein Fußballbrettspiel für zwei von Corné van Moorsel. Little Golem behält den bisherigen Online-Ablauf der Java-Version bei.
 
-![StreetSoccer in der Little Golem App](/games/soccer-app.png)
+![StreetSoccer in der Little-Golem-App](/games/soccer-app.png)
 
 ## Aufbau
 
@@ -20,19 +20,19 @@ Gelb beginnt am unteren Tor, Rot am oberen. Jede Mannschaft hat fünf Spieler ei
 - Der Mittelkreis bleibt frei.
 - Die beiden Torwartfelder vor dem eigenen Tor sind dem Torwart vorbehalten, außer wenn dort der Ball liegt.
 
-Danach hat Gelb Anstoß. Die Augenzahl ergibt sich aus dem absoluten Unterschied der ersten beiden virtuellen Würfel. Null wird ignoriert. Beim Anstoß wird nur der Ball platziert. Ein Tor ist dabei nicht möglich.
+Danach hat Gelb Anstoß. Die Differenz zwischen der höheren und der niedrigeren Augenzahl der beiden Würfel bestimmt die Weite des Anstoßes. Bei einem Pasch wird neu gewürfelt. Beim Anstoß wird nur der Ball platziert. Ein Tor ist dabei nicht möglich.
 
 ## Spielzug
 
-Für jeden normalen Zug wird eine Augenzahl von 1 bis 6 deterministisch ermittelt. Bewegen Sie eine Ihrer fünf Figuren waagerecht oder senkrecht genau so viele Schritte. Die Richtung darf zwischen Schritten wechseln. Besetzte Felder dürfen nicht durchquert werden.
+Für jeden weiteren Zug bestimmt Little Golem eine Augenzahl von 1 bis 6. Bewegen Sie eine Ihrer fünf Figuren waagerecht oder senkrecht genau so viele Schritte. Die Richtung darf zwischen Schritten wechseln. Besetzte Felder dürfen nicht durchquert werden.
 
 Erreicht der Spieler vor dem letzten Schritt den Ball, bleibt er dort stehen und schießt. Die übrigen Schritte bestimmen die Schussweite. Little Golem berechnet alle zulässigen Ballziele.
 
 ## Ballbewegung
 
-Der Ball kann sich in allen acht geraden und diagonalen Richtungen bewegen. Pro Schuss darf er einmal von gerade zu diagonal oder umgekehrt wechseln. Er darf keinen Gegner durchqueren.
+Der Ball kann sich in allen acht geraden und diagonalen Richtungen bewegen. Pro Schuss darf er einmal von gerade zu diagonal oder umgekehrt wechseln. Er darf nicht über gegnerische Spieler hinwegfliegen.
 
-Erreicht der Ball einen Mitspieler, leitet dieser ihn sofort weiter. Die Restweite zählt von seinem Feld aus. Sie dürfen die Richtung neu wählen und erneut einmal wechseln. So funktionieren Pässe.
+Erreicht der Ball einen Mitspieler, leitet dieser ihn sofort weiter. Die verbleibende Schussweite wird von seinem Feld aus berechnet. Sie dürfen die Richtung neu wählen und erneut einmal wechseln. So funktionieren Pässe.
 
 Der Ball muss für den Gegner erreichbar bleiben. Little Golem lehnt Züge ab, die den Ball unerreichbar einschließen.
 

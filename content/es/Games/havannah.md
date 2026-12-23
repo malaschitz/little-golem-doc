@@ -9,13 +9,13 @@ Havannah es un juego de conexión para dos en un tablero hexagonal. Empiezan las
 
 ## Reglas
 
-Por turnos, coloque una piedra de su color en cualquier casilla libre. Las piedras no se mueven ni se capturan.
+Por turnos, coloca una piedra de tu color en cualquier casilla libre. Las piedras no se mueven ni se capturan.
 
 Tras la primera jugada de las negras, las blancas pueden cambiar de bando y asumir la posición inicial de las negras.
 
 ## Victoria
 
-Gana de inmediato si sus piedras conectadas forman una de estas figuras.
+Ganas de inmediato si tus piedras conectadas forman una de estas figuras.
 
 - **Anillo** – circuito cerrado que rodea al menos una casilla, vacía u ocupada.
 - **Puente** – conexión entre dos esquinas cualesquiera.

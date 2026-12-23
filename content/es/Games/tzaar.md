@@ -2,7 +2,7 @@
 title: Tzaar
 date: 2026-07-08
 weight: 350
-description: "Un juego del proyecto GIPF en el que capturas pilas rivales y refuerzas las suyas."
+description: "Un juego del proyecto GIPF en el que capturas pilas rivales y refuerzas las tuyas."
 ---
 
 TZAAR es un juego de estrategia abstracta para dos de Kris Burm, parte del proyecto GIPF.
@@ -11,7 +11,7 @@ TZAAR es un juego de estrategia abstracta para dos de Kris Burm, parte del proye
 
 Cada jugador tiene tres tipos de fichas visibles.
 
-| Tipo | Conde |
+| Tipo | Cantidad |
 | --- | --- |
 | Tzaar | 6 |
 | Tzarra | 9 |
@@ -25,18 +25,18 @@ En Little Golem la posición inicial es aleatoria. Empiezan las blancas.
 
 La primera jugada es una sola captura. Cada turno posterior consta de dos pasos.
 
-1. Capture obligatoriamente una ficha o pila rival.
-2. Vuelva a capturar, refuerce una ficha o pila propia o pase.
+1. Captura obligatoriamente una ficha o pila rival.
+2. Vuelve a capturar, refuerza una ficha o pila propia o pasa.
 
-Avance en línea recta por las líneas del tablero, cruzando cualquier número de casillas vacías. Deténgase en la primera ocupada, sin saltarla.
+Avanza en línea recta por el tablero, cruzando cualquier número de casillas vacías. Detente en la primera ocupada, sin saltarla.
 
-Para capturar, mueva sobre una pila rival de altura igual o inferior. Retire la pila capturada. La suya conserva su altura.
+Para capturar, mueve tu pila sobre una rival de altura igual o inferior. Retira la pila capturada. Tu pila conserva su altura.
 
-Para reforzar, coloque su pila sobre otra propia y sume las alturas. No puede tapar la última ficha visible de ningún tipo propio.
+Para reforzar, coloca tu pila sobre otra propia y suma las alturas. No puedes tapar la última ficha visible de ningún tipo propio.
 
 ## Victoria
 
-Gana si el rival
+Ganas si el rival
 
 - deja de tener fichas visibles de uno de los tres tipos o
 - no puede efectuar la captura obligatoria al empezar su turno.

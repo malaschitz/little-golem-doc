@@ -14,17 +14,17 @@ Polyomino est un jeu de plateau simple utilisant des [polyominos](https://en.wik
 
 - Chacun dispose de son propre jeu de polyominos sauf dans la variante *Hexa*.
 - Le premier joueur pose une pièce bleue et une orange.
-- Le second continue avec les bleues ou échange les camps et laisse le premier poursuivre avec les bleues.
+- Le second continue avec les pièces bleues ou échange les camps et laisse les pièces bleues au premier joueur.
 - Toute nouvelle pièce doit toucher au moins une pièce de même couleur par un coin. Deux pièces de même couleur ne doivent pas se toucher par un bord.
-- Qui ne peut pas poser de pièce passe.
+- Si vous ne pouvez pas poser de pièce, passez votre tour (**Pass**).
 - Quand plus aucun coup n’est possible, le joueur qui a posé le plus de pièces gagne.
 
 ## Variantes
 
-Mini. Sur 8x8, chacun a 1 monomino, 1 domino, 2 trominos et 5 tétrominos.
+Mini. Sur 8 × 8, chacun a 1 monomino, 1 domino, 2 trominos et 5 tétrominos.
 
-Small. Sur 12x12, chacun a deux jeux de pièces Mini.
+Small. Sur 12 × 12, chacun a deux jeux de pièces Mini.
 
-Penta. Sur 14x14, chacun a 1 monomino, 1 domino, 2 trominos, 5 tétrominos et 12 pentominos.
+Penta. Sur 14 × 14, chacun a 1 monomino, 1 domino, 2 trominos, 5 tétrominos et 12 pentominos.
 
-Hexa. Sur 20x20, les joueurs partagent un seul jeu de 1 monomino, 1 domino, 2 trominos, 5 tétrominos, 12 pentominos et 35 hexominos.
+Hexa. Sur 20 × 20, les joueurs partagent un seul jeu de 1 monomino, 1 domino, 2 trominos, 5 tétrominos, 12 pentominos et 35 hexominos.

@@ -10,17 +10,17 @@ El nombre alemán tiene un doble sentido. Alude a la célebre frase de Einstein 
 
 ## Reglas
 
-En el tablero cuadrado de 5×5, cada jugador tiene seis cubos numerados del uno al seis. Al principio colóquelos en la zona triangular de su color.
+En el tablero cuadrado de 5 × 5, cada jugador tiene seis cubos numerados del uno al seis. Al principio, colócalos en la zona triangular de tu color.
 
-Por turnos, tire un dado de seis caras y mueva el cubo correspondiente. Si ya no está en juego, elija entre los cubos restantes el de número inmediatamente superior o inferior al resultado. Desde la esquina superior izquierda avance una casilla a la derecha, abajo o en diagonal abajo a la derecha. Desde la inferior derecha avance a la izquierda, arriba o en diagonal arriba a la izquierda. Retire cualquier cubo que ocupe la casilla de destino.
+En tu turno, tira un dado de seis caras y mueve el cubo correspondiente. Si ya no está en juego, elige entre los cubos restantes el de número inmediatamente superior o inferior al resultado. Desde la esquina superior izquierda, avanza una casilla a la derecha, abajo o en diagonal abajo a la derecha. Desde la inferior derecha, avanza a la izquierda, arriba o en diagonal arriba a la izquierda. Retira cualquier cubo que ocupe la casilla de destino.
 
-Para ganar, lleve uno de sus cubos a la esquina opuesta, donde empezó el rival, o retire del tablero todos los cubos rivales.
+Para ganar, lleva uno de tus cubos a la esquina opuesta, donde empezó el rival, o retira del tablero todos los cubos rivales.
 
 ![](/games/einstein01.png)
 
 ## Variantes
 
-Little Golem ofrece siete duraciones de encuentro, a 1, 3, 5, 7, 11, 19 o 50 puntos.
+Little Golem ofrece encuentros a 1, 3, 5, 7, 11, 19 o 50 puntos.
 
 En la variante **Blackhole**, desaparece todo cubo que entre en el agujero negro del centro. Se juega a 3 puntos.
 

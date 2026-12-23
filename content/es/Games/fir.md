@@ -12,7 +12,7 @@ En Cuatro en raya, dos jugadores eligen un color cada uno y dejan caer por turno
 
 ## Variantes
 
-Little Golem ofrece cuatro tamaños de tablero, 6x7 (clásico), 8x8, 9x9 y 10x10.
+Little Golem ofrece cuatro tamaños de tablero, 6 × 7 (clásico), 8 × 8, 9 × 9 y 10 × 10.
 
 ## Enlaces
 

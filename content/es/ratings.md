@@ -6,9 +6,9 @@ description: "Cálculo de las puntuaciones en Little Golem"
 lastmod: 2026-10-30
 ---
 
-Las puntuaciones se calculan mediante el sistema Elo estándar, utilizado primero en ajedrez. Encontrará una descripción detallada en <https://en.wikipedia.org/wiki/Elo_rating_system>.
+Las puntuaciones se calculan mediante el sistema Elo estándar, utilizado primero en ajedrez. Encontrarás una descripción detallada en <https://en.wikipedia.org/wiki/Elo_rating_system>.
 
-En Little Golem se empieza con 1500 puntos. El factor K depende del número de partidas jugadas. Vale 60 en la primera y baja 1 tras cada partida hasta el mínimo de 30. La puntuación no puede bajar de 1000. Se calcula con cuatro decimales y se muestra con uno. En cada partida terminada aparece la variación junto a la puntuación del jugador.
+En Little Golem se empieza con 1500 puntos. El factor K depende del número de partidas jugadas. Empieza en 60 y disminuye en una unidad tras cada partida hasta llegar a 30. La puntuación no puede bajar de 1000. Se calcula con cuatro decimales y se muestra con uno. En cada partida terminada aparece la variación junto a la puntuación del jugador.
 
 La puntuación sube y baja, a diferencia de un título permanente como el de gran maestro de ajedrez. Por eso Little Golem ofrece también rangos permanentes inspirados en el go. Más información sobre los rangos dan y kyu en <https://en.wikipedia.org/wiki/Dan_(rank)>.
 
@@ -20,7 +20,7 @@ Un botón en la esquina inferior derecha de la página de juego alterna entre pu
 
 La puntuación se calcula por separado para cada juego y variante.
 
-## Cuadro
+## Requisitos para subir de rango
 
 La tabla resume los requisitos de cada rango.
 

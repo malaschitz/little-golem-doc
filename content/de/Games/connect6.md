@@ -16,6 +16,10 @@ Die einfachen Regeln von Connect6 ähneln denen des traditionellen Gomoku.
 Professor Wu zufolge sorgt die Beschränkung auf einen einzigen schwarzen Stein im ersten Zug für ein recht ausgeglichenes Spiel. Bei Gomoku und Vier gewinnt hat der Startspieler nachweislich einen großen Vorteil. Bei Connect6 ist möglicherweise kein weiterer Ausgleich nötig.
 
 ![](/games/connect6.png)
+## Auf Little Golem
+
+Schwarz beginnt in der Mitte des Bretts mit 19×19 Schnittpunkten. Je nach Variante muss Weiß beim ersten Zug zusätzlich einen oder zwei freie Punkte markieren. In der Variante ohne Sperre entfallen diese Markierungen. Schwarz darf markierte Punkte im unmittelbar folgenden Zug nicht besetzen. Danach sind sie wieder frei. Hat bis zum Ende des 114. Zugs niemand gewonnen, endet die Partie remis.
+
 ## Links
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Connect6) – Regeln und Geschichte

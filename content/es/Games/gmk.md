@@ -11,13 +11,13 @@ El gomoku o cinco en raya es un juego de estrategia abstracta conocido con disti
 
 ## Reglas
 
-Empiezan las negras. Por turnos, coloque una piedra de su color en una intersección libre. Gana quien primero alinee cinco piedras consecutivas en horizontal, vertical o diagonal.
+Empiezan las negras. Por turnos, coloca una piedra de tu color en una intersección libre. Gana quien primero alinee cinco piedras consecutivas en horizontal, vertical o diagonal.
 
 ## Variantes
 
 ### Gomoku
 
-- Tablero de 19x19.
+- Tablero de 19 × 19.
 - La primera piedra negra siempre va en el centro.
 - La segunda piedra negra debe quedar fuera de la zona restringida marcada en la aplicación.
 - Gana una línea de cinco piedras o más.
@@ -27,7 +27,7 @@ Empiezan las negras. Por turnos, coloque una piedra de su color en una intersecc
 
 ### Gomoku Pro
 
-- Tablero de 15x15.
+- Tablero de 15 × 15.
 - El primer jugador coloca 1, 2, 3, 4 o 5 piedras.
 - Los colores se alternan empezando por el negro.
 - El segundo jugador puede aceptar los colores o intercambiarlos con `swap`.
@@ -37,15 +37,15 @@ Empiezan las negras. Por turnos, coloque una piedra de su color en una intersecc
 
 ![](/games/gmk02.png)
 
-### Gomoku Pro 9x9
+### Gomoku Pro 9 × 9
 
-Gomoku Pro 9x9 aplica las mismas reglas Pro en un tablero de 9x9. En la imagen ganan las negras.
+Gomoku Pro 9 × 9 aplica las mismas reglas Pro en un tablero de 9 × 9. En la imagen ganan las negras.
 
 ![](/games/gmk03.png)
 
 ### Partidas de renju grabadas
 
-Solo para la reproducción de partidas se admite Renju en 15×15 con la apertura Taraguchi-10. Las negras ganan con cinco piedras exactas y tienen restricciones para las líneas más largas, los dobles cuatros y los dobles tres. Las blancas ganan con cinco o más.
+Solo para la reproducción de partidas se admite Renju en 15 × 15 con la apertura Taraguchi-10. Las negras ganan con cinco piedras exactas y tienen restricciones para las líneas más largas, los dobles cuatros y los dobles treses. Las blancas ganan con cinco o más.
 
 ## Enlaces
 

@@ -24,7 +24,7 @@ Los jugadores deberían evitar enviar información muy sensible por el chat de l
 
 ### Correo electrónico
 
-Las direcciones de correo se usan para acceder a la cuenta, restablecer la contraseña y recibir avisos de jugadas y del servicio. Puede desactivar los avisos de jugadas en los ajustes del perfil.
+Las direcciones de correo se usan para acceder a la cuenta, restablecer la contraseña y recibir avisos de jugadas y del servicio. Puedes desactivar los avisos de jugadas en los ajustes del perfil.
 
 Little Golem no vende las direcciones de correo de los jugadores.
 
@@ -38,4 +38,4 @@ Algunas páginas pueden enlazar a sitios externos. Al seguir un enlace externo s
 
 ### Solicitudes
 
-Para consultas sobre privacidad, use la [página de contacto](/es/contact/).
+Para consultas sobre privacidad, usa la [página de contacto](/es/contact/).

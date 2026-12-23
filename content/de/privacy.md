@@ -14,11 +14,11 @@ Hier erfahren Sie, wie Little Golem Konto- und Spieldaten für den Betrieb des D
 
 Für die Registrierung benötigen Sie einen Anmeldenamen und eine E-Mail-Adresse. Zum Konto gehört auch ein Passwort für Anmeldung und Wiederherstellung.
 
-Im Profil können Sie freiwillig Ihren echten Namen, eine öffentliche E-Mail-Adresse, Ihr Land, einen Profiltext und ein Bild angeben. Andere Spieler sehen diese Angaben, wenn sie auf öffentlichen Spielerseiten erscheinen. Die reguläre Konto-Adresse verwendet Little Golem für Konto- und Zugbenachrichtigungen. Sie erscheint nur dann als öffentliche Adresse, wenn Sie sie im öffentlichen E-Mail-Feld eintragen.
+Im Profil können Sie freiwillig Ihren echten Namen, eine öffentliche E-Mail-Adresse, Ihr Land, einen Profiltext und ein Bild angeben. Andere Spieler sehen diese Angaben, wenn sie auf öffentlichen Spielerseiten erscheinen. Die im Konto hinterlegte E-Mail-Adresse verwendet Little Golem für Konto- und Zugbenachrichtigungen. Sie erscheint nur dann als öffentliche Adresse, wenn Sie sie im öffentlichen E-Mail-Feld eintragen.
 
 ### Spiel- und Community-Daten
 
-Little Golem speichert Partieverläufe, Turnierergebnisse, Wertungszahlen, Ränge, Forenbeiträge, Nachrichten, frühere Einladungen und weitere für den Betrieb erforderliche Vorgänge.
+Little Golem speichert Partieverläufe, Turnierergebnisse, Wertungszahlen, Ränge, Forenbeiträge, Nachrichten, Einladungen und weitere für den Betrieb erforderliche Vorgänge.
 
 Spieler sollten keine besonders sensiblen Informationen über Spielchats, private Nachrichten oder Forenbeiträge senden. Diese Funktionen dienen dem Austausch über Spiele und die Website.
 

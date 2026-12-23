@@ -1,16 +1,16 @@
 ---
-title: Shogi 3×4
+title: Shogi 3 × 4
 weight: 30
 description: "Shogi de animales (Dōbutsu Shōgi) en un tablero de 3 × 4."
 ---
 
-Cada jugador empieza con un león, una jirafa, un elefante y un pollito. Sente juega primero. Gana al dar mate al león rival o llevar su león a salvo a la fila de fondo del rival.
+Cada jugador empieza con un león, una jirafa, un elefante y un pollito. Sente juega primero. Ganas al dar mate al león rival o llevar tu león a salvo a la fila de fondo del rival.
 
-Mueva una pieza o coloque una de la mano en una casilla libre. Una gallina capturada vuelve a la mano como pollito. Al llegar a la última fila, el pollito se convierte en gallina. No puede colocar allí un pollito de la mano. Sí puede colocarlo en una columna donde ya tenga otro o dar mate inmediato al colocarlo. En Little Golem, la cuarta aparición de la misma posición da lugar a tablas.
+Mueve una pieza o coloca una de la mano en una casilla libre. Una gallina capturada vuelve a la mano como pollito. Al llegar a la última fila, el pollito se convierte en gallina. No puedes colocar allí un pollito de la mano. Sí puedes colocarlo en una columna donde ya tengas otro o dar mate inmediato al colocarlo. En Little Golem, la cuarta aparición de la misma posición da lugar a tablas.
 
 ## Guía de piezas
 
-En todos los diagramas se avanza hacia **arriba**. La casilla oscura es la casilla de partida. Un **punto** indica una casilla accesible, una **flecha** un movimiento sin límite de distancia por una línea libre y un **rombo** un salto por encima de las piezas intermedias. El desplazamiento en línea no puede pasar de la primera casilla ocupada. Si hay una pieza rival en esa casilla, puede capturarla.
+En todos los diagramas se avanza hacia **arriba**. La casilla oscura es la casilla de partida. Un **punto** indica una casilla accesible, una **flecha**, un movimiento sin límite de distancia por una línea libre y un **rombo**, un salto por encima de las piezas intermedias. El desplazamiento en línea no puede pasar de la primera casilla ocupada. Si hay una pieza rival en esa casilla, puedes capturarla.
 
 ### León · 🦁
 

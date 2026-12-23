@@ -12,19 +12,19 @@ Jeder Spieler beginnt mit 46 Figuren auf 12 × 12 Feldern. Wählen Sie eine Figu
 
 ## Figuren erkennen
 
-Öffnen Sie unter dem Brett die Palette **Spielansicht**. Auf schmalen Bildschirmen wählen Sie das Design unter **Spielaktionen (⋯)**. **Kanji** zeigt traditionelle Schriftzeichen, die Option **Internationale Symbole** zeigt Bilder für jede Figur und ihre Beförderung. Die Abkürzungen neben den Figurennamen dienen der Zugnotation. Das **Zugdiagramm** zeigt die Züge aus Sicht der jeweiligen Figur. Ein Kreis bedeutet einen Schritt, eine Linie beliebige Entfernung auf freier Bahn und ein Stern einen Sprung. Beim Löwen zeigt das Diagramm alle erreichbaren Felder. Doppelschlag und Rückkehr werden weiter unten erklärt.
+Öffnen Sie unter dem Brett die Palette **Spielgestaltung**. Auf schmalen Bildschirmen wählen Sie das Design unter **Spielaktionen (⋯)**. **Kanji** zeigt traditionelle Schriftzeichen, die Option **Internationale Symbole** zeigt Bilder für jede Figur und ihre Beförderung. Die Abkürzungen neben den Figurennamen dienen der Zugnotation. Das **Zugdiagramm** zeigt die Züge aus Sicht der jeweiligen Figur. Ein Kreis bedeutet einen Schritt, eine Linie beliebige Entfernung auf freier Bahn und ein Stern einen Sprung. Beim Löwen zeigt das Diagramm alle erreichbaren Felder. Doppelschlag und Rückkehr werden weiter unten erklärt.
 
 ## Mit dem Löwen ziehen
 
-Ein Löwe kann bis zu zwei Felder in jede Richtung springen oder zwei Königsschritte in einem Zug machen. Er darf beim ersten Schritt schlagen und auf sein Ausgangsfeld zurückkehren. Wählen Sie das Zielfeld und bei mehreren möglichen Wegen die gewünschte Schlagfolge aus. Zur Rückkehr wählen Sie das Feld des Löwen erneut. Die Rückkehr über ein leeres Feld entspricht einem Passzug. Bestätigen Sie mit **Zug senden**.
+Ein Löwe kann bis zu zwei Felder in jede Richtung springen oder zwei Königsschritte in einem Zug machen. Er darf beim ersten Schritt schlagen und auf sein Ausgangsfeld zurückkehren. Wählen Sie das Zielfeld und bei mehreren möglichen Wegen die gewünschte Schlagfolge aus. Zur Rückkehr wählen Sie das Feld des Löwen erneut. Die Rückkehr über ein leeres Feld entspricht einem Passzug. Bestätigen Sie mit **Zug absenden**.
 
 Ein Löwe auf **f6** kann in einem Zug eine gegnerische Figur auf **g7** und dann eine auf **h7** schlagen. Er kann auch auf **g7** schlagen und nach **f6** zurückkehren. Bei einem direkten Sprung von **f6** nach **h7** bleibt die Figur auf **g7** stehen.
 
-Zwei benachbarte Löwen können einander schlagen. Aus zwei Feldern Entfernung darf ein Löwe einen gedeckten gegnerischen Löwen nur schlagen, wenn er im ersten Schritt eine andere Figur als einen Bauern oder Vermittler schlägt. Schlägt eine andere Figur als ein Löwe einen gegnerischen Löwen, schützt das die eigenen gedeckten Löwen vor sofortigem Gegenschlag.
+Zwei benachbarte Löwen können einander schlagen. Aus zwei Feldern Entfernung darf ein Löwe einen gedeckten gegnerischen Löwen nur schlagen, wenn er im ersten Schritt eine andere Figur als einen Bauern oder Vermittler schlägt. Schlagen Sie einen gegnerischen Löwen mit einer anderen Figur, darf Ihr Gegner im nächsten Zug einen Ihrer gedeckten Löwen nur mit einem Löwen schlagen.
 
 ## Beförderung und Wiederholung
 
-Die vier Reihen auf der gegnerischen Seite bilden die Beförderungszone. Beim Betreten kann eine Figur befördert werden. Bei Verzicht ist dies später beim Schlagen aus der Zone heraus oder beim Verlassen und erneuten Betreten der Zone möglich. Bauern und im Fernspiel auch Lanzen haben auf der letzten Reihe eine weitere Gelegenheit.
+Die vier Reihen auf der gegnerischen Seite bilden die Beförderungszone. Beim Betreten kann eine Figur befördert werden. Bei Verzicht ist dies später bei einem Schlag, der in der Zone beginnt, oder beim Verlassen und erneuten Betreten der Zone möglich. Bauern und im Fernspiel auch Lanzen haben auf der letzten Reihe eine weitere Gelegenheit.
 
 Wer die Wiederholung einleitet, muss vor dem vierten Auftreten abweichen. Dauerschach hat Vorrang, danach ein einseitiger Angriff. Passen beide Spieler wiederholt auf der Stelle, muss derjenige abweichen, der zuerst gepasst hat.
 
@@ -37,7 +37,7 @@ WinBoard bietet auch grafische Merkhilfen für Chu Shogi an. [Illustrierte Anlei
 
 ## Figurenübersicht
 
-In allen Diagrammen ist **oben** die Vorwärtsrichtung. Das dunkle Feld ist das Ausgangsfeld. Ein **Punkt** kennzeichnet ein erreichbares Feld, ein **Pfeil** eine beliebige Entfernung auf freier Linie und eine **Raute** einen Sprung über dazwischenstehende Figuren. Ein Zug auf einer Linie endet spätestens auf dem ersten besetzten Feld. Eine gegnerische Figur auf diesem Feld dürfen Sie schlagen.
+In allen Diagrammen ist **oben** die Vorwärtsrichtung. Das dunkle Feld ist das Ausgangsfeld. Ein **Punkt** kennzeichnet ein erreichbares Feld, ein **Pfeil** einen beliebig weiten Zug auf freier Linie und eine **Raute** einen Sprung über dazwischenstehende Figuren. Ein Zug auf einer Linie endet spätestens auf dem ersten besetzten Feld. Eine gegnerische Figur auf diesem Feld dürfen Sie schlagen.
 
 Die Bilder entsprechen der Ansicht **Internationale Symbole**. Bei gleicher Zugweise werden sowohl die ursprüngliche als auch die beförderte Figur abgebildet. Eine beförderte Figur behält ihre Zugweise bis zum Ende. Nur eine ursprüngliche Figur kann befördert werden. Ein ursprünglicher Turm kann etwa zum Drachenkönig werden, ein bereits zum Turm beförderter Goldgeneral dagegen nicht.
 
@@ -86,7 +86,7 @@ Beförderung → **Gehörnter Falke**. Ausgangsfigur → Läufer.
 {{< shogi-move "dragonKing" "Drachenkönig · 龍 (DK)" "dragonKing" "rook_promoted" >}}
 Beliebig weit waagerecht oder senkrecht. Zusätzlich ein Feld diagonal.
 
-Beförderung → **Schwebender Adler**. Ausgangsfigur → Turm.
+Beförderung → **Aufsteigender Adler**. Ausgangsfigur → Turm.
 {{< /shogi-move >}}
 
 ### Betrunkener Elefant · 象 (DE)
@@ -110,7 +110,7 @@ Beförderung → **Läufer**.
 {{< shogi-move "flyingOx" "Fliegender Ochse · 牛 (FO)" "" "verticalMover_promoted" >}}
 Beliebig weit senkrecht oder diagonal.
 
-Keine weitere Beförderung möglich. Ausgangsfigur → Senkrechtzieher.
+Keine weitere Beförderung möglich. Ausgangsfigur → Vertikalzieher.
 {{< /shogi-move >}}
 
 ### Fliegender Hirsch · 鹿 (FS)
@@ -156,7 +156,7 @@ Beförderung → **Turm**. Ausgangsfigur → Bauer.
 ### Gehörnter Falke · 鷹 (HF)
 
 {{< shogi-move "hornedFalcon" "Gehörnter Falke · 鷹 (HF)" "" "dragonHorse_promoted" >}}
-Beliebig weit auf allen vier Diagonalen, seitwärts und gerade rückwärts. Gerade vorwärts ist ein Schritt oder ein Sprung über zwei Felder möglich. Nach einem Schlag auf dem Nachbarfeld darf der Falke ein Feld weiterziehen oder zurückkehren. Er darf auch das leere Feld vor sich betreten und zurückkehren, um zu passen.
+Beliebig weit auf allen vier Diagonalen, seitwärts und gerade rückwärts. Gerade vorwärts ist ein Schritt oder ein Sprung um zwei Felder möglich. Nach einem Schlag auf dem Nachbarfeld darf der Falke ein Feld weiterziehen oder zurückkehren. Er darf auch das leere Feld vor sich betreten und zurückkehren, um zu passen.
 
 Keine weitere Beförderung möglich. Ausgangsfigur → Drachenpferd.
 {{< /shogi-move >}}
@@ -209,9 +209,9 @@ Ein Feld waagerecht oder senkrecht oder ein diagonaler Sprung um zwei Felder üb
 Beförderung → **Freier König (Dame)**.
 {{< /shogi-move >}}
 
-### Rückwärtswagen · 反 (RC)
+### Umgekehrter Streitwagen · 反 (RC)
 
-{{< shogi-move "reverseChariot" "Rückwärtswagen · 反 (RC)" "reverseChariot" "" >}}
+{{< shogi-move "reverseChariot" "Umgekehrter Streitwagen · 反 (RC)" "reverseChariot" "" >}}
 Beliebig weit gerade vorwärts oder rückwärts.
 
 Beförderung → **Wal**.
@@ -238,20 +238,20 @@ Beförderung → **Freier Eber**. Ausgangsfigur → Kupfergeneral.
 {{< shogi-move "silver" "Silbergeneral · 銀 (S)" "silver" "" >}}
 Ein Feld gerade vorwärts oder in eine der vier diagonalen Richtungen.
 
-Beförderung → **Senkrechtzieher**.
+Beförderung → **Vertikalzieher**.
 {{< /shogi-move >}}
 
-### Schwebender Adler · 鷲 (SE)
+### Aufsteigender Adler · 鷲 (SE)
 
-{{< shogi-move "soaringEagle" "Schwebender Adler · 鷲 (SE)" "" "dragonKing_promoted" >}}
+{{< shogi-move "soaringEagle" "Aufsteigender Adler · 鷲 (SE)" "" "dragonKing_promoted" >}}
 Beliebig weit waagerecht, senkrecht oder diagonal rückwärts. Diagonal vorwärts darf der Adler einen Schritt ziehen, zwei Felder springen oder auf dem Nachbarfeld schlagen und auf derselben Diagonalen weiterziehen oder zurückkehren. Ein Schritt diagonal vorwärts auf ein leeres Feld und zurück gilt als Passen.
 
 Keine weitere Beförderung möglich. Ausgangsfigur → Drachenkönig.
 {{< /shogi-move >}}
 
-### Senkrechtzieher · 竪 (VM)
+### Vertikalzieher · 竪 (VM)
 
-{{< shogi-move "verticalMover" "Senkrechtzieher · 竪 (VM)" "verticalMover" "silver_promoted" >}}
+{{< shogi-move "verticalMover" "Vertikalzieher · 竪 (VM)" "verticalMover" "silver_promoted" >}}
 Beliebig weit senkrecht oder ein Feld zur Seite.
 
 Beförderung → **Fliegender Ochse**. Ausgangsfigur → Silbergeneral.
@@ -262,7 +262,7 @@ Beförderung → **Fliegender Ochse**. Ausgangsfigur → Silbergeneral.
 {{< shogi-move "whale" "Wal · 鯨 (W)" "" "reverseChariot_promoted" >}}
 Beliebig weit senkrecht oder diagonal rückwärts.
 
-Keine weitere Beförderung möglich. Ausgangsfigur → Rückwärtswagen.
+Keine weitere Beförderung möglich. Ausgangsfigur → Umgekehrter Streitwagen.
 {{< /shogi-move >}}
 
 ### Weißes Pferd · 駒 (WH)

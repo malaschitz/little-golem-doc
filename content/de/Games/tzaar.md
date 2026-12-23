@@ -11,7 +11,7 @@ TZAAR ist ein abstraktes Strategiespiel für zwei von Kris Burm und Teil des GIP
 
 Jeder Spieler hat drei sichtbare Steinarten.
 
-| Typ | Zähler |
+| Steinart | Anzahl |
 | --- | --- |
 | Tzaar | 6 |
 | Tzarra | 9 |
@@ -32,7 +32,7 @@ Ziehen Sie gerade entlang einer Brettlinie über beliebig viele freie Felder bis
 
 Zum Schlagen ziehen Sie auf einen höchstens gleich hohen gegnerischen Stapel. Entfernen Sie ihn. Ihr Stapel behält seine Höhe.
 
-Zum Verstärken setzen Sie Ihren Stapel auf einen eigenen Stapel. Die Höhen addieren sich. Sie dürfen dabei den letzten sichtbaren Stein keiner eigenen Art verdecken.
+Zum Verstärken setzen Sie Ihren Stapel auf einen eigenen Stapel. Die Höhen addieren sich. Dabei muss von jeder eigenen Steinart mindestens ein Stein sichtbar bleiben.
 
 ## Spielgewinn
 

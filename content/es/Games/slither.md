@@ -16,31 +16,31 @@ Ambas versiones ofrecen a los principiantes numerosas posibilidades tácticas y 
 
 ---
 
-Little Golem ofrece 9×9 y 13×13 con el mismo objetivo de conexión.
+Little Golem ofrece 9 × 9 y 13 × 13 con el mismo objetivo de conexión.
 
 ## Reglas
 
 ### Materiales
 
-Use un tablero cuadrado y piedras de dos colores, suficientes para que cada jugador cubra medio tablero. También puede señalar los bordes de cada jugador.
+Usa un tablero cuadrado y piedras de dos colores, suficientes para que cada jugador cubra medio tablero. También puedes señalar los bordes de cada jugador.
 
 ### Objetivo
 
-Una sus dos bordes con una cadena continua de piedras adyacentes en horizontal o vertical. Las negras unen arriba y abajo, las blancas izquierda y derecha.
+Une tus dos bordes con una cadena continua de piedras adyacentes en horizontal o vertical. Las negras conectan los bordes superior e inferior y las blancas, el izquierdo y el derecho.
 
 ![Fig. 1. Ejemplo de victoria de las blancas](slither-win.svg)
 
 ### Desarrollo de la partida
 
-Se juega en las intersecciones. Empiezan las negras. En cada turno coloque una piedra de su color en una intersección libre.
+Se juega en las intersecciones. Empiezan las negras. En cada turno coloca una piedra de tu color en una intersección libre.
 
-También puede mover una piedra propia ya en juego a una intersección vecina en horizontal, vertical o diagonal. El orden es libre. Al final del turno, cada par de piedras propias adyacentes en diagonal debe compartir una vecina del mismo color adyacente a ambas en horizontal o vertical.
+También puedes mover una piedra propia ya en juego a una intersección vecina en horizontal, vertical o diagonal. El orden es libre. Al final del turno, cada par de piedras propias adyacentes en diagonal debe compartir una vecina del mismo color adyacente a ambas en horizontal o vertical.
 
 ![Fig. 2. Posiciones válidas y no válidas tras una jugada de las negras](slither-legal-shapes.svg)
 
-#### Pase obligatorio
+#### Pass obligatorio
 
-En el improbable caso de no haber jugada válida, debe pasar. En los demás casos está prohibido pasar.
+En la variante con pase obligatorio debes pasar si no tienes ninguna jugada legal. La versión original de Little Golem no permite pasar.
 
 ---
 
@@ -60,20 +60,20 @@ Tanto veteranos como principiantes pueden probar la versión avanzada con una co
 
 ## Estrategia
 
-Cree formas flexibles y aproveche la rigidez de las formas del rival.
+Crea formas flexibles y aprovecha la rigidez de las formas del rival.
 
 La *fig. 2* muestra formas negras rígidas que las blancas amenazan con cortar. Separar las piedras por una intersección suele restar flexibilidad. En cambio, la distancia de un salto de caballo ofrece mucha flexibilidad.
 
-Reparta el movimiento y la colocación entre dos lugares. Si una sola acción obliga al rival a colocar **y** mover para contrarrestarla, puede usar la otra para lograr una ventaja local en otro lugar.
+Reparte el movimiento y la colocación entre dos lugares. Si una sola acción obliga al rival a colocar **y** mover para contrarrestarla, puedes usar la otra para lograr una ventaja local en otro lugar.
 
 ### Estrategia de Advanced Slither
 
-En Advanced Slither también puede aplicar estas estrategias.
+En Advanced Slither también puedes aplicar estas estrategias.
 
-- Aproveche las piedras que el rival no pueda utilizar bien.
-- Conecte a ellas un grupo grande de piedras propias para *«activarlas»* y poder moverlas en turnos posteriores.
+- Aprovecha las piedras que el rival no pueda utilizar bien.
+- Conecta a ellas un grupo grande de piedras propias para *«activarlas»* y poder moverlas en turnos posteriores.
 
-Es especialmente eficaz si inmoviliza las piedras rivales para que no puedan alejarse y desactivar así las suyas.
+Es especialmente eficaz si inmovilizas las piedras rivales para que no puedan alejarse y desactivar así las tuyas.
 
 ---
 

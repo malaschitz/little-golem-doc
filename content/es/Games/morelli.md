@@ -19,11 +19,11 @@ La ficha debe quedar más cerca del centro, sin ocupar la propia casilla central
 
 ## Capturas
 
-Tras mover, compruebe las ocho direcciones. Si junto a la ficha movida hay una rival y en la casilla siguiente de esa misma línea hay otra propia, la ficha rival atrapada cambia a su color.
+Tras mover, comprueba las ocho direcciones. Si junto a la ficha movida hay una rival y en la casilla siguiente de esa misma línea hay otra propia, la ficha rival atrapada cambia a tu color.
 
 ## El cuadrado de Morelli
 
-Si una ficha movida o convertida completa un cuadrado de cuatro fichas propias que coincide consigo mismo al girar un cuarto de vuelta alrededor del centro, el centro se marca a su favor.
+Si una ficha movida o convertida completa un cuadrado de cuatro fichas propias que coincide consigo mismo al girar un cuarto de vuelta alrededor del centro, el centro queda bajo tu control.
 
 La partida termina cuando a quien le toca jugar no le quedan jugadas legales. Gana quien controle la marca central. Si no pertenece a nadie, hay empate.
 
@@ -31,10 +31,10 @@ La partida termina cuando a quien le toca jugar no le quedan jugadas legales. Ga
 
 | Variante | Tablero |
 | --- | --- |
-| Tamaño 9 | 9x9 |
-| Tamaño 11 | 11x11 |
-| Tamaño 13 | 13x13 |
-| Tamaño 31 | 31x31 |
+| Tamaño 9 | 9 × 9 |
+| Tamaño 11 | 11 × 11 |
+| Tamaño 13 | 13 × 13 |
+| Tamaño 31 | 31 × 31 |
 
 ## Enlaces
 

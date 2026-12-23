@@ -1,0 +1,1 @@
+23. 12. 2026 · Na žiadosť používateľa v chate upravíme v content/{de,fr,es}, i18n a navigácii jazyk a terminológiu pravidiel aj všeobecných stránok. Názov akcie Pass musí byť v návode ľahko rozpoznateľný aj pre hráča, ktorý ju pozná z partie.

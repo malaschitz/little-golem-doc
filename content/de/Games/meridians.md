@@ -9,11 +9,11 @@ weight: 210
 
 Meridians von Kanare Kato ist ein Eliminationsspiel. Das erste Format auf Little Golem nutzt das Brett mit 114 Schnittpunkten und die Tauschregel. Steine werden auf Schnittpunkte gesetzt und nie bewegt. Benachbarte eigene Steine bilden eine Gruppe, auch ein einzelner Stein gilt als Gruppe. Ein Weg verbindet verschiedene eigene Gruppen in gerader Linie über einen oder mehrere freie Schnittpunkte. Eine Gruppe lebt, wenn mindestens einer ihrer Steine einen solchen Weg hat.
 
-Der erste Spieler setzt einen hellen und einen dunklen Stein. Der zweite kann die Farben behalten (Hell bleibt beim ersten Spieler) oder tauschen (der zweite erhält Hell). Hell setzt fort. Der zweite Stein jeder Farbe muss den ersten über mindestens einen freien Punkt sehen und darf ihm nicht benachbart sein.
+Der erste Spieler setzt einen weißen und einen schwarzen Stein. Der zweite kann die Farben behalten (Weiß bleibt beim ersten Spieler) oder tauschen (der zweite erhält Weiß). Danach ist Weiß am Zug. Der zweite Stein jeder Farbe muss den ersten über mindestens einen freien Punkt sehen und darf ihm nicht benachbart sein.
 
 Entfernen Sie zu Beginn eines normalen Zuges alle toten gegnerischen Gruppen. Setzen Sie dann einen eigenen Stein auf einen freien Schnittpunkt, der von einem eigenen Stein entlang einer Gitterlinie ohne gegnerischen Stein dazwischen sichtbar ist. Eine bedrohte Gruppe hat einen eigenen Zug Zeit, einen Weg wiederherzustellen oder sich einer lebenden Gruppe anzuschließen. Nur wenn kein Setzen möglich ist, müssen Sie passen. Wer nach der Eröffnung keine Steine mehr hat, verliert. Gebiet und Gefangene zählen nicht.
 
-Wählen Sie Punkte auf dem Brett und senden Sie den Zug wie gewohnt. In der Eröffnung wählen Sie zuerst den hellen, dann den dunklen Punkt. Die Farbwahl erfolgt auf dem Brett. Bis zum Senden können Sie den Zug abbrechen.
+Wählen Sie Punkte auf dem Brett und senden Sie den Zug wie gewohnt. In der Eröffnung wählen Sie zuerst den Punkt für Weiß und dann den für Schwarz. Die Farbwahl erfolgt auf dem Brett. Bis zum Senden können Sie den Zug abbrechen.
 
 Computergegner verwenden das getestete Verfahren „guarded Biased MCTS“. Eröffnungsgleichgewicht und Spielstärke im Vergleich zu Menschen werden noch untersucht. Die Stufen entsprechen keinen menschlichen Wertungszahlen.
 
@@ -39,7 +39,7 @@ Trennt der Gegner den letzten Weg einer Gruppe, haben Sie einen Zug Zeit, einen 
 
 ## Züge senden und korrigieren
 
-Punkt- und Farbwahl senden noch nichts. Prüfen Sie den vorbereiteten Zug und wählen Sie **Zug senden**. Bei der Farbwahl steht ausdrücklich „Behalten“ oder „Tauschen“. Zum Ändern brechen Sie vor dem Senden ab. Das Brett prüft das Setzen und entfernt Gruppen. Passen ist nur ohne Setzmöglichkeit verfügbar. Sie können auch aufgeben.
+Mit der Auswahl eines Punkts oder einer Farbe wird noch kein Zug gesendet. Prüfen Sie den vorbereiteten Zug und wählen Sie **Zug absenden**. Bei der Farbwahl steht ausdrücklich „Behalten“ oder „Tauschen“. Zum Ändern brechen Sie vor dem Senden ab. Das Brett prüft das Setzen und entfernt Gruppen. **Pass** ist nur verfügbar, wenn Sie keinen Stein setzen können. Sie können auch aufgeben.
 
 ## Formate und Computergegner
 

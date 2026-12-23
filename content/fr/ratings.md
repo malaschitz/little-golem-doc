@@ -6,11 +6,11 @@ description: "Calcul du classement sur Little Golem"
 lastmod: 2026-10-30
 ---
 
-Les classements sont calculés avec le système Elo standard, d’abord utilisé aux échecs. Pour une description détaillée, voir <https://en.wikipedia.org/wiki/Elo_rating_system>.
+Little Golem utilise le système de classement Elo, conçu à l’origine pour les échecs. Pour une description détaillée, voir <https://en.wikipedia.org/wiki/Elo_rating_system>.
 
 Sur Little Golem, le classement initial est de 1500 points. Le facteur K dépend du nombre de parties jouées. Il vaut 60 pour la première et diminue de 1 après chaque partie jusqu’au minimum de 30. Le classement ne descend pas sous 1000. Il est calculé avec quatre décimales et affiché avec une seule. Sa variation pour chaque partie terminée apparaît à côté du classement du joueur.
 
-Le classement monte et descend, contrairement au titre permanent de grand maître aux échecs. Little Golem propose donc aussi des grades permanents inspirés du go. Pour en savoir plus sur les grades dan et kyu, voir <https://en.wikipedia.org/wiki/Dan_(rank)>.
+Votre classement peut augmenter ou diminuer, alors que le titre de grand maître aux échecs est permanent. Little Golem propose donc aussi des grades permanents inspirés du go. Pour en savoir plus sur les grades dan et kyu, voir <https://en.wikipedia.org/wiki/Dan_(rank)>.
 
 On commence au 20e kyu. Atteignez les seuils de classement et de victoires pour progresser. Après le 1er kyu vient le 1er dan. Tout grade acquis est **permanent** et ne diminue jamais.
 

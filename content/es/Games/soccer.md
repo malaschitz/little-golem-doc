@@ -24,7 +24,7 @@ Después saca el amarillo. El valor del dado inicial es la diferencia absoluta e
 
 ## Turno
 
-Cada turno normal usa una tirada determinista de 1 a 6. Mueva uno de sus cinco jugadores en horizontal o vertical exactamente el número indicado de pasos. Puede cambiar de dirección entre pasos, pero no atravesar casillas ocupadas.
+En cada turno normal el dado indica un número del 1 al 6. Mueve a uno de tus cinco jugadores en horizontal o vertical exactamente ese número de pasos. Puedes cambiar de dirección entre pasos, pero no atravesar casillas ocupadas.
 
 Si el jugador alcanza el balón antes de agotar los pasos, se detiene allí y chuta. Los pasos restantes determinan el alcance. Little Golem calcula todos los destinos válidos del balón.
 
@@ -40,7 +40,7 @@ El balón debe quedar al alcance del rival. Little Golem rechaza jugadas que lo 
 
 Hay gol cuando el balón cruza la línea de fondo rival por la zona de la portería. En Little Golem la boca de la portería abarca las cuatro columnas centrales. La última casilla antes de la línea debe ser una de las dos situadas justo delante de la portería.
 
-Tras un gol, el turno siguiente reanuda el juego. Coloque al portero en una de sus dos casillas y saque el balón. El dado para el saque tras un gol va de 2 a 6.
+Tras un gol, el equipo que lo ha recibido reanuda el juego. Coloca al portero en una de sus dos casillas y saca el balón. El dado para el saque tras un gol va de 2 a 6.
 
 ## Fin del partido y puntos de torneo
 

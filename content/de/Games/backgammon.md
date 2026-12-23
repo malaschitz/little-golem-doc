@@ -6,7 +6,7 @@ weight: 20
 description: "Regeln, Bedienung, Computergegner und Partieanalyse."
 ---
 
-Backgammon ist ein Wettlauf zu zweit mit Steinen und Würfeln. Im Match entscheidet man auch über den Dopplerwürfel. Klassisches Backgammon gibt es in zwei Hauptformaten.
+Backgammon ist ein Wettlauf zu zweit mit Steinen und Würfeln. Im Match können Sie außerdem mit dem Dopplerwürfel den Einsatz erhöhen. Klassisches Backgammon gibt es in zwei Hauptformaten.
 
 | Format | Brett | Wertung und Doppeln |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ Sie dürfen auf freie Felder, eigene Steine oder einen einzelnen gegnerischen St
 
 ## Matchwertung und Dopplerwürfel
 
-Im Match auf sieben Punkte zählt ein einfacher Sieg einen Punkt, ein Gammon zwei (der Verlierer hat keinen Stein ausgewürfelt), ein Backgammon drei (zusätzlich liegt ein Stein des Verlierers auf der Bar oder im Heimfeld des Siegers). Multiplizieren Sie mit dem Wert des Dopplerwürfels. Vor dem Wurf darf man doppeln, wenn der Würfel in der Mitte oder bei einem selbst liegt. Bei Annahme verdoppelt sich der Wert und der Annehmende erhält den Würfel. Wer ablehnt, verliert die Partie zum bisherigen Wert. Reicht dieser beiden Seiten zum Matchsieg, entfällt weiteres Doppeln. Wer zuerst mindestens sieben Punkte erreicht, gewinnt.
+Im Match auf sieben Punkte zählt ein einfacher Sieg einen Punkt, ein Gammon zwei (der Verlierer hat keinen Stein ausgewürfelt), ein Backgammon drei (zusätzlich liegt ein Stein des Verlierers auf der Bar oder im Heimfeld des Siegers). Multiplizieren Sie mit dem Wert des Dopplerwürfels. Vor dem Wurf darf man doppeln, wenn der Würfel in der Mitte oder bei einem selbst liegt. Bei Annahme verdoppelt sich der Wert und der Annehmende erhält den Würfel. Wer ablehnt, verliert die Partie zum bisherigen Wert. Reicht dieser Wert beiden Seiten bereits zum Matchsieg, entfällt weiteres Doppeln. Wer zuerst mindestens sieben Punkte erreicht, gewinnt.
 
 ### Crawford-Regel
 
@@ -65,22 +65,22 @@ Die höhere Zahl erscheint zuerst. Tippen oder klicken Sie auf die Würfel, um d
 1. Tippen oder klicken Sie auf einen eigenen Stein. Er zieht mit dem ersten verfügbaren Würfel in der angezeigten Reihenfolge oder mit dem anderen, wenn der erste dort nicht spielbar ist. Eine Zielauswahl entfällt.
 2. Nutzen Sie alle spielbaren Würfel. Gespielte Würfel verblassen. Ein Pasch erlaubt vier Teilzüge.
 3. **Rückgängig** korrigiert noch nicht gesendete Teilzüge.
-4. Schließen Sie mit **Zug senden** unter dem Brett ab.
+4. Schließen Sie mit **Zug absenden** unter dem Brett ab.
 
-Sie können Steine auch auf zulässige Ziele ziehen. Setzen Sie zuerst die Steine von der Bar ein. Zum Auswürfeln tippen Sie einen Stein an oder ziehen ihn ins Fach **Aus**. Die Oberfläche erzwingt die größtmögliche Würfelnutzung einschließlich der Regel zur höheren Zahl. Ist kein Zug möglich, bestätigen Sie das Passen mit **Zug senden**.
+Sie können Steine auch auf zulässige Ziele ziehen. Setzen Sie zuerst die Steine von der Bar ein. Zum Auswürfeln tippen Sie einen Stein an oder ziehen ihn ins Fach **Aus**. Die App prüft, ob Sie möglichst viele Würfel nutzen und die Regel zur höheren Zahl beachten. Ist kein Zug möglich, bestätigen Sie den Passzug mit **Zug absenden**.
 
-Die Bewegungen auf dem Brett bereiten Ihren Zug vor. Ihr Gegner erhält sie erst gemeinsam. Würfe werden sofort gespeichert.
+Die Bewegungen auf dem Brett bereiten Ihren Zug vor. Ihr Gegner sieht alle Teilzüge erst, wenn Sie den Zug absenden. Würfe werden sofort gespeichert.
 
 ### Eine Verdopplung anbieten oder beantworten
 
-Tippen oder klicken Sie im Match auf 7 Punkte vor dem Würfeln auf den Dopplerwürfel, dann auf **Zug senden**. **Abbrechen** verwirft eine noch nicht gesendete Entscheidung.
+Tippen oder klicken Sie im Match auf 7 Punkte vor dem Würfeln auf den Dopplerwürfel, dann auf **Zug absenden**. **Abbrechen** verwirft eine noch nicht gesendete Entscheidung.
 
 Auf ein Doppelangebot haben Sie auf dem Brett zwei Möglichkeiten.
 
 - **Annehmen** übernimmt den neuen Wert und den Würfel.
 - **Ablehnen** gibt die Partie zum alten Wert auf.
 
-Bestätigen Sie mit **Zug senden**. Bei Annahme setzt der Anbieter seinen Zug fort und würfelt. Der Annehmende zieht noch nicht.
+Bestätigen Sie mit **Zug absenden**. Bei Annahme setzt der Anbieter seinen Zug fort und würfelt. Der Annehmende zieht noch nicht.
 
 Der Würfel beginnt in der Mitte. Nach Annahme liegt er beim Annehmenden, der als Nächster doppeln darf. Bei einem offenen Angebot liegt er mittig. In der Crawford-Partie ist er gesperrt, in Einzelpartien ausgeblendet.
 
@@ -88,7 +88,7 @@ Der Würfel beginnt in der Mitte. Nach Annahme liegt er beim Annehmenden, der al
 
 Little Golem bietet für beide Formate fünf Spielstärken mit GNU Backgammon. Melden Sie sich an, öffnen Sie **Roboter**, wählen Sie **Backgammon**, Format und Gegner und dann **Spielen**.
 
-Die Stufen nutzen unterschiedliche Einstellungen. Die Karten zeigen die aktuelle Wertungszahl auf Little Golem, keine feste Elo-Stärke. Für Bots gelten dieselben Regeln wie für Menschen, auch beim Doppeln im Match auf 7 Punkte.
+Die Stufen nutzen unterschiedliche Einstellungen. Auf den Karten sehen Sie die aktuelle Wertungszahl auf Little Golem. Sie kann sich mit jeder Partie ändern. Für Bots gelten dieselben Regeln wie für Menschen, auch beim Doppeln im Match auf 7 Punkte.
 
 ## Eine beendete Partie analysieren
 

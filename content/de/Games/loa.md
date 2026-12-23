@@ -2,7 +2,7 @@
 title: Lines of Action
 date: 2022-08-02
 weight: 190
-description: ''
+description: Verbinden Sie alle eigenen Steine zu einer einzigen Gruppe.
 lastmod: 2026-10-30
 ---
 
@@ -12,15 +12,17 @@ Lines of Action (LOA) ist ein abstraktes Strategiespiel für zwei Spieler von Cl
 
 Für die Verbindung zählen waagerechte, senkrechte und diagonale Nachbarn.
 
-Zugweise
+### Zugweise
 
 - Schwarz beginnt. Danach ziehen die Spieler abwechselnd.
 - Die Steine ziehen waagerecht, senkrecht oder diagonal.
-- Ein Stein zieht genau so viele Felder, wie Steine beider Farben insgesamt auf der gesamten gewählten Linie stehen.
+- Ein Stein zieht genau so viele Felder, wie Steine beider Farben auf der gesamten gewählten Linie stehen.
 - Gegnerische Steine dürfen nicht übersprungen werden.
 - Eigene Steine dürfen übersprungen werden.
 - Steht ein gegnerischer Stein auf dem Zielfeld, wird er geschlagen und vom Brett genommen.
-- Wer nur noch einen Stein hat, gewinnt, denn dieser bildet bereits eine Gruppe. Bilden nach einem Schlag beide Seiten jeweils eine einzige Gruppe, gewinnt je nach Regel der ziehende Spieler oder die Partie endet **remis**.
+- Wer nur noch einen Stein hat, gewinnt, denn dieser bildet bereits eine Gruppe. Bilden beide Seiten gleichzeitig jeweils eine einzige Gruppe, endet die Partie auf Little Golem **remis**.
+
+In der ursprünglichen Variante ist Passen ausgeschlossen. Eine Stellung, die nach einem Zug zum dritten Mal auftritt, führt unabhängig vom Zugrecht zum Remis. In der Variante mit Passpflicht müssen Sie **Pass** wählen, wenn Sie nicht ziehen können. Bei der dreifachen Stellungswiederholung zählen dann auch die Anfangsstellung und Stellungen nach einem Passzug. Dabei muss jeweils dieselbe Seite am Zug sein. Zweimaliges Passen allein beendet die Partie nicht.
 
 ### Ausgangsstellung
 
@@ -36,7 +38,7 @@ Little Golem bietet folgende Varianten von Lines of Action an.
 
 ### Hauptvariante
 
-Die Standardvariante wird auf 8x8 Feldern gespielt.
+Die Standardvariante wird auf 8×8 Feldern gespielt.
 
 ![](/games/loa01.png)
 
@@ -54,7 +56,7 @@ Diese Variante hat eine andere Startaufstellung.
 
 ### Blackhole
 
-Gespielt wird auf 9x9 Feldern. In der Mitte ist ein schwarzes Loch, in dem jeder Stein verschwindet.
+Gespielt wird auf 9×9 Feldern. In der Mitte ist ein schwarzes Loch, in dem jeder Stein verschwindet.
 
 ![](/games/loa05.png)
 

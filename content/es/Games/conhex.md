@@ -15,7 +15,7 @@ Conhex es un juego de conexión para dos de Michail Antonow. El objetivo es unir
 
 Empieza el azul. Coloca una piedra en cualquier vértice libre y jugable. Algunos puntos visibles son huecos donde no se puede jugar.
 
-Tras cada colocación se revisan las casillas sin dueño. Gana una casilla al ocupar al menos la mitad de sus vértices jugables. Bastan dos de cuatro o tres de cinco. Una vez ganada, la casilla sigue siendo suya.
+Tras cada colocación se revisan las casillas sin dueño. Ganas una casilla al ocupar al menos la mitad de sus vértices jugables. Bastan dos de cuatro o tres de cinco. Una vez ganada, la casilla sigue siendo tuya.
 
 Gana quien primero conecte sus dos lados opuestos con casillas propias.
 

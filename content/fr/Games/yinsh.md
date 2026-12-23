@@ -4,7 +4,7 @@ weight: 380
 description: "Déplacement des anneaux, alignements et sous-variante Blitz."
 ---
 
-Les blancs commencent. Posez à tour de rôle un anneau de votre couleur sur une intersection libre jusqu’à ce que chacun ait posé cinq anneaux.
+Les Blancs commencent. Posez à tour de rôle un anneau de votre couleur sur une intersection libre jusqu’à ce que chacun ait posé cinq anneaux.
 
 Laissez un marqueur de votre couleur sous l’un de vos anneaux et faites glisser cet anneau le long d’une ligne. Vous pouvez traverser des points libres et sauter un groupe continu de marqueurs de l’une ou l’autre couleur. Après un saut, arrêtez-vous au premier point libre et retournez tous les marqueurs sautés. Un autre anneau bloque le passage.
 
@@ -14,4 +14,4 @@ En Standard, retirer son troisième anneau donne la victoire immédiate. En Blit
 
 [Règles illustrées de Kris Burm](https://www.gipf.com/yinsh/rules/rules.html)
 
-Selon une précision rapportée de l’auteur, un joueur dont tous les anneaux sont bloqués doit passer. Dès qu’un coup est possible, il faut jouer. [Source](https://en.wikipedia.org/wiki/YINSH#Movement)
+Si tous vos anneaux sont bloqués, vous devez passer votre tour (**Pass**). Dès qu’un coup est possible, il faut jouer. [Source](https://en.wikipedia.org/wiki/YINSH#Movement)

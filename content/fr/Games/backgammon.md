@@ -40,17 +40,17 @@ Après avoir joué **les deux dés d’un 2–1**, choisissez un double. Un doub
 
 ## Déplacer les pions au backgammon classique
 
-Chacun déplace quinze pions vers la flèche 1. De son point de vue, il en place deux sur la 24, cinq sur la 13, trois sur la 8 et cinq sur la 6. Chacun lance un dé. En cas d’égalité, on relance. Le plus fort commence avec les deux dés obtenus. Ensuite, lancez deux dés par tour. Un double permet quatre déplacements.
+Chacun déplace quinze pions vers la flèche 1. De son point de vue, il en place deux sur la 24, cinq sur la 13, trois sur la 8 et cinq sur la 6. Chacun lance un dé. En cas d’égalité, on relance. Le joueur qui a obtenu le plus grand nombre commence en jouant les deux dés. Ensuite, lancez deux dés par tour. Un double permet quatre déplacements.
 
 Vous pouvez arriver sur une flèche vide, occupée par vos pions ou par un seul pion adverse. Ce dernier est frappé, va sur la barre et doit rentrer avant tout autre déplacement de son camp. Deux pions adverses ou plus bloquent une flèche. Utilisez autant de dés que possible. Si deux dés différents ne permettent qu’un déplacement, jouez le plus élevé si possible. La sortie commence quand tous vos pions restants sont dans votre jan intérieur. Un dé trop élevé ne peut sortir que le pion le plus éloigné de la sortie. Le premier à sortir tous ses pions gagne.
 
 ## Score du match et videau
 
-En match en sept points, une victoire simple vaut un point, un gammon deux (le perdant n’a sorti aucun pion), un backgammon trois (il a aussi un pion sur la barre ou dans le jan intérieur du gagnant). Multipliez ce score par le videau. Avant de lancer les dés, on peut proposer de doubler si le videau est au centre ou en sa possession. Accepter double la valeur et donne le videau à celui qui accepte. Refuser fait perdre la partie à la valeur précédente. Si cette valeur suffit déjà à assurer le match quel que soit le vainqueur de la partie, on ne double plus. Le premier à atteindre au moins sept points gagne le match.
+En match en sept points, une victoire simple vaut un point, un gammon deux (le perdant n’a sorti aucun pion), un backgammon trois (il a aussi un pion sur la barre ou dans le jan intérieur du gagnant). Multipliez ce score par le videau. Avant de lancer les dés, on peut proposer de doubler si le videau est au centre ou en sa possession. Si l’adversaire accepte, l’enjeu double et le videau lui revient. S’il refuse, il perd la partie pour la valeur du videau avant la proposition. Si cette valeur suffit déjà à assurer le match quel que soit le vainqueur de la partie, on ne double plus. Le premier à atteindre au moins sept points gagne le match.
 
 ### Règle de Crawford
 
-Lorsqu’un joueur atteint six points pour la première fois, la partie suivante est celle de Crawford. Le doublement y est interdit pour cette seule partie. Le videau revient ensuite. Chaque partie commence avec le videau au centre, à un. Little Golem n’utilise ni règle de Jacoby, ni beavers, ni doubles automatiques.
+Lorsqu’un joueur atteint six points pour la première fois, la partie suivante est celle de Crawford. Il est interdit de doubler pendant cette partie uniquement. Le videau revient ensuite. Chaque partie commence avec le videau au centre, à un. Little Golem n’utilise ni règle de Jacoby, ni beavers, ni doubles automatiques.
 
 ## Jouer sur Little Golem
 
@@ -92,7 +92,7 @@ Les réglages du moteur varient selon le niveau. Les fiches indiquent les classe
 
 ## Analyser une partie terminée
 
-GNU Backgammon analyse les parties simples et matchs en 7 points terminés. Prévoyez un délai de traitement. Ouvrez la partie terminée pour voir l’évaluation ou consultez **Apprendre → Mes analyses** pour les analyses disponibles. Si le panneau est masqué, quittez le plein écran du plateau.
+GNU Backgammon analyse les parties simples et les matchs en 7 points une fois terminés. Prévoyez un délai de traitement. Ouvrez la partie terminée pour voir l’évaluation ou consultez **Apprentissage → Mes analyses** pour les analyses disponibles. Si le panneau est masqué, quittez le plein écran du plateau.
 
 Comparez le coup joué à la recommandation du moteur et aux autres possibilités. En match, l’analyse évalue aussi les choix au videau, lancer ou doubler, accepter ou refuser.
 

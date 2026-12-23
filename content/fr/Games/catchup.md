@@ -14,11 +14,11 @@ lastmod: 2026-10-30
 
 2. Votre score correspond au nombre de pierres de votre plus grand groupe. Chaque joueur commence avec 1 point.
 
-### Règles:
+### Règles
 
-1. L’un des joueurs a les pierres blanches, l’autre les noires. Blanc commence en posant 1 pierre sur une case libre de son choix.
+1. L’un des joueurs a les pierres blanches, l’autre les noires. Les Blancs commencent en posant une pierre sur une case libre de son choix.
 
-2. Les joueurs alternent ensuite en commençant par Noir. Posez 1 ou 2 pierres par tour. Vous pouvez en poser jusqu’à 3 si le score adverse a augmenté au tour précédent et qu’il est au moins égal au vôtre au début de votre tour.
+2. Les joueurs alternent ensuite en commençant par les Noirs. Posez 1 ou 2 pierres par tour. Vous pouvez en poser jusqu’à 3 si le score adverse a augmenté au tour précédent et qu’il est au moins égal au vôtre au début de votre tour.
 
 3. Si votre score a changé, déplacez votre pion sur la case correspondante de la piste de score à la fin de votre tour.
 

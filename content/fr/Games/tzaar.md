@@ -21,14 +21,14 @@ Une pile peut mêler les types. Seule la pièce du dessus compte pour la règle 
 
 ## Règles
 
-Sur Little Golem, le placement est aléatoire. Les blancs commencent.
+Sur Little Golem, le placement est aléatoire. Les Blancs commencent.
 
 Le premier coup se limite à une prise. Les tours suivants ont deux étapes.
 
-1. Prenez obligatoirement une pièce ou pile adverse.
-2. Prenez à nouveau, renforcez une de vos pièces ou piles, ou passez.
+1. Prenez obligatoirement une pièce ou une pile adverse.
+2. Prenez à nouveau, renforcez une de vos pièces ou piles, ou renoncez à la seconde action.
 
-Suivez une ligne droite du plateau en traversant autant de cases libres que voulu. Arrêtez-vous à la première case occupée, sans la sauter.
+Suivez une ligne droite du plateau en traversant autant de cases libres que voulu. Arrêtez-vous à la première case occupée, sans la sauter. Le trou central interrompt toutes les lignes. Vous ne pouvez ni vous y arrêter ni le franchir.
 
 Pour prendre, jouez sur une pile adverse de hauteur égale ou inférieure. Retirez cette pile. La vôtre garde sa hauteur.
 

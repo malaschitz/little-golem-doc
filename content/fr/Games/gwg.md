@@ -13,13 +13,13 @@ Golem Word Game est un jeu de lettres pour deux. Trouvez des mots sur le plateau
 
 ### 1. Enchères
 
-Chacun propose des points à l’adversaire pour jouer en premier. La meilleure offre commence. Cela compense l’avantage parfois décisif du premier coup.
+Chacun propose des points à l’adversaire pour jouer en premier. Vous pouvez surenchérir ou passer (**Pass**). Le joueur qui a fait l’offre la plus élevée commence et l’autre marque le nombre de points proposé. Cela compense l’avantage parfois décisif du premier coup.
 
 ### 2. Milieu de partie
 
 Formez un mot anglais valable ou choisissez une seule tuile. Les tuiles choisies rapportent des points, puis sont retirées et remplacées depuis le sac. Les deux jokers marqués « \* » représentent chacun une suite quelconque d’une ou plusieurs lettres. Ainsi, T\*I peut donner TAXI.
 
-**Score**. Additionnez les valeurs des tuiles du mot. À partir de trois tuiles, la rouge triple le résultat et la bleue le double. Par exemple, **WAIT** vaut 18 points. Un mot d’au moins sept tuiles compte double. Ainsi, **OUTWAIT** vaut 54 points.
+**Score**. Additionnez les valeurs des tuiles du mot. À partir de trois tuiles, chaque coin rouge utilisé triple le score et chaque coin bleu utilisé le double. Par exemple, **WAIT** vaut 18 points. Un mot d’au moins sept tuiles compte double. Ainsi, **OUTWAIT** vaut 54 points.
 
 ### 3. Fin de partie
 

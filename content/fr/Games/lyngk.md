@@ -11,7 +11,7 @@ LYNGK est un jeu de stratégie abstrait pour deux de Kris Burm. Little Golem pro
 
 Le plateau est rempli au hasard de pions blancs, noirs, rouges, bleus, verts et gris. Le gris reste neutre et ne peut pas être revendiqué.
 
-Les blancs commencent.
+Les Blancs commencent.
 
 ## Attribution des couleurs
 
@@ -32,15 +32,15 @@ Posez la pile déplacée sur la pile d’arrivée.
 
 La nouvelle pile ne peut contenir deux fois la même couleur, sauf le gris. Sur Little Golem, une pile compte au plus six pions.
 
-Une pile neutre ne peut se poser sur une pile plus haute.
+Une pile dont la couleur n’a pas encore été attribuée ne peut pas se poser sur une pile plus haute.
 
-On ne peut passer que si aucun coup n’est possible.
+Ne passez votre tour (**Pass**) que si aucun coup n’est possible.
 
 ## Victoire et décompte
 
 En `Stack6`, former une pile de six pions surmontée d’une de vos couleurs donne la victoire immédiate.
 
-Une fois quatre couleurs attribuées, si personne ne peut jouer, on compte les piles surmontées d’une couleur revendiquée. Les plus hautes valent davantage.
+Une fois quatre couleurs attribuées, si personne ne peut jouer, on compte les piles surmontées d’une couleur revendiquée. Les piles d’un à cinq pions valent respectivement 1, 10, 100, 1 000 et 10 000 points.
 
 | Hauteur | Points |
 | --- | --- |

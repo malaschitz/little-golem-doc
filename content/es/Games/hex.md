@@ -14,7 +14,7 @@ Basta con un lápiz y papel con una cuadrícula de hexágonos para jugar.
 
 ## Reglas
 
-A cada jugador se le asignan dos lados opuestos del tablero. Por turnos, coloque una piedra de su color en cualquier casilla vacía. Una vez colocadas, las piedras no se pueden mover ni retirar. Gana quien una sus dos lados mediante una cadena de piedras adyacentes de su color. La geometría del tablero hace imposible el empate.
+A cada jugador se le asignan dos lados opuestos del tablero. Por turnos, coloca una piedra de tu color en cualquier casilla vacía. Una vez colocadas, las piedras no se pueden mover ni retirar. Gana quien una sus dos lados mediante una cadena de piedras adyacentes de su color. La geometría del tablero hace imposible el empate.
 
 En la imagen, las negras han conectado sus dos lados y han ganado.
 
@@ -22,11 +22,11 @@ En la imagen, las negras han conectado sus dos lados y han ganado.
 
 ### Cambio de bando
 
-Tras la primera jugada, el segundo jugador puede elegir **swap** para cambiar de bando.
+Tras la primera jugada, el segundo jugador puede elegir **Intercambiar** (`swap`) para cambiar de bando.
 
 ## Variantes
 
-En la sala, elija el tamaño 11, 13, 15 o 19. En la variante estándar de tamaño 13, la opción **Subvariante** también ofrece tableros de 7×7, 9×9 y 17×17. El objetivo y la regla de intercambio son los mismos en todos los tamaños.
+En la sala, elige el tamaño 11, 13, 15 o 19. En la variante estándar de tamaño 13, la opción **Subvariante** también ofrece tableros de 7 × 7, 9 × 9 y 17 × 17. El objetivo y la regla de intercambio son los mismos en todos los tamaños.
 
 ## Enlaces
 

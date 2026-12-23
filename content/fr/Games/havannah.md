@@ -5,13 +5,13 @@ weight: 170
 description: Un jeu de connexion par Christian Freeling.
 ---
 
-Havannah est un jeu de connexion pour deux sur un plateau hexagonal. Noir commence.
+Havannah est un jeu de connexion pour deux sur un plateau hexagonal. Les Noirs commencent.
 
 ## Règles
 
 À tour de rôle, posez une pierre de votre couleur sur une case libre. Les pierres ne se déplacent pas et ne sont jamais capturées.
 
-Après le premier coup de Noir, Blanc peut échanger les côtés pour reprendre la position de Noir.
+Après le premier coup des Noirs, les Blancs peuvent échanger les camps. Le joueur qui a posé la première pierre joue alors les Blancs.
 
 ## Victoire
 
