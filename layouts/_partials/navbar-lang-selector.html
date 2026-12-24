@@ -1,4 +1,19 @@
-{{- range .Translations }}
-  <a class="nav-link text-white" lang="{{ .Lang }}" hreflang="{{ .Lang }}"
-     href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>
-{{- end }}
+<div class="td-lang-menu dropdown">
+  <button class="nav-link dropdown-toggle td-lang-menu__title" type="button"
+          data-bs-toggle="dropdown" aria-expanded="false">
+    <span class="td-lang-menu__title-text">{{ .Language.LanguageName }}</span>
+    <span class="td-lang-menu__title-code">{{ .Lang | upper }}</span>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end" style="max-height:65vh;overflow-y:auto">
+    {{- range .AllTranslations }}
+      <li>
+        {{- if eq .Lang $.Lang }}
+          <span class="dropdown-item active" lang="{{ .Lang }}" aria-current="true">{{ .Language.LanguageName }}</span>
+        {{- else }}
+          <a class="dropdown-item" lang="{{ .Lang }}" hreflang="{{ .Lang }}"
+             href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>
+        {{- end }}
+      </li>
+    {{- end }}
+  </ul>
+</div>
