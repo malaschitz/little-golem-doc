@@ -1,0 +1,52 @@
+[ui_search]
+other = "搜索文档…"
+[ui_all]
+other = "全部"
+[shogi_move]
+other = "{{ . }} 的走法（上方为前）"
+[shogi_original]
+other = "升变前"
+[shogi_promoted]
+other = "升变后"
+[not_found]
+other = "找不到页面"
+[back_to_docs]
+other = "返回文档首页"
+[post_create_issue]
+other = "报告文档错误"
+[print_printable_section]
+other = "这是整个章节及其子页面的打印版本。"
+[print_click_to_print]
+other = "打印"
+[feedback_positive]
+other = "是"
+[on_this_page]
+other = "本页内容"
+[top_of_page]
+other = "回到顶部"
+[footer_privacy_policy]
+other = "隐私政策"
+[post_view_this]
+other = "查看页面源文件"
+[post_create_child_page]
+other = "创建子页面"
+[post_create_project_issue]
+other = "报告项目问题"
+[post_reading_time]
+other = "分钟阅读时间"
+[post_less_than_a_minute_read]
+other = "不到一分钟"
+[print_show_regular]
+other = "返回普通视图"
+[print_entire_section]
+other = "打印整个章节"
+[feedback_title]
+other = "反馈"
+[feedback_question]
+other = "此页对你有帮助吗？"
+[feedback_negative]
+other = "否"
+[footer_all_rights_reserved]
+other = "版权所有"
+[post_edit_this]
+other = "编辑本页"

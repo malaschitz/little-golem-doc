@@ -1,0 +1,52 @@
+[ui_search]
+other = "Keresés a dokumentációban…"
+[ui_all]
+other = "Összes"
+[shogi_move]
+other = "{{ . }} lépései (a felfelé irány az előre)"
+[shogi_original]
+other = "Átváltozás előtt"
+[shogi_promoted]
+other = "Átváltozás után"
+[not_found]
+other = "Az oldal nem található"
+[back_to_docs]
+other = "Vissza a dokumentáció főoldalára"
+[post_create_issue]
+other = "Hiba jelentése a dokumentációban"
+[print_printable_section]
+other = "A teljes szakasz nyomtatási nézete az aloldalakkal együtt."
+[print_click_to_print]
+other = "Nyomtatás"
+[feedback_positive]
+other = "Igen"
+[on_this_page]
+other = "Az oldal tartalma"
+[top_of_page]
+other = "Az oldal tetejére"
+[footer_privacy_policy]
+other = "Adatvédelmi tájékoztató"
+[post_view_this]
+other = "Az oldal forrásának megtekintése"
+[post_create_child_page]
+other = "Aloldal létrehozása"
+[post_create_project_issue]
+other = "Probléma jelentése a projektben"
+[post_reading_time]
+other = "perc olvasás"
+[post_less_than_a_minute_read]
+other = "Kevesebb mint egy perc"
+[print_show_regular]
+other = "Vissza a normál nézethez"
+[print_entire_section]
+other = "A teljes szakasz nyomtatása"
+[feedback_title]
+other = "Visszajelzés"
+[feedback_question]
+other = "Hasznos volt ez az oldal?"
+[feedback_negative]
+other = "Nem"
+[footer_all_rights_reserved]
+other = "Minden jog fenntartva"
+[post_edit_this]
+other = "Oldal szerkesztése"

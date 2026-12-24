@@ -62,7 +62,7 @@ contentDir = "content/sk"
 languageCode = "sk"
 title = "LG-Docs"
 languageName = "Slovenčina"
-weight = 12
+weight = 18
 
 [languages.sk.params]
 description = "Pravidlá hier a pomocník pre hráčov Little Golem"
@@ -75,7 +75,7 @@ contentDir = "content/cs"
 languageCode = "cs"
 title = "LG-Docs"
 languageName = "Čeština"
-weight = 11
+weight = 17
 
 [languages.cs.params]
 description = "Pravidla her a nápověda pro hráče Little Golem"
@@ -142,7 +142,7 @@ contentDir = "content/it"
 languageCode = "it"
 title = "LG-Docs"
 languageName = "Italiano"
-weight = 8
+weight = 11
 
 [languages.it.params]
 description = "Regole dei giochi e guida per i giocatori di Little Golem"
@@ -160,7 +160,7 @@ contentDir = "content/pl"
 languageCode = "pl"
 title = "LG-Docs"
 languageName = "Polski"
-weight = 9
+weight = 12
 
 [languages.pl.params]
 description = "Zasady gier i pomoc dla graczy Little Golem"
@@ -178,7 +178,7 @@ contentDir = "content/nl"
 languageCode = "nl"
 title = "LG-Docs"
 languageName = "Nederlands"
-weight = 10
+weight = 13
 
 [languages.nl.params]
 description = "Spelregels en hulp voor spelers van Little Golem"
@@ -232,7 +232,7 @@ contentDir = "content/ja"
 languageCode = "ja"
 title = "LG-Docs"
 languageName = "日本語"
-weight = 7
+weight = 9
 
 [languages.ja.params]
 description = "Little Golem のゲームルールとヘルプ"
@@ -244,6 +244,114 @@ time_format_blog = "2006/01/02"
 enable = true
 yes = 'ありがとうございます。 <a href="https://github.com/malaschitz/little-golem-doc/issues/new">改善点をお知らせください。</a>'
 no = 'お役に立てず申し訳ありません。 <a href="https://github.com/malaschitz/little-golem-doc/issues/new">改善点をお知らせください。</a>'
+
+[languages.zh-hans]
+contentDir = "content/zh-hans"
+languageCode = "zh-hans"
+title = "LG-Docs"
+languageName = "简体中文"
+weight = 7
+
+[languages.zh-hans.params]
+description = "Little Golem 游戏规则和玩家指南"
+privacy_policy = "/zh-hans/privacy/"
+time_format_default = "2006年1月2日"
+time_format_blog = "2006年1月2日"
+
+[languages.zh-hans.params.ui.feedback]
+enable = true
+yes = '谢谢！ <a href="https://github.com/malaschitz/little-golem-doc/issues/new">如何改进此页？</a>'
+no = '很抱歉。 <a href="https://github.com/malaschitz/little-golem-doc/issues/new">如何改进此页？</a>'
+
+[languages.zh-hant]
+contentDir = "content/zh-hant"
+languageCode = "zh-hant"
+title = "LG-Docs"
+languageName = "繁體中文"
+weight = 8
+
+[languages.zh-hant.params]
+description = "Little Golem 遊戲規則和玩家指南"
+privacy_policy = "/zh-hant/privacy/"
+time_format_default = "2006年1月2日"
+time_format_blog = "2006年1月2日"
+
+[languages.zh-hant.params.ui.feedback]
+enable = true
+yes = '謝謝！ <a href="https://github.com/malaschitz/little-golem-doc/issues/new">如何改進此頁？</a>'
+no = '很抱歉。 <a href="https://github.com/malaschitz/little-golem-doc/issues/new">如何改進此頁？</a>'
+
+[languages.ko]
+contentDir = "content/ko"
+languageCode = "ko"
+title = "LG-Docs"
+languageName = "한국어"
+weight = 10
+
+[languages.ko.params]
+description = "Little Golem 이용 안내 및 게임 규칙"
+privacy_policy = "/ko/privacy/"
+time_format_default = "2006년 1월 2일"
+time_format_blog = "2006년 1월 2일"
+
+[languages.ko.params.ui.feedback]
+enable = true
+yes = '감사합니다! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">이 페이지를 어떻게 개선하면 좋을까요?</a>'
+no = '불편을 드려 죄송합니다. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">이 페이지를 어떻게 개선하면 좋을까요?</a>'
+
+[languages.tr]
+contentDir = "content/tr"
+languageCode = "tr"
+title = "LG-Docs"
+languageName = "Türkçe"
+weight = 14
+
+[languages.tr.params]
+description = "Little Golem oyun kuralları ve oyuncu kılavuzu"
+privacy_policy = "/tr/privacy/"
+time_format_default = "02.01.2006"
+time_format_blog = "02.01.2006"
+
+[languages.tr.params.ui.feedback]
+enable = true
+yes = 'Teşekkürler! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Bu sayfayı nasıl geliştirebiliriz?</a>'
+no = 'Üzgünüz. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Bu sayfayı nasıl geliştirebiliriz?</a>'
+
+[languages.uk]
+contentDir = "content/uk"
+languageCode = "uk"
+title = "LG-Docs"
+languageName = "Українська"
+weight = 15
+
+[languages.uk.params]
+description = "Правила ігор і довідка для гравців Little Golem"
+privacy_policy = "/uk/privacy/"
+time_format_default = "02.01.2006"
+time_format_blog = "02.01.2006"
+
+[languages.uk.params.ui.feedback]
+enable = true
+yes = 'Дякуємо! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Як поліпшити цю сторінку?</a>'
+no = 'Нам прикро. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Як поліпшити цю сторінку?</a>'
+
+[languages.hu]
+contentDir = "content/hu"
+languageCode = "hu"
+title = "LG-Docs"
+languageName = "Magyar"
+weight = 16
+
+[languages.hu.params]
+description = "A Little Golem játékszabályai és útmutatója"
+privacy_policy = "/hu/privacy/"
+time_format_default = "2006. 01. 02."
+time_format_blog = "2006. 01. 02."
+
+[languages.hu.params.ui.feedback]
+enable = true
+yes = 'Köszönjük! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Hogyan javíthatnánk az oldalon?</a>'
+no = 'Sajnáljuk. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Hogyan javíthatnánk az oldalon?</a>'
 
 [markup]
   [markup.goldmark]
@@ -388,3 +496,33 @@ lang = "ru"
 source = "content/ja"
 target = "content"
 lang = "ja"
+
+[[module.mounts]]
+source = "content/zh-hans"
+target = "content"
+lang = "zh-hans"
+
+[[module.mounts]]
+source = "content/zh-hant"
+target = "content"
+lang = "zh-hant"
+
+[[module.mounts]]
+source = "content/ko"
+target = "content"
+lang = "ko"
+
+[[module.mounts]]
+source = "content/tr"
+target = "content"
+lang = "tr"
+
+[[module.mounts]]
+source = "content/uk"
+target = "content"
+lang = "uk"
+
+[[module.mounts]]
+source = "content/hu"
+target = "content"
+lang = "hu"

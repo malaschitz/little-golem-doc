@@ -1,5 +1,5 @@
 {{- $cs := eq .Page.Lang "cs" -}}
-{{- $localized := in (slice "de" "fr" "es" "pt" "ru" "ja" "it" "pl" "nl") .Page.Lang -}}
+{{- $localized := in (slice "de" "fr" "es" "pt" "ru" "zh-hans" "zh-hant" "ja" "ko" "it" "pl" "nl" "tr" "uk" "hu") .Page.Lang -}}
 <div class="shogi-piece-guide">
   <img width="140" height="140" loading="lazy" src="/games/shogi/moves/{{ .Get 0 }}.svg" alt="{{ if $cs }}Pohyb figury {{ .Get 1 }} (směr vpřed je nahoru){{ else if $localized }}{{ T "shogi_move" (.Get 1) }}{{ else }}Movement of {{ .Get 1 }}, forward is up{{ end }}">
   <div class="shogi-piece-description">

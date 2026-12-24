@@ -1,0 +1,52 @@
+[ui_search]
+other = "Belgelerde ara…"
+[ui_all]
+other = "Tümü"
+[shogi_move]
+other = "{{ . }} taşının hareketi (ileri yön yukarıdır)"
+[shogi_original]
+other = "Terfiden önce"
+[shogi_promoted]
+other = "Terfiden sonra"
+[not_found]
+other = "Sayfa bulunamadı"
+[back_to_docs]
+other = "Belgelerin ana sayfasına dön"
+[post_create_issue]
+other = "Belgedeki hatayı bildir"
+[print_printable_section]
+other = "Bu sayfa, alt sayfalarla birlikte tüm bölümü yazdırmak içindir."
+[print_click_to_print]
+other = "Yazdır"
+[feedback_positive]
+other = "Evet"
+[on_this_page]
+other = "Bu sayfada"
+[top_of_page]
+other = "Sayfanın başına dön"
+[footer_privacy_policy]
+other = "Gizlilik politikası"
+[post_view_this]
+other = "Sayfanın kaynağını görüntüle"
+[post_create_child_page]
+other = "Alt sayfa oluştur"
+[post_create_project_issue]
+other = "Proje sorununu bildir"
+[post_reading_time]
+other = "dakikada okunur"
+[post_less_than_a_minute_read]
+other = "Bir dakikadan kısa"
+[print_show_regular]
+other = "Normal görünüme dön"
+[print_entire_section]
+other = "Bölümün tamamını yazdır"
+[feedback_title]
+other = "Geri bildirim"
+[feedback_question]
+other = "Bu sayfa işinize yaradı mı?"
+[feedback_negative]
+other = "Hayır"
+[footer_all_rights_reserved]
+other = "Tüm hakları saklıdır"
+[post_edit_this]
+other = "Bu sayfayı düzenle"
