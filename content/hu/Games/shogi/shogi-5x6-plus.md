@@ -6,25 +6,25 @@ description: 5×6-os tábla, kezdéskor már vannak kézben tartott bábuk.
 
 Az 5 × 6-os táblán fejenként egy király, két arany, két ezüst és három gyalog kezd. Az utolsó két sor az átváltozási zóna.
 
-Mindketten egy lándzsával és egy lóval is kezdtek kézben. Már az első lépésben betehettek egyet.
+Mindkét játékos kezében van még egy lándzsa és egy ló. Már az első lépésben leteheted az egyiket.
 
-Szente kezd. Felváltva lépjetek vagy tegyetek be kézből egy bábut. Előre az ellenfél felé van. Az ellenfél helyére lépve eredeti alakjában kézbe kapod a bábuját, később neked harcolhat. Saját bábu akadályoz. A vonalon haladók nem ugorhatnak.
+Szente kezd. Felváltva lépjetek vagy tegyetek be kézből egy bábut. Előrefelé az ellenfél irányába lépsz. Ha leütöd az ellenfél egyik bábuját, az eredeti alakjában a kezedbe kerül. Később a saját oldaladon hozhatod játékba. Saját bábuval elfoglalt mezőre nem léphetsz. Az egyenes vonalban haladó bábuk nem ugorhatnak át más bábukat.
 
-Védd a királyt. Sakkra kitéréssel, a támadó ütésével vagy közbelépéssel válaszolj. A kivédhetetlen sakk nyer.
+Védd a királyt. Sakkra kitéréssel, a támadó ütésével vagy közbelépéssel válaszolj. Aki mattot ad, nyer.
 
 Alapesetben azonos állás negyedszeri előfordulása azonos kézben tartott bábukkal és lépésjoggal döntetlen.
 
 ## Ütés, lerakás és sakk
 
-Ha a lépés a zónában indul vagy végződik, az arra jogosult bábu átváltozhat. Az utolsó soron a gyalognak kötelező. Ütésig így marad. Behelyezéskor a lépésedben eredeti alakban üres mezőre teszel egy bábut.
+Ha a lépés a zónában indul vagy végződik, az arra jogosult bábu átváltozhat. Az utolsó sorba érkező gyalognak kötelező átváltoznia. Az átváltozás addig tart, amíg a bábut le nem ütik. Lépés helyett egy kézben tartott bábut eredeti alakjában letehetsz egy üres mezőre.
 
-Gyalogot nem tehetsz az utolsó sorra, saját át nem változott gyalogod oszlopába vagy azonnali mattot adva. A táblán lévő gyalog adhat mattot.
+Gyalogot nem tehetsz az utolsó sorba vagy olyan oszlopba, ahol már van saját, át nem változott gyalogod. Gyalog lerakásával nem adhatsz azonnal mattot, de a táblán lévő gyaloggal igen.
 
 A lándzsa egyenesen előre halad, a ló két sort előre és egy oszlopot oldalra ugrik. Átváltozva aranyként lépnek. A lándzsának az utolsó, a lónak az utolsó két soron kötelező átváltoznia. Oda kézből sem tehetők.
 
 ## A figurák lépései
 
-Minden ábrán felfelé van az előre. A sötét mező a kiindulópont, a pont az elérhető mező, a nyíl a szabad vonalon tetszőleges távolságig tartó mozgás, a rombusz az ugrás célja. A vonalon az első bábut nem lépheted át. Ha az ellenfélé, leütheted.
+Az ábrákon a bábu felfelé halad előre. A sötét mező a kiindulópont. A pont elérhető mezőt, a nyíl akadálytalan vonalon tetszőleges távolságú lépést, a rombusz az ugrás célját jelöli. A vonalon haladva az első bábut nem lépheted át. Ha az ellenfélé, leütheted.
 
 ### Király · 王 (K)
 

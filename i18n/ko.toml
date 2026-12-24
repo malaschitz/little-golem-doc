@@ -3,7 +3,7 @@ other = "문서 검색…"
 [ui_all]
 other = "전체"
 [shogi_move]
-other = "{{ . }}의 이동 방법(위쪽이 전방)"
+other = "{{ . }}의 이동 방법(위쪽이 앞)"
 [shogi_original]
 other = "승격 전"
 [shogi_promoted]

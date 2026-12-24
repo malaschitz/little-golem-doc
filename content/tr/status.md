@@ -9,4 +9,4 @@ Little Golem herkese açık belgeler, web ve mobil uygulamalar ile oyun API'sind
 
 Planlı bakımlar ve bilinen genel sorunlar gerektiğinde burada duyurulur. Sorununuz listelenmemişse tekrar deneyin, sonra [iletişim sayfasından](/tr/contact/) yaklaşık saati ve başarısız işlemi bildirin.
 
-Bildiriminize parola, giriş belirteci veya özel oyun mesajı eklemeyin.
+Bildiriminize şifre, giriş belirteci veya özel oyun mesajı eklemeyin.

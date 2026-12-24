@@ -12,7 +12,7 @@ lastmod: 2026-10-30
 
 ### Açık artırma
 
-Yüz taş 5 × 5 tahtayı ve yedek sırasını oluşturur. En çok puan kazanır. İlk hamle için yarım puan birimleriyle teklif verin. Teklifi artırın veya tekliften sonra Pass seçin. Çekilen son teklif kadar puan alır, yüksek teklif veren başlar. Otomatik teklif seçtiğiniz sınıra kadar artırır.
+Yüz taştan bir kısmı 5 × 5 tahtaya dizilir, kalanı yedek olarak sıraya konur. En çok puanı alan kazanır. İlk hamle için yarım puanlık adımlarla teklif verin. Bir teklif yapıldığında teklifi artırın veya pas geçin (Pass). Pas geçen oyuncu son teklif kadar puan alır, en yüksek teklifi veren başlar. Otomatik teklif, belirlediğiniz sınıra kadar yükselir.
 
 ### Hamleler
 

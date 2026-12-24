@@ -21,11 +21,11 @@ A három négyzet 24 sarok- és oldalfelező pontján játsszatok. Csak a rajzol
 
 Ismétléshez csak kész lépéseket számolj. A köveknek, tartalékoknak, a lépő félnek és a tiltott visszalépésnek is egyeznie kell. A győztes ütés vagy beszorítás megelőzi a döntetlent.
 
-Három saját kő egy jelölt vonal három pontján malmot alkot. Bezáráskor egy követ vehetsz le, akkor is, ha egyszerre két malmot zársz vagy beleugrasz. Lehetőleg az ellenfél malmán kívülről vegyél le. Ha minden köve védett, bármelyiket választhatod. A levétel után add át a lépést.
+Ha egy megjelölt egyenes mindhárom pontját elfoglalod, malmot zársz. Ekkor le kell venned az ellenfél egy kövét. Akkor is csak egyet vehetsz le, ha egyszerre két malmot zársz, vagy ugrással alakítasz ki malmot. Ha az ellenfelednek van olyan köve, amelyik nem része malomnak, ezek közül kell egyet levenned. Csak akkor választhatsz tetszőleges követ, ha az összes köve malomban áll. A levétel után az ellenfél következik.
 
 ### 9 · Nine Men’s Morris
 
-Fehér kezd. Felváltva rakjátok le kilenc követek egyikét egy üres pontra. Ha mindkét tartalék elfogyott, csúsztass egy követ vonal mentén üres szomszédra.
+Fehér kezd. Felváltva tegyetek egy-egy követ üres pontra a saját kilenc követekből. Ha mindkét tartalék elfogyott, csúsztass egy követ vonal mentén üres szomszédra.
 
 ### 10 · Lasker Morris
 
@@ -43,13 +43,13 @@ Ha például az F6–F4–F2 malomból F4-ről G4-re lépsz, és létrehozod a G
 
 **9 · 10**
 
-Tartalék nélkül három megmaradt kővel bármely üres pontra ugorhatsz. Akinek összesen háromnál kevesebb köve vagy nincs szabályos lépése, veszít. Az állás harmadik előfordulása vagy 50 lerakás és ütés nélküli lépés döntetlen.
+Tartalék nélkül három megmaradt kővel bármely üres pontra ugorhatsz. Veszít, akinek összesen háromnál kevesebb köve marad, vagy nincs szabályos lépése. Az állás harmadik előfordulása vagy 50 lerakás és ütés nélküli lépés döntetlen.
 
 **12**
 
-Tartalék nélkül három megmaradt kővel bármely üres pontra ugorhatsz. Akinek összesen háromnál kevesebb köve vagy nincs szabályos lépése, veszít. Az állás harmadik előfordulása vagy 50 lerakás és ütés nélküli lépés döntetlen. A lerakás után, ha bármelyik félnek három köve van, további tíz csendes lépés is elég.
+Tartalék nélkül három megmaradt kővel bármely üres pontra ugorhatsz. Veszít, akinek összesen háromnál kevesebb köve marad, vagy nincs szabályos lépése. Az állás harmadik előfordulása vagy 50 lerakás és ütés nélküli lépés döntetlen. A lerakás után, ha bármelyik félnek három köve van, a döntetlenhez további tíz ütés nélküli lépés is elég.
 
-Mindkét játékos lépése külön számít. A lerakás és a levétel nullázza a számlálót. A tíz lépés számolása a végjátékba lépéskor nulláról indul. Az ismétléseknek nem kell egymást követniük. Az elforgatott és a tükrözött állás különbözik.
+Mindkét játékos lépése külön számít. A lerakás és a levétel nullázza a számlálót. A Lasker-malomban a táblán lévő kövek mozgatása akkor is beleszámít az 50 lépésbe, ha még van tartalékod. A Morabarabában a fenti végjáték kezdetén indul nulláról a 10 lépés számlálója. Az állásismétlésnél a kezdőállás is számít. A három azonos állásnak nem kell egymást követnie. Az elforgatott és a tükrözött állás különbözőnek számít.
 
 ## Játék a Little Golemen
 

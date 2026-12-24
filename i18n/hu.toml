@@ -3,7 +3,7 @@ other = "Keresés a dokumentációban…"
 [ui_all]
 other = "Összes"
 [shogi_move]
-other = "{{ . }} lépései (a felfelé irány az előre)"
+other = "{{ . }} lépései (a bábu felfelé halad előre)"
 [shogi_original]
 other = "Átváltozás előtt"
 [shogi_promoted]
@@ -33,7 +33,7 @@ other = "Aloldal létrehozása"
 [post_create_project_issue]
 other = "Probléma jelentése a projektben"
 [post_reading_time]
-other = "perc olvasás"
+other = "perc olvasási idő"
 [post_less_than_a_minute_read]
 other = "Kevesebb mint egy perc"
 [print_show_regular]

@@ -8,7 +8,7 @@ description: Kelime oluşturma, harf değişimi ve puanlama.
 
 İki oyuncu yedişer taş çeker. Seçilen sürümün sözlüğünü ve taş değerlerini kullanın. İlk kelime 15 × 15 tahtanın merkezini örtmelidir. Sonrakiler tahtadaki taşlara bağlanmalıdır.
 
-İlk kelime en az iki taş gerektirir. Kelimeler aşağı veya yatay gider. Yatayda Arapça ve İbranicede sağdan sola, diğerlerinde soldan sağa okuyun. Japonca sürüm hiragana okunuşlarını kullanır. İngilizce örnekler yerleştirmeyi gösterir. Site dilini değiştirseniz bile kabulü seçilen sözlük belirler.
+İlk kelime en az iki taş gerektirir. Kelimeler aşağı veya yatay gider. Yatayda Arapça ve İbranicede sağdan sola, diğerlerinde soldan sağa okuyun. Japonca sürüm hiragana okunuşlarını kullanır. İngilizce örnekler yerleştirmeyi gösterir. Site dilini değiştirseniz bile bir kelimenin geçerli olup olmadığını seçilen sözlük belirler.
 
 Taşları boşluksuz tek satır veya sütuna koyun. Mevcut harfler yeni taşları birleştirebilir. Oluşan tüm yatay ve dikey kelimeler sürümünüzde geçerli olmalıdır. Boş taş seçilen harfi sıfır puanla temsil eder.
 
@@ -38,7 +38,7 @@ Her yeni kelimeyi puanlayın. Yalnız yeni örtülen karelerde önce harf sonra 
 
 Değişim tüm hamleyi alır. Istakadan bir veya daha fazla taş seçin. Değişim sıfır puandır. Pas, değişim veya sıfır puanlı her hamle ortak altı hamle sınırına sayılır. Puan almak sayacı sıfırlar.
 
-Her zaman pas geçebilirsiniz. Değişimden önce torbada en az yedi taş olmalıdır. Tamamlama sonrası bir ıstaka boş kalınca veya art arda altı puansız hamlede oyun biter. İki taraf da kalan taşlarının değerini düşer. Bitiren ayrıca rakibin kalan değerini ekler. Yüksek puan kazanır, eşitlik beraberliktir.
+Her zaman pas geçebilirsiniz. Değişimden önce torbada en az yedi taş olmalıdır. Tamamlama sonrası bir ıstaka boş kalınca veya art arda altı puansız hamlede oyun biter. İki oyuncu da kalan taşlarının değerini kendi puanından çıkarır. Tüm taşlarını bitiren oyuncu ayrıca rakibinin kalan taşlarının değerini kendi puanına ekler. Yüksek puan kazanır, eşitlik beraberliktir.
 
 ## Sözlükler
 

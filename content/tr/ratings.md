@@ -10,7 +10,7 @@ lastmod: 2026-10-30
 
 Başlangıç puanı 1500'dür. İlk partide K katsayısı 60'tır. Her partide 1 azalır ve 30'a gelince sabit kalır. Puan 1000'in altına inmez. Dört ondalık basamakla hesaplanır, bir basamak gösterilir. Her parti sonundaki değişimi puanınızın yanında görebilirsiniz.
 
-Puanınız yükselip düşebilir. Satrançtaki büyükusta unvanı gibi kalıcı bir başarı göstergesi için Go'dan esinlenen [kyu ve dan dereceleri](https://en.wikipedia.org/wiki/Dan_(rank)) de kullanılır.
+Puanınız yükselip düşebilir. Satrançtaki büyük usta unvanı gibi kalıcı bir başarı göstergesi için Go'dan esinlenen [kyu ve dan dereceleri](https://en.wikipedia.org/wiki/Dan_(rank)) de kullanılır.
 
 20. kyu ile başlarsınız. Puan ve galibiyet şartlarını birlikte karşıladığınızda yükselirsiniz. 1. kyu'dan sonra 1. dan gelir. Kazanılan dereceler **kalıcıdır**.
 
@@ -18,7 +18,7 @@ Puanınız yükselip düşebilir. Satrançtaki büyükusta unvanı gibi kalıcı
 
 Oyun sayfasının sağ altındaki düğme tüm sitede puan veya derece gösterimini seçer. Puanın üzerine gelerek de dereceyi görebilirsiniz.
 
-Her oyun ve çeşidi için puan ayrı hesaplanır.
+Her oyun ve varyant için puan ayrı hesaplanır.
 
 ## Derece koşulları
 

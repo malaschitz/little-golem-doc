@@ -2,7 +2,7 @@
 title: Slither
 date: 2021-07-26
 weight: 310
-description: Corey L. Clark'ın iki kişilik bağlantı oyunu ve ileri düzey çeşidi.
+description: Corey L. Clark'ın iki kişilik bağlantı oyunu ve ileri düzey varyantı.
 lastmod: 2026-10-30
 ---
 
@@ -12,7 +12,7 @@ Kare tahtada her oyuncu alanın yarısını kaplayacak kadar taş hazırlar. Ba�
 
 ## Kurallar
 
-9 × 9 veya 13 × 13 tahtada Siyah üst ile altı, Beyaz sol ile sağı birleştirerek kazanır. Zincir kendi renginizde yatay veya dikey komşularla kesintisiz olmalıdır. Siyah boş tahtada başlar. Beyaz ilk taşa yanıt yerine taraf değiştirebilir. Değişimden sonra sıra yine Beyazdadır.
+9 × 9 veya 13 × 13 tahtada siyah üst ve alt kenarı, beyaz sol ve sağ kenarı birleştirerek kazanır. Zincir kendi renginizde yatay veya dikey komşularla kesintisiz olmalıdır. Siyah boş tahtada başlar. Beyaz ilk taşa yanıt yerine taraf değiştirebilir. Değişimden sonra sıra yine beyazdadır.
 
 ![Beyazın kazandığı örnek](slither-win.svg)
 

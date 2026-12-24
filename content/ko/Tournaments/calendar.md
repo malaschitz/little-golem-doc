@@ -17,7 +17,7 @@ lastmod: 2026-10-30
 - 리버시: 6×6
 - EinStein würfelt nicht!: 3점 매치, 뒤로 잡기
 - Morelli: 9
-- ConHex: ConHex
+- Conhex: Conhex
 - Polyomino: 다섯 칸
 - Twixt PP: 30
 - Breakthrough: 8
@@ -26,7 +26,7 @@ lastmod: 2026-10-30
 ## 2월 1일과 8월 1일
 
 - 체스: 체스, Crazyhouse
-- 바둑: 한 점수제
+- 바둑: Hahn 점수제
 - QYPS: 5
 - Twixt PP: 24
 - 사목: 6×7, 10×10
@@ -37,7 +37,7 @@ lastmod: 2026-10-30
 - 체커: 국제 체커
 - WYPS: 독일어 8, 프랑스어 14, 스페인어 14, 러시아어 11, 슬로바키아어 5, 슬로바키아어 14, 러시아어 8
 - Polyomino: 소형
-- OSKI: 이탈리아어
+- Oski: 이탈리아어
 - 리버시: 10×10
 - 아마존: 10
 - 점과 상자: 6×6
@@ -47,11 +47,11 @@ lastmod: 2026-10-30
 
 ## 3월 1일과 9월 1일
 
-- 바둑: 무작위 100개
+- 바둑: 무작위 돌 100개
 - WYPS: 영어 14, 영어 5, 폴란드어 8, 그리스어 14
-- OSKI: 프랑스어, 스페인어, 슬로바키아어
+- Oski: 프랑스어, 스페인어, 슬로바키아어
 - Hex: 13, 15
-- Golem Word Game: 글자 100개
+- Golem 낱말 게임: 글자 100개
 - EinStein würfelt nicht!: 11점 매치, 블랙홀
 - Slither: 13
 - Polyomino: 여섯 칸
@@ -66,7 +66,7 @@ lastmod: 2026-10-30
 - 쇼기: 쇼기 5×6, 쇼기 5×6+
 - WYPS: 이탈리아어 8, 네덜란드어 14, 체코어 8, 일본어 14
 - Polyomino: 미니
-- OSKI: 그리스어, 영어
+- Oski: 그리스어, 영어
 - Twixt PP: 48
 - 리버시: 12×12
 - Connect6: Connect6
@@ -80,7 +80,7 @@ lastmod: 2026-10-30
 - 쇼기: 쇼기, 도리 쇼기
 - WYPS: 슬로바키아어 8, 프랑스어 8, 스페인어 8, 슬로바키아어 11, 러시아어 5, 러시아어 14, 소형 숫자형, 독일어 14
 - QYPS: 8
-- OSKI: 네덜란드어
+- Oski: 네덜란드어
 - Hex: 11
 - 아마존: 십자
 - 길거리 축구: 길거리 축구
@@ -106,7 +106,7 @@ lastmod: 2026-10-30
 - Havannah: 5
 - Morelli: 11
 - WYPS: 영어 11, 폴란드어 14, 그리스어 8, 숫자형, 영어 8
-- OSKI: 독일어
+- Oski: 독일어
 - TZAAR: 무작위
 - Catchup: 5
 - Tumbleweed: 6

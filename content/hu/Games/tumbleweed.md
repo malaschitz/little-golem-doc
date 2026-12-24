@@ -22,7 +22,7 @@ Válassz mezőt. Nézz végig hat irányban egyenesen az első foglalt mezőig. 
 
 ## Pontozás
 
-Felváltva rakjatok egy oszlopot vagy passzoljatok. Két egymást követő passz lezárja a játékot. Egy pont jár minden saját színű mezőért és minden üres mezőért, ahonnan több saját oszlop látszik, mint idegen. Egyenlő látvánál és a semleges oszlopért nincs pont. A több pont nyer, egyenlőségnél döntetlen.
+Felváltva rakjatok egy oszlopot vagy passzoljatok. Két egymást követő passz lezárja a játékot. Egy pont jár minden saját színű mezőért és minden üres mezőért, ahonnan több saját oszlop látszik, mint idegen. Egyenlő látvánál és a semleges oszlopért nincs pont. Aki több pontot szerez, nyer. Egyenlő pontszám esetén a játék döntetlen.
 
 ## Hivatkozások
 

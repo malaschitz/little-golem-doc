@@ -4,11 +4,11 @@ weight: 30
 description: Állatos sógi 3×4-es táblán.
 ---
 
-A 3 × 4-es táblán az oroszlán bármerre, a zsiráf egyenesen, az elefánt átlósan lép egyet. A csibe egyet lép előre. Az utolsó soron tyúkká válik, amely az átlósan hátra irányok kivételével bármerre léphet egyet. Tyúk ütésekor csibét kapsz.
+A 3 × 4-es táblán az oroszlán bármerre, a zsiráf egyenesen, az elefánt átlósan lép egyet. A csibe egyet lép előre. Az utolsó soron tyúkká válik, amely egy mezőt léphet bármely irányba, kivéve átlósan hátrafelé. Tyúk ütésekor csibét kapsz.
 
-Szente kezd. Felváltva lépjetek vagy tegyetek be kézből egy bábut. Előre az ellenfél felé van. Az ellenfél helyére lépve eredeti alakjában kézbe kapod a bábuját, később neked harcolhat. Saját bábu akadályoz. A vonalon haladók nem ugorhatnak.
+Szente kezd. Felváltva lépjetek vagy tegyetek be kézből egy bábut. Előrefelé az ellenfél irányába lépsz. Ha leütöd az ellenfél egyik bábuját, az eredeti alakjában a kezedbe kerül. Később a saját oldaladon hozhatod játékba. Saját bábuval elfoglalt mezőre nem léphetsz. Az egyenes vonalban haladó bábuk nem ugorhatnak át más bábukat.
 
-Védd a királyt. Sakkra kitéréssel, a támadó ütésével vagy közbelépéssel válaszolj. A kivédhetetlen sakk nyer.
+Védd a királyt. Sakkra kitéréssel, a támadó ütésével vagy közbelépéssel válaszolj. Aki mattot ad, nyer.
 
 A fogott állat bármely üres mezőre tehető, kivéve a csibét az utolsó soron. Csibe kerülhet másik csibe oszlopába, és behelyezve rögtön mattot is adhat. Akkor is nyersz, ha az oroszlánod biztonságban eléri az ellenfél alapsorát.
 
@@ -16,7 +16,7 @@ Alapesetben azonos állás negyedszeri előfordulása azonos kézben tartott bá
 
 ## A figurák lépései
 
-Minden ábrán felfelé van az előre. A sötét mező a kiindulópont, a pont az elérhető mező, a nyíl a szabad vonalon tetszőleges távolságig tartó mozgás, a rombusz az ugrás célja. A vonalon az első bábut nem lépheted át. Ha az ellenfélé, leütheted.
+Az ábrákon a bábu felfelé halad előre. A sötét mező a kiindulópont. A pont elérhető mezőt, a nyíl akadálytalan vonalon tetszőleges távolságú lépést, a rombusz az ugrás célját jelöli. A vonalon haladva az első bábut nem lépheted át. Ha az ellenfélé, leütheted.
 
 ### Oroszlán · 🦁
 

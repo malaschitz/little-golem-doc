@@ -7,4 +7,4 @@ description: Oyun kuralları
 lastmod: 2026-10-30
 ---
 
-Little Golem oyunlarının ve çeşitlerinin kurallarını burada bulabilirsiniz.
+Little Golem oyunlarının ve varyantlarının kurallarını burada bulabilirsiniz.

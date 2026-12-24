@@ -8,13 +8,13 @@ lastmod: 2026-10-30
 
 ## Kurallar
 
-Oyunu en büyük grupla bitirin. Grup, ortak kenarlarla birleşen aynı renkli taşlardan oluşur. Tek taş bir sayılır. Puanınız en büyük grubunuzun boyutudur. İki taraf da birden başlar.
+Oyunu en büyük grupla bitirin. Grup, ortak kenarlarla birleşen aynı renkli taşlardan oluşur. Tek başına duran bir taş da tek taşlık bir gruptur. Puanınız en büyük grubunuzun boyutudur. İki taraf da bir puanla başlar.
 
 Beyaz bir taş koyar. Siyahtan başlayarak sırayla boş hücrelere bir veya iki taşınızı koyun. Yalnız rakibin puanı son hamlesinde arttıysa ve artık en az sizinki kadarsa üçüncü taş koyabilirsiniz. İki koşulu da ilk taştan önce kontrol edin. Taşlar oynatılmaz ve alınmaz.
 
-Tahta dolunca en büyük grupları karşılaştırın. Eşitlikte ikinciye, üçüncüye ve böyle devam edin. İlk büyük grup kazanır, eksik grup sıfırdır. Örneğin 8, 5, 2 dizisi 8, 4, 4 dizisini yener.
+Tahta dolunca en büyük grupları karşılaştırın. Eşitlik durumunda ikinci, üçüncü ve sonraki en büyük grupları sırayla karşılaştırın. İlk farkta daha büyük gruba sahip olan kazanır. Olmayan grubun büyüklüğü sıfır sayılır. Örneğin 8, 5, 2 dizisi 8, 4, 4 dizisini yener.
 
-## Çeşitler
+## Varyantlar
 
 ### Standart
 

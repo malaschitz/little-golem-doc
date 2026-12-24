@@ -6,7 +6,7 @@ description: "Versenytípusok és lebonyolítás"
 lastmod: 2026-11-05
 ---
 
-A Little Golem minden játékban rendez versenyeket. A váróteremben értékszámba beszámító barátságos játszmákat is játszhatsz. A [gondolkodási idő és szabadság](/hu/time/) általános szabályaitól eltér a [Gyorsliga](speed-league/) időbeosztása.
+A Little Golem minden játékhoz szervez versenyeket. A váróteremben értékszámos barátságos játszmákat is játszhatsz. A [gondolkodási idő és szabadság](/hu/time/) általános szabályaitól eltér a [Gyorsliga](speed-league/) időbeosztása.
 
 ## Bajnokság
 
@@ -16,7 +16,7 @@ Csoportonként az első kettő feljut, a 3–5. helyezettek maradnak az osztály
 
 ## Gyorsliga
 
-A [Gyorsligát](speed-league/) a gyakrabban lépőknek szánjuk. A tervek szerint az ötfős csoportokban mindenki két játszmát játszik minden ellenfelével. A kezdőidő 72 óra, lépésenként 24 óra jár 72 órás felső határral. Nincs szabadság. Az első tervezett kezdés 2026. november 15.
+A [Gyorsligát](speed-league/) a gyakrabban lépőknek szánjuk. A tervek szerint az ötfős csoportokban mindenki két játszmát játszik minden ellenfelével. A kezdőidő 72 óra. Lépésenként 24 órát kapsz, de a fennmaradó időd legfeljebb 72 óra lehet. Nincs szabadság. Az első tervezett kezdés 2026. november 15.
 
 ## Létra
 
@@ -39,7 +39,7 @@ Ha a kihívó nyer, megelőzi az ellenfelét. Egyszerre egy játékost hívhatsz
 
 ## Váróterem
 
-A váróteremben akkor indul az értékszámba beszámító barátságos játszma, ha valaki elfogadja a nyílt felhívásodat.
+A váróteremben akkor indul az értékszámos barátságos játszma, ha valaki elfogadja a nyílt felhívásodat.
 
 ## Saját versenyek
 

@@ -15,7 +15,7 @@ Hamlelerin sırayla yapıldığı bir masa ve kelime oyunları sitesidir. Rakibi
 
 ## Oyuna nasıl başlarım?
 
-Oyun listesinden oyunu ve çeşidini seçin. Şampiyonaya veya merdivene kaydolun, bekleme odasına katılın ya da hesabınız izin veriyorsa kendi turnuvanızı oluşturun.
+Oyun listesinden oyunu ve varyantını seçin. Şampiyonaya ya da Merdiven turnuvasına kaydolun, bekleme odasına katılın ya da hesabınız izin veriyorsa kendi turnuvanızı oluşturun.
 
 Diğer oyunculara doğrudan davet gönderme özelliği kaldırıldı.
 
@@ -25,11 +25,11 @@ Genellikle başlangıçta 10 gününüz vardır. Her hamlede 36 saat eklenir ve 
 
 ## Kuralları nerede bulabilirim?
 
-[Oyunlar](/tr/games/) bölümünde kurallar ve çeşitler açıklanır. Uygulamadaki oyun listesinde de ilgili kurallara bağlantı bulunur.
+[Oyunlar](/tr/games/) bölümünde kurallar ve varyantlar açıklanır. Uygulamadaki oyun listesinde de ilgili kurallara bağlantı bulunur.
 
 ## Puanım nasıl hesaplanır?
 
-Her oyun ve çeşidi için ayrı bir Elo puanı hesaplanır. Kazanılan kyu ve dan dereceleri düşmez. [Derecelendirme](/tr/ratings/) sayfasına bakın.
+Her oyun ve varyant için ayrı bir Elo puanı hesaplanır. Kazanılan kyu ve dan dereceleri düşmez. [Derecelendirme](/tr/ratings/) sayfasına bakın.
 
 ## Profilimi nasıl düzenler, tatillerimi nasıl görürüm?
 
@@ -37,8 +37,8 @@ Uygulamadaki profilinizde hesap ayarlarını, profil resmini ve engel listesini 
 
 ## Oyunculara veya yöneticiye nasıl ulaşırım?
 
-Diğer oyunculara mesajlar bölümünden özel mesaj gönderin. Destek için uygulamadan yöneticiye yazın. Giriş yapamıyorsanız [iletişim sayfasına](/tr/contact/) bakın.
+Diğer oyunculara mesajlar bölümünden özel mesaj gönderin. Destek için uygulamadan yöneticiye yazın. Oturum açamıyorsanız [iletişim sayfasına](/tr/contact/) bakın.
 
-## Davetler, blog, gruplar ve oylama ne oldu?
+## Davetlere, bloga, gruplara ve oylamaya ne oldu?
 
 Bu eski özellikler artık kullanılmıyor. Eski veriler yedeklerde veya geçmiş veritabanı kayıtlarında kalabilir.

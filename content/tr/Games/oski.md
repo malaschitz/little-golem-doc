@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 ## Kurallar
 
-19 hücreli altıgenin ortasında üç harfli sözcük vardır. Puan vermez ama kullanılmış sayılır. İlk oyuncu denge için 2½ puan alır. Sözlüğü ve harfleri uygulama dilinden bağımsız olarak oyun çeşidi belirler.
+19 hücreli altıgenin ortasında üç harfli sözcük vardır. Puan vermez ama kullanılmış sayılır. İlk oyuncu denge için 2½ puan alır. Sözlüğü ve harfleri uygulama dilinden bağımsız olarak oyun varyantı belirler.
 
 ![Oski · Şekil 1](/games/oski01.png)
 
@@ -37,6 +37,6 @@ Yeni sözcüğü ilk sözcük dahil tüm öncekilerle karşılaştırın. Sözc�
 | SWANG | 40,5 | NEWEST | 40,0 |
 | GAMEST | 46,5 | WESTERS | 47,0 |
 
-## Çeşitler
+## Varyantlar
 
 İngilizce · Fransızca · Almanca · Yunanca · İtalyanca · Felemenkçe · Slovakça · İspanyolca

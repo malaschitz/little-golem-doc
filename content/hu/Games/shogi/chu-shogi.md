@@ -6,7 +6,7 @@ aliases:
 description: Az oroszlán, az előléptetés és a versenyszabályok a 12×12-es táblán.
 ---
 
-Szente kezd és a 12. sor felé halad. Gote az 1. sor felé halad. A 12 × 12-es táblán mindkét félnek 46 bábuja van. Felváltva egy bábuval léptek. A keskeny vég a tulajdonos szerinti előre mutat. Saját bábura nem léphetsz. Az ütött ellenfél végleg lekerül. Nincs visszahelyezés.
+Szente kezd és a 12. sor felé halad. Gote az 1. sor felé halad. A 12 × 12-es táblán mindkét félnek 46 bábuja van. Felváltva egy bábuval léptek. A bábu keskeny vége jelzi, merre van előre az adott játékos számára. Saját bábura nem léphetsz. A leütött ellenséges bábu végleg lekerül a tábláról. Nincs visszahelyezés.
 
 Üsd le az ellenfél utolsó királyi bábuját vagy adj mattot. A király és a trónörökös királyi bábu. Ha mindkettőd megvan, az egyiket feláldozhatod és folytathatod.
 
@@ -14,11 +14,11 @@ Szente kezd és a 12. sor felé halad. Gote az 1. sor felé halad. A 12 × 12-es
 
 ## A figurák megjelenítése
 
-A tábla alatt nyisd meg a megjelenést, keskeny képernyőn a játékműveleteket (⋯). Válassz írásjegyeket vagy nemzetközi jeleket. A rövidítések a lépésjegyzékben szerepelnek. Az ábra a bábu előre irányát követi. A kör egy lépést, a vonal tetszőleges távolságot, a csillag ugrást jelöl. Az oroszlánnál minden elérhető mező látszik.
+A tábla alatt nyisd meg a megjelenést, keskeny képernyőn a játékműveleteket (⋯). Válassz írásjegyeket vagy nemzetközi jeleket. A rövidítések a lépésjegyzékben szerepelnek. Az alkalmazás ábráján a bábu menetiránya mutat előre. A kör egy lépést, a vonal tetszőleges távolságot, a csillag ugrást jelöl. Az oroszlánnál minden elérhető mező látszik.
 
 ## Az oroszlán
 
-Az oroszlán 獅 egy vagy két királylépést tesz bármely irányba, szabadon irányt váltva. Mindkét lépéssel üthet. Közvetlenül a körülötte lévő 5 × 5-ös terület peremének bármely mezőjére is ugorhat a köztes bábutól függetlenül. Csak az érkezési mezőn üt.
+Az oroszlán 獅 egy vagy két királylépést tesz bármely irányba, szabadon irányt váltva. Mindkét lépéssel üthet. Közvetlenül a körülötte lévő 5 × 5-ös terület peremének bármely mezőjére is ugorhat a köztes bábutól függetlenül. Ugráskor csak az érkezési mezőn üt.
 
 Ütés után a kiinduló mezőre visszatérni igui. Üres szomszédra lépni és ütés nélkül visszatérni jitto. Mindkettő egy-egy lépésnek számít. Jelöld ki a köztes áldozatot a kétlépcsős ütés és az ugrás megkülönböztetéséhez.
 
@@ -28,11 +28,11 @@ Az f6-on álló oroszlán üthet g7-en, majd h7-en is, vagy visszatérhet f6-ra.
 
 Az oroszlán védett szomszédos oroszlánt is üthet. Két mezőnyire csak akkor üthet oroszlánt, ha a cél a lépés után védtelen, kivéve, ha az első lépésrész gyalogtól és közvetítőtől különböző bábut is üt. A kiinduló mező elhagyásával megnyíló vonal védelemnek számít.
 
-Ha nem oroszlán üt oroszlánt, a másik fél a közvetlen válaszlépésben nem üthet védett oroszlánt nem oroszlán bábuval. Védtelen oroszlán üthető. Oroszlán válaszlépésére az oroszlán szokásos szabályai vonatkoznak. Az előléptetett kirin oroszlánnak számít.
+Ha nem oroszlán üt oroszlánt, a másik fél a közvetlen válaszlépésben nem üthet védett oroszlánt nem oroszlán bábuval. Védtelen oroszlán üthető. Oroszlán válaszlépésére az oroszlán szokásos szabályai vonatkoznak. Az átváltozott kirin oroszlánnak számít.
 
-## Előléptetési zóna
+## Átváltozási zóna
 
-Az ellenfél négy otthoni sora az előléptetési zóna. A jogosult bábu belépéskor, a zónából indított ütéskor, illetve gyalogként vagy lándzsaként az utolsó sor elérésekor léphet elő. Az áthaladás nem elég. Ha belépéskor nem lépteted elő, zónán belüli ütés nélküli lépés nem ad új esélyt. Kiléphetsz és újra beléphetsz.
+Az ellenfél négy otthoni sora az átváltozási zóna. A jogosult bábu belépéskor, a zónából indított ütéskor, illetve gyalogként vagy lándzsaként az utolsó sor elérésekor változhat át. Az áthaladás nem elég. Ha belépéskor nem változtatod át, zónán belüli ütés nélküli lépés nem ad új esélyt. Kiléphetsz és újra beléphetsz.
 
 A lépés végén fordítsd meg a bábut. Az előléptetett bábu nem léphet újra elő. Az utolsó sorban maradt előléptetés nélküli gyalog vagy lándzsa mozdulatlan.
 
@@ -46,7 +46,7 @@ Aki nem tud lépni, veszít. Megállapodhattok döntetlenben. Az utolsó sor moz
 
 ## A figurák lépései
 
-Minden ábrán felfelé van az előre. A sötét mező a kiindulópont, a pont az elérhető mező, a nyíl a szabad vonalon tetszőleges távolságig tartó mozgás, a rombusz az ugrás célja. A vonalon az első bábut nem lépheted át. Ha az ellenfélé, leütheted.
+Az ábrákon a bábu felfelé halad előre. A sötét mező a kiindulópont. A pont elérhető mezőt, a nyíl akadálytalan vonalon tetszőleges távolságú lépést, a rombusz az ugrás célját jelöli. A vonalon haladva az első bábut nem lépheted át. Ha az ellenfélé, leütheted.
 
 Az ábrák mellett a nemzetközi jelek láthatók. Ha az eredeti és az előléptetett bábu ugyanúgy lép, mindkettőt mutatjuk. Minden bábu csak egyszer léptethető elő. Az eredeti bástya például sárkánykirállyá válhat, az aranytábornokból lett bástya már nem.
 

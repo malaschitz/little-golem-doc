@@ -34,11 +34,11 @@ Ha minden megmaradt korongod otthon van, levehetsz egyet a dobásnak megfelelő 
 
 Egy parti dönti el a mérkőzést. Nincs duplázókocka. Klasszikus állásban a gammon (a vesztes még semmit sem vitt le) két pontot érhet, a backgammon hármat, ha a vesztesnek emellett korongja van a sorompón vagy a győztes házában. Bármilyen győzelem elég. Az önálló Nackgammon- és Hypergammon-partik egy pontot érnek.
 
-A szokásos cél 7 pont. Választható még 3, 5, 9, 11, 13, 15 vagy 17. Aki először eléri vagy túllépi a célt, nyer. A sima győzelem egy pont. Ha a vesztes semmit sem vitt le, két pont jár (gammon), ha emellett korongja van a sorompón vagy a győztes házában, három (backgammon). Szorozd meg a kocka értékével.
+A szokásos cél 7 pont. Választható még 3, 5, 9, 11, 13, 15 vagy 17. Aki először eléri vagy túllépi a célt, nyer. A sima győzelem egy pont. Ha a vesztes semmit sem vitt le, két pont jár (gammon), ha emellett korongja van a sorompón vagy a győztes házában, három (backgammon). A pontszámot szorozd meg a duplázókocka értékével.
 
-A parti elején a kocka középen áll egyes értéken. Dobás előtt a soron következő duplázást ajánlhat, ha a kocka középen vagy nála van. Elfogadáskor a tét duplázódik és a kocka az elfogadóhoz kerül. Elutasításkor az ajánlattevő a régi téttel nyer. Nem lehet duplázni, ha a kocka már bármelyik győztesnek elég a mérkőzéshez.
+A parti elején a duplázókocka középen áll, értéke egy. Dobás előtt a soron következő duplázást ajánlhat, ha a kocka középen vagy nála van. Elfogadáskor a tét duplázódik és a kocka az elfogadóhoz kerül. Elutasításkor az ajánlattevő a régi téttel nyer. Nem lehet duplázni, ha a jelenlegi téttel bármelyik fél megnyerné a mérkőzést a parti megnyerésével.
 
-A Crawford-szabály mérkőzésenként egyszer érvényes. Amikor valaki először egy pontra kerül a céltól, a következő partiban nincs duplázás. Például 5 pontos mérkőzésen ez 4 pontnál történik. Utána ismét lehet duplázni. A Little Golemen csak az aktuális partit is feladhatod, ha a kocka még egyet mutat és már levittél legalább egy korongot.
+A Crawford-szabály mérkőzésenként egyszer érvényes. Amikor valaki először egy pontra kerül a céltól, a következő partiban nincs duplázás. Például 5 pontos mérkőzésen ez 4 pontnál történik. Utána ismét lehet duplázni. A Little Golemen csak az aktuális partit is feladhatod, ha a duplázókocka értéke még egy és már levittél legalább egy korongot.
 
 A Little Golemen nincs Jacoby-szabály, azonnali visszaduplázás (beaver) vagy automatikus duplázás.
 
@@ -64,11 +64,11 @@ Vidd haza, majd vedd le az összes korongot. Nagyobb dobással a legtávolabbit 
 
 ## Játék a Little Golemen
 
-A nyitódobás automatikus. Később is automatikus a dobás, amikor nem duplázhatsz. Egyébként válassz a kocka és a dobás között. A nagyobb szám van elöl. A kockákra koppintva megfordíthatod a sorrendet. A dobás azonnal mentődik, így a parti újbóli megnyitása nem ad új dobást vagy utólagos duplázási lehetőséget.
+A nyitódobás automatikus. Később is automatikus a dobás, amikor nem duplázhatsz. Egyébként választhatsz, hogy duplázást ajánlasz vagy dobsz. A nagyobb szám van elöl. A kockákra koppintva megfordíthatod a sorrendet. A rendszer azonnal menti a dobást, így a parti újbóli megnyitása nem ad új dobást vagy utólagos duplázási lehetőséget.
 
 Egy korongra koppintva a megadott sorrend szerinti első használható kockával lépsz. A korongot a célra is húzhatod. A használt kockák elhalványulnak. Küldés előtt visszavonhatod a lépéseket. Használj fel minden lehetséges értéket, majd küldd el a teljes lépéssort. Ha nem tudsz lépni, küldj Pass lépést.
 
-Koppints a kockára a duplázás előkészítéséhez. Küldés előtt visszavonhatod. Az ellenfélnek a választ is el kell küldenie. Elfogadás után az ajánlattevő dob, legközelebb az elfogadó fél duplázhat.
+A duplázás előkészítéséhez koppints a duplázókockára. Küldés előtt visszavonhatod. Az ellenfélnek a választ is el kell küldenie. Elfogadás után az ajánlattevő dob, legközelebb az elfogadó fél duplázhat.
 
 ## Gépi ellenfelek és elemzés
 

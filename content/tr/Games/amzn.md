@@ -12,13 +12,13 @@ lastmod: 2026-10-30
 
 10 × 10 tahtada herkes dört Amazon yönetir. Beyaz başlar. Kendi Amazonlarınıza yer bırakarak rakibinkilerin yolunu kesin. Başlangıç dizilişi yukarıda.
 
-Önce bir Amazonu yatay, dikey veya çapraz en az bir kare ilerleterek boş bir kareye götürün. Oradan aynı sekiz yönden birine en az bir kare uzağa ok atın. Yeni boşalan kareye veya üzerinden de atabilirsiniz. İki işlem de zorunludur.
+Önce bir Amazonu yatay, dikey veya çapraz en az bir kare ilerleterek boş bir kareye götürün. Oradan aynı sekiz yönden birine en az bir kare uzağa ok atın. Oku az önce boşalttığınız kareye atabilir veya bu karenin üzerinden geçirebilirsiniz. İki işlem de zorunludur.
 
 Amazon da ok da başka bir Amazonun veya eski bir okun üzerinden atlayamaz ve üzerine gelemez. Ok düştüğü kareyi kalıcı olarak kapatır.
 
 Tam hamleleri sırayla yapın. Hiçbir Amazonu oynatamayan kaybeder. Son hamleyi yapan kazanır, beraberlik yoktur.
 
-## Çeşitler
+## Varyantlar
 
 Cross sürümünde iki tarafın da dört başlangıç karesi değişir. Hareket, atış ve galibiyet kuralları aynıdır.
 

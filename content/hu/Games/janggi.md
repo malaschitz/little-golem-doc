@@ -18,7 +18,7 @@ A tábornok és az őrök a palota vonalain lépnek. A szekér egyenesen vagy je
 
 Az ágyú ütés nélkül is pontosan egy köztes bábut ugrik át. Másik ágyút sem átugrani, sem ütni nem tud.
 
-Mindkét fél egy tábornokkal, két őrrel, két lóval, két elefánttal, két szekérrel, két ágyúval és öt katonával kezd. Ütéskor az ellenfél helyére lépsz. Nincs visszahelyezés, előléptetés vagy folyókorlát. Palotaátló csak jelölt vonalon van. A szekér áthaladhat a palota közepén. A szemközti sarokba tartó ágyúnak a középső ponton ágyútól eltérő bábut kell átugrania.
+Mindkét fél egy tábornokkal, két őrrel, két lóval, két elefánttal, két szekérrel, két ágyúval és öt katonával kezd. Ütéskor az ellenfél helyére lépsz. A leütött bábuk nem kerülnek vissza a táblára. Nincs átváltozás, és a folyó sem korlátozza a mozgást. Palotaátló csak jelölt vonalon van. A szekér áthaladhat a palota közepén. A szemközti sarokba tartó ágyúnak a középső ponton ágyútól eltérő bábut kell átugrania.
 
 A tábornokot ne hagyd sakkban. Ágyúsakk ellen lépj a tábornokkal, üsd le az ágyút, mozdítsd el az ugróbábut vagy tegyél be második akadályt. Ló vagy elefánt ellen köztes pont elzárása is segíthet. Szembenéző tábornokokra a bikjang szabálya érvényes.
 

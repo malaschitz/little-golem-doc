@@ -22,4 +22,4 @@ Standart grup **5 kişiliktir**. Her rakiple **2 parti** oynanır. Tam grupta ki
 
 Lig seviyeleri, yükselme ve düşme genel olarak şampiyonaya benzer. Geçiş, eşitlik bozma ve küçük grup kuralları henüz netleşmemiştir.
 
-Her oyun çeşidinde önceki sezon bitince yenisinin otomatik başlaması planlanıyor. Sezon aralığı ve katılımın devamı için kurallar ilk sezondan önce duyurulacak.
+Her oyun varyantında önceki sezon bitince yenisinin otomatik başlaması planlanıyor. Sezon aralığı ve katılımın devamı için kurallar ilk sezondan önce duyurulacak.

@@ -10,19 +10,19 @@ lastmod: 2026-10-30
 
 ## Diziliş
 
-Altıgende daha çok hücreyi kontrol edin. Boyut bir kenardaki hücre sayısıdır. Merkezde iki taşlı tarafsız yığın bulunur. İlk oyuncu farklı boş hücrelere önce bir siyah sonra bir beyaz taş koyar. İkinci oyuncu Siyah oynayabilir veya iki başlangıç rengini değiştirebilir. Değişimde sıra Beyaza geçer.
+Altıgende daha çok hücreyi kontrol edin. Boyut bir kenardaki hücre sayısıdır. Merkezde iki taşlı tarafsız yığın bulunur. İlk oyuncu farklı boş hücrelere önce bir siyah sonra bir beyaz taş koyar. İkinci oyuncu siyahla oynayabilir veya iki başlangıç rengini değiştirebilir. Değişimde sıra beyaza geçer.
 
 Zorunlu açılış sürümünde açılış çifti veya ikinci oyuncunun kararı yerine pas geçilemez. Little Golem’in ilk sürümü açılışta da pas kabul eder.
 
 ## Hamleler
 
-Bir hücre seçin. Altı yönde düz bakıp her yönde ilk dolu hücrede durun. Yüksekliğine bakmadan gördüğünüz her kendi yığınınızı bir sayın. Rakip ve tarafsız yığınlar da görüşü keser. Sayı pozitif olmalı ve koyacağınız yığının tam yüksekliğini verir.
+Bir hücre seçin. Altı yönde düz bakıp her yönde ilk dolu hücrede durun. Gördüğünüz kendi yığınlarınızın her birini yüksekliğine bakmadan bir sayın. Rakip yığınlar ve tarafsız yığınlar da görüşü keser. Toplam sıfırdan büyük olmalıdır. Koyacağınız yığının yüksekliği tam olarak bu toplam kadardır.
 
-Boş hücreye koyun veya herhangi bir renkteki yığını yalnız daha yükseğiyle değiştirin. Örneğin üç kendi yığınınızı görürseniz ikili rakip yığını alabilir ya da kendi ikilinizi yükseltebilir, fakat üçlüyü değiştiremezsiniz. Diğer yükseklikler değişmez.
+Boş hücreye koyun veya herhangi bir renkteki yığını yalnız daha yükseğiyle değiştirin. Örneğin kendi yığınlarınızdan üçünü görüyorsanız ikili rakip yığını alabilir ya da kendi ikilinizi yükseltebilir, fakat üçlüyü değiştiremezsiniz. Diğer yükseklikler değişmez.
 
 ## Puanlama
 
-Sırayla bir yığın koyun veya pas geçin. Art arda iki pas oyunu bitirir. Kendi renginizdeki her hücre ve rakipten daha fazla sizin yığınınızı gören her boş hücre bir puandır. Eşit gören boş hücreler ve tarafsız yığın puan getirmez. Yüksek toplam kazanır, eşitlik beraberliktir.
+Sırayla bir yığın koyun veya pas geçin. Art arda iki pas oyunu bitirir. Kendi renginizdeki her hücre için bir puan alın. Ayrıca sizin yığınlarınızın rakibinkilerden daha fazla göründüğü her boş hücre için bir puan alın. Eşit gören boş hücreler ve tarafsız yığın puan getirmez. Yüksek toplam kazanır, eşitlik beraberliktir.
 
 ## Bağlantılar
 

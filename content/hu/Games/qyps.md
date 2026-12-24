@@ -30,6 +30,6 @@ Az átfordítás szabálya más egyenes és kanyargó útvonalon.
 
 ![QYPS · Ábra 4](/games/qyps03.png)
 
-Kanyarodó úton egy érintett ellenséges lapkát fordíthatsz át, egyenesen mind átfordul. Töltsd fel mindkét tartót a zsákból. A pluszjel még megszakítható háromoldalú kapcsolatot jelez. Teli táblán az nyer, aki összeköti mindhárom oldalt. Ha a következő tartó üres és nincs más eredmény, az utolsó lépő nyer.
+Kanyarodó úton egy érintett ellenséges lapkát fordíthatsz át, egyenesen mind átfordul. Töltsd fel mindkét tartót a zsákból. A pluszjel még megszakítható háromoldalú kapcsolatot jelez. Teli táblán az nyer, aki összeköti mindhárom oldalt. Ha a következő játékos tartója üres, és nincs más eredmény, az utolsó lépő nyer.
 
 ![QYPS · Ábra 5](/games/qyps04.png)

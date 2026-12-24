@@ -16,9 +16,9 @@ Tahtada 9 dikey ve 10 yatay çizgi vardır. İki kanatta da atla fil yer değiş
 
 General ve muhafızlar saray çizgilerinde adım atar. Araba düz veya işaretli saray çaprazında kayar. Asker ileri veya yana, sarayda çapraz ileri de adım atar. At önce yatay ya da dikey, sonra dışarı çapraz adım atar. Fil çaprazda bir adım daha gider. İkisinin de yolu açık olmalıdır.
 
-Top taş almasa bile arada tam bir taş atlamalıdır. Başka topun üzerinden atlayamaz ve top alamaz.
+Top, taş almadığında bile tam bir taşın üzerinden atlamalıdır. Başka bir topun üzerinden atlayamaz ve onu alamaz.
 
-İki tarafta da bir general, iki muhafız, iki at, iki fil, iki araba, iki top ve beş asker vardır. Normal alışta rakip taşının yerine geçilir. Elden taş bırakma, terfi veya nehir kısıtı yoktur. Saray çaprazı yalnız işaretli çizgidedir. Araba sarayı merkezden geçebilir. Karşı köşeye giden top merkez noktasında top olmayan bir taşı atlamalıdır.
+İki tarafta da bir general, iki muhafız, iki at, iki fil, iki araba, iki top ve beş asker vardır. Taş alırken rakibin taşının yerine geçin. Elden taş bırakma, terfi veya nehir kısıtı yoktur. Saray çaprazı yalnız işaretli çizgidedir. Araba sarayı merkezden geçebilir. Karşı köşeye giden top merkez noktasında top olmayan bir taşı atlamalıdır.
 
 Generalinizi şahta bırakmayın. Top şahına karşı generali oynatın, topu alın, perdesini kaldırın veya ikinci engel koyun. Ata veya file karşı ara noktayı kapatmak da generali kurtarabilir. Karşılıklı generallerde bikjang kuralı uygulanır.
 
@@ -26,7 +26,7 @@ Tasarım menüsünde yazılı veya simgeli taşları seçebilirsiniz.
 
 ## Pass · 빅장 · Puanlama
 
-Şahta değilseniz pas geçebilirsiniz. Generaller karşı karşıyaysa hattı bozun veya şahta bile pasla kabul edin. Kabul edilen bikjang, iki pas, üçlü tekrar veya taş alınmadan 100 hamle puanlamaya götürür. Yalnız bir taraf sürekli şah çekerse o kaybeder. Araba 13, top 7, at 5, fil veya muhafız 3, asker 2. Han 1,5 ekler.
+Generaliniz tehdit altında değilse pas geçebilirsiniz. Generaller karşı karşıya gelirse araya taş koyun ya da generaliniz tehdit altında olsa bile pas geçerek bikjangı kabul edin. Kabul edilen bikjang, iki pas, üçlü tekrar veya taş alınmadan 100 hamle puanlamaya götürür. Yalnız bir taraf sürekli şah çekerse o kaybeder. Araba 13, top 7, at 5, fil veya muhafız 3, asker 2. Han 1,5 ekler.
 
 | Taş | Puan |
 |---|---:|

@@ -8,17 +8,17 @@ description: Dört kişilik yazışmalı oyunda tek Doğu eli.
 
 Dört oyuncu 30.000’er puanla başlar. Tek Doğu eli galibiyet veya beraberlikle biter. En yüksek toplam kazanır. Eşitler dereceyi paylaşır. Dağıtanın devamı, honba veya devir yoktur.
 
-Karakter, daire ve bambu türlerinde 1–9’un, dört rüzgârın ve üç ejderhanın dörder kopyası vardır. Kırmızı beş yoktur. Doğu 14 taşla başlar ve ilk taşı atar. Diğerlerinde 13 taş vardır. Sıra Doğu, Güney, Batı, Kuzey ve tekrar Doğu şeklindedir. Kazanmaz veya kan ilan etmezseniz bir çekip bir atın. Sunucu otomatik çeker.
+Toplam 136 taş vardır. Karakter, daire ve bambu türlerinde 1–9’un, dört rüzgârın ve üç ejderhanın dörder kopyası vardır. Kırmızı beş yoktur. Doğu 14 taşla başlar ve ilk taşı atar. Diğerlerinde 13 taş vardır. Sıra Doğu, Güney, Batı, Kuzey ve tekrar Doğu şeklindedir. Eli kazanmadığınız ve kan ilan etmediğiniz sürece bir taş çekip bir taş atın. Taşı sunucu otomatik olarak çeker.
 
 Normal kazanan el dört grup ve bir çifttir. Grup aynı türde üç ardışık sayı, üç eş taş veya ilan edilmiş dörtlüdür. Rüzgârlar ve ejderhalar dizi yapmaz. Yedi farklı çift ve on üç yetim özel ellerdir. Her galibiyet bir yaku gerektirir.
 
 ## Çekme ve çağrı
 
-Bir çekip bir atın. Yalnız sıradaki oyuncu aynı türde dizi için Chi diyebilir. Üç eş taş için Pon ve dört için Kan, Chi’den önceliklidir. Ron atılan taşla kazanır ve her çağrıdan önce gelir. Birden çok rakip kazanabilir. Tsumo kendi çektiğiniz taşla kazanmaktır.
+Bir taş çekip bir taş atın. Yalnız sıradaki oyuncu aynı türde dizi için Chi diyebilir. Üç eş taş için Pon ve dört için Kan, Chi’den önceliklidir. Ron, başka bir oyuncunun attığı taşla kazanmak demektir ve tüm diğer çağrılardan önceliklidir. Birden çok rakip kazanabilir. Tsumo kendi çektiğiniz taşla kazanmaktır.
 
 ### Riichi ve furiten
 
-Kapalı elde kazanmaya bir taş kala atarken Riichi ilan edip 1.000 puan yatırın. Sonra normalde her yeni çektiğinizi atmanız gerekir. Kazandıran bir taşı kendiniz attıysanız veya tamamlama fırsatını geçtiyseniz furiten Ron’u engeller. Tsumo’yu engellemez. Son toplamı en yüksek olan kazanır.
+Kapalı elde kazanmaya bir taş kala atarken Riichi ilan edip 1.000 puan yatırın. Sonra normalde her yeni çektiğinizi atmanız gerekir. Kazandıran bir taşı kendiniz attıysanız veya eli tamamlama fırsatını kullanmadıysanız furiten Ron’u engeller. Tsumo’yu engellemez. Son toplamı en yüksek olan kazanır.
 
 ### Çağrılar ve kanlar
 
@@ -32,7 +32,7 @@ Otomatik Pass en fazla iki saatlik rastgele bir gecikmeyle uygulanabilir. Bu bek
 
 Tenpai tam ele bir taş kalmasıdır. Riichi sonrası gizli kan ancak hem beklediğiniz taşlar hem elin yorumu değişmezse ilan edilebilir. Eli tamamlayan taşlardan biri kendi attıklarınız arasındaysa furiten tüm bekleyişlerde Ron’u engeller. Tamamlamayı geçmek yaku olmasa bile sonraki çekişinize kadar, Riichi sonrası el sonuna kadar Ron’u engeller.
 
-Dora göstergeden sonraki taştır. Dokuzdan sonra bir, Kuzeyden sonra Doğu gelir. Ejderhalar beyaz, yeşil, kırmızı döner. Her eşleşen taş bir han ekler. Riichi sonrası galibiyette gizli göstergeler de sayılır. Yalnız bonuslarla kazanılamaz.
+Dora göstergeden sonraki taştır. Dokuzdan sonra bir, Kuzeyden sonra Doğu gelir. Ejderhalar beyaz, yeşil ve kırmızı sırasıyla döngü oluşturur. Her eşleşen taş bir han ekler. Riichi sonrası galibiyette gizli göstergeler de sayılır. Yalnız bonuslarla kazanılamaz.
 
 ## Puanlama
 
@@ -40,7 +40,7 @@ Dora göstergeden sonraki taştır. Dokuzdan sonra bir, Kuzeyden sonra Doğu gel
 
 Riichi kapalı hazır el ve 1.000 puan depozito ister. Ippatsu Riichi sonrası ilk kesintisiz turda kazanmaktır. Menzen Tsumo kapalı elde kendi çekişinizle galibiyettir. Pinfu dört dizi, puansız çift ve iki uçlu bekleyişten oluşan kapalı eldir. Iipeikou kapalı elde iki aynı dizi ister.
 
-Tanyao yalnız 2–8 kullanır. Her ejderha, kendi rüzgârınız veya tur rüzgârı üçlüsü ya da dörtlüsü bir puan getirir. İki rüzgâr ödülü de geçerli olabilir. Rinshan ek çekişle, Chankan çalınan kanla, Haitei son canlı çekişle, Houtei son atılan taşla kazanmaktır.
+Tanyao yalnız 2–8 kullanır. Her ejderha, kendi rüzgârınız veya tur rüzgârı üçlüsü ya da dörtlüsü bir han getirir. İki rüzgâr aynıysa ikisi için de birer han alırsınız. Rinshan ek çekişle, Chankan çalınan kanla, Haitei son canlı çekişle, Houtei son atılan taşla kazanmaktır.
 
 ### Daha yüksek yaku
 
@@ -66,16 +66,16 @@ Fu değerini 2 üzeri (han sayısı artı iki) ile çarpın. 1.900 taban puanın
 
 ### Ödemeler ve beraberlik
 
-Ron’da taşı atan tabanın dört katını, Doğu kazanırsa altı katını öder. Tsumo’da her rakip tabanı öder. Ödeyen veya kazanan Doğu ise iki kat ödenir. Her ödemeyi yüzlüğe yukarı yuvarlayın. Örneğin 30 fu ve üç han 960 taban verir. Dağıtmayanın Ron’u 3.900 tutar.
+Ron’da taşı atan tabanın dört katını, Doğu kazanırsa altı katını öder. Tsumo’da her rakip tabanı öder. Ödeyen veya kazanan Doğu ise iki kat ödenir. Her ödemeyi yüzlüğe yukarı yuvarlayın. Örneğin 30 fu ve üç han 960 taban verir. Dağıtıcı dışında bir oyuncu Ron ile kazanırsa ödeme 3.900 puandır.
 
 Duvar tükenince rüzgâr sırasında tenpai veya noten ilan edin. Hazır oyuncu Riichi’de değilse noten diyerek elini gizleyebilir. İki grup da varsa noten oyuncuları 3.000 puan kaybı, tenpai oyuncuları kazancı eşit paylaşır. Beraberlikte depozitolar döner.
 
-İlan sırasında atılan taş Ron’a kaybederse Riichi iptal edilir ve depozito iade edilir. Kazanan her eli ayrı hesaplayın. Her kazanan kendi Riichi depozitosunu geri alır. Diğer depozitolar kazanana, birden çok Ron’da atan oyuncudan sonra sıra bakımından ilk kazanana gider.
+Riichi ilanı sırasında atılan taşı bir oyuncu Ron ile kazanmak için kullanırsa Riichi iptal edilir ve depozito iade edilir. Kazanan her eli ayrı hesaplayın. Her kazanan kendi Riichi depozitosunu geri alır. Diğer depozitolar kazanana, birden çok Ron’da atan oyuncudan sonra sıra bakımından ilk kazanana gider.
 
 ## Little Golem’de oynama
 
-Normal bekleme salonu masaları puansızdır. Puanlı turnuvalarda tüm masalar bitince son sıralama kullanılır. Sıra bonusu yoktur.
+Bekleme odasındaki normal oyunlar derecesizdir. Dereceli turnuvalarda tüm masalardaki oyunlar tamamlandıktan sonra oluşan nihai sıralama dikkate alınır. Sıralamaya göre ek puan verilmez.
 
-Normal oyunda varsa bir tatil günü 24 saat ekler. Hızlı Lig'de tatil yoktur. Tatilsiz süreniz biter veya çekilirseniz sistem eli tamamlar. Geçerli galibiyetleri kabul eder, diğer çağrıları geçer ve mümkünse çekilen taşı atar.
+Normal oyunda varsa bir tatil günü 24 saat ekler. Hızlı Lig'de tatil yoktur. Tatil hakkınız kalmadığında süreniz biterse veya oyundan çekilirseniz sistem eli sizin yerinize tamamlar. Kazanma fırsatlarını değerlendirir, diğer çağrılarda Pass seçeneğini kullanır ve mümkünse son çekilen taşı atar.
 
 [EMA · Kurallar · 2025](https://mahjong-europe.org/portal/images/docs/Riichi-rules-2025-EN.pdf)

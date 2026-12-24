@@ -12,7 +12,7 @@ lastmod: 2026-10-30
 
 Keríts el többet a 49 mezőből. Piros a bal, kék a jobb szél közepén indul. Mindkét félnél még hat bábu van kézben. Piros kezd. Felváltva válasszatok mozgást kerítéssel vagy lerakást anélkül.
 
-Régebbi Little Golem-partikban önkéntes passz is lehet. A szabványos szabályok szerint lépned kell, ha tudsz.
+Régebbi Little Golem-partikban önkéntes passz is lehet. Az alapszabályok szerint lépned kell, ha tudsz.
 
 Válassz saját bábut a nyitott területen. Maradj helyben vagy csússz üres mezőkön vízszintesen vagy függőlegesen tetszőleges távolságra, legfeljebb egy derékszögű fordulóval. Kerítésen, bábun vagy zárt területen nem haladhatsz át. Utána kötelező kerítést tenni a végső mező és egy szomszédja közti szabad oldalra.
 

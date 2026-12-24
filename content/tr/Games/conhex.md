@@ -9,7 +9,7 @@ description: Michail Antonow'un 2006'da tasarladığı iki kişilik bağlantı o
 
 ## Kurallar
 
-Mavi bölgeleriyle altla üstü, kırmızı solla sağı bağlar. Mavi başlar. Sırayla oynanabilir boş köşeye bir taş koyun. Desendeki boşluklara oynanamaz. Taşlar köşelerde kalır.
+Mavi alt ve üst kenarı, kırmızı ise sol ve sağ kenarı kazandığı bölgelerle birleştirmeye çalışır. Mavi başlar. Sırayla oynanabilir boş köşeye bir taş koyun. Desendeki boşluklara oynanamaz. Taşlar köşelerde kalır.
 
 ![Conhex · Şekil 2](/games/conhex01.png)
 

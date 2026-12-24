@@ -12,7 +12,7 @@ Két játékos hét-hét dominót húz a dupla hatos készletből. Illessz az eg
 
 Kezdetben tizennégy dominó marad a készletben. Véletlenszerűen kiválasztott játékos kezd tetszőleges dominóval. A dupla keresztben fekszik. Ha az első dupla egyik vége még szabad a főláncon, mindkét felét számold. Mindkét oldal lezárása után már nem számít. Az új ágak külső végei számítanak. A későbbi duplák nem ágaznak el.
 
-A készletből húzott illeszkedő dominót azonnal ki kell játszani. Két egymást követő passz elakadást jelent. Aki kifogyott, a következő osztásban kezd. Elakadás után újra sorsolják a kezdőt. A 150 lerakással is elérhető, mielőtt bárki kifogyna.
+A készletből húzott illeszkedő dominót azonnal ki kell játszani. Két egymást követő passz elakadást jelent. Aki kifogyott, a következő osztásban kezd. Elakadás után újra sorsolják a kezdőt. Egy pontot érő lerakással már a 150 pont is elérhető, mielőtt bárki kifogyna.
 
 Ha a nyitott végek összege öt pozitív többszöröse, ennyi pont jár. A nyitott duplák mindkét fele számít. Az első dupla két oldalágat nyit, ha a fővonalon mindkét oldalát lefedték.
 
@@ -30,7 +30,7 @@ Az 1. játékos a rövid sor végén lévő 5-öshöz vagy a másik vég 3-asáh
 
 Ha valaki kifogy, a győztes pár mindkét tagja megkapja az összes maradék pöttyöt. Négy passz után a kevesebb pöttyű pár nyer. Egyenlőségnél nulla jár. Az előtér és a létra mérkőzésein három osztás alatt cserélődnek a párok.
 
-Mindig a következő ülés jön, így az ellenfelek és a társak váltakoznak. Elakadásnál összehasonlítás előtt add össze a két társ pöttyeit. A nyertes páros mindkét tagja mind a négy kéz maradékának összegét kapja. Például 7 és 12 esetén az első pár mindkét tagja 19-et kap.
+Mindig a soron következő játékos lép, így az ellenfelek és a társak váltakoznak. Elakadásnál összehasonlítás előtt add össze a két társ pöttyeit. A nyertes páros mindkét tagja mind a négy kéz maradékának összegét kapja. Például 7 és 12 esetén az első pár mindkét tagja 19-et kap.
 
 Három osztás alatt minden másik játékos egyszer a párod. Összegezd az egyéni pontokat. A legmagasabb összeg nyer, az egyenlők helyezése közös. A versenyosztások egyszerre is futhatnak.
 

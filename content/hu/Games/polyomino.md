@@ -16,7 +16,7 @@ Rakj le több elemet az ellenfelednél. Egy elem egy vagy több, éllel érintke
 
 A kezdő egy kék és egy más alakú narancssárga elemet tesz üres mezőkre. A második játszhat kékkel, vagy cserélhet és átengedheti a kéket a kezdőnek. Ezután színenként felváltva egy elemet rakjatok.
 
-Az új elem legalább egy korábbi saját elemet sarkával érintsen, de azonos színűvel nem lehet közös éle. Az ellenfelet bárhogyan érintheti. Ha nem tudsz rakni, passzolj (Pass). Két egymást követő passz lezárja a játékot. Mérettől függetlenül minden lerakott elem egy pont. Több pont nyer, egyenlő állás döntetlen.
+Az új elem legalább egy korábbi saját elemet sarkával érintsen, de azonos színűvel nem lehet közös éle. Az ellenfél elemeit bárhogyan érintheti. Ha nem tudsz rakni, passzolj (Pass). Két egymást követő passz lezárja a játékot. Mérettől függetlenül minden lerakott elem egy pont. Több pont nyer, egyenlő állás döntetlen.
 
 ## Változatok
 
@@ -34,4 +34,4 @@ A 14 × 14-es táblán mindenkinek 21 eleme van, mindegyik egy–öt négyzetes 
 
 ### Hexa
 
-A 20 × 20-as táblán közös az 56 elem: 21 legfeljebb öt és 35 hat négyzetből álló forma. A kivett elem mindkét fél számára elfogy.
+A 20 × 20-as táblán az 56 elem közös készletet alkot. Közülük 21 alakzat legfeljebb öt négyzetből, 35 pedig hat négyzetből áll. A már felhasznált elemet egyik játékos sem rakhatja le újra.

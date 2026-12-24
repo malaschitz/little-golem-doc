@@ -14,7 +14,7 @@ Köss össze két vízszintesen vagy függőlegesen szomszédos pöttyöt egy ú
 
 ![Pontok és négyzetek · Ábra 1](/games/dots01.png)
 
-Minden négyzet egy pontot ér annak, aki az utolsó élét húzta, a többitől függetlenül. Ha minden él kész, a több pont nyer. Egyenlőségnél döntetlen.
+Minden négyzet egy pontot ér annak, aki az utolsó élét húzta, függetlenül attól, hogy ki húzta meg a többi élt. Ha minden él kész, a több pont nyer. Egyenlőségnél döntetlen.
 
 ## Változatok
 

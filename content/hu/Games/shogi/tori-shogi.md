@@ -8,9 +8,9 @@ A 7 × 7-es táblán védd a főnixet, amely egyet lép bármerre. A két daru i
 
 A bal fürj előre vagy jobbra átlósan hátra csúszik, balra átlósan hátra egyet lép. A jobb fürj tükörképként mozog. Az irányokat a lépő fél felől nézd.
 
-Szente kezd. Felváltva lépjetek vagy tegyetek be kézből egy bábut. Előre az ellenfél felé van. Az ellenfél helyére lépve eredeti alakjában kézbe kapod a bábuját, később neked harcolhat. Saját bábu akadályoz. A vonalon haladók nem ugorhatnak.
+Szente kezd. Felváltva lépjetek vagy tegyetek be kézből egy bábut. Előrefelé az ellenfél irányába lépsz. Ha leütöd az ellenfél egyik bábuját, az eredeti alakjában a kezedbe kerül. Később a saját oldaladon hozhatod játékba. Saját bábuval elfoglalt mezőre nem léphetsz. Az egyenes vonalban haladó bábuk nem ugorhatnak át más bábukat.
 
-Védd a királyt. Sakkra kitéréssel, a támadó ütésével vagy közbelépéssel válaszolj. A kivédhetetlen sakk nyer.
+Védd a királyt. Sakkra kitéréssel, a támadó ütésével vagy közbelépéssel válaszolj. Aki mattot ad, nyer.
 
 Alapesetben azonos állás negyedszeri előfordulása azonos kézben tartott bábukkal és lépésjoggal döntetlen.
 
@@ -24,7 +24,7 @@ A madarat eredeti alakjában üres mezőre tedd. Fecskét nem tehetsz az utolsó
 
 ## A figurák lépései
 
-Minden ábrán felfelé van az előre. A sötét mező a kiindulópont, a pont az elérhető mező, a nyíl a szabad vonalon tetszőleges távolságig tartó mozgás, a rombusz az ugrás célja. A vonalon az első bábut nem lépheted át. Ha az ellenfélé, leütheted.
+Az ábrákon a bábu felfelé halad előre. A sötét mező a kiindulópont. A pont elérhető mezőt, a nyíl akadálytalan vonalon tetszőleges távolságú lépést, a rombusz az ugrás célját jelöli. A vonalon haladva az első bábut nem lépheted át. Ha az ellenfélé, leütheted.
 
 ### Főnix · 鵬
 

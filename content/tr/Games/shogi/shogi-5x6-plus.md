@@ -8,23 +8,23 @@ description: 5×6 tahtada elde taşlarla başlanır.
 
 İki oyuncunun da elinde ayrıca bir mızrak ve at bulunur. İlk hamlede bile birini koyabilirsiniz.
 
-Sente başlar. Sırayla bir taşı oynayın veya elden koyun. İleri, rakibe doğrudur. Rakip taşın yerine gidince onu ilk haliyle elinize alırsınız. Sonra sizin için oynayabilir. Kendi taşınız engeldir. Kayan taşlar atlayamaz.
+Sente başlar. Sırayla bir taşı oynayın veya elden koyun. İleri yön rakibin tarafıdır. Rakip taşın yerine gidince onu ilk haliyle elinize alırsınız. Sonra sizin için oynayabilir. Kendi taşınızın bulunduğu kareye gidemezsiniz. Hat boyunca ilerleyen taşlar başka taşların üzerinden atlayamaz.
 
-Şahı koruyun. Şah tehdidine kaçarak, saldıranı alarak veya araya girerek yanıt verin. Yanıtsız şah kazanır.
+Şahı koruyun. Şah tehdidine kaçarak, saldıranı alarak veya araya girerek yanıt verin. Mat eden kazanır.
 
 Varsayılan kurallarda eldeki taşlar ve hamle sırası da aynıysa konumun dördüncü kez oluşması beraberliktir.
 
 ## Taş alma, eldeki taşı koyma ve şah
 
-Hamle bölgede başlar veya biterse uygun taşı terfi ettirebilirsiniz. Son sırada piyon terfi etmelidir. Terfi alınana kadar sürer. Elden taş koyarken turunuzu kullanarak boş kareye terfi etmemiş bir taş koyun.
+Hamle bölgede başlar veya biterse uygun taşı terfi ettirebilirsiniz. Son sırada piyon terfi etmelidir. Taş alınana kadar terfi etmiş durumda kalır. Elden taş koymak bir hamle sayılır. Taşı boş bir kareye terfi etmemiş hâliyle koyun.
 
 Son sıraya, terfi etmemiş kendi piyonunuz olan sütuna veya doğrudan mat edecek şekilde piyon koymayın. Tahtadaki piyon mat edebilir.
 
-Mızrak ileri kayar. At iki sıra ileri ve bir sütun yana sıçrar. İkisi de terfiyle altın gibi gider. Mızrak son sırada, at son iki sırada terfi etmelidir. Bu sıralara elden konamazlar.
+Mızrak düz ileri gider. At iki sıra ileri ve bir sütun yana sıçrar. İkisi de terfiyle altın gibi gider. Mızrak son sırada, at son iki sırada terfi etmelidir. Bu sıralara elden konamazlar.
 
 ## Taşların hareketi
 
-Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava ise üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Rakibinse onu alabilirsiniz.
+Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava işareti ise aradaki taşların üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Bu taş rakibinize aitse onu alabilirsiniz.
 
 ### Şah · 王 (K)
 

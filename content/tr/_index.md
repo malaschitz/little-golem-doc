@@ -18,10 +18,10 @@ Burada Little Golem oyunları, turnuvalar, derecelendirme ve hesap kuralları ha
 
 Partiler genellikle günler sürer. Başlangıçta her oyuncunun 10 günü vardır. Her hamlede süreye 36 saat eklenir ve kalan süre 10 günü geçemez.
 
-Partilerin çoğu [turnuvalarda](/tr/tournaments/) oynanır. Bekleme odasında puanlı dostluk maçları da yapabilirsiniz.
+Partilerin çoğu [turnuvalarda](/tr/tournaments/) oynanır. Bekleme odasında dereceli dostluk maçları da yapabilirsiniz.
 
 ## Nereden başlamalı?
-- [Oyunlar](/tr/games/) ve çeşitlerinin kuralları
+- [Oyunlar](/tr/games/) ve varyantlarının kuralları
 - [Turnuvalar](/tr/tournaments/), şampiyonalar, merdivenler, oyuncu turnuvaları ve bekleme odası
 - [Süre](/tr/time/) ve tatil kuralları
 - [Elo puanı](/tr/ratings/) ve kalıcı dereceler

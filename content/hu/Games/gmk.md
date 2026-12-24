@@ -15,7 +15,7 @@ Alkoss összefüggő sort a színedből vízszintesen, függőlegesen vagy átl�
 
 A 19 × 19-es táblán fekete középen kezd. Fehér bárhová léphet. A második fekete kő a középső 7 × 7-es négyzeten kívülre kerül. A középtől vízszintesen vagy függőlegesen pontosan négy lépésre lévő négy pont is tilos. Fehér szabadon válaszol, majd megszűnnek a korlátozások.
 
-Öt vagy több egy sorban nyer. A Little Golemen a határ 150 lépés. Ha addig nincs győztes, döntetlen.
+Legalább öt azonos színű kő egy sorban győzelmet ér. A Little Golemen a határ 150 lépés. Ha addig nincs győztes, döntetlen.
 
 ![Amőba · Ábra 2](/games/gmk01.png)
 
@@ -23,7 +23,7 @@ A 19 × 19-es táblán fekete középen kezd. Fehér bárhová léphet. A másod
 
 A Pro táblája 15 × 15-ös, a Pro 9-é 9 × 9-es. A kezdő egy–öt követ rak le váltott színnel, feketével kezdve. A második játékos oldalt cserélhet vagy folytathatja. A felrakás után tartsátok a színek sorrendjét.
 
-Öt vagy több egy sorban nyer. Nincs döntetlen. Aki már nem tud ötöst alkotni, veszít. Keress öt egymás melletti pontot ellenfél köve nélkül, a széleken is.
+Legalább öt azonos színű kő egy sorban győzelmet ér. Nincs döntetlen. Aki már nem tud ötöst alkotni, veszít. Keress öt egymás melletti pontot ellenfél köve nélkül, a széleken is.
 
 ![Amőba · Ábra 3](/games/gmk02.png)
 

@@ -28,7 +28,7 @@ A huszár két mezőt ugrik az egyik irányban, majd egyet erre merőlegesen, a 
 
 ### Gyalogok és menet közbeni ütés
 
-A gyalog egy üres mezőt lép előre, induláskor akár kettőt, ha mindkettő üres. Egy mezőt üt átlósan előre. Ha az ellenfél gyalogja kettőt lép a gyalogod által támadott mezőn át, a köztes mezőn ütheted le, de csak a közvetlenül következő lépésben (menet közbeni ütés).
+A gyalog egy üres mezőt lép előre, induláskor akár kettőt, ha mindkettő üres. Egy mezőt üt átlósan előre. Ha az ellenfél gyalogja kettőt lép a gyalogod által támadott mezőn át, a köztes mezőn ütheted le, de csak a közvetlenül következő lépésben (en passant, azaz menet közbeni ütés).
 
 Az utolsó sorban a gyalogot rögtön cseréld azonos színű vezérre, bástyára, futóra vagy huszárra. Akkor is választhatsz ilyet, ha már van belőle a táblán.
 
@@ -38,7 +38,7 @@ Mindkét játékos egyszer léphet együtt a királlyal és egy bástyával, ha 
 
 ### Sakk és matt
 
-Sakkból a király mozgatásával, a támadó leütésével vagy közbelépéssel szabadulhatsz. Saját királyod minden lépés után legyen biztonságban. Ha nincs szabályos válasz a sakkra, az matt és vereség. Ha nincs lépés, de sakk sincs, az patt és döntetlen.
+Sakkból a király mozgatásával, a támadó leütésével vagy közbelépéssel szabadulhatsz. Saját királyod minden lépés után legyen biztonságban. Ha nincs szabályos válasz a sakkra, az matt, és veszítesz. Ha nincs szabályos lépés, de sakk sincs, az patt, és a parti döntetlen.
 
 Döntetlen lehet megegyezéssel, ha egyik fél sem adhat mattot, ha azonos lépésjoggal és lehetőségekkel háromszor áll elő ugyanaz az állás, vagy ha mindkét fél 50 lépést tett ütés és gyaloglépés nélkül. Aki feladja, veszít.
 

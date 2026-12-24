@@ -18,7 +18,7 @@ A 9 × 9-es és 13 × 13-as táblán fekete felülről lefelé, fehér balról j
 
 ### Lépések
 
-Felváltva léptek. Tegyél egy követ egy üres metszéspontra. Egy korábban lerakott saját követ is mozgathatsz egy üres szomszédra a nyolc irány egyikében. A két művelet sorrendje tetszőleges. Nincs ütés. Csak a kötelező passzos változatban passzolhatsz, ha nincs szabályos lépésed. Az eredeti Little Golem-változatban nincs passz.
+Felváltva léptek. Tegyél egy követ egy üres metszéspontra. Egy korábban lerakott saját követ is mozgathatsz egy üres szomszédra a nyolc irány egyikében. A két művelet sorrendje tetszőleges. Nincs ütés. A kötelező passzos változatban csak akkor passzolhatsz, ha nincs szabályos lépésed, ilyenkor viszont kötelező passzolnod. Az eredeti Little Golem-változatban nincs passz.
 
 A kész lépést vizsgáld. Minden 2 × 2-es négyzetben, ahol két saját kő átlósan áll, a másik két sarok legalább egyikén is saját kőnek kell állnia. Az átmeneti átlót a másik művelettel javíthatod. A győztes kapcsolatot a lépés végén ellenőrizd.
 

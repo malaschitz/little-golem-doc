@@ -9,13 +9,13 @@ description: Christian Freeling'in bağlantı oyunu.
 
 Boş altıgenle başlayın. 4 ile 10 arasındaki boyut iki köşe dahil kenar başına hücre sayısıdır. Siyah başlar. Sırayla boş bir hücreye kendi renginizde bir taş koyun. Ortak kenarlı taşlar bağlıdır. Taşlar hareket etmez ve kaldırılmaz.
 
-Beyaz ikinci taşı koymak yerine ilk siyah taşı devralıp Siyah olabilir. İlk başlayan bu durumda Beyaz olarak oynar. Bu seçim yalnız bir kez yapılır.
+Beyaz ikinci taşı koymak yerine ilk siyah taşı devralıp siyahla oynayabilir. Bu durumda ilk oyuncu beyazla devam eder. Bu seçim yalnız bir kez yapılır.
 
 ## Kazanma
 
 Kendi renginizle bu şekillerden birini kurunca hemen kazanırsınız.
 
-Köprü, komşu bile olabilen herhangi iki köşeyi bağlar.
+Köprü, herhangi iki köşeyi birleştirir. Köşeler birbirine komşu da olabilir.
 
 Çatal tek grupta üç farklı kenarı bağlar. Köşe hiçbir kenardan sayılmaz.
 

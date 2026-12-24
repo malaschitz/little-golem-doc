@@ -8,15 +8,15 @@ lastmod: 2026-10-30
 
 A Little Golem a sakkban bevezetett [Élő-pontrendszert](https://en.wikipedia.org/wiki/Elo_rating_system) használja.
 
-A kezdő értékszám 1500. A K tényező az első partiban 60, majd játszmánként 1-gyel csökken, amíg el nem éri a 30-at. Ezután állandó. Az értékszám legalább 1000. Négy tizedesjegyre számítjuk, egyet jelenítünk meg. A parti után a változás az értékszám mellett látható.
+A kezdőértékszám 1500. A K-tényező az első partiban 60, majd játszmánként 1-gyel csökken, amíg el nem éri a 30-at. Ezután állandó. Az értékszám legalább 1000. Négy tizedesjeggyel számolunk, de csak egyet jelenítünk meg. A parti után a változás az értékszám mellett látható.
 
-Az értékszám változhat. A sakk nagymesteri címéhez hasonló maradandó elismerésként a góból ismert [kjú és dan fokozatokat](https://en.wikipedia.org/wiki/Dan_(rank)) is használjuk.
+Az értékszám emelkedhet és csökkenhet is. A sakk nagymesteri címéhez hasonló maradandó elismerésként a góból ismert [kjú és dan fokozatokat](https://en.wikipedia.org/wiki/Dan_(rank)) is használjuk.
 
 A 20. kjú fokozatról indulsz. Ha az értékszámod és a győzelmeid száma is eléri a küszöböt, előrelépsz. Az 1. kjú után az 1. dan következik. A fokozatodat **végleg megtartod**.
 
 A 19. kjúhoz 1250 pont és legalább 1 győzelem kell. A 18. kjúhoz további 50 pont és 2 győzelem szükséges, összesen 1300 pont és 3 győzelem. A sor így folytatódik, az 1. danhoz 2200 pont és legalább 210 győzelem kell.
 
-A játszmaoldal jobb alsó gombja az egész oldalon vált az értékszám és a fokozat megjelenítése között. Az értékszámra mutatva is láthatod a fokozatot.
+A játszma oldalán a jobb alsó gombbal választhatod ki, hogy a teljes webhelyen az értékszám vagy a fokozat jelenjen meg. Az értékszámra mutatva is láthatod a fokozatot.
 
 Az értékszámot játékonként és változatonként külön számítjuk.
 

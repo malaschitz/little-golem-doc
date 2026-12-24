@@ -9,9 +9,9 @@ description: Rakip taşları araya alıp çevirmeye dayanan bir oyun.
 
 6×6 · 8×8 · 10×10 · 12×12
 
-Yukarıdaki boyutta kare tahtanın merkezinde aynı renkler çapraz olacak şekilde iki siyah ve iki beyaz disk vardır. Siyah başlar. Oyunu rakibinizden fazla kendi renk diskinizle bitirin.
+Yukarıdaki boyutta kare tahtanın merkezinde aynı renkler çapraz olacak şekilde iki siyah ve iki beyaz disk vardır. Siyah başlar. Amaç, oyun sonunda tahtada kendi renginizdeki disklerin sayısının rakibinkinden fazla olmasıdır.
 
-Corner sürümünde dört köşe karesi yoktur. Diamond’da her köşe ve kenarlarındaki iki komşusu eksiktir. Eksik kareye oynayamaz ve üzerinden çeviremezsiniz. Yalnız tahtadaki pulları sayın.
+Corner sürümünde dört köşe karesi yoktur. Diamond’da her köşe ve kenarlarındaki iki komşusu eksiktir. Eksik kareye oynayamaz ve üzerinden çeviremezsiniz. Yalnız tahtadaki diskleri sayın.
 
 Normal tahta 8 × 8’dir. Büyük 14 × 14, 16 × 16, 18 × 18 ve 20 × 20 tahtalarda merkez dizilişi aynıdır.
 
@@ -21,19 +21,19 @@ Sırayla oynayın. Hamle varsa oynamalısınız, yoksa Pass seçin ve rakip yeni
 
 ### Antireversi
 
-Ayrı işaretli 8 × 8 Antireversi çeşidinde hamleler ve zorunlu çevirmeler aynıdır. Az diski olan kazanır, eşitlik beraberliktir.
+Ayrı bir seçenek olan 8 × 8 Antireversi varyantında hamleler ve zorunlu çevirmeler aynıdır. Daha az diski olan kazanır, eşitlik beraberliktir.
 
 ### HexReversi
 
 ![HexReversi açılışında geçerli hamleler açık yeşil renkte](/games/hexreversi.png)
 
-Altıgenin her kenarında altı hücre vardır. Merkez deliktir. Siyah başlar. Oyunu kendi renginizde daha fazla pulla bitirin.
+Altıgenin her kenarında altı hücre vardır. Merkez deliktir. Siyah başlar. Oyunu kendi renginizde daha fazla diskle bitirin.
 
-Herkes dört pulla başlar. Altı pul değişen renklerle deliği çevreler. İki pul daha şekildeki gibi bir adım dışarıda karşı karşıya durur. Çevirmeyi yalnız yeni konan pul başlatır.
+Her oyuncu dört diskle başlar. Altı disk değişen renklerle deliği çevreler. İki disk daha şekildeki gibi bir adım dışarıda karşı karşıya durur. Çevirmeyi yalnız yeni konan disk başlatır.
 
-Yeni pul ile kendi pulunuz arasına en az bir rakip pulu sıkıştırın. Altı yönde sıkışan tüm sıraları çevirin. Boşluk veya merkez deliği sırayı keser.
+Yeni disk ile kendi diskiniz arasına en az bir rakip diski sıkıştırın. Altı yönde sıkışan tüm sıraları çevirin. Boşluk veya merkez deliği sırayı keser.
 
-Yalnız hamle yoksa pas geçin. Kimse oynayamayınca pulları sayın. Eşitlik beraberliktir.
+Yalnız hamle yoksa pas geçin. Kimse oynayamayınca diskleri sayın. Eşitlik beraberliktir.
 
 ## Bağlantılar
 

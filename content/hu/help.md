@@ -29,7 +29,7 @@ A [Játékok](/hu/games/) oldalon megtalálod a szabályokat és változatokat. 
 
 ## Hogyan számítják az értékszámot?
 
-Minden játékhoz és változathoz külön Élő-pontszám tartozik. A megszerzett kjú és dan fokozatok megmaradnak. Lásd az [értékszámokat](/hu/ratings/).
+Minden játékhoz és változathoz külön Élő-értékszám tartozik. A megszerzett kjú és dan fokozatok megmaradnak. Lásd az [értékszámokat](/hu/ratings/).
 
 ## Hol szerkeszthetem a profilomat és nézhetem meg a szabadságomat?
 

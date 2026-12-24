@@ -7,7 +7,7 @@ description: Alex Randolph'un bağlantı oyunu.
 
 ## Kurallar
 
-Beyaz başlar ve üstle altı, siyah solla sağı bağlar. Köşeler yoktur. Her turda rakibin sınırı dışında bir boş deliğe kalıcı bir çivi koyun. 24, 30 ve 48 kenar uzunluklarında hamle ve bağlantı kuralları aynıdır.
+Beyaz başlar. Beyaz üst ve alt kenarı, siyah ise sol ve sağ kenarı birleştirmeye çalışır. Köşeler yoktur. Her turda rakibin sınırı dışında bir boş deliğe kalıcı bir çivi koyun. 24, 30 ve 48 kenar uzunluklarında hamle ve bağlantı kuralları aynıdır.
 
 ### Taraf değiştirme
 
@@ -15,7 +15,7 @@ Beyaz başlar ve üstle altı, siyah solla sağı bağlar. Köşeler yoktur. Her
 
 ### Twixt PP
 
-Aynı renkte iki çivi bir yönde iki, diğerinde bir delik uzaktaysa at hamlesi gibi bağlanabilir. Bağlantı rakip bağlantısını kesemez. Twixt PP’de geçerli tüm bağlantılar otomatik kurulur ve kendinizinkiler kesişebilir. Elle bağlantı sürümünde sıranızda kendi bağlantılarınızı kaldırabilir veya ekleyebilirsiniz. Hiçbiri kesişemez.
+Aynı renkte iki çivi bir yönde iki, diğerinde bir delik uzaktaysa at hamlesi gibi bağlanabilir. Bağlantınız rakibin bağlantısıyla kesişemez. Twixt PP’de geçerli tüm bağlantılar otomatik kurulur ve kendinizinkiler kesişebilir. Elle bağlantı sürümünde sıranızda kendi bağlantılarınızı kaldırabilir veya ekleyebilirsiniz. Hiçbiri kesişemez.
 
 Kesintisiz bağlı çivi zinciri iki sınırınızın her birinde bir çiviye ulaşınca hemen kazanırsınız. Ortak çivi olmadan bağlantıların değmesi veya kesişmesi yolları birleştirmez.
 

@@ -12,13 +12,13 @@ Almanca başlık hem Einstein'ın “Tanrı zar atmaz” sözüne hem de tek ta�
 
 5 × 5 tahtanın karşılıklı köşe üçgenlerinde her tarafın 1’den 6’ya numaralı altı küpü rastgele dizilir. Mavi sol üstten sağ alta, Kırmızı tersine ilerler. Bir küpünüzle hedef köşeye ulaşarak veya rakibin son küpünü alarak bir puan kazanın.
 
-Mavi başlar. Zarın gösterdiği numaralı küpünüzü oynayın. Yoksa kalan en yakın küçük veya büyük numarayı seçin. Yalnız bir tarafta numara kalmışsa en yakını zorunludur. Örneğin 1, 2 ve 6 kalmışsa 4 atınca 2 veya 6 oynar.
+Mavi başlar. Zarın gösterdiği numaralı küpünüzü oynayın. Yoksa kalan küplerden en yakın küçük veya en yakın büyük numaralı olanı seçin. Yalnız bir tarafta numara kalmışsa en yakını zorunludur. Örneğin 1, 2 ve 6 kalmışsa 4 atınca 2 veya 6 oynar.
 
-Hedefe doğru yatay, dikey veya çapraz tam bir kare gidin. Vardığınız karedeki küpü kendinizin olsa bile kaldırın. Atlama veya ikinci adım yoktur.
+Hedefe doğru yatay, dikey veya çapraz tam bir kare gidin. Vardığınız karedeki küpü size ait olsa bile kaldırın. Atlama veya ikinci adım yoktur.
 
 ![EinStein würfelt nicht! · Şekil 1](/games/einstein01.png)
 
-## Çeşitler
+## Varyantlar
 
 1 · 3 · 5 · 7 · 11 · 19 · 50
 
@@ -30,7 +30,7 @@ Merkez kara deliktir. Oraya giden küp hemen kaybolur. Son küpünüzü böyle k
 
 ### Geriye taş alma · 3
 
-Diğer beş yönde de bir kare gidebilirsiniz, ancak sadece iki renkten birine ait komşu küpü almak için. Boş kareye yalnız normal ileri hamle yapılır.
+Diğer beş yönde de bir kare gidebilirsiniz, ancak yalnızca kendi renginizden veya rakip renkten bir komşu küpü alıyorsanız. Boş kareye yalnız normal ileri hamle yapılır.
 
 ## Bağlantılar
 

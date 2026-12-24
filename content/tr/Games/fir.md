@@ -1,12 +1,12 @@
 ---
-title: Dört bir arada
+title: Dört Taş Yan Yana
 date: 2021-07-26
 weight: 130
 description: 1974'te çıkan iki kişilik bağlantı oyunu.
 lastmod: 2026-10-30
 ---
 
-![Dört bir arada · Şekil 1](https://upload.wikimedia.org/wikipedia/en/7/79/Connect_4_Board_and_Box.jpg)
+![Dört Taş Yan Yana · Şekil 1](https://upload.wikimedia.org/wikipedia/en/7/79/Connect_4_Board_and_Box.jpg)
 
 ## Kurallar
 

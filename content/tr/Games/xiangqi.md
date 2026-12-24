@@ -33,7 +33,7 @@ Araba açık sıra veya sütunda ilerler. Top da öyle, ancak taş alırken arad
 
 ## Kazanma
 
-Generalinizi tehdit altında bırakmayın. Şahtan kaçın, taş alın veya topun atladığı taş dahil saldırı hattını değiştirin. Mat kazanır. Little Golem’in ilk kurallarında pat beraberliktir. Patı kayıp sayan oyunlarda şah çekilmese bile hamlesi olmayan kaybeder. Beraberlikte anlaşabilirsiniz.
+Generalinizi tehdit altında bırakmayın. Şahtan kaçın, taş alın veya topun atladığı taş dahil saldırı hattını değiştirin. Mat eden kazanır. Little Golem’in ilk kurallarında pat beraberliktir. Patı kayıp sayan oyunlarda şah çekilmese bile hamlesi olmayan kaybeder. Beraberlikte anlaşabilirsiniz.
 
 ## Bağlantılar
 

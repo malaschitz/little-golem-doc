@@ -11,7 +11,7 @@ description: Profesör I-Chen Wu'nun 2003 yılında tanıttığı oyun.
 
 ![Connect6 · Şekil 1](/games/connect6.png)
 
-## Çeşitler
+## Varyantlar
 
 **Standart** — Beyaz iki taş koyar ve başka bir boş noktayı işaretler. Siyah o noktayı yalnızca bir sonraki hamlesinde kullanamaz. Sonra işaret kalkar ve başka nokta engellenemez.
 

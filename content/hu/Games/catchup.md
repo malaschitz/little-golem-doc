@@ -12,7 +12,7 @@ A végére legyen tiéd a legnagyobb csoport. A közös éleken át összekötö
 
 Fehér egy követ rak. Feketével kezdve felváltva rakjatok egy vagy két saját követ üres mezőkre. Harmadikat csak akkor tehetsz, ha az ellenfél pontszáma az előző lépésben nőtt és most legalább akkora, mint a tiéd. Mindkettőt az első kő előtt ellenőrizd. Nincs mozgatás és ütés.
 
-Ha betelt a tábla, hasonlítsátok össze a legnagyobb csoportokat. Egyenlőségnél a második, harmadik és így tovább következik. Az első nagyobb csoport nyer, a hiányzó nulla. Például 8, 5, 2 legyőzi a 8, 4, 4-et.
+Ha betelt a tábla, hasonlítsátok össze a legnagyobb csoportokat. Egyenlőség esetén sorban hasonlítsátok össze a második, majd a harmadik legnagyobb csoportokat és így tovább. Az első eltérésnél a nagyobb csoport tulajdonosa nyer. A hiányzó csoport mérete nulla. Például 8, 5, 2 legyőzi a 8, 4, 4-et.
 
 ## Változatok
 

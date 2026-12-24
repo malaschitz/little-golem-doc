@@ -8,7 +8,7 @@ Her iki oyunda da çift altılı 28 taşlık takım kullanılır. Boş yarı sı
 
 ## All Fives · 2
 
-İki oyuncu çift altılı takımdan yedişer taş çeker. Açık uca eşleştirin. Oynayamıyorsanız oynayabilene veya stok bitene dek çekip gerekirse pas geçin.
+İki oyuncu çift altılı takımdan yedişer taş çeker. Taşınızı aynı sayıyı gösteren açık uca ekleyin. Oynayamıyorsanız oynayabilene veya stok bitene dek çekip gerekirse pas geçin.
 
 Başta stokta on dört taş vardır. Rastgele seçilen oyuncu istediği taşla başlar. Çift enine konur. İlk çiftin ana zincirde açık ucu varsa iki yarısını da sayın. İki tarafı kapatılınca toplama katılmaz. Yeni kolların dış uçları sayılır. Sonraki çiftler dal açmaz.
 
@@ -16,13 +16,13 @@ Stoktan çekilen uygun taş aynı hamlede oynanmalıdır. Art arda iki pas eli k
 
 Açık uçların toplamı beşin pozitif katıysa toplam kadar puan alın. Açık çiftlerin iki yarısı da sayılır. İlk çiftin ana çizgideki iki yanı kapatılınca iki yan dal açılır.
 
-Bitiren, rakibin kalan noktalarının en yakın beş katına yuvarlanmış toplamını alır. Kilitlenmede daha az noktası olan bu bonusu alır. Eşitlikte sıfırdır. 150’ye ulaşan hemen kazanır.
+Bitiren, rakibinin elinde kalan taşlardaki noktaların toplamı kadar puan alır. Toplam en yakın 5’in katına yuvarlanır. Kilitlenmede daha az noktası olan bu bonusu alır. Eşitlikte sıfırdır. 150’ye ulaşan hemen kazanır.
 
 ## Block · 4
 
 Dört oyuncu eşlerinin karşısına oturur. Herkes yedi taş alır. Çift altılıyı tutan onunla başlar.
 
-Açık uçlardan birine eşleştirin. Yalnız ikisine de uymazsa pas geçin. Çekilecek taş yoktur.
+Açık uçlardan birine uyan bir taş oynayın. Sadece iki uca da oynayamıyorsanız pas geçin. Çekilecek taş yoktur.
 
 ![Block oyununda açık uçlar 5 ve 3](/games/domino-block.png)
 
@@ -30,7 +30,7 @@ Açık uçlardan birine eşleştirin. Yalnız ikisine de uymazsa pas geçin. Çe
 
 Biri bitirince kazanan eşlerin her biri kalan tüm noktaları alır. Dört pastan sonra daha az noktası olan çift kazanır. Eşitlikte sıfır puandır. Lobi ve merdiven maçlarında üç el boyunca eşler değişir.
 
-Sıra yan koltuğa geçer, böylece rakip ve eşler dönüşümlü oynar. Kilitlenmede takımları karşılaştırmadan önce eşlerin noktalarını toplayın. Kazanan eşlerin her biri dört elde kalan toplamı alır. Örneğin 7 ve 12 toplamlarında ilk çiftin her üyesi 19 alır.
+Sıra yandaki oyuncuya geçer, böylece rakip ve eşler dönüşümlü oynar. Kilitlenmede takımları karşılaştırmadan önce eşlerin noktalarını toplayın. Kazanan eşlerin her biri dört oyuncunun elinde kalan tüm taşların toplam puanını alır. Örneğin 7 ve 12 toplamlarında ilk çiftin her üyesi 19 alır.
 
 Üç ellik seride diğer her oyuncuyla bir kez eş olun. Bireysel puanları toplayın. En yüksek toplam kazanır, eşit olanlar dereceyi paylaşır. Turnuva elleri aynı anda oynanabilir.
 

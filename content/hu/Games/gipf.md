@@ -21,7 +21,7 @@ Külső pontról tolj az első metszéspontra. Az első résig egy ponttal told 
 
 [Példa](https://www.gipf.com/gipf/rules/rules.html)
 
-Vedd le az egész folytonos sort a csatlakozó bármilyen színű kövekkel együtt. A sajátok visszakerülnek hozzád, az ellenféléit elfogod. Minden dupla maradhat. Betolás előtt visszavehetsz egy dupla sort. Ha elveszted utolsó GIPF-bábudat vagy nincs mit betolnod, veszítesz.
+Vedd le az egész folytonos sort a csatlakozó bármilyen színű kövekkel együtt. A sajátok visszakerülnek hozzád, az ellenféléit elfogod. Minden dupla maradhat. Betolás előtt visszavehetsz egy csupa dupla kőből álló sort. Ha elveszted utolsó GIPF-bábudat vagy nincs mit betolnod, veszítesz.
 
 ### Kereszteződő sorok
 
@@ -33,15 +33,15 @@ A dupla egy pontot foglal, de két tartalék követ igényel. Visszavételkor mi
 
 ## Győzelem
 
-Ha ugyanaz a levétel mindkét fél utolsó GIPF-bábuját eltávolítja, a sort levevő játékos nyer. Csak a következő betoláskor ellenőrizd az anyaghiányt, miután minden sort rendeztetek és lehetett visszavenni. A harmadik ismétlés önmagában nem győzelem vagy automatikus döntetlen.
+Ha ugyanaz a levétel mindkét fél utolsó GIPF-bábuját eltávolítja, a sort levevő játékos nyer. Csak a következő betoláskor ellenőrizd az anyaghiányt, miután minden sort rendeztetek és lehetett visszavenni. A harmadik ismétlés önmagában sem győzelmet, sem automatikus döntetlent nem jelent.
 
-A malom 50 és 10 lépéses korlátja itt nem érvényes. A hivatalos GYIK 7. pontja szerint ismétlődéskor a bíró színcserével és a megmaradt időkkel újraindítja a játszmát. A Little Golem ezt még nem végzi el automatikusan.
+A malom 50 és 10 lépéses korlátja itt nem érvényes. Ugyanannak az állásnak a harmadik előfordulása nem jelent automatikus döntetlent. A hivatalos GYIK 7. pontja szerint ismétlődéskor a bíró színcserével és a megmaradt időkkel újraindítja a játszmát. A Little Golem ezt még nem végzi el automatikusan.
 
 ## Játék a Little Golemen
 
 Koppints a külső pontra, majd az első belsőre, vagy húzd oda a követ. Hibás vagy visszavont lépésnél az állás nem változik. A tartalékok jobbra fent és lent látszanak. Amíg lehet, balra fent válthatsz szimpla és dupla kő között. A küldéssel erősítsd meg a lépést.
 
-A bal felső nyíllal válts a sorok között. Koppints a leveendő dupla kövekre, majd a jobb felső pipára. A szimpla kövek automatikusan lekerülnek. Jobbra lent kihagyhatod a csupa dupla kőből álló sort. A vissza nyíl kiléptet a visszavétel kiválasztásából.
+A bal felső nyíllal válts a sorok között. Koppints a leveendő dupla kövekre, majd a jobb felső pipára. A szimpla kövek automatikusan lekerülnek. Jobbra lent kihagyhatod a csupa dupla kőből álló sort. A visszafelé mutató nyíllal befejezheted az eltávolítandó kövek kiválasztását.
 
 ## Hivatkozások
 

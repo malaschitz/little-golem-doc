@@ -14,7 +14,7 @@ Little Golem eski Java sürümündeki akışı kullanır. Her takım kaleciyle b
 
 Daha çok gol atın. Sarı alttaki, Kırmızı üstteki kaleyi savunur. Her takımın bir kalecisi ve bir saha oyuncusu hazırdır. Önce Sarı, sonra Kırmızı orta yuvarlağın dışındaki boş karelere üçer oyuncu daha koyar. En az biri rakip yarı sahada olmalıdır. Top orada değilse kalenizin önündeki iki kareyi kalecinize ayırın.
 
-Sarı iki zarın sıfırdan farklı farkıyla başlama vuruşu yapar. Yalnız topu hareket ettirin. Doğrudan gol olmaz. Ardından sırayla 1 ile 6 arasında tek zar atın.
+Başlama vuruşunu sarı takım yapar. Vuruş mesafesi iki zar arasındaki farktır. Bu fark sıfır olamaz. Yalnız topu hareket ettirin. Doğrudan gol olmaz. Ardından sırayla 1 ile 6 arasında tek zar atın.
 
 ## Hamleler
 
@@ -26,7 +26,7 @@ Little Golem topun gidebileceği tüm geçerli kareleri hesaplar. Topu rakibin e
 
 ## Gol ve yeniden başlama
 
-Rakip kalenin hemen önündeki iki kareden birinden orta dört sütun içinden kale çizgisini geçin. Gol yiyen takım kalecisini iki kaleci karesinden birine koyar ve 2 ile 6 arasında zarla kale vuruşu yapar.
+Rakip kalenin hemen önündeki iki kareden birinden topu kale çizgisinin ötesine gönderin. Top ortadaki dört sütundan birinden geçmelidir. Gol yiyen takım kalecisini iki kaleci karesinden birine koyar ve 2 ile 6 arasında zarla kale vuruşu yapar.
 
 ## Puanlama
 

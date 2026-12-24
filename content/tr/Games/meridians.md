@@ -15,7 +15,7 @@ Rakibin tüm taşlarını kaldırın. Standart tahtada 114 kesişim vardır. Kü
 
 ## Başlangıç konumu
 
-İlk oyuncu tek hamlede ayrı noktalara önce beyaz sonra siyah koyar. İkincisi taşları oynatmadan Siyahı tutar veya Beyazı alır. Ardından önce Beyaz sonra Siyah ikinci taşını koyar. Her ikinci taş kendi ilk taşını düz bir çizgide engelsiz, en az bir boş nokta üzerinden görmelidir.
+İlk oyuncu tek hamlede ayrı noktalara önce beyaz sonra siyah koyar. İkincisi taşları oynatmadan siyahı tutar veya beyazı alır. Ardından önce beyaz, sonra siyah ikinci taşını koyar. Her ikinci taş kendi ilk taşını düz bir çizgide engelsiz, en az bir boş nokta üzerinden görmelidir.
 
 ## Grupların yaşaması
 
@@ -23,7 +23,7 @@ Bir taşını başka bir dost gruba en az bir boş nokta üzerinden düz ızgara
 
 Aralarında bir boş nokta bulunan iki dost taş birbirini yaşatabilir. Bitişik iki taş tek başına aynı gruptur ve birbirini yaşatamaz.
 
-Beyazdan başlayarak önce rakibin yolsuz gruplarını kaldırın. Rakip taşı kalmazsa hemen kazanırsınız. Aksi halde kendi taşınızdan ızgara çizgisi boyunca arada rakip olmadan görünen boş noktaya bir taş koyun. Artık bitişik de olabilir. Yalnız ve ancak taş koyamıyorsanız pas geçmelisiniz. Alan ve alınan taş sayısı sayılmaz.
+Beyazdan başlayarak önce rakibin diğer gruplarıyla bağlantısı kalmayan gruplarını kaldırın. Rakip taşı kalmazsa hemen kazanırsınız. Aksi halde kendi taşınızdan ızgara çizgisi boyunca arada rakip olmadan görünen boş noktaya bir taş koyun. Artık bitişik de olabilir. Yalnız ve ancak taş koyamıyorsanız pas geçmelisiniz. Alan ve alınan taş sayısı sonucu etkilemez.
 
 Little Golem tüm boyutlarda iki renkli açılış ve taraf seçimi kullanır. Ordular ayrılsa bile gelecekteki olası yerleştirmeler otomatik sayılmaz. Taşlar tükenene dek sürdürün veya terk edin.
 

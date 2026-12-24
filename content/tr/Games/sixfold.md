@@ -21,4 +21,4 @@ Her düzende 36 oynanabilir hücre vardır. Kare (6 × 6) ve artı (7 × 7, her 
 
 ## Puanlama
 
-Son taştan sonra renge bakmadan her şeklin bağlantılı gruplarını bulun. Ayrı olarak şekle bakmadan renkler için tekrarlayın. n taşlı grup n × (n − 1) ÷ 2 puandır. Bir taş 0, iki 1, üç 3, dört 6 puan eder. Her oyuncunun gruplarını toplayın. Yüksek toplam kazanır, eşitlik beraberliktir.
+Son taştan sonra renge bakmadan her şeklin bağlantılı gruplarını bulun. Ayrı olarak şekle bakmadan renkler için tekrarlayın. n taşlı grup n × (n − 1) ÷ 2 puandır. Bir taş 0, iki 1, üç 3, dört 6 puan eder. Her oyuncunun grup puanlarını ayrı ayrı toplayın. Yüksek toplam kazanır, eşitlik beraberliktir.

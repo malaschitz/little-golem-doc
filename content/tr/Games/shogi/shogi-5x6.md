@@ -6,21 +6,21 @@ description: 5×6 tahtada son iki sıra terfi bölgesidir.
 
 5 × 6 tahtada her oyuncunun başlangıçta bir şahı, iki altını, iki gümüşü ve üç piyonu vardır. Son iki sıra terfi bölgesidir.
 
-Sente başlar. Sırayla bir taşı oynayın veya elden koyun. İleri, rakibe doğrudur. Rakip taşın yerine gidince onu ilk haliyle elinize alırsınız. Sonra sizin için oynayabilir. Kendi taşınız engeldir. Kayan taşlar atlayamaz.
+Sente başlar. Sırayla bir taşı oynayın veya elden koyun. İleri yön rakibin tarafıdır. Rakip taşın yerine gidince onu ilk haliyle elinize alırsınız. Sonra sizin için oynayabilir. Kendi taşınızın bulunduğu kareye gidemezsiniz. Hat boyunca ilerleyen taşlar başka taşların üzerinden atlayamaz.
 
-Şahı koruyun. Şah tehdidine kaçarak, saldıranı alarak veya araya girerek yanıt verin. Yanıtsız şah kazanır.
+Şahı koruyun. Şah tehdidine kaçarak, saldıranı alarak veya araya girerek yanıt verin. Mat eden kazanır.
 
 Varsayılan kurallarda eldeki taşlar ve hamle sırası da aynıysa konumun dördüncü kez oluşması beraberliktir.
 
 ## Taş alma, eldeki taşı koyma ve şah
 
-Hamle bölgede başlar veya biterse uygun taşı terfi ettirebilirsiniz. Son sırada piyon terfi etmelidir. Terfi alınana kadar sürer. Elden taş koyarken turunuzu kullanarak boş kareye terfi etmemiş bir taş koyun.
+Hamle bölgede başlar veya biterse uygun taşı terfi ettirebilirsiniz. Son sırada piyon terfi etmelidir. Taş alınana kadar terfi etmiş durumda kalır. Elden taş koymak bir hamle sayılır. Taşı boş bir kareye terfi etmemiş hâliyle koyun.
 
 Son sıraya, terfi etmemiş kendi piyonunuz olan sütuna veya doğrudan mat edecek şekilde piyon koymayın. Tahtadaki piyon mat edebilir.
 
 ## Taşların hareketi
 
-Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava ise üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Rakibinse onu alabilirsiniz.
+Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava işareti ise aradaki taşların üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Bu taş rakibinize aitse onu alabilirsiniz.
 
 ### Şah · 王 (K)
 

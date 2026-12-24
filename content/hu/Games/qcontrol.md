@@ -43,6 +43,6 @@ Négy területtel legyőzöd azt, aki hármat szerzett, függetlenül a megmarad
 
 Válaszd ki a lerakás helyét vagy az ugrás kezdő- és végpontját. Ellenőrizd, majd küldd el. Elküldés előtt visszavonhatod.
 
-A mező kiválasztása még nem küldi el a lépést. A passzt is el kell küldened. Fel is adhatod a partit.
+A mező kiválasztásával még nem küldöd el a lépést. A Pass lépést is el kell küldened. Fel is adhatod a partit.
 
 A GolemBot One–Five továbbfejlesztett alfa-béta keresést használ. A legmagasabb szinten a mélység 12, a keret 200 000 csomópont, a célidő 2 másodperc. A szintek nem emberi értékszámok. Automatikus elemzés még nincs.

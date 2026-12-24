@@ -19,11 +19,11 @@ Sahiplenilebilen her renkten sekiz taş ve üç joker vardır. Little Golem joke
 
 Birleşen yığında en fazla altı taş olabilir. Sadece gri tekrarlanabilir. Yeni üst taş kontrolü belirler.
 
-Üstleri aynı renginize ait iki yığın bir doğru üzerinde aralarında başka yığın yoksa bağlanır. Böyle bir zinciri her bağlantıda yön değiştirerek izleyebilirsiniz. Yalnız ilk yığını son bağlantıdan görülebilen geçerli bir hedefe taşıyın. Aradakiler yerinde kalır. Yükseklik ve renk kısıtları geçerlidir.
+En üstteki taşları size ait aynı renkte olan iki yığın, aralarındaki düz çizgide başka yığın yoksa birbirine bağlanır. Böyle bir zinciri her bağlantıda yön değiştirerek izleyebilirsiniz. Yalnız ilk yığını son bağlantıdan görülebilen geçerli bir hedefe taşıyın. Aradakiler yerinde kalır. Yükseklik ve renk kısıtları geçerlidir.
 
 ## Puanlama
 
-Üstü sizin renginizde olan altılı bir yığınla hemen kazanırsınız. Yalnız hamle yoksa Pass geçin. Dört renk sahiplenilmişse ve kimse oynayamıyorsa üstünde sizin renkleriniz olan yığınları sayın. Birden beşe kadar yükseklikler sırasıyla 1, 10, 100, 1.000 ve 10.000 puan eder. Yüksek toplam kazanır, eşitlik beraberliktir.
+Üstü sizin renginizde olan altılı bir yığınla hemen kazanırsınız. Yalnızca hamle yapamıyorsanız pas geçin (Pass). Dört renk sahiplenilmişse ve kimse oynayamıyorsa üstünde sizin renkleriniz olan yığınları sayın. Birden beşe kadar yükseklikler sırasıyla 1, 10, 100, 1.000 ve 10.000 puan eder. Yüksek toplam kazanır, eşitlik beraberliktir.
 
 Üst rengi sahipsiz altılı yığın hemen kazandırmaz. Renk sonra sahiplenilirse hamle sonunda yığın sahibine sayılır.
 

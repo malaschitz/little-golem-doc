@@ -8,9 +8,9 @@ lastmod: 2026-10-30
 
 ## Szabályok
 
-Nyerj hat leosztást. Mindkét játékosnak külön megkevert paklija van 52 lappal és két mindent helyettesítő dzsókerrel. A leosztás elején mindkét pakliból fordíts fel egy lapot. A sorod látható marad és ötnél több lapból is állhat.
+Ketten játszotok, legfeljebb 11 leosztást. Az győz, aki először nyer hat leosztást. Mindketten a saját 54 lapos paklitokat keveritek meg, amely 52 rendes lapból és két, bármilyen lapot helyettesítő dzsókerből áll. Minden leosztás elején fordítsatok fel egy-egy lapot a saját paklitokból. A felfordított lapok képpel felfelé, egy sorban maradnak előttetek. A sorban ötnél több lap is lehet.
 
-Minden húzás után hasonlítsatok. A gyengébb fél újabb lapot húz vagy dobással átengedi a leosztást. Hátrányban többször is húzhatsz. Egyenlőségnél mindketten húztok, ha lehet. Az ellenfél öt győzelménél kötelező húznod, amíg tudsz. Dobás után mindkét sort végleg tegyétek félre és kezdjetek új leosztást.
+Minden húzás után hasonlítsátok össze a két játékos lapjait. A gyengébb fél újabb lapot húz vagy dobással átengedi a leosztást. Hátrányban többször is húzhatsz. Egyenlőségnél mindketten húztok, ha lehet. Az ellenfél öt győzelménél kötelező húznod, amíg tudsz. Dobás után mindkét sort végleg tegyétek félre és kezdjetek új leosztást.
 
 ## A kombinációk összehasonlítása
 

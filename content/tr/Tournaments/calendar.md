@@ -6,7 +6,7 @@ description: "Şampiyona başlangıç tarihleri"
 lastmod: 2026-10-30
 ---
 
-Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona belirtilen tarihte ancak aynı çeşidin önceki şampiyonası bitmişse başlar.
+Her oyun varyantı için yılda iki başlangıç tarihi vardır. Yeni şampiyona belirtilen tarihte ancak aynı varyantın önceki şampiyonası bitmişse başlar.
 
 ## 1 Ocak ve 1 Temmuz
 
@@ -17,7 +17,7 @@ Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona 
 - Reversi: 6×6
 - EinStein würfelt nicht!: 3 puanlık maç, Geriye taş alma
 - Morelli: 9
-- ConHex: ConHex
+- Conhex: Conhex
 - Polyomino: Penta
 - Twixt PP: 30
 - Breakthrough: 8
@@ -29,7 +29,7 @@ Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona 
 - Go: Hahn puanlama sistemi
 - QYPS: 5
 - Twixt PP: 24
-- Dört bir arada: 6×7, 10×10
+- Dört Taş Yan Yana: 6×7, 10×10
 - Lines of Action: Karışık, Hızlı, Kara delik
 - EinStein würfelt nicht!: 1 puanlık oyun, 7 puanlık maç
 - Havannah: 10, 7
@@ -37,7 +37,7 @@ Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona 
 - Dama: Uluslararası dama
 - WYPS: Almanca 8, Fransızca 14, İspanyolca 14, Rusça 11, Slovakça 5, Slovakça 14, Rusça 8
 - Polyomino: Küçük
-- OSKI: İtalyanca
+- Oski: İtalyanca
 - Reversi: 10×10
 - Amazonlar: 10
 - Noktalar ve kutular: 6×6
@@ -49,13 +49,13 @@ Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona 
 
 - Go: Rastgele 100 taş
 - WYPS: İngilizce 14, İngilizce 5, Lehçe 8, Yunanca 14
-- OSKI: Fransızca, İspanyolca, Slovakça
+- Oski: Fransızca, İspanyolca, Slovakça
 - Hex: 13, 15
-- Golem Word Game: 100 harf
+- Golem kelime oyunu: 100 harf
 - EinStein würfelt nicht!: 11 puanlık maç, Kara delik
 - Slither: 13
 - Polyomino: Heksa
-- Dört bir arada: 8×8
+- Dört Taş Yan Yana: 8×8
 - Gomoku: Gomoku Pro, Gomoku
 - Noktalar ve kutular: 7×7
 - Havannah: 8
@@ -66,7 +66,7 @@ Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona 
 - Şogi: Şogi 5×6, Şogi 5×6+
 - WYPS: İtalyanca 8, Felemenkçe 14, Çekçe 8, Japonca 14
 - Polyomino: Mini
-- OSKI: Yunanca, İngilizce
+- Oski: Yunanca, İngilizce
 - Twixt PP: 48
 - Reversi: 12×12
 - Connect6: Connect6
@@ -80,7 +80,7 @@ Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona 
 - Şogi: Şogi, Tori Şogi
 - WYPS: Slovakça 8, Fransızca 8, İspanyolca 8, Slovakça 11, Rusça 5, Rusça 14, Küçük sayısal, Almanca 14
 - QYPS: 8
-- OSKI: Felemenkçe
+- Oski: Felemenkçe
 - Hex: 11
 - Amazonlar: Çapraz
 - Sokak futbolu: Sokak futbolu
@@ -89,7 +89,7 @@ Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona 
 - Satranç: Büyük satranç
 - Reversi: 8×8
 - DVONN: DVONN
-- Dört bir arada: 9×9
+- Dört Taş Yan Yana: 9×9
 - EinStein würfelt nicht!: 19 puanlık maç
 - Catchup: 7
 
@@ -106,7 +106,7 @@ Her oyun çeşidi için yılda iki başlangıç tarihi vardır. Yeni şampiyona 
 - Havannah: 5
 - Morelli: 11
 - WYPS: İngilizce 11, Lehçe 14, Yunanca 8, Sayısal, İngilizce 8
-- OSKI: Almanca
+- Oski: Almanca
 - TZAAR: Rastgele
 - Catchup: 5
 - Tumbleweed: 6

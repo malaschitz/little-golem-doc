@@ -12,7 +12,7 @@ Az 5 × 7-es táblán mindkét félnek 4 bábuja van. Világos kezd. Tarts meg l
 
 Egy mezőt lépj. A háromszög előre, a hold átlósan előre, a rombusz átlósan, a csillag bármerre lép. Minden mozgatott bábu a következő alakot veszi fel ebben a sorrendben. A csillagból háromszög lesz.
 
-Lépj üres mezőre vagy cserélj helyet ellenféllel. Cserekor mindkét bábu alakot vált. Azonnal nem cserélhetsz vissza. Ha az ellenfél három központi mezőt ural, most törd meg az uralmát, különben veszítesz. Szabályos lépés nélkül veszítesz. Azonos állás harmadik előfordulása döntetlen.
+Lépj üres mezőre vagy cserélj helyet az ellenfél egyik bábujával. Cserekor mindkét bábu alakot vált. Azonnal nem cserélhetsz vissza. Ha az ellenfél három központi mezőt ural, most törd meg az uralmát, különben veszítesz. Szabályos lépés nélkül veszítesz. Azonos állás harmadik előfordulása döntetlen.
 
 ## Eredeti 6v6
 

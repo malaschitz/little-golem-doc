@@ -18,7 +18,7 @@ A BYRE például 4 pontot ér. A kezdő 2,5 pontos kompenzációjával együtt e
 
 ![Oski · Ábra 2](/games/oski02.png)
 
-Hasonlítsd az új szót minden korábbihoz, a kezdőszóhoz is. Nem lehetnek azonosak, és egyik sem tartalmazhatja a másikat összefüggő betűsorként. Az angol játékban BYE után nem játszható GOODBYE, GOODBYE után pedig BYE. Az új szó minden betűje egy pontot ér, a már lerakottak is. Amikor a tábla megtelik, a több pont nyer.
+Hasonlítsd az új szót minden korábbihoz, a kezdőszóhoz is. Nem lehetnek azonosak, és egyik sem tartalmazhatja a másikat összefüggő betűsorként. Az angol játékban BYE után nem játszható GOODBYE, GOODBYE után pedig BYE. Az új szó minden betűje egy pontot ér, a már lerakottak is. Amikor a tábla megtelik, az nyer, aki több pontot szerzett.
 
 ## Példa
 

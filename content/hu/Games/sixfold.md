@@ -13,7 +13,7 @@ Az egyik fél az azonos formákért, a másik az azonos színekért kap pontot. 
 
 ### Véletlenszerű tábla
 
-Minden táblán 36 játszható mező van. A négyzet (6 × 6) és a kereszt (7 × 7 a sarkonkénti három mező és a közép nélkül) négy vízszintes és függőleges irányt használ. A közép nélküli hatszög és a nyolc oldalhosszú háromszög hat hatszögrácsos irányt használ. Pontozáskor is ezek a szomszédok számítanak.
+Minden táblán 36 játszható mező van. A négyzet (6 × 6) és a kereszt (7 × 7 a sarkonkénti három mező és a közép nélkül) négy vízszintes és függőleges irányt használ. A közép nélküli hatszög és az oldalanként nyolc mezőből álló háromszög esetében a hatszögrács hat iránya számít. Pontozáskor is ezek a szomszédok számítanak.
 
 ### Lépések
 
@@ -21,4 +21,4 @@ Először egy táblán lévő követ egyenesen elcsúsztathatsz ütközésig, k�
 
 ## Pontozás
 
-Az utolsó lerakás után keresd meg minden forma összefüggő csoportjait színtől függetlenül. Külön ismételd meg a színekre, formától függetlenül. Az n tagú csoport n × (n − 1) ÷ 2 pontot ér. Egy kő 0, kettő 1, három 3, négy 6 pont. Add össze játékosonként a csoportokat. A több pont nyer, egyenlőségnél döntetlen.
+Az utolsó lerakás után keresd meg minden forma összefüggő csoportjait színtől függetlenül. Külön ismételd meg a színekre, formától függetlenül. Az n tagú csoport n × (n − 1) ÷ 2 pontot ér. Egy kő 0, kettő 1, három 3, négy 6 pont. Add össze játékosonként a csoportokért járó pontokat. Aki több pontot szerez, nyer. Egyenlő pontszám esetén a játék döntetlen.

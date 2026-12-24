@@ -10,13 +10,13 @@ sitemap:
 
 ![Hat-hat gyalog és az alapsorra tehető bábuk](/games/roku-roku.png)
 
-A második sorokon már hat-hat gyalog áll. Felváltva tegyetek egy bábut saját alapsorotok üres mezőjére. Királyt, aranyat, ezüstöt, huszárt, lándzsát és bástyát vagy futót tegyél le. Ellenfeled önállóan választ.
+A második sorokon már hat-hat gyalog áll. Felváltva tegyetek egy bábut saját alapsorotok üres mezőjére. Királyt, aranyat, ezüstöt, lovat, lándzsát és bástyát vagy futót tegyél le. Ellenfeled önállóan választ.
 
-Tizenkét lerakás után az első játékos kezdi a rendes játékot. Adj mattot a győzelemhez. Az ütött bábuk előléptetés nélkül kézbe kerülnek, mozgás helyett visszahelyezhetők.
+Tizenkét lerakás után az első játékos kezdi a rendes játékot. Adj mattot a győzelemhez. A leütött bábuk eredeti alakjukban kerülnek a kezedbe. Mozgatás helyett ezek egyikét is visszateheted a táblára.
 
 [Sógi · Szabályok](/hu/games/shogi/standard/)
 
-Az utolsó két sor az előléptetési zóna. A mozgásképtelenné váló bábut kötelező előléptetni, oda visszahelyezni tilos.
+Az utolsó két sor az átváltozási zóna. Ha a bábu átváltozás nélkül már nem tudna lépni, kötelező átváltoznia. Ilyen mezőre kézből sem teheted le.
 
 Az örökös sakkot adó veszít. Más négyszeres ismétlésnél a lerakás újrakezdődik, az előző második játékos kezd.
 

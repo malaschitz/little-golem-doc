@@ -18,7 +18,7 @@ Tahtanın altındaki tasarım menüsünü, dar ekranda oyun işlemlerini (⋯) a
 
 ## Aslan
 
-Aslan 獅 istediği yönde bir veya iki şah adımı atar ve serbestçe yön değiştirebilir. İki adımda da taş alabilir. Aradaki taşa bakmadan çevresindeki 5 × 5 alanın dış çizgisindeki herhangi bir kareye doğrudan da atlayabilir. Yalnız indiği karede taş alır.
+Aslan 獅 istediği yönde bir veya iki şah adımı atar ve serbestçe yön değiştirebilir. İki adımda da taş alabilir. Aradaki taşa bakmadan çevresindeki 5 × 5 alanın dış çizgisindeki herhangi bir kareye doğrudan da atlayabilir. Atladığında yalnızca indiği karede taş alır.
 
 Taş alıp başlangıç karesine dönmek igui, boş komşuya gidip taş almadan dönmek jitto’dur. İkisi de birer hamledir. İki aşamalı alışı atlayıştan ayırmak için arada alınacak taşı seçin.
 
@@ -28,7 +28,7 @@ Taş alıp başlangıç karesine dönmek igui, boş komşuya gidip taş almadan 
 
 Aslan korunan komşu aslanı bile alabilir. İki kare uzaktaki aslanın alınabilmesi için hamleden sonra hedef savunmasız olmalıdır. İlk adımda piyon ve aracı dışında bir taş da alınırsa bu koşul aranmaz. Başlangıç karesi boşalınca açılan hat savunma sayılır.
 
-Aslan olmayan bir taş aslan alırsa rakip hemen sonraki hamlede aslan olmayan taşla korunan aslan alamaz. Korunmayan aslan alınabilir. Aslanla yanıt verilirse olağan aslan kuralları geçerlidir. Terfi etmiş kirin aslan sayılır.
+Aslan olmayan bir taş aslan alırsa rakip hemen sonraki hamlede korunan bir aslanı yalnızca kendi aslanıyla alabilir. Korunmayan aslan alınabilir. Aslanla yanıt verilirse olağan aslan kuralları geçerlidir. Terfi etmiş kirin aslan sayılır.
 
 ## Terfi bölgesi
 
@@ -38,7 +38,7 @@ Hamle sonunda taşı çevirin. Terfi eden taş tekrar terfi etmez. Son sırada t
 
 ### Tekrar ve oyun sonu
 
-Aynı döngü konumu dördüncü kez geri getirecekse sorumlu oyuncu değişiklik yapmalıdır. Önce sürekli şah çeken, sonra tek taraflı saldıran, aksi halde döngüyü başlatan değiştirir. Yerinde kalan hamleler sayılır. Sıradaki taraf ve geçici aslan kısıtı önemlidir.
+Aynı döngü konumu dördüncü kez geri getirecekse sorumlu oyuncu değişiklik yapmalıdır. Sorumluluk öncelikle sürekli şah çeken oyuncuya, böyle biri yoksa tek taraflı saldıran oyuncuya, aksi hâlde döngüyü başlatan oyuncuya aittir. Yerinde kalan hamleler sayılır. Sıradaki taraf ve geçici aslan kısıtı önemlidir.
 
 Geçerli hamlesi olmayan kaybeder. Beraberlikte anlaşılabilir. Taş sayarken son sıradaki hareketsiz piyon ve mızrakları yok sayın. İki yalnız hükümdar berabere kalır. İkiye karşı birde yalnız hükümdar hemen birini alamıyorsa ikili kazanır. İki tarafta birer hükümdar ve ayrıca piyon veya aracı dışında tek bir taş varsa rakip o taşı hemen alamıyorsa sahibi kazanır.
 
@@ -46,7 +46,7 @@ Geçerli hamlesi olmayan kaybeder. Beraberlikte anlaşılabilir. Taş sayarken s
 
 ## Taşların hareketi
 
-Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava ise üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Rakibinse onu alabilirsiniz.
+Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava işareti ise aradaki taşların üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Bu taş rakibinize aitse onu alabilirsiniz.
 
 Şemaların yanında uluslararası simgeler bulunur. Aynı hareketi kullanan asıl ve terfi etmiş taşlar birlikte gösterilir. Her taş yalnız bir kez terfi eder. Örneğin asıl kale ejder krala terfi edebilir, altın generalden gelen kale edemez.
 

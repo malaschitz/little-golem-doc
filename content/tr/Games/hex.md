@@ -12,9 +12,9 @@ Danimarkalı Piet Hein 1942'de, Amerikalı matematikçi John Nash 1948'de birbir
 
 ## Kurallar
 
-Siyah üstle altı, beyaz solla sağı bağlar. Döndürülmüş tahtada kenar renklerini izleyin. Boş eşkenar dörtgende siyah başlar.
+Siyah üst ve alt kenarı, beyaz ise sol ve sağ kenarı bağlar. Döndürülmüş tahtada kenar renklerini izleyin. Boş eşkenar dörtgende siyah başlar.
 
-Sırayla boş hücreye birer kendi taşınızı koyun. Taşlar oyun sonuna kadar kalır. Alma veya pas yoktur. Taş altı kenarından aynı renge bağlanır. Zincir kıvrılabilir veya dallanabilir.
+Sırayla boş bir hücreye kendi renginizde bir taş koyun. Taşlar oyun sonuna kadar kalır. Alma veya pas yoktur. Taş altı kenarından aynı renge bağlanır. Zincir kıvrılabilir veya dallanabilir.
 
 Zincir iki kenarınıza da ulaştığında kazanırsınız. Kendi taşlarınız boyunca yolu boşluk atlamadan takip edin. Tahta dolduğunda mutlaka kazanan vardır. Beraberlik yoktur.
 
@@ -24,7 +24,7 @@ Zincir iki kenarınıza da ulaştığında kazanırsınız. Kendi taşlarınız 
 
 ### Taraf değiştirme
 
-Beyaz yalnız ikinci hamlede taş koymak yerine taraf değiştirebilir. İlk taş beyaz olur, satırla sütunu yer değiştirir. Örneğin C7, G3 olur. İlk oyuncu siyahla devam eder. Beyaz taş koyarsa değişim hakkı biter.
+Beyaz yalnız ikinci hamlede taş koymak yerine taraf değiştirebilir. İlk taş beyaz olur, satırıyla sütunu yer değiştirir. Örneğin C7, G3 olur. İlk oyuncu siyahla devam eder. Beyaz taş koyarsa değişim hakkı biter.
 
 ## Tahta boyutları
 

@@ -11,9 +11,9 @@ Oyun sonunda merkezi kontrol edin. Kenarı 9, 11, 13 veya 31 kare olan tahtanın
 
 ## Hamleler
 
-Bir taşı yatay, dikey veya çapraz boş karelerden dilediğiniz kadar boş bir kareye kaydırın. Merkeze kesinlikle daha yakın bir kare halkada durun, merkezde değil. Halkanızı merkeze yatay ve dikey uzaklıklarınızın büyüğü belirler.
+Bir taşı boş karelerden geçerek yatay, dikey veya çapraz yönde istediğiniz kadar kaydırın. Hedef kare boş olmalı ve önceki kareye göre merkeze daha yakın bir kare biçimli halkada yer almalıdır. Merkezde duramazsınız. Halkanızı merkeze yatay ve dikey uzaklıklarınızın büyüğü belirler.
 
-Hedeften sekiz yöne bakın. Hemen yanınızda rakip, onun hemen ardında sizin taşınız varsa rakibi kendi renginize çevirin. Böyle tüm komşuları çevirin. Arka arkaya iki rakip taşı bu yolla birlikte alınamaz.
+Hedeften sekiz yöne bakın. Hemen yanınızda rakip, onun hemen ardında sizin taşınız varsa rakibi kendi renginize çevirin. Bu koşulu sağlayan tüm komşu taşları çevirin. Arka arkaya iki rakip taşı bu yolla birlikte alınamaz.
 
 ## Kazanma
 

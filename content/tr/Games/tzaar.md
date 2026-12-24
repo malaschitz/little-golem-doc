@@ -19,15 +19,15 @@ Rastgele dizilişte herkese altı Tzaar, dokuz Tzarra ve on beş Tott düşer. H
 
 ## Kurallar
 
-Beyaz tam bir alışla başlar. Sonraki her hamlede önce bir rakip yığını alın. Sonra tekrar alabilir, kendi yığınınızı güçlendirebilir veya sıranızı bitirebilirsiniz. İkinci işlemde başka yığın kullanabilirsiniz.
+Beyaz ilk hamlede yalnızca bir kez taş alır. Sonraki her hamlede önce bir rakip yığını alın. Sonra tekrar alabilir, kendi yığınınızı güçlendirebilir veya sıranızı bitirebilirsiniz. İkinci işlemde başka yığın kullanabilirsiniz.
 
 Bir yığını bütün olarak düz tahta çizgisi boyunca ilk dolu yere taşıyın. Boş yerlerden geçebilirsiniz. Başka yığınları atlayamaz veya boş yerde duramazsınız.
 
-Merkez deliği üzerinden geçen her çizgiyi keser. Yığın orada duramaz ve üzerinden geçemez. Zorunlu alış bir türün görünen son rakip taşını alırsa ikinci işlemi atlayarak sıranızı bitirin.
+Merkez deliği üzerinden geçen her çizgiyi keser. Yığın orada duramaz ve üzerinden geçemez. Zorunlu taş alma sonucunda rakibin bir türdeki son görünür taşı da kaldırılırsa ikinci işlemi atlayarak sıranızı bitirin.
 
 ## Kazanma
 
-En fazla kendiniz kadar yüksek yığını kaldırıp boyunuz artmadan yerine geçerek alın. Güçlendirmek için herhangi yükseklikteki kendi yığınınızın üzerine çıkın. Yükseklikler toplanır. Herhangi bir türdeki son görünür taşınızı örtemezsiniz.
+Kendi yığınınızdan daha yüksek olmayan bir rakip yığını alabilirsiniz. Rakip yığını kaldırıp yerine kendi yığınınızı koyun. Yığınınızın yüksekliği değişmez. Güçlendirmek için herhangi bir yükseklikteki kendi yığınınızın üzerine çıkın. Yükseklikler toplanır. Herhangi bir türdeki son görünür taşınızı örtemezsiniz.
 
 Rakip herhangi bir türün son görünür taşını kaybederse veya tur başında zorunlu almayı yapamazsa hemen kazanırsınız.
 

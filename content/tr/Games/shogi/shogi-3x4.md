@@ -6,9 +6,9 @@ description: 3×4 tahtada hayvan şogisi.
 
 3 × 4 tahtada aslan her yöne, zürafa düz, fil çapraz bir adım gider. Civciv bir adım ilerler. Son sırada geriye çapraz dışında her yöne bir adım giden tavuk olur. Tavuk alınca civciv kazanırsınız.
 
-Sente başlar. Sırayla bir taşı oynayın veya elden koyun. İleri, rakibe doğrudur. Rakip taşın yerine gidince onu ilk haliyle elinize alırsınız. Sonra sizin için oynayabilir. Kendi taşınız engeldir. Kayan taşlar atlayamaz.
+Sente başlar. Sırayla bir taşı oynayın veya elden koyun. İleri yön rakibin tarafıdır. Rakip taşın yerine gidince onu ilk haliyle elinize alırsınız. Sonra sizin için oynayabilir. Kendi taşınızın bulunduğu kareye gidemezsiniz. Hat boyunca ilerleyen taşlar başka taşların üzerinden atlayamaz.
 
-Şahı koruyun. Şah tehdidine kaçarak, saldıranı alarak veya araya girerek yanıt verin. Yanıtsız şah kazanır.
+Şahı koruyun. Şah tehdidine kaçarak, saldıranı alarak veya araya girerek yanıt verin. Mat eden kazanır.
 
 Alınan hayvanı boş kareye koyun. Civciv son sıraya konamaz ama başka civcivle aynı sütuna veya hemen mat edecek şekilde konabilir. Aslanınız rakibin arka sırasına güvenle ulaşırsa da kazanırsınız.
 
@@ -16,7 +16,7 @@ Varsayılan kurallarda eldeki taşlar ve hamle sırası da aynıysa konumun dör
 
 ## Taşların hareketi
 
-Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava ise üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Rakibinse onu alabilirsiniz.
+Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava işareti ise aradaki taşların üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Bu taş rakibinize aitse onu alabilirsiniz.
 
 ### Aslan · 🦁
 

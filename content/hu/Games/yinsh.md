@@ -14,7 +14,7 @@ Hagyj saját színű jelzőt a gyűrű indulóhelyén. Csúsztasd a gyűrűt egy
 
 ## Pontozás · Alapváltozat / Blitz
 
-Vegyél le öt egymást követő saját jelzőt és egy saját gyűrűt. Először a saját soraidat rendezd, majd az ellenfél a sajátjait. Aki előbb levesz három gyűrűt, nyer, Blitzben egyet. Ha elfogynak a jelzők, a több levett gyűrű nyer. Egyenlőségnél döntetlen.
+Vegyél le öt egymást követő saját jelzőt és egy saját gyűrűt. Először a saját soraidat rendezd, majd az ellenfél a sajátjait. Az nyer, aki először levesz három gyűrűt. A Blitz változatban egy is elég. Ha elfogynak a jelzők, a több levett gyűrű nyer. Egyenlőségnél döntetlen.
 
 Az 51 jelző közös készlet. A gyűrű nem számít jelzőnek a sorban. Ha ötnél több van egy vonalban, válassz öt egymást követő jelzőt. Tedd vissza a készletbe, majd egy saját gyűrűt végleg vegyél le. Minden levétel után vizsgáld újra az összes vonalat. Keresztező sorok eltűnhetnek, két független sor kétszer is pontozhat.
 

@@ -20,11 +20,11 @@ Her hücreye bir çift yüzlü harf taşı düşer. Örneğin kenar uzunluğu 8 
 
 ### Taraf değiştirme
 
-İki ıstakayı da doldurun. Siyah, ıstakaları tümüyle değiştirip değiştirmemeyi seçer. İlk taşı beyaz koyar, sonra sırayla oynanır. Her oynayıştan sonra torbada taş kaldıkça ıstakaları sırayla tamamlayın.
+İki ıstakayı da doldurun. Siyah, ıstakaları tümüyle değiştirip değiştirmeyeceğini seçer. İlk hamleyi beyaz yapar, sonra sırayla oynanır. Her hamleden sonra torbada taş kaldıkça ıstakaları sırayla tamamlayın.
 
 ### Hamleler
 
-Tek harf oynayın veya seçilen dilde kelime kurun. Okuma sırasıyla komşu hücrelerden gerektiğinde dönerek ilerleyin. Her hücreyi en çok bir kez kullanın. Istakanızdan en az bir harfi boş hücreye koymalısınız. Diğer harfler iki renkte de tahtada olabilir.
+Tek harf oynayın veya seçilen dilde kelime oluşturun. Okuma sırasıyla komşu hücrelerden gerektiğinde dönerek ilerleyin. Her hücreyi en çok bir kez kullanın. Istakanızdan en az bir harfi boş hücreye koymalısınız. Diğer harfler iki renkte de tahtada olabilir.
 
 ![WYPS · Şekil 2](/games/wyps02.png)
 
@@ -72,7 +72,7 @@ Beyaz **FLED** oynar. Siyah cevap bulamaz ve teslim olur.
 
 ![WYPS · Şekil 14](/games/wyps14.png)
 
-## Çeşitler
+## Varyantlar
 
 - 5 · 8 · 11 · 14 — İngilizce, Rusça, Slovakça
 - 8 · 14 — Felemenkçe, Fransızca, Almanca, Yunanca, İtalyanca, Japonca, Lehçe, İspanyolca
@@ -83,7 +83,7 @@ Kenar uzunluğu on, toplam 55 hücre. Her oyuncuda altı rakam vardır. Ortada s
 
 Torbada 1’den 9’a her rakamın altı kopyası vardır. Merkez joker çevrilince simgesini korur ve her yolda farklı rakamı temsil edebilir.
 
-Farklı komşu hücrelerde, iki rengin taşlarını da kullanarak ve ıstakanızdan en az bir taş ekleyerek yol oluşturun. Rakamlar 333 veya 456 gibi aynı ya da birer artan olmalıdır. Tek rakam da geçerlidir. Joker bir rakamın yerini tutar. 9’dan 0’a geçilemez.
+Komşu hücrelerden her birini en fazla bir kez kullanarak bir yol oluşturun. Tahtada her iki renkten de taş kullanabilir, ancak ıstakanızdan en az bir taş eklemelisiniz. Rakamlar 333 gibi aynı olmalı veya 456 gibi birer birer artmalıdır. Tek rakam da geçerlidir. Joker bir rakamın yerini tutar. 9’dan 0’a geçilemez.
 
 ### Küçük sayısal
 
@@ -91,7 +91,7 @@ Kenar uzunluğu yedi, toplam 28 hücre. Her ıstakada yedi taş vardır. Tahta b
 
 Torbada 1’den 6’ya her rakamın altı kopyası vardır. Merkez joker yoktur. Tahta dolunca sekiz taş kullanılmamış kalır.
 
-İki tarafın mevcut taşlarını kullanıp ıstakanızdan en az bir yeni taş koyarak farklı komşu hücrelerden yol çizin. Yol sırasındaki rakamlar aynı olmalı veya her adımda bir artmalıdır, örneğin 333 ya da 456. Tek rakam da geçerlidir.
+Komşu hücrelerden her birini en fazla bir kez kullanarak bir yol oluşturun. Tahtada her iki renkten de taş kullanabilir, ancak ıstakanızdan en az bir taş eklemelisiniz. Yol sırasındaki rakamlar aynı olmalı veya her adımda bir artmalıdır, örneğin 333 ya da 456. Tek rakam da geçerlidir.
 
 ### Tahta boyutları ve harf dağılımı
 

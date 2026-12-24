@@ -23,7 +23,7 @@ Azonos saját színnel fedett oszlopok összekapcsolódnak, ha egy vonalban ninc
 
 ## Pontozás
 
-Saját színnel fedett hatos oszloppal azonnal nyersz. Csak lépés híján passzolhatsz. Ha négy szín már gazdára talált és senki sem léphet, a saját színnel fedett oszlopok számítanak. Az egytől ötig terjedő magasságért rendre 1, 10, 100, 1 000 és 10 000 pont jár. A több pont nyer, egyenlőségnél döntetlen.
+Saját színnel fedett hatos oszloppal azonnal nyersz. Csak lépés híján passzolhatsz. Ha négy szín már gazdára talált és senki sem léphet, a saját színnel fedett oszlopok számítanak. Az egytől ötig terjedő magasságért rendre 1, 10, 100, 1 000 és 10 000 pont jár. Aki több pontot szerez, nyer. Egyenlő pontszám esetén a játék döntetlen.
 
 A szabad színnel fedett hatos oszlop nem nyer azonnal. Ha később valaki választja a színt, a lépés végén az oszlop a gazdájának számít.
 

@@ -4,12 +4,12 @@ linkTitle: Değirmen
 weight: 225
 date: 2026-11-13
 lastmod: 2026-11-13
-description: Üç değirmen çeşidi ve otomatik beraberlik kuralları.
+description: Değirmen oyununun üç varyantı ve otomatik beraberlik kuralları.
 ---
 
-## Çeşitler
+## Varyantlar
 
-| Çeşit | Kişi başı taş | Tahta rengi |
+| Varyant | Kişi başı taş | Tahta rengi |
 | --- | --- | --- |
 | Nine Men’s Morris | 9 | Kum rengi |
 | Lasker Morris | 10 | Açık mavi |
@@ -21,7 +21,7 @@ description: Üç değirmen çeşidi ve otomatik beraberlik kuralları.
 
 Tekrarda yalnız bitmiş hamleleri sayın. Taşlar, yedekler, sıradaki taraf ve yasak dönüş eşleşmelidir. Kazandıran alış veya abluka beraberlikten önce gelir.
 
-İşaretli bir çizginin üç noktasındaki üç taşınız değirmen kurar. Aynı anda iki değirmen kapatsanız veya uçarak girseniz bile bir taş alırsınız. Mümkünse rakibin değirmen dışındaki taşını alın. Hepsi korunuyorsa istediğinizi seçin. Sırayı vermeden alışı tamamlayın.
+İşaretli bir doğru üzerindeki üç noktayı da taşlarınızla doldurduğunuzda bir değirmen kurarsınız. Aynı anda iki değirmen kursanız veya uçarak bir değirmen tamamlasanız bile rakibinizin tam bir taşını almanız gerekir. Rakibin herhangi bir değirmene ait olmayan taşı varsa bunlardan birini almak zorundasınız. Yalnızca bütün taşları değirmenlerdeyse dilediğinizi alabilirsiniz. Taş alma işlemi tamamlanınca sıra rakibinize geçer.
 
 ### 9 · Nine Men’s Morris
 
@@ -43,13 +43,13 @@ Morabaraba'da taşlara inek denir. Geri dönüş kısıtlaması yalnızca bir de
 
 **9 · 10**
 
-Yedek yokken üç taşınız kaldığında her boş noktaya uçabilirsiniz. Toplam üçten az taşı kalan veya geçerli hamlesi olmayan kaybeder. Konumun üçüncü oluşu veya yerleştirme ya da alma olmadan 50 hamle beraberliktir.
+Yedek yokken üç taşınız kaldığında her boş noktaya uçabilirsiniz. Toplam üçten az taşı kalan veya geçerli hamlesi olmayan kaybeder. Aynı konum üçüncü kez oluşursa veya taş koymadan ve almadan 50 hamle yapılırsa oyun berabere biter.
 
 **12**
 
-Yedek yokken üç taşınız kaldığında her boş noktaya uçabilirsiniz. Toplam üçten az taşı kalan veya geçerli hamlesi olmayan kaybeder. Konumun üçüncü oluşu veya yerleştirme ya da alma olmadan 50 hamle beraberliktir. Dizilişten sonra taraflardan birinin üç taşı varsa on sessiz hamle daha yeter.
+Yedek yokken üç taşınız kaldığında her boş noktaya uçabilirsiniz. Toplam üçten az taşı kalan veya geçerli hamlesi olmayan kaybeder. Aynı konum üçüncü kez oluşursa veya taş koymadan ve almadan 50 hamle yapılırsa oyun berabere biter. Dizilişten sonra taraflardan birinin üç taşı varsa beraberlik için taş alınmadan on hamle daha yapılması yeterlidir.
 
-Her oyuncunun hamlesi ayrı sayılır. Taş koymak veya almak sayacı sıfırlar. On hamle sınırı ilgili sona girildiğinde sıfırdan başlar. Tekrarlar art arda olmak zorunda değildir. Döndürülmüş ve yansıtılmış konumlar farklı sayılır.
+Her oyuncunun hamlesi ayrı sayılır. Taş koymak veya almak sayacı sıfırlar. Lasker Morris’te elde taş kalsa bile tahtadaki taşları oynatmak 50 hamle sınırına dâhildir. Morabaraba’da 10 hamle sayacı yukarıdaki oyun sonu koşulları oluştuğunda sıfırdan başlar. Tekrarlar sayılırken başlangıç konumu da hesaba katılır. Aynı konumun üç kez art arda oluşması gerekmez. Döndürülmüş ve yansıtılmış konumlar farklı sayılır.
 
 ## Little Golem’de oynama
 

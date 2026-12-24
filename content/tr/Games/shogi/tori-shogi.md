@@ -8,15 +8,15 @@ description: 7×7 tahtada kuş şogisi.
 
 Sol bıldırcın ileri ya da sağ geri çapraz kayar, sol geri çapraz bir adım gider. Sağ bıldırcın için sağ ve sol tersidir. Yönler oynayanın bakış açısına göredir.
 
-Sente başlar. Sırayla bir taşı oynayın veya elden koyun. İleri, rakibe doğrudur. Rakip taşın yerine gidince onu ilk haliyle elinize alırsınız. Sonra sizin için oynayabilir. Kendi taşınız engeldir. Kayan taşlar atlayamaz.
+Sente başlar. Sırayla bir taşı oynayın veya elden koyun. İleri yön rakibin tarafıdır. Rakip taşın yerine gidince onu ilk haliyle elinize alırsınız. Sonra sizin için oynayabilir. Kendi taşınızın bulunduğu kareye gidemezsiniz. Hat boyunca ilerleyen taşlar başka taşların üzerinden atlayamaz.
 
-Şahı koruyun. Şah tehdidine kaçarak, saldıranı alarak veya araya girerek yanıt verin. Yanıtsız şah kazanır.
+Şahı koruyun. Şah tehdidine kaçarak, saldıranı alarak veya araya girerek yanıt verin. Mat eden kazanır.
 
 Varsayılan kurallarda eldeki taşlar ve hamle sırası da aynıysa konumun dördüncü kez oluşması beraberliktir.
 
 ## Taş alma, eldeki taşı koyma ve şah
 
-Şahin ve sekiz kırlangıç son iki sırada hamleye başlar veya bitirirse terfi eder. Başka kuş terfi etmez.
+Şahin ve sekiz kırlangıç için hamle son iki sıradan birinde başlar veya biterse terfi zorunludur. Başka kuş terfi etmez.
 
 Kırlangıç bir adım ilerler. Kaz olunca ileri çapraz veya düz geri tam iki kare sıçrar. Şahin düz geri dışında her yöne bir adım gider. Kartal olunca ileri çapraz veya düz geri kayar, ileri veya yana bir adım, geriye çapraz engelsiz bir veya iki adım gider.
 
@@ -24,7 +24,7 @@ Kuşu ilk haliyle boş kareye koyun. Kırlangıcı son sıraya, anında mat edec
 
 ## Taşların hareketi
 
-Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava ise üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Rakibinse onu alabilirsiniz.
+Her şemada ileri yön yukarıdır. Koyu kare başlangıcı, nokta gidilebilecek kareyi, ok engelsiz bir hat boyunca sınırsız hareketi, baklava işareti ise aradaki taşların üzerinden sıçrayarak ulaşılabilecek kareyi gösterir. Hat boyunca ilerlerken ilk taşı aşamazsınız. Bu taş rakibinize aitse onu alabilirsiniz.
 
 ### Anka kuşu · 鵬
 

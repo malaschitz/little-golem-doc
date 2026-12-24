@@ -15,7 +15,7 @@ A második lépésben fekete cserélhet. Az első pecek fekete lesz és az átl�
 
 ### Twixt PP
 
-Két azonos színű pecek híddal köthető össze, ha az egyik irányban két, a másikban egy lyukra vannak, mint a huszárlépés. Híd nem keresztezhet ellenfélhidat. Twixt PP-ben minden megengedett híd automatikusan megjelenik, és a saját hidak keresztezhetik egymást. Kézi módban a körödben saját hidakat levehetsz vagy hozzáadhatsz, keresztezés nincs.
+Két azonos színű pecek híddal köthető össze, ha az egyik irányban két, a másikban egy lyukra vannak, mint a huszárlépés. A híd nem keresztezheti az ellenfél hídját. Twixt PP-ben minden megengedett híd automatikusan megjelenik, és a saját hidak keresztezhetik egymást. Kézi módban a körödben saját hidakat levehetsz vagy hozzáadhatsz, keresztezés nincs.
 
 Azonnal nyersz, ha összekötött peckek folytonos lánca elér egy-egy pecket mindkét határodon. Közös pecek nélküli érintkezés vagy keresztezés nem köti össze az utakat.
 

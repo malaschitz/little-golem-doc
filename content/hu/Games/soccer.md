@@ -14,13 +14,13 @@ A Little Golem a korábbi Java-változat játékmenetét követi. A kapussal egy
 
 Szerezz több gólt. Sárga alul, piros felül védekezik. Mindkét csapatnak már van egy kapusa és egy mezőnyjátékosa. Előbb sárga, majd piros tesz le még hármat a kezdőkörön kívüli üres mezőkre, legalább egyet az ellenfél térfelére. A kapud előtti két mezőt hagyd a kapusnak, kivéve, ha ott a labda.
 
-Sárga kezd két kocka nullától eltérő különbségével. Csak a labda mozog. Közvetlenül nem lehet gólt lőni. Ezután felváltva dobtok egy kockával 1 és 6 között.
+A kezdőrúgást a sárga csapat végzi el. A rúgás hossza a két dobókocka értékének különbsége, amely nem lehet nulla. Csak a labda mozog. Közvetlenül nem lehet gólt lőni. Ezután felváltva dobtok egy kockával 1 és 6 között.
 
 ## Lépések
 
-Egy játékossal lépd le a teljes dobást vízszintesen vagy függőlegesen, mezőnként. Fordulhatsz, de foglalt mezőn nem haladhatsz át. Ha előbb eléred a labdát, állj meg és a maradék távolságot rúgd le. A labda mindig maradjon elérhető a másik csapatnak.
+Egy játékossal lépd le a teljes dobást vízszintesen vagy függőlegesen, mezőnként. Fordulhatsz, de foglalt mezőn nem haladhatsz át. Ha előbb eléred a labdát, állj meg, és rúgd tovább a labdát a hátralévő távolságra. A labda mindig maradjon elérhető a másik csapatnak.
 
-Nyolc irányba rúghatsz. Rúgásonként egyszer válthatsz egyenesről átlósra vagy fordítva. A labda nem haladhat át ellenfélen. A passzt kapó társ azonnal továbbrúgja a maradék távolságra, új irányt választva és ismét egy váltással.
+Nyolc irányba rúghatsz. Rúgásonként egyszer válthatsz egyenesről átlósra vagy fordítva. A labda nem haladhat át ellenfélen. A passzt kapó társ azonnal továbbrúgja a maradék távolságra, új irányban, és ismét egyszer irányt válthat.
 
 A Little Golem kiszámítja a labda összes szabályos célmezőjét. Elutasítja azt a lépést, amely úgy zárja körül a labdát, hogy az ellenfél nem fér hozzá.
 

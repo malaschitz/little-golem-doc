@@ -20,7 +20,7 @@ Minden mezőre egy kétoldalas betűkő jut. A 8-as oldalú táblán például 3
 
 ### Oldalcsere
 
-Töltsd fel mindkét tartót. Fekete dönthet a két teljes készlet cseréjéről. Fehér rak először, majd felváltva jöttök. Minden lerakás után sorrendben töltsétek fel a tartókat, amíg tart a zsák.
+Töltsd fel mindkét tartót. Fekete dönthet a két teljes készlet cseréjéről. Fehér rak először, majd felváltva jöttök. Minden lerakás után sorrendben töltsétek fel a tartókat, amíg van lapka a zsákban.
 
 ### Lépések
 

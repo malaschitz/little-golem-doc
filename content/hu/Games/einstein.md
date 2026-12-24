@@ -30,7 +30,7 @@ Középen fekete lyuk van. Az oda lépő kocka azonnal eltűnik. Ha így veszít
 
 ### Visszafelé ütés · 3
 
-A másik öt irányba is léphetsz egy mezőt, de csak bármely színű szomszédos kocka leütéséhez. Üres mezőre továbbra is csak szabályosan előre léphetsz.
+A másik öt irányba is léphetsz egy mezőt, de csak akkor, ha ezzel leütsz egy szomszédos kockát, bármilyen színű is az. Üres mezőre továbbra is csak szabályosan előre léphetsz.
 
 ## Hivatkozások
 

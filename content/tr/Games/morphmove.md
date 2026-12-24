@@ -8,11 +8,11 @@ description: Şekil değiştiren taşlarla ortadaki artı işaretini tutun.
 
 ## Temel · 4v4
 
-5 × 7 tahtada her tarafın 4 taşı vardır. Beyaz başlar. Beş merkez karesinden (c3, b4, c4, d4, c5) en az üçünü rakibin yanıtı sonuna kadar tutun.
+5 × 7 tahtada her tarafın 4 taşı vardır. Beyaz başlar. Beş merkez karesinden (c3, b4, c4, d4, c5) en az üçünü rakibin yanıt hamlesinin sonuna kadar tutun.
 
 Bir kare gidin. Üçgen ileri, ay çapraz ileri, eşkenar dörtgen çapraz, yıldız her yönde gider. Oynanan her taş bu sırada sonraki şekle dönüşür. Yıldız üçgen olur.
 
-Boş kareye girin veya rakiple yer değiştirin. Değişen iki taş da şekil değiştirir. Değişimi hemen geri alamazsınız. Rakip üç merkez karesini tutuyorsa bu hamlede bunu bozun yoksa kaybedersiniz. Geçerli hamlesi olmayan kaybeder. Aynı konumun üçüncü oluşu beraberliktir.
+Boş kareye girin veya rakibin bir taşıyla yer değiştirin. Değişen iki taş da şekil değiştirir. Değişimi hemen geri alamazsınız. Rakip üç merkez karesini tutuyorsa bu hamlede bunu bozun yoksa kaybedersiniz. Geçerli hamlesi olmayan kaybeder. Aynı konumun üçüncü oluşu beraberliktir.
 
 ## İlk sürüm 6v6
 
@@ -26,7 +26,7 @@ Her oyuncunun altı taşı vardır. Beyaz b1, c1, d1'e üçgen, yıldız, üçge
 
 ![Sekizer taş, öndeki yıldızın yanında aylar, köşelerde baklavalar](/games/morphmove-8v8.png)
 
-5 × 7 tahtada her tarafın 8 taşı vardır. Beyaz başlar. Beş merkez karesinden (c3, b4, c4, d4, c5) en az üçünü rakibin yanıtı sonuna kadar tutun.
+5 × 7 tahtada her tarafın 8 taşı vardır. Beyaz başlar. Beş merkez karesinden (c3, b4, c4, d4, c5) en az üçünü rakibin yanıt hamlesinin sonuna kadar tutun.
 
 Beyaz a1'den e1'e baklava, üçgen, yıldız, üçgen, baklava dizer. b2 ve d2'ye ay, c2'ye yıldız koyar. Siyah simetrik başlar.
 

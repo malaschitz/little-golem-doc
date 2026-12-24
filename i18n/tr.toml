@@ -3,7 +3,7 @@ other = "Belgelerde ara…"
 [ui_all]
 other = "Tümü"
 [shogi_move]
-other = "{{ . }} taşının hareketi (ileri yön yukarıdır)"
+other = "{{ . }} taşının hareketleri (ileri yön yukarıdır)"
 [shogi_original]
 other = "Terfiden önce"
 [shogi_promoted]

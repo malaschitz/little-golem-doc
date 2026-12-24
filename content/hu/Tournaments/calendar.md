@@ -17,7 +17,7 @@ Minden változatnak évente két kezdési időpontja van. A jelzett napon csak a
 - Reversi: 6×6
 - EinStein würfelt nicht!: 3 pontos mérkőzés, Visszafelé ütés
 - Morelli: 9
-- ConHex: ConHex
+- Conhex: Conhex
 - Polyomino: Penta
 - Twixt PP: 30
 - Breakthrough: 8
@@ -37,7 +37,7 @@ Minden változatnak évente két kezdési időpontja van. A jelzett napon csak a
 - Dáma: Nemzetközi dáma
 - WYPS: Német 8, Francia 14, Spanyol 14, Orosz 11, Szlovák 5, Szlovák 14, Orosz 8
 - Polyomino: Kicsi
-- OSKI: Olasz
+- Oski: Olasz
 - Reversi: 10×10
 - Amazonok: 10
 - Pontok és négyzetek: 6×6
@@ -49,9 +49,9 @@ Minden változatnak évente két kezdési időpontja van. A jelzett napon csak a
 
 - Gó: 100 véletlenszerűen elhelyezett kő
 - WYPS: Angol 14, Angol 5, Lengyel 8, Görög 14
-- OSKI: Francia, Spanyol, Szlovák
+- Oski: Francia, Spanyol, Szlovák
 - Hex: 13, 15
-- Golem Word Game: 100 betű
+- Golem szójáték: 100 betű
 - EinStein würfelt nicht!: 11 pontos mérkőzés, Fekete lyuk
 - Slither: 13
 - Polyomino: Hexa
@@ -66,7 +66,7 @@ Minden változatnak évente két kezdési időpontja van. A jelzett napon csak a
 - Sógi: Sógi 5×6, Sógi 5×6+
 - WYPS: Olasz 8, Holland 14, Cseh 8, Japán 14
 - Polyomino: Mini
-- OSKI: Görög, Angol
+- Oski: Görög, Angol
 - Twixt PP: 48
 - Reversi: 12×12
 - Connect6: Connect6
@@ -80,7 +80,7 @@ Minden változatnak évente két kezdési időpontja van. A jelzett napon csak a
 - Sógi: Sógi, Tori sógi
 - WYPS: Szlovák 8, Francia 8, Spanyol 8, Szlovák 11, Orosz 5, Orosz 14, Kicsi, számokkal, Német 14
 - QYPS: 8
-- OSKI: Holland
+- Oski: Holland
 - Hex: 11
 - Amazonok: Kereszt
 - Utcai foci: Utcai foci
@@ -106,7 +106,7 @@ Minden változatnak évente két kezdési időpontja van. A jelzett napon csak a
 - Havannah: 5
 - Morelli: 11
 - WYPS: Angol 11, Lengyel 14, Görög 8, Számokkal, Angol 8
-- OSKI: Német
+- Oski: Német
 - TZAAR: Véletlenszerű
 - Catchup: 5
 - Tumbleweed: 6

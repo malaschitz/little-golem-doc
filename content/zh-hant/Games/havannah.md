@@ -2,7 +2,7 @@
 title: Havannah
 date: 2026-07-08
 weight: 170
-description: Christian Freeling 設計的連線遊戲。
+description: Christian Freeling 設計的連接遊戲。
 ---
 
 ## 規則
@@ -15,9 +15,9 @@ description: Christian Freeling 設計的連線遊戲。
 
 用己方棋子形成以下任一結構即獲勝。
 
-橋連線任意兩個角，相鄰的角也可以。
+橋連接任意兩個角，相鄰的角也可以。
 
-叉以一個棋塊連線三條不同的邊。角格不計入任何一邊。
+叉以一個棋塊連接三條不同的邊。角格不計入任何一邊。
 
 環是一條圍住至少一格的閉合鏈。內部可以為空，也可以有任意顏色的棋子。三顆互鄰的棋子組成的三角形沒有圍住任何格。
 

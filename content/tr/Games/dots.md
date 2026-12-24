@@ -16,7 +16,7 @@ Yatay veya dikey komşu iki nokta arasına yeni bir kenar çizin. Çapraz veya u
 
 Diğer kenarları kim çizmiş olursa olsun, kutunun son kenarını çizen bir puan alır. Tüm kenarlar çizilince yüksek toplam kazanır. Eşitlikte oyun berabere biter.
 
-## Çeşitler
+## Varyantlar
 
 4×4 · 5×5 · 6×6 · 7×7
 

@@ -7,6 +7,8 @@ description: Kris Burm (2001)
 
 ![DVONN · Ábra 1](https://m.media-amazon.com/images/I/81zrm8FpCiL._AC_SL1500_.jpg)
 
+A DVONN a GIPF sorozat negyedik játéka, amelyet Kris Burm 2001-ben adott ki. 2002-ben elnyerte az International Gamers Award díjat, 2003-ban pedig a *Games* magazin az év játékának választotta.
+
 ## Felállás
 
 A 49 mezőre 23 fehér, 23 fekete és három piros DVONN-korong kerül. A végén a legnagyobb összmagasság a cél. Kézi kezdésnél fehértől felváltva rakjatok üres helyekre. Előbb a három pirosat, aztán fekete rakja az első rendeset. Saját színeitekkel töltsétek ki a táblát. Véletlen kezdésnél ez automatikus.
@@ -17,11 +19,11 @@ Fehér mozgat először. Egész oszlopot mozgass, tetején a saját színeddel. 
 
 Egyenesen haladj pontosan annyi mezőt, amilyen magas az oszlop. Üres és foglalt mezők is átugorhatók, de foglaltra kell érkezni. A mozgatott oszlop kerül felülre. A legfelső szín irányít mindent alatta.
 
-Minden lépés után vedd le az összes pirossal kapcsolatot vesztett oszlopot. A letakart piros is számít. A kapcsolat bármely színű szomszédos foglalt mezőkön át vezet, beleértve magát a pirosat tartalmazó oszlopot is.
+Minden lépés után vedd le azokat az oszlopokat, amelyek már egyetlen piros koronggal sem állnak kapcsolatban. A letakart piros is számít. A kapcsolat bármely színű szomszédos foglalt mezőkön át vezet, beleértve magát a pirosat tartalmazó oszlopot is.
 
 ## A játék vége
 
-Csak lépés híján passzolj (Pass). Ha senki sem léphet, vége. Saját oszlopaid minden korongját számold, a pirosakat és az ellenféléit is. Több nyer, azonos szám döntetlen.
+Csak akkor passzolj (Pass), ha nincs szabályos lépésed. Ha egyik játékos sem tud lépni, véget ér a parti. Számold meg a saját oszlopaidban lévő összes korongot, a pirosakat és az ellenfél korongjait is. Aki több korongot irányít, az nyer. Egyenlőség esetén a parti döntetlen.
 
 ## Hivatkozások
 

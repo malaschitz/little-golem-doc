@@ -10,9 +10,9 @@ Spiel des Jahres · 1988
 
 ## Szabályok
 
-Sötét kezd. Egyesítsd minden bábud egy összefüggő csoportba. A vízszintes, függőleges és átlós szomszédok kapcsolódnak. A lánc kanyarodhat és elágazhat. Egyetlen megmaradt bábu már összefüggő.
+Sötét kezd. Kapcsold össze az összes bábudat egyetlen csoporttá. A vízszintes, függőleges és átlós szomszédok kapcsolódnak. A lánc kanyarodhat és elágazhat. Egyetlen megmaradt bábu már összefüggő.
 
-Válassz saját bábut és egy rajta átmenő sort, oszlopot vagy átlót. Számold meg a teljes vonal összes bábuját mindkét színből, a lépőt és a mögötte állókat is. Lépj pontosan ennyi mezőt bármelyik irányban a táblán belül. Saját bábut átugorhatsz, ellenfelet nem. A célmező legyen üres vagy álljon rajta ellenfél, akit leütsz.
+Válassz saját bábut és egy rajta átmenő sort, oszlopot vagy átlót. Számold meg a teljes vonal összes bábuját mindkét színből, a lépőt és a mögötte állókat is. Lépj pontosan ennyi mezőt bármelyik irányban a táblán belül. Saját bábut átugorhatsz, ellenfelet nem. A célmező legyen üres, vagy álljon rajta az ellenfél egy bábuja, amelyet leütsz.
 
 Minden lépés után ellenőrizd mindkét felet. Aki összekötötte bábuit, akkor is nyer, ha az ellenfél lépett. Egyidejű összekötésnél döntetlen.
 

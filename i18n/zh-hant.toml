@@ -3,7 +3,7 @@ other = "搜尋說明文件…"
 [ui_all]
 other = "全部"
 [shogi_move]
-other = "{{ . }} 的走法（上方為前）"
+other = "{{ . }} 的走法（朝上為前進方向）"
 [shogi_original]
 other = "升變前"
 [shogi_promoted]
@@ -27,13 +27,13 @@ other = "回到頂端"
 [footer_privacy_policy]
 other = "隱私權政策"
 [post_view_this]
-other = "查看頁面原始碼"
+other = "檢視頁面原始碼"
 [post_create_child_page]
 other = "建立子頁面"
 [post_create_project_issue]
 other = "報告專案問題"
 [post_reading_time]
-other = "分鐘閱讀時間"
+other = "分鐘可讀完"
 [post_less_than_a_minute_read]
 other = "不到一分鐘"
 [print_show_regular]

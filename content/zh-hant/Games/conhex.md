@@ -2,7 +2,7 @@
 title: Conhex
 date: 2021-07-26
 weight: 60
-description: Michail Antonow 於 2006 年設計的雙人連線遊戲。
+description: Michail Antonow 於 2006 年設計的雙人連接遊戲。
 ---
 
 ![Conhex · Little Golem 應用程式](/games/conhex-app.png)
@@ -19,7 +19,7 @@ description: Michail Antonow 於 2006 年設計的雙人連線遊戲。
 
 ## 交換規則
 
-第一子落下後，紅方可以整回合用來交換。首子映象移至對應點並變紅。接下來藍方走。若正常放第二子，則不能再交換。
+第一子落下後，紅方可用整個回合交換顏色。首子鏡像移至對應點並變紅。接下來藍方走。若正常放第二子，則不能再交換。
 
 ## 相關連結
 

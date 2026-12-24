@@ -9,7 +9,7 @@ description: Fogd közre és fordítsd át az ellenfél korongjait.
 
 6×6 · 8×8 · 10×10 · 12×12
 
-A fenti méretű négyzetes tábla négy középső mezőjén két fekete és két fehér korong áll, azonosak átlósan. Fekete kezd. A végén legyen több korongod az ellenfelednél.
+A fenti méretű négyzetes tábla négy középső mezőjén két fekete és két fehér korong áll, az azonos színűek átlósan helyezkednek el. Fekete kezd. A végén legyen több korongod az ellenfelednél.
 
 A Corner változatban a négy sarokmező hiányzik. A Diamond változatban minden sarok és két szélső szomszédja hiányzik. Hiányzó mezőre nem tehetsz és rajta át nem fordíthatsz. Csak a táblán lévő korongok számítanak.
 
@@ -31,7 +31,7 @@ A hatszög minden oldalán hat mező van. Középen lyuk van. Fekete kezd. A vé
 
 Mindketten négy koronggal kezdtek. Hat váltakozó színű korong veszi körül a lyukat. Két további korong egymással szemben egy lépéssel kijjebb áll, ahogy az ábra mutatja. Csak az újonnan lerakott korong indít átfordítást.
 
-Tegyél le egy korongot úgy, hogy közte és egy saját között legalább egy ellenfél legyen. Fordíts át minden közrefogott sort mind a hat irányban. Egy rés vagy a középső lyuk megszakítja a sort.
+Tegyél le egy korongot úgy, hogy közte és egy saját között legalább egy ellenséges korong legyen. Fordíts át minden közrefogott sort mind a hat irányban. Egy rés vagy a középső lyuk megszakítja a sort.
 
 Csak lépés híján passzolj. Ha egyik fél sem léphet, számoljátok meg a korongokat. Egyenlőségnél döntetlen.
 

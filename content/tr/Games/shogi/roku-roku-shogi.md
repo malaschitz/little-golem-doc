@@ -18,7 +18,7 @@ On iki yerleştirmeden sonra ilk oyuncu normal oyuna başlar. Mat ederek kazanı
 
 Son iki sıra terfi bölgesidir. Hareket edemeyecek taş terfi etmelidir ve oraya elden bırakılamaz.
 
-Sürekli şah çeken kaybeder. Diğer dörtlü tekrarlarda diziliş yeniden başlar, önceki ikinci oyuncu başlar.
+Sürekli şah çeken kaybeder. Diğer durumlarda aynı konum dördüncü kez oluştuğunda taşlar yeniden yerleştirilir. Bu kez önceki oyunda ikinci olan oyuncu başlar.
 
 Japon Şogi Birliğinin Tendo şubesi ve Profesör Michio Matsuda birlikte geliştirdi.
 

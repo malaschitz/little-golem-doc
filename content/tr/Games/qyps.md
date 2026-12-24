@@ -30,6 +30,6 @@ Düz ve kıvrımlı yollarda çevirme kuralı farklıdır.
 
 ![QYPS · Şekil 4](/games/qyps03.png)
 
-Dönüşlü yolda kullanılan bir rakip taşı çevrilebilir, düz yolda hepsi çevrilir. İki ıstakayı torbadan tamamlayın. Artı işareti üç kenarın hâlâ bozulabilir bağlantısını gösterir. Dolu tahtada üç kenarı bağlayan kazanır. Sıradaki ıstaka boşsa ve başka sonuç yoksa son oynayan kazanır.
+Dönüşlü yolda kullanılan bir rakip taşı çevrilebilir, düz yolda hepsi çevrilir. İki ıstakayı torbadan tamamlayın. Artı işareti üç kenarın hâlâ bozulabilir bağlantısını gösterir. Dolu tahtada üç kenarı bağlayan kazanır. Sıradaki oyuncunun ıstakası boşsa ve başka sonuç yoksa son oynayan kazanır.
 
 ![QYPS · Şekil 5](/games/qyps04.png)

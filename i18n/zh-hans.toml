@@ -3,7 +3,7 @@ other = "搜索文档…"
 [ui_all]
 other = "全部"
 [shogi_move]
-other = "{{ . }} 的走法（上方为前）"
+other = "{{ . }} 的走法（朝上为前进方向）"
 [shogi_original]
 other = "升变前"
 [shogi_promoted]
@@ -33,7 +33,7 @@ other = "创建子页面"
 [post_create_project_issue]
 other = "报告项目问题"
 [post_reading_time]
-other = "分钟阅读时间"
+other = "分钟可读完"
 [post_less_than_a_minute_read]
 other = "不到一分钟"
 [print_show_regular]

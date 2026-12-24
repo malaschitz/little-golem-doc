@@ -12,7 +12,7 @@ lastmod: 2026-10-30
 
 ### Licit
 
-Száz lapka jut az 5 × 5-ös táblára és az utánpótlási sorba. A több pont nyer. Félpontos egységekben licitáljatok a kezdésre. Emeld a tétet vagy licit után passzolj (Pass). A passzoló megkapja az utolsó tétet pontban, a magasabb ajánlatot tevő kezd. Az automatikus licit a megadott határig emel.
+Száz lapka jut az 5 × 5-ös táblára és az utánpótlási sorba. Az nyer, aki több pontot szerez. Félpontos egységekben licitáljatok a kezdésre. Emeld a tétet vagy licit után passzolj (Pass). A passzoló megkapja az utolsó tétet pontban, a magasabb ajánlatot tevő kezd. Az automatikus licit a megadott határig emel.
 
 ### Lépések
 

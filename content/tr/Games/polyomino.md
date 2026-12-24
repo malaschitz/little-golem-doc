@@ -16,9 +16,9 @@ Rakibinizden çok parça koyun. Parça bir kareden veya ortak kenarlı birkaç k
 
 Başlayan boş karelere mavi ve farklı şekilli turuncu parça koyar. İkinci oyuncu maviyle oynayabilir veya değiştirip maviyi ilk oyuncuya bırakabilir. Sonra renkler sırayla birer parça koyar.
 
-Yeni parça önceki parçalarınızdan en az birine köşeden değmeli, hiçbirine kenardan değmemelidir. Rakibe serbestçe değebilir. Parça koyamıyorsanız Pass seçin. Üst üste iki Pass oyunu bitirir. Her parça boyutu ne olursa olsun bir puandır. Fazlası kazanır, eşitlik beraberliktir.
+Yeni parça önceki parçalarınızdan en az birine köşeden değmeli, hiçbirine kenardan değmemelidir. Rakibin parçalarına dilediğiniz gibi değebilir. Parça koyamıyorsanız Pass seçin. Üst üste iki Pass oyunu bitirir. Her parça boyutu ne olursa olsun bir puandır. Daha çok puan alan kazanır. Puanlar eşitse oyun berabere biter.
 
-## Çeşitler
+## Varyantlar
 
 ### Mini
 
@@ -34,4 +34,4 @@ Yeni parça önceki parçalarınızdan en az birine köşeden değmeli, hiçbiri
 
 ### Hexa
 
-20 × 20 tahtada 56 parça ortaktır: beş kareye kadar 21, altı kareli 35 şekil. Alınan şekil ikisi için de çıkar.
+20 × 20 tahtada iki oyuncu toplam 56 parçayı paylaşır. Bunların 21’i en fazla beş kareden, 35’i ise altı kareden oluşur. Kullanılan parçayı iki oyuncu da tekrar alamaz.

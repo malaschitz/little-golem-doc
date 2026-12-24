@@ -2,7 +2,7 @@
 title: Satranç
 date: 2021-07-12
 weight: 50
-description: Klasik satranç ve dört çeşidi.
+description: Klasik satranç ve dört varyantı.
 lastmod: 2026-10-30
 ---
 
@@ -48,7 +48,7 @@ Anlaşmayla, iki tarafın da mat edememesiyle, aynı konumun aynı hamle sıras�
 
 **Fischer Random Chess** · **Chess9LX**
 
-960 başlangıç dizilişinden birini rastgele seçin. Beyaz başlar. Sırayla birer hamle yapın ve rakip şahı mat ederek kazanın. 8 × 8 tahtada Siyahın taşları Beyazınkileri aynı sütunlarda aynalar. Filler karşıt renklerde, şah kalelerin arasında başlar. Sonraki sırada sekiz piyon durur.
+960 başlangıç dizilişinden birini rastgele seçin. Beyaz başlar. Sırayla birer hamle yapın ve rakip şahı mat ederek kazanın. 8 × 8 tahtada siyah taşlar, beyaz taşların tam karşısında aynı sütunlara dizilir. Filler farklı renklerdeki karelerde, şah iki kalenin arasında başlar. Sonraki sırada sekiz piyon durur.
 
 Her oyuncu bir kez, ikisi de henüz oynamamışsa şah ve bir kaleyi birlikte oynayabilir. Kendi arka sıranızda kısa rokta şah g, kale f sütununa, uzun rokta şah c, kale d sütununa gelir. İkisinin de yolunda başka taş olamaz. Şahın başlangıç, geçiş ve varış kareleri tehdit altında olamaz. Bir taş zaten son karesindeyse bile hedefler değişmez.
 
@@ -82,6 +82,6 @@ Sekizinci veya dokuzuncu sıranıza gelen piyon terfi edebilir veya piyon kalabi
 
 **S-Chess** · Yasser Seirawan & Bruce Harper
 
-Yedekte bir fil-kale (kale veya at) ve bir şahin (fil veya at) bulunur. Arka sıradaki bir taş ilk kez yerinden ayrılırken aynı hamlede yerine kullanılmamış bir yedek koyabilirsiniz. Vazgeçerseniz o karede bu fırsatı kaybedersiniz. Rokta boşalan en fazla bir kareyi seçin. Piyon bu yedek türlerinden birine de terfi edebilir.
+Yedekte bir Elephant (kale veya at gibi gider) ve bir şahin (Hawk, fil veya at gibi gider) bulunur. Arka sıradaki bir taş ilk kez yerinden ayrılırken aynı hamlede yerine kullanılmamış bir yedek koyabilirsiniz. Vazgeçerseniz o karede bu fırsatı kaybedersiniz. Rokta boşalan en fazla bir kareyi seçin. Piyon bu yedek türlerinden birine de terfi edebilir.
 
 [YouTube](https://www.youtube.com/watch?v=Nht2TqabPr0)

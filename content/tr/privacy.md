@@ -12,7 +12,7 @@ Bu sayfa Little Golem'in hizmeti sunmak için hesap ve oyun verilerini nasıl ku
 
 ### Hesap verileri
 
-Kayıt için kullanıcı adı ve e-posta adresi gerekir. Parola, giriş ve hesap kurtarma için kullanılır.
+Kayıt için kullanıcı adı ve e-posta adresi gerekir. Şifrenizi oturum açmak ve hesabınızı kurtarmak için kullanırsınız.
 
 Gerçek ad, herkese açık e-posta, ülke, tanıtım ve profil resmi isteğe bağlıdır. Herkese açık profilde gösterilen alanları diğer oyuncular görebilir. Hesap ve hamle bildirimlerinde kullanılan adresiniz ancak herkese açık e-posta alanına yazarsanız görünür.
 
@@ -24,7 +24,7 @@ Oyun sohbeti, özel mesajlar ve forumlar oyun ve siteyle ilgili iletişim içind
 
 ### E-posta
 
-E-posta adresleri hesaba erişim, parola sıfırlama, hamle ve hizmet bildirimleri için kullanılır. Hamle bildirimleri profil ayarlarından kapatılabilir. Little Golem oyuncuların e-posta adreslerini satmaz.
+E-posta adresleri hesaba erişim, şifre sıfırlama, hamle ve hizmet bildirimleri için kullanılır. Hamle bildirimleri profil ayarlarından kapatılabilir. Little Golem oyuncuların e-posta adreslerini satmaz.
 
 ### Çerezler ve günlükler
 
