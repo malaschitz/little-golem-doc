@@ -1,0 +1,48 @@
+[ui_search]
+other = "ドキュメントを検索…"
+[ui_all]
+other = "すべて"
+[shogi_move]
+other = "{{ . }} の動き（上が前方）"
+[shogi_original]
+other = "成る前の駒"
+[shogi_promoted]
+other = "成った後の駒"
+[not_found]
+other = "ページが見つかりません"
+[back_to_docs]
+other = "ドキュメントのトップに戻る"
+[post_create_issue]
+other = "ドキュメントの誤りを報告"
+[print_printable_section]
+other = "下位ページを含むセクション全体の印刷用ページです。"
+[print_click_to_print]
+other = "印刷"
+[feedback_positive]
+other = "はい"
+[on_this_page]
+other = "このページの内容"
+[top_of_page]
+other = "ページ上部へ"
+[footer_privacy_policy]
+other = "プライバシーポリシー"
+[post_view_this]
+other = "ページのソースを表示"
+[post_create_child_page]
+other = "子ページを作成"
+[post_create_project_issue]
+other = "プロジェクトの問題を報告"
+[post_reading_time]
+other = "分で読めます"
+[post_less_than_a_minute_read]
+other = "1分未満"
+[print_show_regular]
+other = "通常表示に戻る"
+[print_entire_section]
+other = "セクション全体を印刷"
+[feedback_title]
+other = "フィードバック"
+[feedback_question]
+other = "このページは役に立ちましたか？"
+[feedback_negative]
+other = "いいえ"

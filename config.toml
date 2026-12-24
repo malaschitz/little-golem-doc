@@ -5,6 +5,8 @@ enableRobotsTXT = true
 
 # Hugo allows theme composition (and inheritance). The precedence is from left to right.
 theme = ["docsy"]
+# Docsy's pt-br catalogue masks our shared pt translations in Hugo.
+ignoreFiles = ["pt-br[.]toml$"]
 
 # Will give values to .Lastmod etc.
 enableGitInfo = true
@@ -60,7 +62,7 @@ contentDir = "content/sk"
 languageCode = "sk"
 title = "LG-Docs"
 languageName = "Slovenčina"
-weight = 9
+weight = 12
 
 [languages.sk.params]
 description = "Pravidlá hier a pomocník pre hráčov Little Golem"
@@ -73,7 +75,7 @@ contentDir = "content/cs"
 languageCode = "cs"
 title = "LG-Docs"
 languageName = "Čeština"
-weight = 8
+weight = 11
 
 [languages.cs.params]
 description = "Pravidla her a nápověda pro hráče Little Golem"
@@ -140,7 +142,7 @@ contentDir = "content/it"
 languageCode = "it"
 title = "LG-Docs"
 languageName = "Italiano"
-weight = 5
+weight = 8
 
 [languages.it.params]
 description = "Regole dei giochi e guida per i giocatori di Little Golem"
@@ -158,7 +160,7 @@ contentDir = "content/pl"
 languageCode = "pl"
 title = "LG-Docs"
 languageName = "Polski"
-weight = 6
+weight = 9
 
 [languages.pl.params]
 description = "Zasady gier i pomoc dla graczy Little Golem"
@@ -176,7 +178,7 @@ contentDir = "content/nl"
 languageCode = "nl"
 title = "LG-Docs"
 languageName = "Nederlands"
-weight = 7
+weight = 10
 
 [languages.nl.params]
 description = "Spelregels en hulp voor spelers van Little Golem"
@@ -188,6 +190,60 @@ time_format_blog = "02-01-2006"
 enable = true
 yes = 'Fijn om te horen! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Hoe kunnen we deze pagina verbeteren?</a>'
 no = 'Dat vinden we jammer. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Hoe kunnen we deze pagina verbeteren?</a>'
+
+[languages.pt]
+contentDir = "content/pt"
+languageCode = "pt"
+title = "LG-Docs"
+languageName = "Português"
+weight = 5
+
+[languages.pt.params]
+description = "Regras dos jogos e ajuda para jogadores do Little Golem"
+privacy_policy = "/pt/privacy/"
+time_format_default = "02/01/2006"
+time_format_blog = "02/01/2006"
+
+[languages.pt.params.ui.feedback]
+enable = true
+yes = 'Que bom! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Como podemos melhorar esta página?</a>'
+no = 'Lamentamos. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Como podemos melhorar esta página?</a>'
+
+[languages.ru]
+contentDir = "content/ru"
+languageCode = "ru"
+title = "LG-Docs"
+languageName = "Русский"
+weight = 6
+
+[languages.ru.params]
+description = "Правила игр и справка для игроков Little Golem"
+privacy_policy = "/ru/privacy/"
+time_format_default = "02.01.2006"
+time_format_blog = "02.01.2006"
+
+[languages.ru.params.ui.feedback]
+enable = true
+yes = 'Спасибо! <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Как улучшить эту страницу?</a>'
+no = 'Нам жаль. <a href="https://github.com/malaschitz/little-golem-doc/issues/new">Как улучшить эту страницу?</a>'
+
+[languages.ja]
+contentDir = "content/ja"
+languageCode = "ja"
+title = "LG-Docs"
+languageName = "日本語"
+weight = 7
+
+[languages.ja.params]
+description = "Little Golem のゲームルールとヘルプ"
+privacy_policy = "/ja/privacy/"
+time_format_default = "2006/01/02"
+time_format_blog = "2006/01/02"
+
+[languages.ja.params.ui.feedback]
+enable = true
+yes = 'ありがとうございます。 <a href="https://github.com/malaschitz/little-golem-doc/issues/new">改善点をお知らせください。</a>'
+no = 'お役に立てず申し訳ありません。 <a href="https://github.com/malaschitz/little-golem-doc/issues/new">改善点をお知らせください。</a>'
 
 [markup]
   [markup.goldmark]
@@ -317,3 +373,18 @@ lang = "pl"
 source = "content/nl"
 target = "content"
 lang = "nl"
+
+[[module.mounts]]
+source = "content/pt"
+target = "content"
+lang = "pt"
+
+[[module.mounts]]
+source = "content/ru"
+target = "content"
+lang = "ru"
+
+[[module.mounts]]
+source = "content/ja"
+target = "content"
+lang = "ja"

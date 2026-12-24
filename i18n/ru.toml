@@ -1,0 +1,48 @@
+[ui_search]
+other = "Поиск по документации…"
+[ui_all]
+other = "все"
+[shogi_move]
+other = "Ходы фигуры {{ . }} (вперёд — вверх)"
+[shogi_original]
+other = "Фигура до превращения"
+[shogi_promoted]
+other = "Фигура после превращения"
+[not_found]
+other = "Страница не найдена"
+[back_to_docs]
+other = "Вернуться к документации"
+[post_create_issue]
+other = "Сообщить об ошибке в документации"
+[print_printable_section]
+other = "Версия всего раздела для печати, включая вложенные страницы."
+[print_click_to_print]
+other = "Печать"
+[feedback_positive]
+other = "Да"
+[on_this_page]
+other = "На этой странице"
+[top_of_page]
+other = "Наверх"
+[footer_privacy_policy]
+other = "Политика конфиденциальности"
+[post_view_this]
+other = "Показать исходный код страницы"
+[post_create_child_page]
+other = "Создать вложенную страницу"
+[post_create_project_issue]
+other = "Сообщить о проблеме в проекте"
+[post_reading_time]
+other = "мин чтения"
+[post_less_than_a_minute_read]
+other = "меньше минуты"
+[print_show_regular]
+other = "Вернуться к обычному виду"
+[print_entire_section]
+other = "Распечатать весь раздел"
+[feedback_title]
+other = "Ваш отзыв"
+[feedback_question]
+other = "Эта страница была полезна?"
+[feedback_negative]
+other = "Нет"
