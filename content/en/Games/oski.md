@@ -9,34 +9,17 @@ lastmod: 2026-10-30
 
 ## Rules
 
-The game is very simple and can also be played as a paper-and-pencil game.
-### Board
-
-The game uses a hexagonal board with 37 squares. The middle three squares can be of a different color.
-### Initial move
-
-The player plays a three-letter word into the marked square.
-Or the game is started with a random three-letter word.
-The initial move scores no points.
+The 19-cell hexagon starts with a three-letter word across the middle. It scores nothing but counts as used. The first player receives 2½ points to balance the opening. The variant chooses the dictionary and available letters, independently of the app language.
 
 ![board](/games/oski01.png)
 
-### Next moves
+Alternate adding exactly one letter to an empty cell. Spell a word of at least two letters that includes it, following a path of adjacent cells in reading order. You may turn but cannot revisit a cell. Existing letters stay and may be used again in later turns.
 
-The next player takes their turn.
-For each move, the player puts a letter on the board and finds a word with that new letter. 
-The length of the word is the score for that move. 
-For example, the move BYRE scores four points. The player now has 6.5 points: four for the word and 2.5 komi.
-
+For example, BYRE scores four points. With the 2.5-point komi the first player now has 6.5 points.
 
 ![board](/games/oski02.png)
 
-#### Additional rules
-
-- It is not possible to use already used words or words whose parts are already used. For example, if in the game the words BYE and BYRE were used, it is not possible to use the words ABYE, BYRES, FORBYE, GOODBYE, UPBYE, ...
-- The initial move does not count for points.
-- The game ends when the board is full.
-- The first player receives 2.5 points of komi.
+Compare the new word with every earlier word, including the opening word. They cannot be identical, and neither may contain the other as an unbroken sequence of letters. In English, playing BYE rules out GOODBYE and playing GOODBYE rules out BYE. Score one point per letter in the new word, including existing letters. When all cells are filled, the higher score wins.
 
 ## Whole game example
 

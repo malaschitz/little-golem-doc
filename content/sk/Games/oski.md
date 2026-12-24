@@ -6,15 +6,19 @@ description: "Slovná hra Richarda a Oskara Malaschitzovcov z roku 2010"
 lastmod: 2026-10-30
 ---
 
-Šesťuholníková doska má 37 políčok. Na tri zvýraznené políčka v strede vložte trojpísmenové slovo alebo začnite náhodným slovom. Za úvodné slovo sa body neprideľujú.
+## Pravidlá
+
+V šesťuholníku s 19 poľami je na úvod uprostred trojpísmenové slovo. Neboduje sa, ale už sa ráta ako použité. Prvý hráč dostane na vyrovnanie otvorenia 2,5 bodu. Variant určuje slovník aj dostupné písmená nezávisle od jazyka aplikácie.
 
 ![OSKI – obrázok 1](/games/oski01.png)
 
-V ďalších ťahoch vždy doplňte jedno písmeno a vytvorte slovo, ktoré ho obsahuje. Získate bod za každé písmeno slova. Prvý hráč má navyše 2,5 bodu komi. Za BYRE tak získa štyri body a spolu má 6,5 bodu.
+Striedavo pridávajte práve jedno písmeno na prázdne pole. Vytvorte slovo s aspoň dvoma písmenami vrátane nového. Sledujte susedné polia v poradí čítania. Môžete meniť smer, nesmiete sa vrátiť na použité pole. Staré písmená zostávajú a v ďalších ťahoch ich smiete znovu použiť.
+
+Za slovo BYRE získa prvý hráč štyri body. S komi 2,5 bodu má spolu 6,5 bodu.
 
 ![OSKI – obrázok 2](/games/oski02.png)
 
-Použité slovo nesmiete zopakovať ani vložiť do dlhšieho slova. Po BYE a BYRE sú preto neprípustné aj ABYE, BYRES, FORBYE, GOODBYE či UPBYE. Partia sa končí zaplnením dosky.
+Nové slovo porovnajte so všetkými doterajšími slovami vrátane úvodného. Nesmú sa zhodovať a ani jedno nesmie obsahovať druhé ako súvislú postupnosť písmen. V angličtine napríklad po BYE nesmiete zahrať GOODBYE a po GOODBYE už nesmiete zahrať BYE. Za každé písmeno nového slova vrátane už položených získate bod. Po zaplnení dosky vyhráva vyššie skóre.
 
 ## Ukážková partia
 

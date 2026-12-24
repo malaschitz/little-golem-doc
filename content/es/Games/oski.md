@@ -20,14 +20,14 @@ La partida comienza con una palabra de tres letras en las casillas marcadas. La 
 
 ### Jugadas siguientes
 
-En tu turno, añade una letra en una casilla libre y forma una palabra que la contenga. Su longitud determina los puntos. Por ejemplo, BYRE vale cuatro puntos. El jugador tiene ahora 6,5 puntos, cuatro por la palabra y 2,5 de komi.
+Por turnos se añade una sola letra en una casilla libre. Forma una palabra de al menos dos letras que la incluya, recorriendo casillas vecinas en orden de lectura. Puedes cambiar de dirección sin repetir casilla. Las letras quedan en el tablero y se pueden reutilizar en turnos posteriores. Su longitud determina los puntos. Por ejemplo, BYRE vale cuatro puntos. El jugador tiene ahora 6,5 puntos, cuatro por la palabra y 2,5 de komi.
 
 
 ![tablero](/games/oski02.png)
 
 #### Reglas adicionales
 
-- No se puede repetir una palabra ni usar otra que la contenga o esté contenida en ella. Por ejemplo, tras jugar BYE y BYRE no se admiten ABYE, BYRES, FORBYE, GOODBYE, UPBYE, etc.
+- Ninguna palabra puede repetirse, contener otra anterior ni estar contenida en ella como una secuencia continua de letras. Esta regla también se aplica a la palabra inicial. Por ejemplo, tras jugar BYE y BYRE no se admiten ABYE, BYRES, FORBYE, GOODBYE, UPBYE, etc.
 - La jugada inicial no puntúa.
 - La partida termina al llenarse el tablero.
 - El primer jugador recibe 2,5 puntos de komi.

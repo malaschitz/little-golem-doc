@@ -1,10 +1,10 @@
 ---
 title: "Riichi Mahjong"
 weight: 315
-description: "Four-player correspondence rules for eight simultaneous hands."
+description: "Four-player correspondence rules for a single East hand."
 ---
 
-Four players play East 1–4 and South 1–4 simultaneously. Each player is East twice. Open a hand where you have a decision, then choose a discard or a legal action. Each hand has its own wall, score and clock.
+Four players play one hand of the East round (**SINGLE**). East starts with 14 tiles and discards first. The other players start with 13 tiles each. The hand ends with a win or a draw.
 
 ## Making a hand
 
@@ -20,8 +20,8 @@ You may complete a sequence with **Chi** from the player immediately before you,
 
 Each hand starts at 30,000 points per player. Yaku and bonus tiles give *han*. The shape of the hand can also earn *fu*. On Ron the discarder pays. On Tsumo the other three players pay. A drawn hand can transfer 3,000 points in total between players who are ready to win and those who are not. Riichi deposits on a drawn hand return to their owners.
 
-Your match result is the sum of your eight changes in points. Equal scores share a place. There are no dealer repeats, carry-over counters, placement bonuses or early bankruptcy endings. Ordinary lobby tables are unrated. A rated tournament uses its final standings after all tables finish.
+The player with the most points at the end of the hand wins. Tied players share a place. There are no dealer repeats, carry-over counters or placement bonuses. Ordinary lobby tables are unrated. A rated tournament uses its final standings after all tables finish.
 
-In an ordinary game an available vacation day extends all your unfinished hands by 24 hours. Speed League uses no vacation. Once your time allowance expires without vacation, or if you retire, passive play finishes all eight hands for you. It accepts legal wins, passes other calls and discards the tile just drawn whenever possible.
+In an ordinary game an available vacation day adds 24 hours to your clock. Speed League uses no vacation. If your time runs out without vacation or you retire, passive play finishes the hand for you. It accepts legal wins, passes other calls and discards the tile just drawn whenever possible.
 
 The underlying hand and scoring rules follow the [EMA Riichi Rules 2025](https://mahjong-europe.org/portal/images/docs/Riichi-rules-2025-EN.pdf).

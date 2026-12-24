@@ -58,6 +58,8 @@ furthest from the exit. The first player to bear off all checkers wins.
 
 ## Match scoring and the doubling cube
 
+One game decides the match. There is no doubling cube. In the classic setup a gammon (the loser has borne off nothing) can score two, or a backgammon three if a losing checker is also on the bar or in the winner’s home. Any win suffices. Single games of Nackgammon and Hypergammon score one.
+
 In a seven-point match, an ordinary win scores one point, a gammon two (the
 loser has borne off none), and a backgammon three (also a losing checker on
 the bar or in the winner's home board), multiplied by the doubling cube.

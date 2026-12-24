@@ -54,6 +54,8 @@ Quando tutte le pedine rimaste sono a casa puoi far uscire una pedina dalla punt
 
 ## Punteggio dell’incontro e cubo del raddoppio
 
+Una partita decide l’incontro. Non si usa il cubo del raddoppio. Nella disposizione classica il gammon (lo sconfitto non ha fatto uscire pedine) può valere due punti, il backgammon tre se lo sconfitto ha anche una pedina sul bar o nella casa del vincitore. Qualsiasi vittoria basta per aggiudicarsi l’incontro. Le partite singole di Nackgammon e Hypergammon valgono un punto.
+
 Si gioca fino ad almeno sette punti. Una vittoria normale vale un punto. Se lo sconfitto non ha fatto uscire pedine ottieni due punti (gammon), oppure tre se ha anche una pedina sul bar o nella casa del vincitore (backgammon). Moltiplica per il valore del cubo.
 
 Prima di tirare puoi proporre il raddoppio se il cubo è al centro o tuo. Chi accetta ne raddoppia il valore e ne diventa proprietario. Chi rifiuta perde la partita al valore precedente. Non puoi più raddoppiare quando il cubo garantisce già l’incontro a chiunque vinca la partita. Vince l’incontro chi raggiunge per primo almeno sette punti.

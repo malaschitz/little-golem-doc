@@ -1,10 +1,10 @@
 ---
 title: "Riichi Mahjong"
 weight: 315
-description: "Pravidla korespondenční hry pro čtyři hráče, kteří hrají osm rozdání současně."
+description: "Čtyři hráči hrají jedno rozdání východního kola."
 ---
 
-Čtyři hráči hrají současně všech osm rozdání (Východ 1–4 a Jih 1–4). Každý hráč je dvakrát Východem. Otevřete rozdání, ve kterém jste na řadě, a vyberte kámen k odhození nebo jinou povolenou akci. Každé rozdání má vlastní zeď, skóre a hodiny.
+Ve variantě **SINGLE** hrají čtyři hráči jedno rozdání východního kola. Východ dostane 14 kamenů a jako první jeden odhodí. Ostatní dostanou po 13 kamenech. Rozdání končí výhrou nebo remízou.
 
 ## Jak sestavit vítěznou kombinaci
 
@@ -22,8 +22,8 @@ Kamenem od hráče těsně před vámi můžete doplnit postupku ohlášením **
 
 Každý hráč začíná každé rozdání s 30 000 body. Za yaku a bonusové kameny získáváte *han*. Za složení kombinace můžete navíc získat *fu*. Při výhře Ron platí hráč, který odhodil vítězný kámen. Při výhře Tsumo platí všichni tři soupeři. Pokud rozdání skončí remízou, může se mezi hráči, kterým do výhry chybí jediný kámen, a ostatními hráči převést celkem 3 000 bodů. Vklady za Riichi se při remíze vracejí původním hráčům.
 
-Výsledek partie je součtem vašich bodových zisků a ztrát ze všech osmi rozdání. Hráči se stejným skóre sdílejí pořadí. Rozdávající si svou roli nezopakuje, počítadla se mezi rozdáními nepřenášejí, za umístění nejsou bonusy a bankrot partii předčasně neukončí. Běžné partie v herně se do ratingu nezapočítávají. V hodnoceném turnaji rozhoduje konečné pořadí po dohrání všech stolů.
+Vyhrává hráč s nejvyšším počtem bodů na konci rozdání. Hráči se stejným skóre sdílejí místo. Rozdání se neopakuje a za umístění nejsou bonusy. Běžné partie v herně se do ratingu nezapočítávají. V hodnoceném turnaji rozhoduje konečné pořadí po dohrání všech stolů.
 
-V běžné partii vám jeden den z dovolené, kterou máte k dispozici, prodlouží čas ve všech nedohraných rozdáních o 24 hodin. V rychlé lize dovolená neplatí. Pokud vám vyprší čas a nezbývá vám dovolená nebo pokud z partie odstoupíte, dohraje za vás všech osm rozdání automat v pasivním režimu. Při každé platné příležitosti ohlásí výhru, ostatní možnosti hlášení vynechá a pokud možno odhodí právě dobraný kámen.
+V běžné partii vám jeden den z dovolené, kterou máte k dispozici, prodlouží čas na rozmyšlenou o 24 hodin. V rychlé lize dovolená neplatí. Pokud vám vyprší čas a nezbývá vám dovolená nebo pokud z partie odstoupíte, dohraje za vás rozdání automat v pasivním režimu. Při každé platné příležitosti ohlásí výhru, ostatní možnosti hlášení vynechá a pokud možno odhodí právě dobraný kámen.
 
 Pravidla pro sestavování kombinací a bodování vycházejí z [pravidel EMA pro Riichi z roku 2025](https://mahjong-europe.org/portal/images/docs/Riichi-rules-2025-EN.pdf).

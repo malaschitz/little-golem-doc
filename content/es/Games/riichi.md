@@ -1,12 +1,12 @@
 ---
 title: Riichi Mahjong
 weight: 315
-description: "Reglas para cuatro jugadores por correspondencia y diferencias entre la partida de una mano y la de ocho manos."
+description: "Cuatro jugadores disputan una sola mano de la ronda Este."
 ---
 
 En la variante **SINGLE**, cuatro jugadores disputan una sola mano de la ronda Este. La partida termina en cuanto alguien gana o la mano acaba en empate. Gana quien tenga más puntos al final.
 
-En la modalidad de ocho manos se juegan simultáneamente las manos Este 1–4 y Sur 1–4. Cada jugador ocupa el puesto de Este dos veces. Abre una mano en la que te toque actuar y elige un descarte u otra acción válida. Cada mano tiene su propio muro, marcador y reloj.
+Este recibe 14 fichas y hace el primer descarte. Los otros tres jugadores reciben 13 fichas cada uno.
 
 ## Formar una mano
 
@@ -22,8 +22,8 @@ Completa una escalera con **Chi** sobre el descarte del jugador anterior o decla
 
 Cada mano empieza con 30 000 puntos por jugador. Los yaku y las bonificaciones dan *han* y la forma de la mano puede dar *fu*. En Ron paga quien descarta y en Tsumo los otros tres. En caso de empate pueden transferirse 3000 puntos en total entre quienes no están listos para ganar y quienes sí lo están. Se devuelven las apuestas de Riichi.
 
-En la modalidad de ocho manos se suman las variaciones de puntos de las ocho manos. Los jugadores empatados comparten puesto. No hay repetición de repartidor, contadores acumulados, premios por posición ni final anticipado por bancarrota. Las mesas normales de la sala no afectan a la puntuación. En torneos puntuables cuenta la clasificación final al terminar todas las mesas.
+Los jugadores empatados comparten puesto. No hay repetición de repartidor, contadores acumulados, premios por posición ni final anticipado por bancarrota. Las mesas normales de la sala no afectan a la puntuación. En torneos puntuables cuenta la clasificación final al terminar todas las mesas.
 
-En partidas normales, un día de vacaciones disponible amplía todas tus manos pendientes en 24 horas. En Speed League no hay vacaciones. Si se agota el tiempo sin vacaciones o te retiras, el modo pasivo termina las manos pendientes. Acepta las victorias válidas, pasa en los demás casos y descarta la ficha recién robada cuando puede.
+En partidas normales, un día de vacaciones disponible añade 24 horas a tu reloj. En Speed League no hay vacaciones. Si se agota el tiempo sin vacaciones o te retiras, el modo pasivo termina la mano por ti. Acepta las victorias válidas, pasa en los demás casos y descarta la ficha recién robada cuando puede.
 
 La composición y puntuación de las manos siguen las [EMA Riichi Rules 2025](https://mahjong-europe.org/portal/images/docs/Riichi-rules-2025-EN.pdf).

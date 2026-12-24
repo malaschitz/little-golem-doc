@@ -8,32 +8,17 @@ lastmod: 2026-10-30
 
 ## Pravidla
 
-Oski má jednoduchá pravidla a ke hře vám stačí i tužka a papír.
-
-### Hrací deska
-
-Na šestiúhelníkové desce je 37 polí. Tři prostřední pole mohou být barevně odlišená.
-
-### Úvodní tah
-
-Hráč zapíše do označených polí slovo o třech písmenech. Hra může začít i náhodně vybraným třípísmenným slovem. Za úvodní tah se body neudělují.
+Na šestiúhelníkové desce s 19 poli leží uprostřed vodorovně slovo o třech písmenech. Neboduje se, ale počítá se jako použité. První hráč dostane pro vyrovnání šancí 2½ bodu. Slovník a dostupná písmena určuje varianta hry nezávisle na jazyku aplikace.
 
 ![Deska s úvodním slovem](/games/oski01.png)
 
-### Další tahy
+Střídavě přidávejte vždy právě jedno písmeno na prázdné pole. Vytvořte slovo o alespoň dvou písmenech, které obsahuje nové písmeno. Procházejte sousední pole v pořadí písmen slova. Směr můžete měnit, na stejné pole však nesmíte vstoupit podruhé. Dříve položená písmena zůstávají na desce a můžete je znovu použít v dalších tazích.
 
-Na tahu je další hráč. V každém tahu přidáte na desku jedno písmeno a vytvoříte slovo, které ho obsahuje. Získáte tolik bodů, kolik má slovo písmen.
-
-Například za slovo BYRE získá hráč čtyři body. Celkem má nyní 6,5 bodu, z toho čtyři za slovo a 2,5 za komi.
+Například za slovo BYRE získá první hráč čtyři body. S komi 2,5 bodu má celkem 6,5 bodu.
 
 ![Tah BYRE](/games/oski02.png)
 
-#### Další pravidla
-
-- Nesmíte zopakovat již použité slovo ani zahrát slovo, které takové slovo obsahuje. Pokud například ve hře zazněla slova BYE a BYRE, nemůžete zahrát ABYE, BYRES, FORBYE, GOODBYE, UPBYE a podobně.
-- Za úvodní tah se body neudělují.
-- Hra končí zaplněním desky.
-- První hráč dostává komi 2,5 bodu.
+Porovnejte nové slovo se všemi dříve použitými slovy včetně úvodního. Slova se nesmějí shodovat a žádné nesmí obsahovat druhé jako souvislou řadu písmen. V angličtině tak zahráním BYE vyloučíte GOODBYE a zahráním GOODBYE vyloučíte BYE. Za každé písmeno nového slova získáte jeden bod včetně písmen, která už byla na desce. Po zaplnění všech polí vyhrává hráč s vyšším skóre.
 
 ## Příklad celé partie
 

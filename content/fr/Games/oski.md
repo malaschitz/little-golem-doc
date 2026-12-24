@@ -16,7 +16,7 @@ Le plateau hexagonal de Little Golem compte 19 cases. Les trois cases centrales 
 
 ### Premier coup
 
-Inscrivez un mot de trois lettres sur les cases marquées ou commencez par un mot de trois lettres tiré au hasard. Le coup initial ne rapporte aucun point.
+La partie commence avec un mot de trois lettres sur les trois cases centrales. Le coup initial ne rapporte aucun point.
 
 ![plateau](/games/oski01.png)
 

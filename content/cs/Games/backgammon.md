@@ -50,6 +50,8 @@ Musíte využít co nejvíce hozených čísel. Pokud padnou různá čísla a l
 
 ## Bodování zápasu a zdvojnásobovací kostka
 
+Zápas rozhodne jediná partie. Zdvojnásobovací kostka se nepoužívá. Při klasickém rozestavení lze získat dva body za gammon, pokud poražený nevyvedl žádný kámen. Má-li navíc kámen na přepážce nebo na domácí desce vítěze, jde o backgammon za tři body. K vítězství v zápase stačí jakákoli výhra. V samostatných partiích Nackgammonu a Hypergammonu má výhra hodnotu jednoho bodu.
+
 V zápase do sedmi bodů získáte za běžnou výhru jeden bod. Pokud soupeř nevyvedl ani jeden kámen, získáte dva body (gammon). Má-li navíc alespoň jeden kámen na přepážce nebo na vaší domácí desce, získáte tři body (backgammon). Počet bodů se násobí hodnotou zdvojnásobovací kostky.
 
 Před hodem můžete nabídnout zdvojnásobení, pokud je zdvojnásobovací kostka uprostřed nebo patří vám. Přijme-li soupeř nabídku, hodnota kostky se zdvojnásobí a kostka připadne soupeři. Pokud nabídku odmítne, prohrává partii za dosavadní hodnotu kostky.

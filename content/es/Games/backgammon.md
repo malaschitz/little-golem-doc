@@ -46,6 +46,8 @@ Puedes caer en una punta vacía, con fichas propias o con una sola ficha rival. 
 
 ## Puntuación del encuentro y dado de doblaje
 
+Una sola partida decide el encuentro, sin dado de doblaje. En la modalidad clásica, si el perdedor no ha sacado fichas, el gammon vale dos puntos. Si además tiene una ficha en la barra o en el cuadrante interior del ganador, el backgammon vale tres. Basta cualquier victoria. Las partidas sueltas de Nackgammon e Hypergammon valen un punto.
+
 En un encuentro a siete puntos, la victoria simple vale un punto, el gammon dos (el perdedor no ha sacado ninguna ficha) y el backgammon tres (además le queda alguna en la barra o en el cuadrante interior del ganador). Se multiplica por el valor del dado de doblaje. Antes de tirar puedes ofrecer doblar si el dado está en el centro o te pertenece. Al aceptar, el valor se duplica y quien acepta recibe el dado de doblaje. Quien rechaza pierde la partida por el valor anterior. Si ese valor ya garantiza el encuentro a quien gane la partida, no se puede volver a doblar. Gana quien alcance primero al menos siete puntos.
 
 ### Regla de Crawford

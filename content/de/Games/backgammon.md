@@ -46,6 +46,8 @@ Sie dürfen auf freie Felder, eigene Steine oder einen einzelnen gegnerischen St
 
 ## Matchwertung und Dopplerwürfel
 
+Eine Partie entscheidet das Match. Es gibt keinen Dopplerwürfel. Im klassischen Spiel zählt ein Gammon zwei Punkte, wenn der Verlierer noch keinen Stein ausgewürfelt hat. Liegt zudem einer seiner Steine auf der Bar oder im Heimfeld des Siegers, zählt das Backgammon drei. Jeder Sieg genügt. Einzelpartien in Nackgammon und Hypergammon zählen einen Punkt.
+
 Im Match auf sieben Punkte zählt ein einfacher Sieg einen Punkt, ein Gammon zwei (der Verlierer hat keinen Stein ausgewürfelt), ein Backgammon drei (zusätzlich liegt ein Stein des Verlierers auf der Bar oder im Heimfeld des Siegers). Multiplizieren Sie mit dem Wert des Dopplerwürfels. Vor dem Wurf darf man doppeln, wenn der Würfel in der Mitte oder bei einem selbst liegt. Bei Annahme verdoppelt sich der Wert und der Annehmende erhält den Würfel. Wer ablehnt, verliert die Partie zum bisherigen Wert. Reicht dieser Wert beiden Seiten bereits zum Matchsieg, entfällt weiteres Doppeln. Wer zuerst mindestens sieben Punkte erreicht, gewinnt.
 
 ### Crawford-Regel

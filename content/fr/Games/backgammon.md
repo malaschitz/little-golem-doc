@@ -46,6 +46,8 @@ Vous pouvez arriver sur une flèche vide, occupée par vos pions ou par un seul 
 
 ## Score du match et videau
 
+Une seule partie décide du match, sans videau. En jeu classique, si le perdant n’a sorti aucun pion, le gammon vaut deux points. S’il a aussi un pion sur la barre ou dans le jan intérieur du gagnant, le backgammon vaut trois points. Toute victoire suffit. Les parties simples de Nackgammon et d’Hypergammon valent un point.
+
 En match en sept points, une victoire simple vaut un point, un gammon deux (le perdant n’a sorti aucun pion), un backgammon trois (il a aussi un pion sur la barre ou dans le jan intérieur du gagnant). Multipliez ce score par le videau. Avant de lancer les dés, on peut proposer de doubler si le videau est au centre ou en sa possession. Si l’adversaire accepte, l’enjeu double et le videau lui revient. S’il refuse, il perd la partie pour la valeur du videau avant la proposition. Si cette valeur suffit déjà à assurer le match quel que soit le vainqueur de la partie, on ne double plus. Le premier à atteindre au moins sept points gagne le match.
 
 ### Règle de Crawford

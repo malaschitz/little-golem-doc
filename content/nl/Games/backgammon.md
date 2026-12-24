@@ -62,6 +62,8 @@ Zijn alle resterende stenen thuis, dan mag je een steen uitspelen vanaf het punt
 
 ## Puntentelling en verdubbelen
 
+Eén partij beslist de match. Er is geen verdubbelingsdobbelsteen. In de klassieke opstelling kan een gammon (de verliezer heeft niets uitgespeeld) twee punten opleveren, of een backgammon drie als de verliezer ook nog een steen op de balk of in het thuisvak van de winnaar heeft. Elke winst volstaat. Eén losse partij Nackgammon of Hypergammon levert één punt op.
+
 Meestal speel je tot 7 punten, maar ook 3, 5, 9, 11, 13, 15 of 17 kan. Wie de doelscore als eerste bereikt of overschrijdt, wint. Een gewone overwinning levert één punt op. Heeft de verliezer niets uitgespeeld, dan krijg je er twee (gammon), of drie als er ook nog een steen van de verliezer op de balk of in het thuisvak van de winnaar staat (backgammon). Vermenigvuldig de score met de verdubbelingswaarde.
 
 De verdubbelingsdobbelsteen begint in het midden op één. Ligt hij daar of bij jou, dan mag je vóór je worp verdubbeling voorstellen. Wie accepteert, krijgt de dobbelsteen en speelt om de dubbele inzet. Wie weigert, verliest tegen de oude inzet. Verder verdubbelen kan niet als elke winst al de match beslist.

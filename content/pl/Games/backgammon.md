@@ -46,6 +46,8 @@ Możesz wejść na pole puste, zajęte przez własne piony lub jeden pion rywala
 
 ## Punktacja meczu i kostka podwajająca
 
+Mecz składa się z jednej partii bez kostki podwajającej. W klasycznym ustawieniu gammon (przegrany nie zdjął żadnego pionu) może dać dwa punkty, a backgammon trzy, jeśli dodatkowo pion przegranego jest na bandzie lub w domu zwycięzcy. Wystarczy dowolna wygrana. W pojedynczych partiach Nackgammon i Hypergammon wygrana daje punkt.
+
 W meczu do siedmiu punktów zwykła wygrana daje jeden punkt, gammon dwa (przegrany niczego nie zdjął), a backgammon trzy (dodatkowo pion przegranego leży na bandzie lub w domu zwycięzcy). Pomnóż wynik przez wartość kostki podwajającej. Przed rzutem możesz zaproponować podwojenie, gdy kostka jest na środku lub należy do Ciebie. Po przyjęciu propozycji stawka się podwaja, a kostka przechodzi do gracza, który przyjął propozycję. Kto odmawia, przegrywa partię za dotychczasową stawkę. Jeśli obecna stawka wystarczy obu graczom do wygrania meczu, nie można już podwajać. Wygrywa pierwszy gracz, który osiągnie co najmniej siedem punktów.
 
 ### Reguła Crawforda

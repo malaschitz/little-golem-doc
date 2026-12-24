@@ -54,6 +54,8 @@ Quando todas as suas peças restantes estiverem no seu quadrante interno, você 
 
 ## Pontuação do confronto e cubo de dobra
 
+Uma única partida decide o confronto. Não há cubo de dobra. Na configuração clássica, se o perdedor não retirar nenhuma peça, a vitória pode valer dois pontos (gammon) ou três, caso ele ainda tenha uma peça na barra ou no quadrante interno do vencedor (backgammon). Qualquer vitória decide o confronto. Partidas avulsas de Nackgammon e Hypergammon valem um ponto.
+
 Jogue até atingir pelo menos sete pontos. Uma vitória simples vale um ponto. Se o perdedor não tirou nenhuma peça, marque dois (gammon) ou três se houver também uma peça dele na barra ou no quadrante interno do vencedor (backgammon). Multiplique pelo valor do cubo.
 
 Antes de lançar os dados, você pode propor uma dobra se o cubo estiver no centro ou em seu poder. Quem aceita dobra o valor e fica com o cubo. Quem recusa perde a partida pelo valor anterior. Não é possível dobrar quando o cubo já garante o confronto a qualquer um dos dois em caso de vitória. Vence o confronto quem chegar primeiro a pelo menos sete pontos.
