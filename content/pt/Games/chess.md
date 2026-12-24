@@ -16,17 +16,17 @@ O xadrez é um dos jogos de tabuleiro mais populares do mundo, sobretudo na Euro
 
 ## Regras
 
-As brancas começam. Cada jogador faz uma jogada por vez. O objetivo é dar xeque-mate ao rei adversário.
+As brancas começam. Os jogadores se alternam, um lance por vez. O objetivo é dar xeque-mate ao rei adversário.
 
 Use um tabuleiro de 8 × 8 com uma casa clara no canto direito mais próximo de cada jogador. Na primeira fileira, coloque as torres nos cantos, depois os cavalos e os bispos. A dama começa na casa da sua cor e o rei na que sobra. Oito peões ficam à frente.
 
-Mova uma peça para uma casa vazia ou capture uma peça adversária ocupando o lugar dela. Não se pode ocupar uma casa com uma peça sua. A torre percorre fileiras ou colunas, o bispo diagonais e a dama todas essas direções. Essas peças param na primeira casa ocupada ou antes dela.
+Mova uma peça para uma casa vazia ou capture uma peça adversária ocupando o lugar dela. Não se pode ocupar uma casa com uma peça sua. A torre se move pelas fileiras e colunas, o bispo pelas diagonais e a dama em todas essas direções. Essas peças param na primeira casa ocupada ou antes dela.
 
 O cavalo salta duas casas em um eixo e uma no outro, ignorando as peças no caminho. O rei anda uma casa em qualquer direção, mas nunca pode ir para uma casa atacada. Por isso, os dois reis não podem ficar lado a lado.
 
 ### Peões
 
-Avance uma casa para uma casa vazia ou duas a partir da posição inicial se ambas estiverem vazias. Capture uma casa à frente na diagonal. Se um peão adversário avançar duas casas passando por uma que seu peão ataca, você poderá capturá-lo nessa casa de passagem apenas na jogada imediatamente seguinte (en passant).
+Avance uma casa se ela estiver vazia. A partir da posição inicial, você pode avançar duas casas se ambas estiverem vazias. Capture na diagonal, uma casa à frente. Se um peão adversário avançar duas casas passando por uma que seu peão ataca, você poderá capturá-lo nessa casa de passagem apenas na jogada imediatamente seguinte (en passant).
 
 Ao atingir a última fileira, troque imediatamente o peão por uma dama, torre, bispo ou cavalo da sua cor. Pode escolher uma peça mesmo que já tenha outra igual.
 
@@ -36,9 +36,9 @@ Uma vez por jogador, rei e torre podem mover-se juntos. Nenhum dos dois pode ter
 
 ### Xeque-mate e afogamento
 
-Se seu rei for atacado, saia do xeque movendo-o, capturando a peça atacante ou bloqueando o ataque. Toda jogada deve deixar seu rei a salvo. Se estiver em xeque e não houver resposta válida, é xeque-mate e você perde. Sem jogada válida e sem xeque, há empate por afogamento.
+Se seu rei for atacado, saia do xeque movendo-o, capturando a peça atacante ou bloqueando o ataque. Toda jogada deve deixar seu rei a salvo. Se estiver em xeque e não houver resposta válida, é xeque-mate e você perde. Se não houver jogada válida e o rei não estiver em xeque, a partida termina em empate por rei afogado.
 
-Pode haver empate por acordo, se nenhum lado puder dar mate, na terceira ocorrência da mesma posição com o mesmo lado a jogar e os mesmos direitos, ou após 50 jogadas de cada lado sem captura nem movimento de peão. Quem abandona perde.
+Pode haver empate por acordo, quando nenhum dos lados puder dar mate, na terceira ocorrência da mesma posição com o mesmo lado a jogar e os mesmos direitos ou após 50 lances de cada jogador sem captura nem movimento de peão. Quem abandona perde.
 
 ### Saiba mais
 - [Xadrez na Wikipédia](https://en.wikipedia.org/wiki/Chess#Rules)
@@ -74,7 +74,7 @@ As regras de mate e empate são as do xadrez clássico.
 
 ## Grand Chess
 
-O holandês Christian Freeling criou o Grand Chess em 1984. O grande mestre Larry Kaufman elogiou o jogo e afirmou que ele merecia mais adeptos.
+O holandês Christian Freeling criou o Grand Chess (Xadrez Grand) em 1984. O grande mestre Larry Kaufman elogiou o jogo e afirmou que ele merecia mais adeptos.
 
 ![Grand Chess](https://upload.wikimedia.org/wikipedia/commons/a/a6/Grand_Chess_set.jpg)
 

@@ -12,7 +12,7 @@ Cada jogador começa com 46 peças em 12 × 12. Selecione uma peça para ver os 
 
 ## Como reconhecer as peças
 
-Abra a paleta **Estilo do jogo** abaixo do tabuleiro. Em telas estreitas, abra **Ações da partida (⋯)** e escolha uma aparência. **Kanji** usa os caracteres tradicionais. **Ilustrações internacionais** usa pictogramas para cada peça e sua promoção. As abreviações ao lado dos nomes servem para a notação das jogadas. **Diagrama de movimento** mostra os movimentos orientados para a frente da peça. Um círculo representa um passo, uma linha qualquer distância sem obstáculos e uma estrela um salto. Para o leão, o diagrama mostra todas as casas alcançáveis. As duas capturas e o retorno são explicados abaixo.
+Abra a paleta **Estilo do jogo** abaixo do tabuleiro. Em telas estreitas, abra **Ações da partida (⋯)** e escolha uma aparência. **Kanji** usa os caracteres tradicionais. **Ilustrações internacionais** usa pictogramas para cada peça e sua promoção. As abreviações ao lado dos nomes servem para a notação das jogadas. **Diagrama de movimento** mostra os movimentos orientados para a frente da peça. Um círculo representa um passo. Uma linha indica que a peça pode percorrer qualquer distância sem obstáculos e uma estrela indica um salto. Para o leão, o diagrama mostra todas as casas alcançáveis. As duas capturas e o retorno são explicados abaixo.
 
 ## Como mover o leão
 
@@ -38,7 +38,7 @@ O WinBoard também oferece um conjunto gráfico mnemônico para Chu Shogi. [Guia
 
 ## Guia das peças
 
-Em todos os diagramas, o avanço é **para cima**. A peça escura indica a casa inicial. Um **ponto** indica uma casa alcançável, uma **seta** qualquer distância numa linha livre e um **losango** um salto sobre as peças intermediárias. O deslizamento para na primeira casa ocupada, onde você pode capturar uma peça adversária.
+Em todos os diagramas, o avanço é **para cima**. A peça escura indica a casa inicial. Um **ponto** indica uma casa que a peça pode alcançar. Uma **seta** indica que a peça pode percorrer qualquer distância numa linha livre e um **losango** indica um salto sobre as peças intermediárias. Ao deslizar uma peça, pare na primeira casa ocupada. Se houver uma peça adversária ali, você pode capturá-la.
 
 As imagens ao lado de cada diagrama correspondem à aparência **Ilustrações internacionais**. Quando uma peça original e uma promovida têm o mesmo movimento, aparecem ambas. A peça promovida mantém o novo movimento até o fim da partida. Só uma peça original ainda não promovida pode ser promovida. Uma torre original pode virar rei dragão. Um general de ouro que já virou torre não pode ser promovido de novo.
 
@@ -61,7 +61,7 @@ Vira **cervo voador**.
 ### General de cobre · 銅 (C)
 
 {{< shogi-move "copper" "General de cobre · 銅 (C)" "copper" "" >}}
-Dá um passo para a frente em linha reta ou na diagonal ou diretamente para trás.
+Dá um passo para uma das três casas à frente ou para a casa logo atrás.
 
 Vira **movedor lateral**.
 {{< /shogi-move >}}
@@ -189,7 +189,7 @@ Vira **cavalo branco**.
 ### Leão · 獅 (Ln)
 
 {{< shogi-move "lion" "Leão · 獅 (Ln)" "lion" "kirin_promoted" >}}
-Alcança qualquer casa a até dois passos de rei. Pode saltar diretamente sobre uma casa ocupada ou dar dois passos consecutivos mudando de direção. Pode capturar no primeiro passo e no segundo capturar de novo ou voltar à casa inicial.
+Alcança qualquer casa que esteja a um ou dois passos de rei. Pode saltar diretamente sobre uma casa ocupada ou dar dois passos consecutivos mudando de direção. Pode capturar no primeiro passo e no segundo capturar de novo ou voltar à casa inicial.
 
 Não é promovido de novo. Resulta da promoção do kirin.
 {{< /shogi-move >}}

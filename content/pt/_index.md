@@ -14,7 +14,7 @@ Aqui você encontra as regras dos jogos, informações sobre torneios e ratings 
 
 # Introdução
 
-O LittleGolem.net existe desde 2000. Você pode jogar por turnos clássicos como xadrez, shogi, Go, damas e Hex, além de jogos modernos de conexão, palavras e estratégia.
+O LittleGolem.net existe desde 2000. Aqui, as partidas são disputadas por turnos. Além de clássicos como xadrez, shogi, Go, damas e Hex, você encontra jogos modernos de conexão, palavras e estratégia.
 
 Uma partida costuma durar vários dias. Cada jogador começa com uma reserva de 10 dias e recupera 36 horas por jogada, até o limite inicial.
 

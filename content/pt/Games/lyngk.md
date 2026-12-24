@@ -1,5 +1,5 @@
 ---
-title: Lyngk
+title: LYNGK
 date: 2026-07-08
 weight: 200
 description: Um jogo do projeto GIPF em que você escolhe cores e forma pilhas.
@@ -17,11 +17,11 @@ Cada cor só pode pertencer a um jogador. Quando você escolhe uma cor, todas as
 
 ## Movimento
 
-Mova uma pilha inteira com uma cor sua ou uma cor livre diferente de cinza no topo. Vá em linha reta pelas linhas do tabuleiro até a primeira casa ocupada, atravessando só casas vazias. Coloque sua pilha por cima. Uma pilha de cor livre não pode subir em uma mais alta. As de cores suas podem.
+Mova uma pilha inteira com uma cor sua ou uma cor livre diferente de cinza no topo. Vá em linha reta pelas linhas do tabuleiro até a primeira casa ocupada, atravessando só casas vazias. Coloque sua pilha por cima. Uma pilha com uma cor livre no topo não pode ser colocada sobre uma pilha mais alta. Essa restrição não se aplica se a cor do topo for sua.
 
 A pilha resultante não pode ter mais de seis peças nem repetir uma cor diferente de cinza. Peças cinzas podem se repetir. O novo topo determina o controle.
 
-Pilhas com a mesma cor sua no topo podem formar ligações. Quando uma é a primeira casa ocupada em linha reta a partir da outra, elas estão ligadas. Siga uma cadeia dessas ligações, mudando de direção a cada ligação. Mova apenas a pilha inicial para um alvo válido visível da última ligação. As intermediárias ficam onde estão. Continuam valendo as restrições de altura e cor.
+Duas pilhas com a mesma cor no topo podem formar uma ligação se essa cor for sua. Elas estão ligadas quando uma ocupa a primeira casa não vazia em linha reta a partir da outra. Siga uma cadeia dessas ligações, mudando de direção a cada ligação. Mova apenas a pilha inicial para um alvo válido visível da última ligação. As intermediárias ficam onde estão. Continuam valendo as restrições de altura e cor.
 
 ## Vitória e pontuação
 

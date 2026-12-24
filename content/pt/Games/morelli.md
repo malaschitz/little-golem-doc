@@ -9,21 +9,21 @@ Morelli é um jogo abstrato para duas pessoas. As pretas começam.
 
 ## Disposição
 
-Controle o centro ao final. Em tabuleiros de 9, 11, 13 ou 31 casas por lado, as cores começam em pares opostos aleatórios ao longo da borda. O centro começa livre. As pretas começam e depois os jogadores se alternam.
+O objetivo é controlar o centro no fim da partida. O tabuleiro tem 9, 11, 13 ou 31 casas de lado. As pedras das duas cores são distribuídas em pares opostos aleatórios ao longo da borda. No início, o centro fica livre. As pretas jogam primeiro e depois os jogadores se alternam.
 
 ## Movimento
 
-Deslize uma pedra por uma linha, coluna ou diagonal, qualquer distância por casas livres até outra casa livre. A distância é medida por faixas quadradas concêntricas. Termine em uma faixa estritamente mais próxima do centro, nunca no próprio centro. A faixa é determinada pela maior das distâncias horizontal e vertical ao centro.
+Deslize uma pedra até uma casa vazia na mesma linha, coluna ou diagonal. A distância é livre, desde que todas as casas do caminho estejam vazias. A distância é medida por faixas quadradas concêntricas. Termine em uma faixa estritamente mais próxima do centro, nunca no próprio centro. A faixa é determinada pela maior das distâncias horizontal e vertical ao centro.
 
 Não é permitido saltar outras pedras.
 
 ## Capturas
 
-A partir do destino, examine as oito direções. Se o vizinho imediato for do adversário e a casa seguinte contiver uma pedra sua, converta a vizinha para sua cor. Converta todas as vizinhas nessa situação. Não é possível converter duas adversárias em fila de uma vez desse modo.
+A partir do destino, examine as oito direções. Se a casa vizinha contiver uma pedra adversária e a seguinte contiver uma pedra sua, a pedra adversária passa a ser da sua cor. Converta todas as vizinhas nessa situação. Não é possível converter duas adversárias em fila de uma vez desse modo.
 
 ## O quadrado de Morelli
 
-Gire a posição de cada pedra movida ou convertida em torno do centro em 90°, 180° e 270°. Se ocupar as três casas correspondentes, pegue o marcador central. Ele continua seu até o adversário formar um novo conjunto desse tipo. Quando o próximo jogador não puder jogar, vence quem tem o marcador. Sem marcador, há empate.
+Para cada pedra movida ou convertida, imagine onde ela ficaria após rotações de 90°, 180° e 270° em torno do centro. Se ocupar as três casas correspondentes, pegue o marcador central. Ele continua seu até o adversário formar um novo conjunto desse tipo. Quando o próximo jogador não puder jogar, vence quem tem o marcador. Sem marcador, há empate.
 
 ## Variantes no Little Golem
 

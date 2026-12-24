@@ -20,7 +20,7 @@ O Little Golem oferece diversas variantes de damas.
 
 As damas inglesas, conhecidas como *checkers* ou *straight checkers*, são jogadas num tabuleiro de 8×8 com 12 pedras para cada lado, apenas nas casas escuras. No Little Golem, as pretas começam.
 
-Mova uma pedra uma casa vazia à frente na diagonal. Para capturar, salte para a frente sobre uma peça adversária adjacente na diagonal até a casa vazia logo depois. Uma dama anda ou salta em qualquer sentido diagonal, ainda sobre apenas uma peça adversária adjacente por salto. Ao atingir a última fileira, a pedra vira dama e encerra o turno.
+Mova uma pedra uma casa para a frente na diagonal, para uma casa vazia. Para capturar, salte para a frente sobre uma peça adversária adjacente na diagonal até a casa vazia logo depois. Uma dama anda ou salta em qualquer sentido diagonal, mas só pode saltar sobre uma peça adversária adjacente por vez. Ao atingir a última fileira, a pedra vira dama e encerra o turno.
 
 Se puder capturar, é obrigatório fazê-lo. Continue saltando com a mesma peça enquanto ela puder capturar. Escolha qualquer sequência completa, mesmo que outra capture mais peças. Não se pode tomar a mesma peça duas vezes.
 
@@ -40,7 +40,7 @@ Pedras avançam uma casa na diagonal. Para capturar, salte na diagonal para a fr
 
 Se houver captura, é obrigatório tomar o maior número possível de peças em um turno. Pedras e damas têm o mesmo peso. Escolha qualquer caminho em caso de empate. Continue com a mesma peça, mudando de direção se necessário. As peças saltadas ficam até o fim da sequência e não podem ser saltadas duas vezes.
 
-Os jogadores se alternam. Vence quem capturar a última peça adversária ou deixar o adversário sem jogada válida. A repetição da mesma posição três vezes, com o mesmo jogador da vez, resulta em empate. Nas regras originais do Little Golem, uma longa sequência de movimentos de damas sem capturas resulta em empate quando o contador ultrapassa 80 meios-lances. Uma captura ou o movimento de uma pedra reinicia a contagem.
+Os jogadores se alternam. Vence quem capturar a última peça adversária ou deixar o adversário sem jogada válida. A repetição da mesma posição três vezes, com a vez de jogar para o mesmo lado, resulta em empate. Nas regras originais do Little Golem, uma longa sequência de movimentos de damas sem capturas resulta em empate quando o contador ultrapassa 80 meios-lances. Uma captura ou o movimento de uma pedra reinicia a contagem.
 
 Nas partidas com regras de empate da FMJD, há empate após 25 lances de cada jogador apenas com damas e sem capturas. Contra uma dama solitária, três peças, entre elas pelo menos uma dama, iniciam um limite de 16 lances por jogador. Com uma ou duas peças, incluindo uma dama, contra uma dama solitária, o limite é de cinco lances por jogador. A vitória no último lance permitido é válida.
 
@@ -60,7 +60,7 @@ No Little Golem, as brancas começam.
 
 Uma pedra avança uma casa livre em linha reta ou na diagonal. Em uma fila contínua de pedras suas em uma dessas direções, a pedra de trás pode saltar para a primeira casa livre depois da fila. Uma dama desliza em qualquer das oito direções. Uma pedra que termina na última fileira vira dama.
 
-Capture só em linha ou coluna, em ambos os sentidos. Uma pedra salta uma peça adversária adjacente até a casa vazia logo depois. Uma dama pode aproximar-se por uma linha livre, saltar uma peça adversária e pousar em qualquer casa livre além dela, antes do próximo obstáculo.
+Capture apenas na horizontal ou na vertical, nos dois sentidos. Uma pedra salta sobre uma peça adversária adjacente até a casa vazia logo depois. Uma dama pode se aproximar por uma linha livre, saltar sobre uma peça adversária e parar em qualquer casa livre além dela, antes do próximo obstáculo.
 
 A captura é obrigatória. Continue com a mesma peça até não poder capturar mais. Compare todos os percursos de todas as suas peças e capture o maior número de peças, contando cada dama como uma. Em caso de empate, escolha qualquer um desses percursos. As peças saltadas ficam no tabuleiro até o fim do turno e não podem ser saltadas duas vezes. Partidas antigas do Little Golem podem apresentar sequências mais curtas.
 

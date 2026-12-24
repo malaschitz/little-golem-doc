@@ -15,7 +15,7 @@ Este **calendário histórico** indica duas datas de início por ano para cada v
 - WYPS: Italiano 14, Japonês 8, Holandês 8
 - Hex: 19
 - Reversi: 6×6
-- EinStein würfelt nicht!: Partida de 3 pontos, Captura para trás
+- EinStein würfelt nicht!: Confronto de 3 pontos, Captura para trás
 - Morelli: 9
 - ConHex: ConHex
 - Polyomino: Penta
@@ -31,7 +31,7 @@ Este **calendário histórico** indica duas datas de início por ano para cada v
 - Twixt PP: 24
 - Quatro em linha: 6×7, 10×10
 - Lines of Action: Posição inicial embaralhada, Variante rápida, Buraco negro
-- EinStein würfelt nicht!: Partida de 1 ponto, Partida de 7 pontos
+- EinStein würfelt nicht!: Partida de 1 ponto, Confronto de 7 pontos
 - Havannah: 10, 7
 - Tumbleweed: 8, 11
 - Damas: Damas internacionais
@@ -47,12 +47,12 @@ Este **calendário histórico** indica duas datas de início por ano para cada v
 
 ## 1º de março e 1º de setembro
 
-- Go: 100 pedras em posições aleatórias
+- Go: Posição inicial com 100 pedras
 - WYPS: Inglês 14, Inglês 5, Polonês 8, Grego 14
 - OSKI: Francês, Espanhol, Eslovaco
 - Hex: 13, 15
 - Golem Word Game: 100 letras
-- EinStein würfelt nicht!: Partida de 11 pontos, Buraco negro
+- EinStein würfelt nicht!: Confronto de 11 pontos, Buraco negro
 - Slither: 13
 - Polyomino: Hexa
 - Quatro em linha: 8×8
@@ -63,7 +63,7 @@ Este **calendário histórico** indica duas datas de início por ano para cada v
 ## 1º de abril e 1º de outubro
 
 - Go: 19×19
-- Shogi: Shogi 5×6, Shogi 5×6 PLUS
+- Shogi: Shogi 5×6, Shogi 5×6+
 - WYPS: Italiano 8, Holandês 14, Tcheco 8, Japonês 14
 - Polyomino: Mini
 - OSKI: Grego, Inglês
@@ -85,12 +85,12 @@ Este **calendário histórico** indica duas datas de início por ano para cada v
 - Amazonas: Cruz
 - StreetSoccer: StreetSoccer
 - Havannah: 4
-- XiangQi: XiangQi
+- Xiangqi: Xiangqi
 - Xadrez: Xadrez Grand
 - Reversi: 8×8
 - DVONN: DVONN
 - Quatro em linha: 9×9
-- EinStein würfelt nicht!: Partida de 19 pontos
+- EinStein würfelt nicht!: Confronto de 19 pontos
 - Catchup: 7
 
 ## 1º de junho e 1º de dezembro
@@ -102,7 +102,7 @@ Este **calendário histórico** indica duas datas de início por ano para cada v
 - Gomoku: Gomoku Pro 9×9
 - Pontos e quadrados: 4×4, 5×5
 - Lines of Action: 8×8
-- EinStein würfelt nicht!: Partida de 5 pontos, Partida de 50 pontos
+- EinStein würfelt nicht!: Confronto de 5 pontos, Confronto de 50 pontos
 - Havannah: 5
 - Morelli: 11
 - WYPS: Inglês 11, Polonês 14, Grego 8, Variante numérica, Inglês 8

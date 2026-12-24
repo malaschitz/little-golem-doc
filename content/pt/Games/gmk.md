@@ -11,7 +11,7 @@ Gomoku, também conhecido como Cinco em linha, é um jogo abstrato de estratégi
 
 ## Regras
 
-Forme uma linha contínua da sua cor na horizontal, vertical ou diagonal. As pretas começam. Após a abertura, alternem-se colocando uma pedra em uma interseção vazia. As pedras ficam onde foram colocadas. A linha não pode dobrar nem saltar lacunas.
+Forme uma linha contínua da sua cor na horizontal, vertical ou diagonal. As pretas começam. Após a abertura, os jogadores se alternam colocando uma pedra por turno em uma interseção vazia. As pedras ficam onde foram colocadas. A linha não pode dobrar nem saltar lacunas.
 
 ## Variantes
 
@@ -27,7 +27,7 @@ Cinco ou mais pedras em linha vencem. O Little Golem limita a partida a 150 joga
 
 Use 15 × 15 para Pro e 9 × 9 para Pro 9. O primeiro jogador coloca de uma a cinco pedras alternando cores a partir do preto. O segundo pode trocar de lado com o primeiro ou continuar. Mantenha a sequência de cores após a preparação.
 
-Você pode escolher a troca com `swap`. Depois, coloque uma pedra por turno.
+Para trocar de lado, escolha **Trocar** (`swap`). Depois, coloque uma pedra por turno.
 
 Cinco ou mais pedras em linha vencem. Não há empate. Quem já não puder alinhar cinco perde. Procure um segmento de cinco sem nenhuma pedra adversária, inclusive nas bordas.
 
@@ -41,7 +41,7 @@ No tabuleiro de 9×9, valem as mesmas regras da versão Pro. Na imagem, as preta
 
 ### Freestyle
 
-Freestyle usa 19 × 19. As pretas podem começar em qualquer lugar. Não há troca, áreas restritas nem formações proibidas para nenhum dos lados.
+O Gomoku livre (Freestyle) usa um tabuleiro de 19 × 19. As pretas podem começar em qualquer lugar. Não há troca, áreas restritas nem formações proibidas para nenhum dos lados.
 
 Qualquer cor vence com cinco ou mais pedras em linha. Se o tabuleiro encher sem vencedor, há empate.
 
@@ -53,7 +53,7 @@ As duas cores precisam de exatamente cinco. Uma linha mais longa é permitida, m
 
 ### Partidas gravadas de Renju
 
-O visualizador também aceita Renju em 15×15 com abertura Taraguchi-10. As pretas vencem com exatamente cinco pedras e não podem fazer uma linha mais longa, um quatro duplo ou um três duplo. As brancas vencem com pelo menos cinco. Esse formato só está disponível para rever partidas.
+O visualizador também aceita Renju em 15×15 com abertura Taraguchi-10. As pretas vencem com exatamente cinco pedras e não podem fazer uma linha mais longa, um duplo quatro ou um duplo três. As brancas vencem com pelo menos cinco. Esse formato só está disponível para rever partidas.
 
 ## Links
 

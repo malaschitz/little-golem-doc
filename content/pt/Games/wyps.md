@@ -26,11 +26,11 @@ Cada peça tem uma letra e duas faces, uma para cada jogador. Há uma peça por 
 
 ### Troca inicial
 
-Cada jogador tira peças do saco, cinco no tabuleiro de lado 8. As pretas podem trocar os dois suportes. É preciso trocar todas as letras de uma vez.
+Cada jogador tira peças do saco. No tabuleiro com 8 casas de lado, são cinco para cada um. As pretas podem trocar de suporte com as brancas. Nesse caso, trocam-se todas as letras de uma só vez.
 
 ### Como jogar
 
-As brancas começam. Forme uma palavra com letras do suporte e do tabuleiro. Se usar peças adversárias, vire uma delas para a sua cor. Se a palavra estiver em linha reta, vire todas as peças adversárias usadas. Também é possível colocar uma só letra sem formar palavra. Em cada turno use pelo menos uma letra do suporte.
+As brancas começam. Forme uma palavra com letras do suporte e do tabuleiro. Se usar peças adversárias, vire uma delas para a sua cor. Se a palavra estiver em linha reta, vire todas as peças adversárias usadas. Também é possível colocar uma só letra sem formar palavra. Em cada turno, use pelo menos uma letra do suporte.
 
 Reponha as peças após a jogada enquanto houver peças no saco. Para lados de 5, 8, 11 e 14 casas, os suportes têm respectivamente 3, 5, 7 e 9 peças.
 
@@ -86,7 +86,7 @@ Você vence se conectar os três lados e o adversário não conseguir romper a c
 
 Em inglês, russo e eslovaco, escolha o lado 5, 8, 11 ou 14. Em holandês, francês, alemão, grego, italiano, japonês, polonês e espanhol, os lados disponíveis são 8 e 14.
 
-A **variante numérica** tem lado 10 e seis peças por suporte. O coringa central vale um dígito de 1 a 9. A **variante numérica pequena** tem lado 7 e sete peças por suporte. O saco contém 36 peças de 1 a 6, sem coringa. Sobram oito peças quando as 28 casas estão ocupadas. Em ambas as variantes jogue dígitos iguais ou consecutivos em ordem crescente, como 333 ou 456.
+Na **variante numérica**, o tabuleiro tem 10 casas de lado e cada suporte tem seis peças. O curinga central representa um algarismo de 1 a 9. Na **variante numérica pequena**, o tabuleiro tem 7 casas de lado e cada suporte tem sete peças. O saco contém 36 peças numeradas de 1 a 6, sem curinga. Sobram oito peças quando as 28 casas estão ocupadas. Em ambas as variantes, jogue algarismos iguais ou consecutivos em ordem crescente, como 333 ou 456.
 
 ### Tamanhos do tabuleiro e distribuição das letras
 
@@ -296,7 +296,7 @@ Nos arquivos, os códigos identificam regras antigas. EN7F usava um tabuleiro ch
 
 ## WYPS para quatro jogadores
 
-Formem duas duplas. Cada jogador recebe tantas peças quanto em uma partida a dois, por exemplo cinco no tabuleiro de lado 8. Sorteiem quatro grupos de peças. Cada um escolhe um grupo, em sentido anti-horário. Quem escolhe por último começa a jogar.
+Os quatro jogadores formam duas duplas. Cada jogador recebe a mesma quantidade de peças que receberia em uma partida a dois, por exemplo, cinco no tabuleiro com 8 casas de lado. Sorteiam-se quatro grupos de peças. Em sentido anti-horário, cada jogador escolhe um grupo. Quem escolhe por último começa a jogar.
 
 Não há atari, portanto não é preciso romper a conexão de imediato. Quem fica sem peças passa a vez e os demais continuam.
 

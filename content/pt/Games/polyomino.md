@@ -18,7 +18,7 @@ Coloque mais peças que o adversário. Cada peça tem um ou mais quadrados unido
 
 O primeiro jogador coloca uma peça azul e uma laranja de formas diferentes em casas vazias. O segundo pode jogar de azul ou trocar e deixar o primeiro com o azul. Depois, alternem as cores, colocando uma peça por vez.
 
-Uma peça nova precisa tocar ao menos uma anterior da sua cor por um canto. Nunca pode compartilhar um lado com uma da sua cor. Pode tocar livremente as do adversário. Use Pass se não puder colocar uma peça. Dois Pass seguidos encerram a partida. Cada peça colocada conta uma vez, independentemente da área. Vence a maior contagem. Se forem iguais, há empate.
+Uma peça nova precisa tocar ao menos uma anterior da sua cor por um canto. Nunca pode compartilhar um lado com uma da sua cor. Pode tocar livremente as do adversário. Use Pass se não puder colocar uma peça. Dois passes seguidos encerram a partida. Cada peça colocada vale um ponto, independentemente da área. Vence quem tiver mais pontos. Se os totais forem iguais, há empate.
 
 ## Variantes
 

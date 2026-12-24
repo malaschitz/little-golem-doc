@@ -14,27 +14,27 @@ Um **grupo** reúne pedras da mesma cor conectadas por lados em comum. Uma pedra
 
 ### Regras
 
-As brancas colocam uma pedra. A partir das pretas, alternem-se colocando uma ou duas pedras da sua cor em casas vazias. Só pode colocar uma terceira se o adversário aumentou a pontuação no último turno e agora tem pelo menos tantos pontos quanto você. Confira as duas condições antes de colocar a primeira pedra. Não se pode mover nem capturar pedras.
+As brancas colocam uma pedra. A partir das pretas, os jogadores se alternam colocando uma ou duas pedras da própria cor em casas vazias. Você pode colocar uma terceira pedra somente se o adversário tiver aumentado a pontuação no último turno e agora tiver pelo menos tantos pontos quanto você. Confira as duas condições antes de colocar a primeira pedra. Não se pode mover nem capturar pedras.
 
 Se a pontuação mudou no fim do turno, mova o marcador até o valor correspondente na trilha de pontuação.
 
-Pare quando o tabuleiro encher. Compare os maiores grupos. Em caso de empate, compare os segundos maiores, depois os terceiros e assim por diante. Vence o primeiro grupo maior, contando zero para um grupo ausente. Por exemplo, 8, 5, 2 vence 8, 4, 4.
+Quando o tabuleiro estiver cheio, compare os maiores grupos. Em caso de empate, compare os segundos maiores, depois os terceiros e assim por diante. Na primeira diferença, vence quem tiver o grupo maior. Um grupo ausente vale zero. Por exemplo, 8, 5, 2 vence 8, 4, 4.
 
 ## Variantes
 
 O Little Golem oferece três variantes em tabuleiros diferentes.
 
-### Partida padrão de lado 5
+### Tabuleiro padrão com 5 casas de lado
 
 ![Tabuleiro padrão](/games/catchup01.png)
 
-### Tabuleiro aleatório
+### Posição inicial aleatória
 
 ![Exemplo de tabuleiro aleatório](/games/catchup02.png)
 
-### Partida de lado 7
+### Tabuleiro com 7 casas de lado
 
-![Tabuleiro de lado 7](/games/catchup03.png)
+![Tabuleiro com 7 casas de lado](/games/catchup03.png)
 
 ## Partidas anteriores
 

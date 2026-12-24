@@ -3,7 +3,7 @@ other = "Pesquisar na documentação…"
 [ui_all]
 other = "tudo"
 [shogi_move]
-other = "Movimentos de {{ . }} (para a frente é para cima)"
+other = "Movimentos de {{ . }} (avanço de baixo para cima)"
 [shogi_original]
 other = "Peça antes da promoção"
 [shogi_promoted]

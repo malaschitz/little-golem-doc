@@ -12,7 +12,7 @@ StreetSoccer é um jogo de futebol de tabuleiro para duas pessoas criado por Cor
 
 ## Disposição
 
-O amarelo defende o gol de baixo, o vermelho o de cima. Cada equipe tem cinco jogadores, incluindo o goleiro. O goleiro e um jogador de linha já estão em campo. A primeira fase se resume a duas jogadas.
+A equipe amarela defende o gol de baixo e a vermelha defende o de cima. Cada equipe tem cinco jogadores, incluindo o goleiro. O goleiro e um jogador de linha já estão em campo. A primeira fase se resume a duas jogadas.
 
 - O amarelo posiciona mais três jogadores de linha em casas livres permitidas.
 - O vermelho faz o mesmo.
@@ -20,11 +20,11 @@ O amarelo defende o gol de baixo, o vermelho o de cima. Cada equipe tem cinco jo
 - Não se pode começar no círculo central.
 - Só o goleiro pode ocupar as duas casas em frente ao próprio gol, exceto quando a bola estiver ali.
 
-O amarelo dá o chute inicial. O valor é a diferença absoluta entre os dois primeiros dados virtuais, ignorando o zero. Só a bola se move e não se pode marcar gol.
+A equipe amarela dá a saída. A distância do chute é a diferença entre o maior e o menor valor dos dois dados virtuais. Resultados iguais são desconsiderados. Só a bola se move e não se pode marcar gol.
 
 ## Turno
 
-Cada turno normal usa um lançamento determinístico de dado de 1 a 6. Escolha uma das cinco peças e mova-a na horizontal ou vertical pelo número de passos indicado no dado. Você pode mudar de direção entre os passos, mas não atravessar casas ocupadas.
+Em cada turno normal, o jogo gera de forma determinística um resultado de 1 a 6 para o dado. Escolha uma das cinco peças e mova-a na horizontal ou vertical pelo número de passos indicado no dado. Você pode mudar de direção entre os passos, mas não atravessar casas ocupadas.
 
 Se alcançar a bola antes de esgotar os passos, o jogador para na bola e chuta. Os passos restantes determinam a distância do chute. O Little Golem calcula todos os destinos válidos.
 
@@ -40,7 +40,7 @@ Cruze a linha de fundo adversária pelas quatro colunas centrais, partindo de um
 
 ## Fim da partida e pontos do torneio
 
-O tempo regulamentar termina depois de 52 jogadas on-line. Vence quem estiver à frente. Em caso de empate, jogam-se no máximo mais 20 jogadas e o primeiro gol decide de imediato a partida. Se ninguém marcar na prorrogação, vence quem marcou o último gol. Sem gols, há empate.
+O tempo regulamentar termina depois de 52 jogadas on-line. Vence quem estiver à frente. Em caso de empate, há uma prorrogação de até 20 jogadas. O primeiro gol decide a partida. Se ninguém marcar na prorrogação, vence quem marcou o último gol. Sem gols, há empate.
 
 A pontuação segue o sistema original de StreetSoccer.
 

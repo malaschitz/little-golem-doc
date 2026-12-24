@@ -1,5 +1,5 @@
 ---
-title: Oski
+title: OSKI
 date: 2021-07-26
 weight: 240
 description: Jogo criado por Richard e Oskar Malaschitz em 2010.
@@ -22,9 +22,9 @@ No início, as três casas centrais contêm uma palavra de três letras que não
 
 ### Jogadas seguintes
 
-Alternem-se acrescentando exatamente uma letra a uma casa vazia. Forme uma palavra com pelo menos duas letras que inclua a nova, seguindo casas adjacentes em ordem de leitura. Pode mudar de direção, mas não repetir casas. As letras existentes permanecem e podem ser reutilizadas em turnos posteriores.
+Os jogadores se alternam acrescentando exatamente uma letra por turno a uma casa vazia. Forme uma palavra com pelo menos duas letras que inclua a nova, seguindo casas adjacentes em ordem de leitura. Pode mudar de direção, mas não repetir casas. As letras existentes permanecem e podem ser reutilizadas em turnos posteriores.
 
-O comprimento da palavra é a pontuação da jogada. Por exemplo, BYRE vale quatro pontos. O jogador agora tem 6,5 pontos, quatro pela palavra e 2,5 de komi.
+Cada letra da palavra formada vale um ponto. Por exemplo, BYRE vale quatro pontos. O jogador agora tem 6,5 pontos, quatro pela palavra e 2,5 de komi.
 
 ![Posição após BYRE](/games/oski02.png)
 

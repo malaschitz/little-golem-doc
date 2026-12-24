@@ -14,9 +14,9 @@ Pode-se jogar com um lápis e uma folha com grade hexagonal.
 
 ## Regras
 
-As pretas ligam as bordas superior e inferior e as brancas a esquerda e a direita. Se o tabuleiro estiver girado, siga as cores das bordas. Comece com um losango vazio. As pretas jogam primeiro.
+As pretas ligam a borda superior à inferior, e as brancas, a esquerda à direita. Se o tabuleiro estiver girado, siga as cores das bordas. Comece com um losango vazio. As pretas jogam primeiro.
 
-Alternem-se colocando uma pedra da sua cor em qualquer casa vazia. As pedras ficam até o fim da partida. Não há capturas nem opção de passar. Cada pedra se conecta às da mesma cor pelos seis lados. Uma cadeia pode fazer curvas ou se ramificar.
+Os jogadores se alternam colocando uma pedra da própria cor em qualquer casa vazia. As pedras ficam até o fim da partida. Não há capturas nem opção de passar. Cada pedra se conecta às da mesma cor pelos seis lados. Uma cadeia pode fazer curvas ou se ramificar.
 
 Você vence assim que uma cadeia alcança suas duas bordas. Confira a ligação seguindo pedras da sua cor sem passar por lacunas. O tabuleiro cheio sempre tem um vencedor. Não há empate.
 
@@ -26,7 +26,7 @@ Na imagem, as pretas ligaram os seus dois lados e venceram.
 
 ### Troca
 
-Somente no segundo turno as brancas podem optar por trocar em vez de colocar uma pedra. A primeira pedra passa a ser branca e a linha e a coluna se invertem. Por exemplo, C7 vira G3. O primeiro jogador então joga com as pretas. Se as brancas colocarem uma pedra, perdem o direito de trocar.
+Só na resposta à primeira jogada as brancas podem escolher “Trocar” em vez de colocar uma pedra. A primeira pedra passa a ser branca e a linha e a coluna trocam de lugar. Por exemplo, C7 vira G3. O primeiro jogador então joga com as pretas. Se as brancas colocarem uma pedra, perdem o direito de trocar.
 
 ## Variantes
 

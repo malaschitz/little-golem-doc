@@ -16,7 +16,7 @@ Vença imediatamente ao atingir a primeira fileira adversária com qualquer peç
 
 ![Posição inicial](/games/brkthr01.png)
 
-Avance para uma casa vazia logo à frente, em linha reta ou na diagonal. Em vez disso, pode capturar uma peça adversária na diagonal à frente ocupando a casa dela. Capturas são opcionais e não há segundo salto. Não se pode capturar diretamente à frente, mover para os lados ou para trás, saltar peças nem pousar em uma peça da mesma cor.
+Avance uma casa em linha reta ou na diagonal, para uma casa vazia. Também é possível capturar uma peça adversária na diagonal à frente, ocupando a casa dela. As capturas são opcionais e não se pode capturar outra peça no mesmo turno. Não é permitido capturar diretamente à frente, mover para os lados ou para trás, saltar sobre peças nem ocupar a casa de uma peça da mesma cor.
 
 Na imagem, a peça **1** pode se mover livremente. Duas das três jogadas da peça **2** estão bloqueadas por peças da mesma cor. A peça **3** pode avançar em linha reta ou capturar uma das duas adversárias. A **4** pode capturar ou se mover na diagonal, mas não avançar em linha reta. As brancas se movem e capturam na direção oposta.
 

@@ -27,7 +27,7 @@ Você deve inserir uma peça no seu turno. A retirada de peças é uma consequê
 
 Quatro ou mais peças consecutivas da mesma cor formam uma fileira. Resolva todo o segmento ocupado sem interrupções nessa linha, incluindo as peças que se estendem além da fileira nas duas direções. Um ponto vazio encerra o segmento.
 
-- Retire todas as peças simples do segmento. As suas voltam à reserva, as demais são capturadas em definitivo.
+- Retire todas as peças simples do segmento. As suas voltam à reserva e as demais são capturadas em definitivo.
 - Para cada peça GIPF do segmento, escolha separadamente se vai retirá-la ou deixá-la. Cada peça GIPF sua recuperada devolve duas peças simples à reserva.
 - O **dono da fileira** decide, mesmo que a fileira tenha sido criada por uma inserção adversária.
 - Se ambos tiverem fileiras, resolva primeiro as de quem inseriu a peça. Resolva uma por vez e confira novamente o tabuleiro. Retirar uma fileira pode destruir outra que a cruze, enquanto deixar uma peça GIPF no cruzamento pode preservá-la.

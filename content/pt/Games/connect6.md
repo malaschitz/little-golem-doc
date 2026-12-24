@@ -23,7 +23,7 @@ No tabuleiro de 19 × 19, forme uma linha contínua de pelo menos seis pedras da
 
 Conforme a variante, na primeira resposta as brancas bloqueiam um ou dois pontos vazios só para o próximo turno das pretas ou não bloqueiam nenhum.
 
-Continuem alternando duas colocações por turno, em interseções vazias distintas, próximas ou distantes. Nenhuma pedra volta a se mover. Não é permitido capturar nem passar a vez. A linha pode passar por uma das pedras novas ou pelas duas. Sem vencedor até o fim do turno 114, há empate.
+A cada turno, coloquem duas pedras em interseções vazias distintas, próximas ou distantes. As pedras permanecem onde foram colocadas. Não é permitido capturar nem passar a vez. A linha pode passar por uma das pedras novas ou pelas duas. Se ninguém vencer até o fim do turno 114, a partida termina empatada.
 
 ## Links
 

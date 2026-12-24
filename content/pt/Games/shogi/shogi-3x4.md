@@ -10,7 +10,7 @@ Em cada turno, mova uma peça ou coloque uma da mão numa casa vazia. Uma galinh
 
 ## Guia das peças
 
-Em todos os diagramas, o avanço é **para cima**. A peça escura indica a casa inicial. Um **ponto** indica uma casa alcançável, uma **seta** qualquer distância numa linha livre e um **losango** um salto sobre as peças intermediárias. O deslizamento para na primeira casa ocupada, onde você pode capturar uma peça adversária.
+Em todos os diagramas, o avanço é **para cima**. A peça escura indica a casa inicial. Um **ponto** indica uma casa que a peça pode alcançar. Uma **seta** indica que a peça pode percorrer qualquer distância numa linha livre e um **losango** indica um salto sobre as peças intermediárias. Ao deslizar uma peça, pare na primeira casa ocupada. Se houver uma peça adversária ali, você pode capturá-la.
 
 ### Leão · 🦁
 

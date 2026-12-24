@@ -1,5 +1,5 @@
 ---
-title: Dvonn
+title: DVONN
 date: 2026-07-08
 weight: 100
 description: Jogo criado por Kris Burm em 2001.
@@ -21,9 +21,9 @@ Com a **posição inicial aleatória**, o servidor coloca as 49 peças e as bran
 
 ## Movimento
 
-As brancas fazem o primeiro movimento. Mova uma pilha inteira que tenha sua cor no topo. Uma peça isolada conta como pilha de uma. Uma peça vermelha isolada não se move. Uma pilha cercada com os seis vizinhos ocupados fica bloqueada.
+As brancas fazem o primeiro movimento. Mova uma pilha inteira que tenha sua cor no topo. Uma peça isolada conta como uma pilha de uma peça. Uma peça vermelha isolada não se move. Uma pilha com as seis casas vizinhas ocupadas fica bloqueada.
 
-Mova em linha reta exatamente tantas casas quanto a altura da pilha. Pode saltar casas vazias ou ocupadas, mas precisa pousar em uma ocupada. Coloque a pilha movida por cima. A cor dela controla todas as peças de baixo.
+Mova a pilha em linha reta. O número de casas percorridas deve ser igual à altura da pilha. Você pode saltar sobre casas vazias ou ocupadas, mas precisa terminar em uma casa ocupada. Coloque a pilha movida por cima da outra. A cor do topo passa a controlar a pilha inteira.
 
 Uma pilha na borda ou com pelo menos uma casa vizinha vazia está livre. Quando uma peça vermelha entra numa pilha, a cor do topo controla a pilha.
 
@@ -31,7 +31,7 @@ Após cada jogada, retire todas as pilhas que perderam contato com todas as peç
 
 ## Pontuação
 
-Só use Pass se não tiver jogada. A partida termina quando ninguém puder mover. Conte todas as peças das pilhas que controla, inclusive as vermelhas e as adversárias. Vence o maior total. Totais iguais dão empate.
+Só use Pass se não tiver jogada. A partida termina quando ninguém puder mover uma pilha. Conte todas as peças das pilhas que controla, inclusive as vermelhas e as adversárias. Vence quem tiver o maior total. Se os totais forem iguais, há empate.
 
 ## Links
 

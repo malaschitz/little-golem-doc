@@ -15,7 +15,7 @@ Abra o [aplicativo web](https://www.littlegolem.net/app/) ou instale um dos [apl
 
 ## Como começo uma partida?
 
-No **catálogo de jogos**, escolha o jogo e a variante. Inscreva-se em um campeonato ou escada, entre na sala de espera ou crie um torneio se sua conta permitir.
+No **catálogo de jogos**, escolha o jogo e a variante. Inscreva-se em um campeonato ou em uma escada, entre na sala de espera ou crie um torneio se sua conta permitir.
 
 Não é mais possível enviar convites diretos a outros jogadores.
 
@@ -29,7 +29,7 @@ A seção [Jogos](/pt/games/) explica as regras e variantes. O catálogo do apli
 
 ## Como funciona o rating?
 
-O Little Golem usa o sistema Elo nas partidas que valem rating. Cada jogo e variante tem seu próprio rating. As graduações kyu e dan são permanentes. Veja [Rating](/pt/ratings/).
+O Little Golem usa o sistema Elo nas partidas que valem rating. Cada jogo e cada variante têm seu próprio rating. As graduações kyu e dan são permanentes. Veja [Rating](/pt/ratings/).
 
 ## Como edito o perfil e consulto minhas férias?
 

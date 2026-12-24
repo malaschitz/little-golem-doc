@@ -18,7 +18,7 @@ O 19º kyu exige 1250 pontos e pelo menos uma vitória. Para o 18º kyu, são ma
 
 O botão no canto inferior direito da página da partida alterna entre rating e graduação em todo o site. Passe o cursor sobre o rating para ver a graduação.
 
-Cada jogo e variante tem seu próprio rating.
+Cada jogo e cada variante têm seu próprio rating.
 
 ## Requisitos por graduação
 

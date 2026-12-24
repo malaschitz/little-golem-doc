@@ -2,11 +2,11 @@
 title: Tumbleweed
 date: 2022-08-12
 weight: 330
-description: Jogo moderno criado por Mike Zapawa durante a pandemia de COVID.
+description: Jogo moderno criado por Mike Zapawa durante a pandemia de covid.
 lastmod: 2026-10-30
 ---
 
-**Tumbleweed** é um jogo para duas pessoas num tabuleiro hexagonal de casas hexagonais, com peças empilháveis.
+**Tumbleweed** é um jogo para duas pessoas com peças empilháveis. Tanto o tabuleiro quanto as casas são hexagonais.
 
 ![Tumbleweed no aplicativo Little Golem](/games/tumbleweed-app.png)
 
@@ -16,13 +16,13 @@ Controle mais casas no hexágono. O tamanho corresponde ao número de casas ao l
 
 Na versão com abertura obrigatória, não é permitido passar em vez de colocar o par inicial ou tomar a decisão do segundo jogador. A versão original do Little Golem também aceita passes durante a abertura.
 
-Após a preparação, uma jogada normal coloca ou substitui uma pilha. A opção `swap` troca as cores iniciais.
+Após a preparação, uma jogada normal coloca ou substitui uma pilha. Na abertura, use **Trocar** (`swap`) para inverter as cores iniciais.
 
 No seu turno, escolha uma casa. Olhe em cada uma das seis direções retas até a primeira casa ocupada. Conte um por pilha sua visível, independentemente da altura. Pilhas neutras ou adversárias também bloqueiam a visão. A contagem deve ser positiva e indica a altura exata da pilha que você coloca ali.
 
-Coloque em uma casa livre ou substitua uma pilha de qualquer cor apenas por uma mais alta. Por exemplo, ver três pilhas suas permite capturar uma torre de duas pedras ou reforçar uma sua de duas, mas não substituir uma de três. As outras alturas não mudam.
+Coloque a pilha em uma casa vazia ou substitua uma pilha de qualquer cor por outra mais alta. Por exemplo, se você vir três pilhas suas, poderá capturar uma pilha adversária de duas pedras ou reforçar uma pilha sua de duas, mas não poderá substituir uma de três. As outras alturas não mudam.
 
-Em cada turno, coloque uma pilha ou escolha Pass. Dois Pass seguidos encerram a partida. Conte um ponto por casa ocupada pela sua cor e por casa vazia de onde se veem mais pilhas suas que adversárias. Casas vazias empatadas e a pilha neutra não pontuam. Vence o maior total. Totais iguais dão empate.
+Em cada turno, coloque uma pilha ou escolha Pass. Dois passes seguidos encerram a partida. Conte um ponto por casa ocupada pela sua cor e por casa vazia de onde se veem mais pilhas suas que adversárias. Casas vazias empatadas e a pilha neutra não pontuam. Vence o maior total. Totais iguais dão empate.
 
 ## Links
 

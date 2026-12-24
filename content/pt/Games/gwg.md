@@ -1,5 +1,5 @@
 ---
-title: Golem word game
+title: Golem Word Game
 date: 2021-07-26
 weight: 150
 description: Jogo criado especialmente para o Little Golem.
@@ -16,7 +16,7 @@ Golem Word Game é um jogo de palavras para duas pessoas. Encontre palavras no t
 
 O leilão compensa a possível vantagem decisiva da primeira jogada.
 
-Cem peças abastecem um tabuleiro de 5 × 5 e uma fila de reposição. Vence quem fizer mais pontos. Dê lances em múltiplos de meio ponto pelo direito de começar. Aumente o lance anterior ou passe depois de um lance. Quem passa recebe o último lance em pontos, e quem fez o maior lance joga primeiro. Um lance automático aumenta sua oferta até o limite escolhido.
+Cem peças abastecem um tabuleiro de 5 × 5 e uma fila de reposição. Vence quem fizer mais pontos. Dê lances em múltiplos de meio ponto pelo direito de começar. Aumente a oferta anterior ou passe a vez se já houver um lance. Quem passa recebe em pontos o valor do último lance, e quem fez o maior lance joga primeiro. O lance automático aumenta sua oferta até o limite escolhido.
 
 ### 2. Meio da partida
 

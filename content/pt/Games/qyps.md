@@ -16,19 +16,19 @@ Forme um grupo conectado que toque os três lados do triângulo. Um canto conta 
 
 ![Peças de QYPS](/games/qyps01.png)
 
-Há uma cor a mais que o comprimento do lado. O número de peças é igual ao de casas.
+O número de cores é uma unidade maior que o número de casas de cada lado do triângulo. O número de peças é igual ao de casas.
 
-No tabuleiro de lado cinco, usam-se seis cores, 15 peças e um suporte de três para cada jogador.
+No tabuleiro com cinco casas de lado, usam-se seis cores e 15 peças. Cada jogador tem um suporte para três peças.
 
-No tabuleiro de lado oito, usam-se nove cores, 36 peças e um suporte de cinco para cada jogador.
+No tabuleiro com oito casas de lado, usam-se nove cores e 36 peças. Cada jogador tem um suporte para cinco peças.
 
-Após a distribuição inicial, escolha entre `swap` e `noswap`.
+Após a distribuição inicial, escolha entre trocar os suportes (`swap`) e mantê-los (`noswap`).
 
 As pretas mantêm ou trocam os dois suportes iniciais inteiros. As brancas jogam primeiro e depois os jogadores se alternam. Coloque uma ou mais peças do suporte em casas vazias. Você pode incluir peças já colocadas. Todas as casas selecionadas devem formar um caminho único por lados comuns, sem repetição. Um símbolo de cor precisa aparecer em todas as peças do caminho. Combinar vizinhas por cores diferentes não basta.
 
 ![Caminho com uma cor em comum](/games/qyps02.png)
 
-Também é possível usar peças já no tabuleiro. Num caminho com curvas, escolha uma das peças adversárias usadas e vire-a para o seu lado. Num caminho em linha reta, vire todas as peças adversárias usadas. Após cada turno, complete os dois suportes com peças do saco.
+Também é possível usar peças já no tabuleiro. Num caminho com curvas, você pode escolher uma das peças adversárias usadas e virá-la para o seu lado. Num caminho em linha reta, vire todas as peças adversárias usadas. Após cada turno, complete os dois suportes com peças do saco.
 
 ![Virada das peças adversárias](/games/qyps03.png)
 

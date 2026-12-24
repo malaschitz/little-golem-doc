@@ -25,11 +25,11 @@ Forme **trilhas** alinhando três pedras suas nos três pontos de uma linha marc
 
 Depois de uma colocação ou movimento que complete uma trilha, retire **uma única** pedra adversária, mesmo que complete duas trilhas. Se possível, escolha uma fora das trilhas adversárias. Se todas estiverem protegidas, retire qualquer uma. As pedras capturadas não voltam à reserva.
 
-A colocação ou o movimento junto com a captura obrigatória formam **um turno completo**. Complete a captura antes de enviar. Escolha a pedra a retirar e confirme com **Enviar**. **Cancelar** descarta o rascunho.
+**Um turno completo** inclui a colocação ou o movimento da pedra e a captura obrigatória, quando houver. Escolha a pedra adversária a retirar e confirme com **Enviar**. Use **Cancelar** para desfazer uma jogada ainda não enviada.
 
 ## 9 — Trilha clássica
 
-As brancas começam. Alternem a colocação de uma das nove pedras de cada jogador num ponto vazio. Quando ambas as reservas acabarem, deslize uma pedra por uma linha até um ponto vizinho vazio.
+As brancas começam. Os jogadores se alternam colocando uma de suas nove pedras em um ponto vazio. Quando ambas as reservas acabarem, deslize uma pedra por uma linha até um ponto vizinho vazio.
 
 Com exatamente três pedras, você pode **voar** para qualquer ponto livre. É possível abrir e fechar a mesma trilha em turnos sucessivos. Depois da colocação, quem ficar com menos de três pedras ou sem jogada válida perde.
 
@@ -45,7 +45,7 @@ O lado escuro começa. Cada jogador tem doze vacas. Colocação, movimento, voo 
 
 Se mover uma vaca de uma trilha para outra, você não poderá inverter o movimento já no turno seguinte para refazer a trilha. O Little Golem aplica essa restrição também ao voo. Escolha outra ação válida.
 
-Por exemplo, mover de F4 para G4 da trilha F6–F4–F2 para a trilha G7–G4–G1 impede G4–F4 no turno seguinte. Faça outra jogada primeiro. Abrir uma trilha sem formar outra não impõe essa restrição.
+Por exemplo, ao mover uma vaca de F4 para G4, você desfaz a trilha F6–F4–F2 e completa a trilha G7–G4–G1. Nesse caso, não pode jogar G4–F4 no turno seguinte. Faça outra jogada primeiro. Abrir uma trilha sem formar outra não impõe essa restrição.
 
 ## Coordenadas e controles
 
@@ -57,7 +57,7 @@ No histórico, **F2** coloca uma pedra, **G4-F4** a move e **F4-G4 xB4** também
 
 Estas regras valem para todas as variantes.
 
-- **50 jogadas individuais sem colocação nem captura.** Conte cada turno completo uma vez. Uma jogada de cada lado equivale a duas. Uma colocação ou captura zera a contagem. Na Trilha de Lasker, também contam os movimentos feitos com pedras ainda na reserva.
+- **50 jogadas individuais sem colocação nem captura.** Conte cada turno completo uma vez. Uma jogada de cada lado conta como duas jogadas individuais. Uma colocação ou captura zera a contagem. Na Trilha de Lasker, também contam os movimentos feitos com pedras ainda na reserva.
 - **Três ocorrências da mesma posição.** Compare apenas as posições no fim de um turno completo e a posição inicial. Devem coincidir os pontos ocupados, o jogador da vez, as reservas e as restrições de movimento, inclusive a proibição de retornar à trilha em Morabaraba. O contador de empate não faz parte da posição. Rotações e reflexões não são idênticas. As ocorrências não precisam ser consecutivas.
 
 Morabaraba tem um limite mais curto no fim da partida. Com ambas as reservas vazias, quando um dos jogadores tiver exatamente três vacas, **10 jogadas individuais seguidas sem captura** dão empate. O turno que inicia essa fase zera o contador. O turno seguinte sem captura conta como um. Uma captura zera a contagem se a partida continuar. Os turnos anteriores não contam. O limite de dez não vale para as variantes 9 e 10.

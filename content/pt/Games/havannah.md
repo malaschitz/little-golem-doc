@@ -9,9 +9,9 @@ Havannah é um jogo de conexão para duas pessoas num tabuleiro hexagonal.
 
 ## Regras
 
-Use um hexágono vazio. O tamanho, de 4 a 10, indica o número de casas de cada lado, contando os dois cantos. As pretas começam. Alternem-se colocando uma pedra da sua cor em qualquer casa vazia. Pedras que compartilham um lado estão conectadas. As pedras não se movem nem saem do tabuleiro.
+Use um hexágono vazio. O tamanho, de 4 a 10, indica o número de casas de cada lado, contando os dois cantos. As pretas começam. Os jogadores se alternam colocando uma pedra da própria cor em qualquer casa vazia. Pedras que compartilham um lado estão conectadas. As pedras não se movem nem saem do tabuleiro.
 
-Em vez de colocar a segunda pedra, as brancas podem tomar a primeira pedra preta e jogar com as pretas. O primeiro jogador então joga com as brancas. Essa escolha só ocorre uma vez.
+Em vez de colocar a segunda pedra, as brancas podem escolher jogar com as pretas e ficar com a pedra inicial. O primeiro jogador então joga com as brancas. Essa escolha só ocorre uma vez.
 
 ## Vitória
 

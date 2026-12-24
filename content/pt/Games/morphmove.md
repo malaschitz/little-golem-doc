@@ -12,7 +12,7 @@ As brancas começam com lua, losango e estrela em b1, c1 e d1 e um triângulo em
 
 Mova uma casa. O triângulo avança em linha reta, a lua avança na diagonal, o losango vai em qualquer diagonal e a estrela em qualquer direção. Cada peça movida assume a forma seguinte nessa ordem. A estrela vira triângulo.
 
-Entre numa casa vazia ou troque de lugar com uma peça adversária. As duas peças trocadas mudam de forma. Não é permitido desfazer a troca de imediato. Se o adversário controlar três casas centrais, interrompa esse domínio neste turno ou perca. Quem ficar sem jogada válida perde. A terceira ocorrência da mesma posição resulta em empate.
+Entre numa casa vazia ou troque de lugar com uma peça adversária. As duas peças trocadas mudam de forma. Não é permitido desfazer a troca de imediato. Se o adversário controlar três casas centrais, você precisa quebrar esse domínio neste turno para não perder. Quem ficar sem jogada válida perde. A terceira ocorrência da mesma posição resulta em empate.
 
 ## Variante anterior 6v6
 
@@ -24,7 +24,7 @@ Mova uma peça uma casa. O triângulo avança em linha reta para a borda advers�
 
 Ao mover para uma casa adversária, as duas peças trocam de lugar e mudam de forma. O adversário não pode desfazer a troca de imediato. Suas próprias peças bloqueiam o caminho.
 
-Para vencer, ocupe pelo menos três casas da cruz central no fim do turno e mantenha pelo menos três após a resposta. Quem não tiver jogada válida perde. A terceira ocorrência da mesma posição com o mesmo jogador da vez e os mesmos direitos de troca resulta em empate.
+Para vencer, ocupe pelo menos três casas da cruz central no fim do turno e mantenha pelo menos três após a resposta. Quem não tiver jogada válida perde. A terceira ocorrência da mesma posição resulta em empate se for a vez do mesmo jogador e os direitos de troca forem os mesmos nas três ocasiões.
 
 [Regras ilustradas pelo autor](https://play.morphmove.com/instructions)
 
@@ -32,7 +32,7 @@ Para vencer, ocupe pelo menos três casas da cruz central no fim do turno e mant
 
 ![Oito peças de cada lado com luas ao lado da estrela avançada e losangos nos cantos](/games/morphmove-8v8.png)
 
-No mesmo tabuleiro de 5 × 7, as brancas dispõem de a1 a e1 um losango, um triângulo, uma estrela, um triângulo e um losango. Coloque luas em b2 e d2 e uma estrela em c2. As pretas reproduzem a formação nas linhas 7 e 6.
+No mesmo tabuleiro de 5 × 7, coloque as peças brancas de a1 a e1 nesta ordem: losango, triângulo, estrela, triângulo e losango. Coloque luas em b2 e d2 e uma estrela em c2. As pretas reproduzem a formação nas linhas 7 e 6.
 
 A lua avança uma casa na diagonal. Após um movimento ou uma troca, o ciclo é triângulo → lua → losango → estrela → triângulo. Se o adversário ocupar três casas da cruz, deixe-o com menos de três. Não é permitido fazer uma troca saindo da cruz se isso der ao adversário a terceira casa. Sem resposta válida, o adversário vence.
 

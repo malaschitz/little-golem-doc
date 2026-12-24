@@ -32,7 +32,7 @@ Você pode passar quando seu general estiver seguro. Dois passes consecutivos en
 
 A pontuação é a soma dos valores das **peças restantes**. Cho começa com **72** e Han com **73,5**, incluindo uma compensação permanente de 1,5 ponto por jogar em segundo lugar. Capturar um soldado de Han muda os totais iniciais para **72–71,5**. Vence o maior total. **O xeque-mate vence independentemente da pontuação.**
 
-A terceira ocorrência da mesma posição com o mesmo jogador da vez encerra a partida. Se apenas um jogador deu xeque perpétuo, ele perde. Caso contrário, os pontos decidem. A partida também se decide por pontos após 100 meios-lances consecutivos sem captura.
+A partida termina na terceira ocorrência da mesma posição se for a vez do mesmo jogador nas três ocasiões. Se apenas um jogador deu xeque perpétuo, ele perde. Caso contrário, os pontos decidem. A partida também se decide por pontos após 100 meios-lances consecutivos sem captura.
 
 Peças ocidentais de Janggi de [Hari Seldon](https://commons.wikimedia.org/wiki/Category:Janggi_svg_pieces_and_tiles), adaptadas ao azul e vermelho do Little Golem sob a licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

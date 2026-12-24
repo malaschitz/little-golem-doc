@@ -22,7 +22,7 @@ Seja o primeiro a vencer 6 mãos de pôquer.
 
 ### Como jogar
 
-Cada jogador embaralha seu baralho e vira a primeira carta. As cartas iniciam as duas mãos de pôquer e são comparadas. A cada nova carta, comparem as fileiras expostas para determinar a mão mais forte. Quem tiver a mão mais fraca tem duas opções.
+Cada jogador embaralha seu baralho e vira a primeira carta. As cartas iniciam as duas mãos de pôquer e são comparadas. A cada nova carta, compare as fileiras expostas para determinar a mão mais forte. Quem tiver a mão mais fraca tem duas opções.
 
 - Comprar outra carta do próprio baralho e colocá-la na fileira exposta para tentar melhorar a mão.
 - Conceder a mão ao adversário.
@@ -31,7 +31,7 @@ Depois de cada compra, as fileiras são comparadas novamente. Quem estiver em de
 
 A mão continua até alguém desistir dela. Todas as cartas expostas são descartadas de vez. Normalmente o vencedor separa uma carta usada dos descartes para contar as mãos vencidas. Em seguida, cada jogador vira a próxima carta para começar outra mão.
 
-Quem estiver em desvantagem pode virar quantas cartas quiser, enquanto tiver cartas. Quando não puder mais comprar, deve conceder a mão.
+Enquanto estiver em desvantagem, você pode continuar comprando cartas. Se não puder mais comprar, deve conceder a mão.
 
 ### Comparação das mãos
 

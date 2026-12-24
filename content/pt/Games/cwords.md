@@ -6,7 +6,7 @@ description: Como formar palavras, trocar peças e calcular os pontos.
 
 ## Como jogar um turno
 
-Compre sete peças. A primeira palavra passa pelo centro do tabuleiro de 15×15. Nos turnos seguintes, acrescente uma ou mais peças numa linha ou coluna, ligando-as à posição existente. As peças já presentes podem preencher os intervalos. Toda palavra nova, inclusive as transversais, deve ser válida na edição escolhida. Um curinga representa a letra escolhida e vale zero ponto.
+Compre sete peças. A primeira palavra passa pelo centro do tabuleiro de 15×15. Nos turnos seguintes, acrescente uma ou mais peças numa linha ou coluna, ligando-as à posição existente. As peças já presentes podem preencher os intervalos. Todas as palavras novas, inclusive as transversais, devem ser válidas na edição escolhida. Um curinga representa a letra escolhida e vale zero ponto.
 
 Coloque as peças do suporte, confira as palavras e os pontos e escolha **Enviar jogada**. **Cancelar** devolve as peças ao suporte. Para trocá-las, abra **Ações da partida → Trocar**, selecione uma ou mais e confirme. É preciso haver pelo menos sete peças no saco e a troca ocupa o turno inteiro. Você também pode escolher **Pass**. Abra o saco para ver quantas peças cada jogador tem e quantas ainda podem ser compradas.
 

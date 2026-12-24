@@ -1,7 +1,7 @@
 ---
 title: Dominó
 weight: 85
-description: Marque múltiplos de cinco com dois jogadores ou reveze os parceiros na variante de dominó fechado para quatro.
+description: Marque múltiplos de cinco no jogo para dois ou troque de parceiro a cada rodada no dominó fechado para quatro jogadores.
 ---
 
 As duas versões usam as 28 pedras do dominó duplo-seis. Cada jogador pega sete. A metade em branco vale zero. Encaixe uma metade numa ponta livre com o mesmo número de pontos.
@@ -24,9 +24,9 @@ Os parceiros se sentam frente a frente. Quem tem a dupla de seis deve abrir com 
 
 *Siga a linha além da curva. O jogador 1 pode jogar no 5 no fim da linha curta ou no 3 à direita da linha longa. As cores identificam quem jogou cada pedra.*
 
-Quando alguém bate, cada parceiro da dupla vencedora ganha a soma dos pontos restantes em todos os suportes. Quatro passes seguidos encerram uma mão bloqueada. Vence a dupla com menos pontos na mão. O empate vale zero.
+Quando alguém bate, cada parceiro da dupla vencedora ganha a soma dos pontos restantes em todos os suportes. Quatro passes seguidos fecham o jogo e encerram a rodada. Vence a dupla com menos pontos na mão. O empate vale zero.
 
-No salão de jogos e nos torneios de escada, você joga três mãos, uma com cada um dos demais jogadores como parceiro. Sua colocação depende do seu total. Nos torneios, as mãos são simultâneas, por isso confira seu parceiro em cada tabuleiro.
+No salão de jogos e nos torneios de escada, você joga três rodadas, formando dupla uma vez com cada um dos demais jogadores. Sua colocação depende da soma dos seus pontos. Nos torneios, as rodadas são simultâneas, por isso confira quem é seu parceiro em cada tabuleiro.
 
 ## Como jogar uma pedra
 

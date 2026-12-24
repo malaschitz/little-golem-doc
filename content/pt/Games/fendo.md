@@ -16,7 +16,7 @@ Fendo talvez seja o melhor jogo de Dieter Stein. Reúne os ingredientes de um ó
 
 Num tabuleiro de 7×7, cada jogador tem sete peças. As cercas são comuns aos dois jogadores.
 
-Cerque a maior parte das 49 casas. O vermelho começa no meio da borda esquerda e o azul no meio da borda direita. Cada um tem mais seis peças na mão. O vermelho começa. Em cada turno, mova uma peça e coloque uma cerca ou coloque uma peça sem acrescentar cerca.
+Cerque a maior parte das 49 casas. A peça vermelha começa no meio da borda esquerda e a azul no meio da borda direita. Cada jogador tem mais seis peças na mão. O vermelho joga primeiro. Em cada turno, mova uma peça e coloque uma cerca ou coloque uma peça sem acrescentar cerca.
 
 Em partidas antigas do Little Golem, também se pode encontrar um passe voluntário. Nas regras padrão, é obrigatório jogar quando possível.
 

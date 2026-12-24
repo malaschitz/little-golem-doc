@@ -8,7 +8,7 @@ lastmod: 2026-10-30
 
 ## Slither, de Corey L. Clark
 
-Slither é um jogo dinâmico de conexão para duas pessoas, brancas e pretas. Surgiu como uma solução simples para os cruzamentos diagonais e os impasses nos jogos de conexão em grade quadrada. Advanced Slither trata de algumas dificuldades que surgiram nos níveis mais altos.
+Slither é um jogo dinâmico de conexão para duas pessoas. Uma joga com as pedras brancas e a outra com as pretas. Surgiu como uma solução simples para os cruzamentos diagonais e os impasses nos jogos de conexão em grade quadrada. Advanced Slither trata de algumas dificuldades que surgiram nos níveis mais altos.
 
 Nenhuma das versões pode terminar empatada. **Corey L. Clark** criou o Slither em 2010 e o revisou em 2018 com o **Advanced Slither**.
 
@@ -26,7 +26,7 @@ Use um tabuleiro quadrado e pedras de duas cores suficientes para que cada jogad
 
 ### Objetivo
 
-Crie uma cadeia ortogonal contínua da sua cor entre as bordas atribuídas. As pretas ligam a borda superior à inferior e as brancas a esquerda à direita.
+Crie uma cadeia ortogonal contínua da sua cor entre as bordas atribuídas. As pretas ligam a borda superior à inferior, e as brancas, a esquerda à direita.
 
 ![Fig. 1. Exemplo de vitória das brancas](slither-win.svg)
 

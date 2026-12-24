@@ -1,5 +1,5 @@
 ---
-title: Tzaar
+title: TZAAR
 date: 2026-07-08
 weight: 350
 description: Um jogo do projeto GIPF em que você captura e reforça pilhas.
@@ -17,7 +17,7 @@ Cada jogador tem três tipos de peças visíveis.
 | Tzarra | 9 |
 | Tott | 15 |
 
-As pilhas podem conter tipos diferentes, mas para a obrigação de manter os três tipos só conta a peça do topo.
+Uma pilha pode conter peças de tipos diferentes. Para verificar se os três tipos continuam visíveis, conte apenas a peça do topo de cada pilha.
 
 ## Regras
 

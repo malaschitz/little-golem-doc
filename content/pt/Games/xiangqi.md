@@ -1,11 +1,11 @@
 ---
-title: XiangQi
+title: Xiangqi
 date: 2026-07-08
 weight: 370
 description: Xadrez chinês.
 ---
 
-XiangQi, também conhecido como xadrez chinês, é jogado nas interseções de um tabuleiro de 9×10. O vermelho começa.
+Xiangqi, também conhecido como xadrez chinês, é jogado nas interseções de um tabuleiro de 9×10. O vermelho começa.
 
 ## Objetivo
 
@@ -24,10 +24,10 @@ Cada lado tem um palácio de 3×3 de onde o general e os conselheiros não podem
 | Elefante | B | Exatamente dois pontos na diagonal. Não salta peças nem atravessa o rio. |
 | Cavalo | N | Um passo ortogonal e depois um na diagonal para fora. O primeiro ponto deve estar livre. |
 | Carro | R | Qualquer distância livre na horizontal ou vertical. |
-| Canhão | C | Como o carro quando não captura. Para capturar, salta exatamente uma peça de qualquer cor e para sobre uma adversária. |
+| Canhão | C | Como o carro quando não captura. Para capturar, salta sobre exatamente uma peça de qualquer cor e ocupa o lugar da peça adversária. |
 | Soldado | P | Um passo para a frente e, além do rio, também um passo para o lado. Nunca recua. |
 
-Não há promoções no XiangQi.
+Não há promoções no Xiangqi.
 
 ## Variante no Little Golem
 

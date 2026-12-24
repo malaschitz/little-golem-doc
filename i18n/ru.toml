@@ -3,7 +3,7 @@ other = "Поиск по документации…"
 [ui_all]
 other = "все"
 [shogi_move]
-other = "Ходы фигуры {{ . }} (вперёд — вверх)"
+other = "Как ходит фигура «{{ . }}» (вперёд — вверх)"
 [shogi_original]
 other = "Фигура до превращения"
 [shogi_promoted]

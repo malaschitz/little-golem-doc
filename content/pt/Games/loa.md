@@ -10,15 +10,15 @@ lastmod: 2026-10-30
 
 Lines of Action (LOA) é um jogo abstrato de estratégia para duas pessoas criado por Claude Soucie. Em 1988, o júri do Spiel des Jahres recomendou sua compra.
 
-As pretas começam. Una todas as suas peças em um único grupo. Vizinhos horizontais, verticais e diagonais se conectam. A cadeia pode fazer curvas e se ramificar. Uma única peça sobrevivente já está conectada.
+As pretas começam. Una todas as suas peças em um único grupo. Peças vizinhas na horizontal, na vertical e na diagonal estão conectadas. A cadeia pode fazer curvas e se ramificar. Uma única peça sobrevivente já está conectada.
 
 ### Movimento
 
 Escolha uma peça sua e uma linha, coluna ou diagonal que passe por ela. Conte todas as peças das duas cores nessa linha inteira, incluindo a própria peça e as que estão atrás dela. Mova exatamente esse número de casas em qualquer sentido sem sair do tabuleiro. Pode saltar suas peças, mas nunca as adversárias. O destino deve estar vazio ou conter uma peça adversária, que será capturada.
 
-Verifique os dois lados após cada jogada. Quem tiver as peças conectadas vence, mesmo se o adversário fez a jogada. Conexões simultâneas dão empate.
+Verifique os dois lados após cada jogada. Quem tiver as peças conectadas vence, mesmo que o adversário tenha feito a jogada. Conexões simultâneas dão empate.
 
-Na versão original do Little Golem, não há opção de passar. A terceira ocorrência da mesma disposição após uma jogada dá empate, independentemente de quem jogará a seguir. Na versão com passe obrigatório, use Pass quando não houver jogada. Essa versão conta a posição inicial e as posições após Pass e exige que o mesmo lado tenha a vez nas três ocorrências. Dois Pass por si só não encerram a partida.
+Na versão original do Little Golem, não há opção de passar. A terceira ocorrência da mesma disposição após uma jogada dá empate, independentemente de quem jogará a seguir. Na versão com passe obrigatório, use Pass quando não houver jogada. Essa versão conta a posição inicial e as posições após cada passe e exige que a vez de jogar seja do mesmo lado nas três ocorrências. Dois passes por si só não encerram a partida.
 
 ### Posição inicial
 

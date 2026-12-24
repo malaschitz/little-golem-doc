@@ -12,7 +12,7 @@ O título em alemão tem duplo sentido. Faz referência à célebre frase de Ein
 
 Cada jogador dispõe de seis cubos numerados de um a seis, colocados na área triangular da sua cor em cantos opostos de uma grade de 5×5.
 
-Azul começa. Em cada turno, mova seu cubo com o número sorteado. Se ele já saiu, escolha o número restante mais próximo acima ou abaixo do sorteado. Se só restarem números de um lado, use o mais próximo. Por exemplo, com 1, 2 e 6 restantes, tirar 4 permite mover 2 ou 6.
+O azul começa. Em cada turno, mova o cubo com o número sorteado. Se ele já saiu, escolha o número ainda em jogo imediatamente superior ou inferior ao sorteado. Se só restarem números de um lado, use o mais próximo. Por exemplo, se restarem 1, 2 e 6 e você tirar 4, poderá mover 2 ou 6.
 
 O jogador do canto superior esquerdo avança uma casa para a direita, para baixo ou na diagonal para baixo e à direita. O do canto inferior direito avança para a esquerda, para cima ou na diagonal para cima e à esquerda. Qualquer cubo na casa de destino é retirado, mesmo que seja da própria cor.
 
@@ -22,7 +22,7 @@ Vença levando um cubo ao canto oposto, de onde partiu o adversário, ou elimina
 
 ## Variantes
 
-O Little Golem oferece confrontos de 1, 3, 5, 7, 11, 19 e 50 pontos.
+O Little Golem oferece partidas de 1 ponto e confrontos de 3, 5, 7, 11, 19 e 50 pontos.
 
 **Buraco negro**, confronto de 3 pontos. A casa central é um buraco negro. Um cubo que entra nela desaparece imediatamente. Se perder seu último cubo assim, o adversário ganha o ponto.
 

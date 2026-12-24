@@ -9,7 +9,7 @@ Twixt é um jogo de conexão para duas pessoas. No Little Golem, joga-se Twixt P
 
 ## Objetivo
 
-As brancas tentam ligar a borda superior à inferior e as pretas a esquerda à direita. Vence quem primeiro formar uma cadeia contínua de pinos ligados entre as suas duas bordas.
+As brancas tentam ligar a borda superior à inferior, e as pretas, a esquerda à direita. Vence quem primeiro formar uma cadeia contínua de pinos ligados entre as suas duas bordas.
 
 ## Regras
 
@@ -21,7 +21,7 @@ Vença assim que uma cadeia contínua de pinos ligados chegar a um pino em cada 
 
 O Little Golem normalmente só acrescenta ligações a partir do novo pino. Você pode remover ligações suas antes de colocá-lo. Remover uma ligação que bloqueava o caminho não liga automaticamente dois pinos antigos. Na versão manual padrão, o tabuleiro cheio sem uma cadeia vencedora resulta em empate. Os jogadores também podem combinar um empate.
 
-Não é permitido remover pontes adversárias.
+Não é permitido remover ligações adversárias.
 
 ## Troca
 

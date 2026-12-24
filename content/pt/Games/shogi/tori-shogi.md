@@ -10,7 +10,7 @@ Mova uma ave ou coloque uma ave capturada numa casa vazia. Na mão, a ave captur
 
 ## Guia das peças
 
-Em todos os diagramas, o avanço é **para cima**. A peça escura indica a casa inicial. Um **ponto** indica uma casa alcançável, uma **seta** qualquer distância numa linha livre e um **losango** um salto sobre as peças intermediárias. O deslizamento para na primeira casa ocupada, onde você pode capturar uma peça adversária.
+Em todos os diagramas, o avanço é **para cima**. A peça escura indica a casa inicial. Um **ponto** indica uma casa que a peça pode alcançar. Uma **seta** indica que a peça pode percorrer qualquer distância numa linha livre e um **losango** indica um salto sobre as peças intermediárias. Ao deslizar uma peça, pare na primeira casa ocupada. Se houver uma peça adversária ali, você pode capturá-la.
 
 ### Fênix · 鵬
 
@@ -25,7 +25,7 @@ Não é promovida.
 {{< shogi-move "leftQuail" "Codorna esquerda · 鶉" >}}
 Desliza diretamente para a frente ou na diagonal para trás e à direita. Pode dar um passo na diagonal para trás e à esquerda.
 
-A direita e a esquerda são vistas por quem joga. Não é promovida.
+Considere a direita e a esquerda do ponto de vista de quem move a peça. Não é promovida.
 {{< /shogi-move >}}
 
 ### Codorna direita · 鶉
@@ -65,7 +65,7 @@ Não é promovido.
 {{< shogi-move "pheasant" "Faisão · 雉" >}}
 Salta exatamente duas casas diretamente para a frente ou dá um passo na diagonal para trás.
 
-O salto para a frente passa sobre uma casa ocupada. Não é promovido.
+O salto para a frente é permitido mesmo quando a casa intermediária está ocupada. Não é promovido.
 {{< /shogi-move >}}
 
 ### Andorinha · 燕

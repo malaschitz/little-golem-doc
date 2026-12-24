@@ -6,7 +6,7 @@ description: Tabuleiro de 9 × 9. A zona de promoção abrange as três últimas
 
 No tabuleiro de 9 × 9, cada lado tem um rei, dois generais de ouro, dois de prata, dois cavalos, duas lanças, uma torre, um bispo e nove peões. As três fileiras mais distantes formam a zona de promoção.
 
-Sente começa. Em cada turno, mova uma peça no tabuleiro ou coloque uma da mão. Avançar significa ir em direção ao adversário. Ocupar a casa de uma peça adversária captura a peça, que vai para sua mão na forma original. Depois ela poderá lutar por você. Suas peças bloqueiam o movimento. Peças que deslizam não podem saltar.
+Sente começa. Em cada turno, mova uma peça no tabuleiro ou coloque uma da mão. Avançar significa ir em direção ao adversário. Ao ocupar a casa de uma peça adversária, você a captura e ela vai para sua mão na forma original. Depois ela poderá lutar por você. Suas peças bloqueiam o movimento. Peças que deslizam não podem saltar.
 
 Proteja sua peça real. Para sair de um xeque, fuja, capture o atacante ou bloqueie o ataque. Dê xeque sem resposta válida para vencer.
 
@@ -22,7 +22,7 @@ Não coloque uma lança da mão na última fileira nem um cavalo nas duas últim
 
 ## Guia das peças
 
-Em todos os diagramas, o avanço é **para cima**. A peça escura indica a casa inicial. Um **ponto** indica uma casa alcançável, uma **seta** qualquer distância numa linha livre e um **losango** um salto sobre as peças intermediárias. O deslizamento para na primeira casa ocupada, onde você pode capturar uma peça adversária.
+Em todos os diagramas, o avanço é **para cima**. A peça escura indica a casa inicial. Um **ponto** indica uma casa que a peça pode alcançar. Uma **seta** indica que a peça pode percorrer qualquer distância numa linha livre e um **losango** indica um salto sobre as peças intermediárias. Ao deslizar uma peça, pare na primeira casa ocupada. Se houver uma peça adversária ali, você pode capturá-la.
 
 ### Rei · 王 (K)
 

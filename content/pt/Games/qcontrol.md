@@ -7,15 +7,15 @@ description: Quantum Control padrão, preparação, capturas e pontuação nas s
 weight: 260
 ---
 
-Quantum Control, de Néstor Romeral Andrés e Kanare Kato, tem 49 casas jogáveis em sete regiões de sete e 12 espaços vazios que não podem ser ocupados. As pretas começam com uma pedra. A partir das brancas, alternem a colocação de duas pedras em regiões diferentes sempre que possível. Quando as 49 casas estiverem ocupadas, as brancas iniciam as capturas.
+Quantum Control, de Néstor Romeral Andrés e Kanare Kato, tem 49 casas jogáveis divididas em sete regiões de sete casas e 12 espaços que não podem ser ocupados. As pretas começam com uma pedra. A partir das brancas, os jogadores se alternam colocando duas pedras por turno, em regiões diferentes sempre que possível. Quando as 49 casas estiverem ocupadas, as brancas iniciam as capturas.
 
-Quando as 49 casas estiverem ocupadas, as brancas começam. No seu turno, escolha Pass ou salte uma pedra. Conte as vizinhas da mesma cor antes do movimento, inclusive além das fronteiras. Salte exatamente esse número de passos em uma das seis direções retas até uma pedra adversária e retire-a. Salte quaisquer pedras ou lacunas no caminho e conte cada lacuna como um passo. Uma pedra sem vizinhas da mesma cor não pode saltar.
+Quando as 49 casas estiverem ocupadas, as brancas começam. No seu turno, escolha Pass ou faça um salto com uma pedra sua. Conte as vizinhas da mesma cor antes do movimento, inclusive além das fronteiras. Salte exatamente esse número de passos em uma das seis direções retas até uma pedra adversária e retire-a. Passe por cima das pedras ou lacunas no caminho e conte cada lacuna como um passo. Uma pedra sem vizinhas da mesma cor não pode saltar.
 
-Pode escolher Pass mesmo se puder capturar. Pare após dois Pass seguidos ou quando ninguém puder saltar. Cada área vai para a cor com mais pedras sobreviventes nela. Áreas empatadas ou vazias não pontuam. Vence quem tiver mais áreas. Se houver empate, vence quem fez a última captura.
+Você pode escolher Pass mesmo quando houver uma captura disponível. A partida termina após dois passes seguidos ou quando ninguém puder saltar. Cada região pertence à cor com mais pedras restantes nela. Regiões empatadas ou vazias não pontuam. Vence quem tiver mais regiões. Se houver empate, vence quem fez a última captura.
 
 O primeiro formato do Little Golem usa a disposição padrão sem Blitz nem troca. Selecione as colocações ou a origem e o destino da captura e use **Enviar jogada**. Você pode cancelar jogadas em preparação. **Pass** só está disponível durante as capturas.
 
-Os adversários virtuais usam um motor alfa-beta aprimorado e testado de forma independente. O perfil mais alto busca até a profundidade 12 com limite de 200.000 nós e limite cooperativo de 2 segundos. Os níveis inferiores não são calibrados com base nos ratings humanos. A análise de partidas encerradas é separada dos bots que escolhem as jogadas e não está disponível nesta implementação.
+Os adversários virtuais usam um motor alfa-beta aprimorado e testado de forma independente. No nível mais alto, a busca atinge uma profundidade de até 12 jogadas, com um limite de 200.000 nós e um limite de tempo flexível de 2 segundos. Os níveis inferiores não são calibrados com base nos ratings humanos. A análise de partidas encerradas é separada dos bots que escolhem as jogadas e não está disponível nesta implementação.
 
 [Regras da editora](https://cdn.shopify.com/s/files/1/0578/3502/8664/files/QuantumControl_QuantumLeap_EN.pdf?v=1782373284).
 
