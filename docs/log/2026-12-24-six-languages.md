@@ -1,1 +1,3 @@
 24. 12. 2026 · Používateľ požiadal v chate o všetkých šesť ďalších prekladov a nasadenie po testoch. V go_server, fgolem, landing a little-golem-doc pridáme zjednodušenú a tradičnú čínštinu, kórejčinu, ukrajinčinu, maďarčinu a turečtinu. Rozlíšime písmo a krajinu pri výbere čínštiny, aby uložená voľba zostala rovnaká na webe, v aplikácii, v pravidlách, dokumentácii aj v e-mailoch. Nemeniť slovníky ani mechaniku hier.
+
+24. 12. 2026 · Pri overení prekladu po uložení článkov Hugo prvýkrát zobrazuje dátum z histórie Git. Dopĺňame preto miestne názvy poslednej úpravy v i18n pre všetkých šesť jazykov.

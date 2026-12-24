@@ -50,3 +50,5 @@ other = "Ні"
 other = "Усі права захищено"
 [post_edit_this]
 other = "Редагувати цю сторінку"
+[post_last_mod]
+other = "Останнє оновлення"

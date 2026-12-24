@@ -50,3 +50,5 @@ other = "Nem"
 other = "Minden jog fenntartva"
 [post_edit_this]
 other = "Oldal szerkesztése"
+[post_last_mod]
+other = "Utolsó frissítés"

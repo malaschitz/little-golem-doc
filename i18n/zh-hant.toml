@@ -50,3 +50,5 @@ other = "否"
 other = "版權所有"
 [post_edit_this]
 other = "編輯此頁"
+[post_last_mod]
+other = "最後更新"

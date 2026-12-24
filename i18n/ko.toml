@@ -50,3 +50,5 @@ other = "아니요"
 other = "모든 권리 보유"
 [post_edit_this]
 other = "이 페이지 편집"
+[post_last_mod]
+other = "최종 수정"

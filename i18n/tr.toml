@@ -50,3 +50,5 @@ other = "Hayır"
 other = "Tüm hakları saklıdır"
 [post_edit_this]
 other = "Bu sayfayı düzenle"
+[post_last_mod]
+other = "Son güncelleme"

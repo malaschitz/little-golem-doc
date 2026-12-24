@@ -50,3 +50,5 @@ other = "否"
 other = "版权所有"
 [post_edit_this]
 other = "编辑本页"
+[post_last_mod]
+other = "最后更新"
